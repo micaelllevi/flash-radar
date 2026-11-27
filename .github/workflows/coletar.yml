@@ -26,25 +26,35 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # a versão mais nova, não a do momento em que o run entrou na fila
 
       - uses: actions/setup-node@v4
         with:
           node-version: 22
 
-      - name: Coletar posts
-        run: node scripts/coletar.mjs
-
-      - name: Salvar histórico
+      # Sempre coleta em cima do histórico mais recente. Se outro run salvar antes
+      # (corrida entre agendamentos), descarta o commit local e refaz a coleta —
+      # nunca há merge de data/posts.json.
+      - name: Coletar e salvar histórico
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/posts.json
-          if git diff --cached --quiet; then
-            echo "Sem mudanças no histórico."
-          else
+          for tentativa in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            node scripts/coletar.mjs
+            git add data/posts.json
+            if git diff --cached --quiet; then
+              echo "Sem mudanças no histórico."
+              exit 0
+            fi
             git commit -q -m "coleta: $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull -q --rebase && git push -q
-          fi
+            if git push -q origin HEAD:main; then exit 0; fi
+            echo "Outro run salvou antes; refazendo a coleta sobre a versão mais nova ($tentativa/3)."
+            sleep $((tentativa * 5))
+          done
+          exit 1
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
