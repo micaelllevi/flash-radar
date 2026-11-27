@@ -1,7 +1,7 @@
 # Flash Radar
 
 Acompanha os posts do [UOL Flash](https://www.uol.com.br/flash/) e mostra o que saiu de novo.
-Roda sozinho no GitHub: de hora em hora o GitHub Actions coleta os posts, guarda o histórico
+Roda sozinho no GitHub: a cada 5 minutos o GitHub Actions coleta os posts, guarda o histórico
 no próprio repositório e publica a página no GitHub Pages. Não precisa de servidor nem de PC ligado.
 
 > Projeto independente e não oficial, sem vínculo com o UOL. Usa endpoints públicos que o próprio
@@ -10,7 +10,7 @@ no próprio repositório e publica a página no GitHub Pages. Não precisa de se
 ## Como funciona
 
 ```
-GitHub Actions (a cada hora)
+GitHub Actions (a cada 5 min)
   └─ scripts/coletar.mjs
        ├─ recommend.flash.uol.com.br   feed cronológico (paginado por media_ids)
        ├─ c.jsuol.com.br/jupiter-feed  data de publicação, legenda, perfis
@@ -48,7 +48,8 @@ Requer Node 20 ou mais novo; não há dependências.
 ## Limites conhecidos
 
 - O servidor do feed recusa URLs acima de ~4 KB, então cada coleta enxerga no máximo ~150 posts
-  para trás — com coletas de hora em hora, sobra.
-- O agendamento do GitHub pode atrasar alguns minutos em horários de pico.
+  para trás — com coletas a cada 5 minutos, sobra.
+- 5 minutos é o intervalo mínimo do GitHub Actions, e em horários de pico os runs podem atrasar
+  de 5 a 20 minutos. A página aberta confere sozinha a cada minuto se chegou coleta nova.
 - O GitHub desativa agendamentos de repositórios sem atividade por 60 dias; como cada coleta com
   posts novos gera um commit, isso não deve acontecer.

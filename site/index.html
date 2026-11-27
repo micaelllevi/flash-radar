@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flash Radar — posts novos do UOL Flash</title>
-<meta name="description" content="Acompanhe os posts mais recentes do UOL Flash, atualizados automaticamente a cada hora. Projeto não oficial.">
+<meta name="description" content="Acompanhe os posts mais recentes do UOL Flash, atualizados automaticamente a cada 5 minutos. Projeto não oficial.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23e8590c'/><path d='M18 4 8 18h7l-2 10 11-15h-7z' fill='white'/></svg>">
 <style>
 :root{
@@ -100,7 +100,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 36px;font
   <section class="hero">
     <div>
       <h1>O que saiu de novo no UOL Flash</h1>
-      <p>Posts coletados automaticamente a cada hora. Os novos desde a sua última visita ficam em verde.</p>
+      <p>Posts coletados automaticamente a cada 5 minutos; a página se atualiza sozinha. Os novos desde a sua última visita ficam em verde.</p>
     </div>
     <div class="newbox" id="newbox" hidden>
       <b id="newCount">0</b><span>novos desde<br>sua última visita</span>
@@ -211,12 +211,13 @@ function render() {
   const n = posts.filter(ehNovo).length;
   $("#newCount").textContent = n;
   $("#newbox").hidden = n === 0;
+  document.title = n ? `(${n}) ${TITULO}` : TITULO;
 }
 
 function renderStatus() {
   if (!dados) return;
   const idadeMin = (Date.now() - Date.parse(dados.atualizado)) / 6e4;
-  $("#dot").classList.toggle("stale", idadeMin > 150);
+  $("#dot").classList.toggle("stale", idadeMin > 30);
   $("#status").textContent = `Atualizado ${relativo(dados.atualizado)} · ${dados.total.toLocaleString("pt-BR")} posts no arquivo`;
 }
 
@@ -232,25 +233,30 @@ $("#markRead").addEventListener("click", () => {
   render();
 });
 
+const TITULO = document.title;
 async function carregar() {
   try {
     const r = await fetch(`posts.json?t=${Date.now()}`, { cache: "no-store" });
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    dados = await r.json();
+    const novo = await r.json();
+    if (dados && novo.atualizado === dados.atualizado) return renderStatus();
+    dados = novo;
     posts = dados.posts.sort((a, b) => quando(b).localeCompare(quando(a)));
     // A próxima visita só destaca o que chegar depois de agora; nesta, os destaques continuam.
     const maisRecente = posts.reduce((m, p) => (p.coletado > m ? p.coletado : m), ultimaVisita);
     localStorage.setItem(LS_KEY, maisRecente);
     render(); renderStatus();
   } catch (e) {
+    if (dados) return; // falha numa atualização em segundo plano: mantém o que já está na tela
     $("#status").textContent = "Falha ao carregar";
     $("#feed").innerHTML = `<div class="error">Não foi possível carregar os posts (${esc(e.message)}).</div>`;
   }
 }
 carregar();
-setInterval(renderStatus, 60_000);
-// Se a aba ficar aberta, busca de novo a cada 15 min (sem mudar o que já foi marcado como visto).
-setInterval(carregar, 15 * 60_000);
+setInterval(renderStatus, 30_000);
+// Com a aba aberta, confere a cada minuto se a coleta trouxe posts novos (e ao voltar para a aba).
+setInterval(() => { if (!document.hidden) carregar(); }, 60_000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) carregar(); });
 </script>
 </body>
 </html>
