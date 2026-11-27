@@ -1,6 +1,68 @@
 {
  "posts": [
   {
+   "id": "6b0994d24e0f3a9f3d52596a",
+   "tipo": "video",
+   "titulo": "Pabllo Vittar se emociona ao estrear na Coreia do Sul em show do MIXX",
+   "publicado": "2026-11-27T14:33:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428749.jpg"
+   ],
+   "videoId": "17428749",
+   "duracao": "1:20",
+   "url": "https://www.uol.com.br/flash?c=6b0994d24e0f3a9f3d52596a",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca"
+   ],
+   "comentariosId": "21099020",
+   "coletado": "2026-11-27T14:42:11.847Z"
+  },
+  {
+   "id": "6b099410dbb3d1e49812137d",
+   "tipo": "video",
+   "titulo": "Incêndio com fogos de artifício mata mulher de 70 anos em casa no Rio",
+   "publicado": "2026-11-27T14:30:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428746.jpg"
+   ],
+   "videoId": "17428746",
+   "duracao": "0:59",
+   "url": "https://www.uol.com.br/flash?c=6b099410dbb3d1e49812137d",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21098999",
+   "coletado": "2026-11-27T14:42:11.847Z"
+  },
+  {
+   "id": "6b09930f479fff0289cd6d7b",
+   "tipo": "video",
+   "titulo": "Projeção de governabilidade do Lula 4 só não é pior que a de Dilma 2 | Toledo",
+   "publicado": "2026-11-27T14:26:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428744.jpg"
+   ],
+   "videoId": "17428744",
+   "duracao": "2:01",
+   "url": "https://www.uol.com.br/flash?c=6b09930f479fff0289cd6d7b",
+   "materia": null,
+   "perfis": [
+    "José Roberto de Toledo",
+    "A Hora",
+    "Notícias",
+    "Política"
+   ],
+   "comentariosId": "21098986",
+   "coletado": "2026-11-27T14:42:11.847Z"
+  },
+  {
    "id": "6b098f68ce07383c170b5ce0",
    "tipo": "video",
    "titulo": "Trabuco na Fazenda é 'estelionato eleitoral': esquerda se divide com escolha de Lula",
@@ -2753,7 +2815,7 @@
     "https://thumb.mais.uol.com.br/17428436.jpg"
    ],
    "videoId": "17428436",
-   "duracao": null,
+   "duracao": "1:01",
    "url": "https://www.uol.com.br/flash?c=6b081847ce073870460b5aa6",
    "materia": null,
    "perfis": [
@@ -2863,7 +2925,7 @@
     "https://thumb.mais.uol.com.br/17428428.jpg"
    ],
    "videoId": "17428428",
-   "duracao": null,
+   "duracao": "2:22",
    "url": "https://www.uol.com.br/flash?c=6b079ab84e0f3ac8945256d6",
    "materia": null,
    "perfis": [
@@ -2905,7 +2967,7 @@
     "https://thumb.mais.uol.com.br/17428422.jpg"
    ],
    "videoId": "17428422",
-   "duracao": null,
+   "duracao": "0:47",
    "url": "https://www.uol.com.br/flash?c=6b078f2bce0738905c0b5a42",
    "materia": null,
    "perfis": [
@@ -2925,7 +2987,7 @@
     "https://thumb.mais.uol.com.br/17428421.jpg"
    ],
    "videoId": "17428421",
-   "duracao": null,
+   "duracao": "2:40",
    "url": "https://www.uol.com.br/flash?c=6b078e17061fee5c0b3f7429",
    "materia": null,
    "perfis": [
@@ -2944,7 +3006,7 @@
     "https://thumb.mais.uol.com.br/17428420.jpg"
    ],
    "videoId": "17428420",
-   "duracao": null,
+   "duracao": "0:34",
    "url": "https://www.uol.com.br/flash?c=6b078b1bce0738fe310b5a40",
    "materia": null,
    "perfis": [
@@ -2964,7 +3026,7 @@
     "https://thumb.mais.uol.com.br/17428419.jpg"
    ],
    "videoId": "17428419",
-   "duracao": null,
+   "duracao": "0:46",
    "url": "https://www.uol.com.br/flash?c=6b078a10dbb3d125461210d8",
    "materia": null,
    "perfis": [
@@ -2984,7 +3046,7 @@
     "https://thumb.mais.uol.com.br/17428447.jpg"
    ],
    "videoId": "17428447",
-   "duracao": null,
+   "duracao": "0:32",
    "url": "https://www.uol.com.br/flash?c=6b082accce0738c3cd0b5abf",
    "materia": null,
    "perfis": [
@@ -3004,7 +3066,7 @@
     "https://thumb.mais.uol.com.br/17428448.jpg"
    ],
    "videoId": "17428448",
-   "duracao": null,
+   "duracao": "1:15",
    "url": "https://www.uol.com.br/flash?c=6b0829fdce073830950b5abc",
    "materia": null,
    "perfis": [
@@ -3044,7 +3106,7 @@
     "https://thumb.mais.uol.com.br/17428444.jpg"
    ],
    "videoId": "17428444",
-   "duracao": null,
+   "duracao": "1:06",
    "url": "https://www.uol.com.br/flash?c=6b0828314e0f3a7d58525762",
    "materia": null,
    "perfis": [
@@ -3064,7 +3126,7 @@
     "https://thumb.mais.uol.com.br/17428418.jpg"
    ],
    "videoId": "17428418",
-   "duracao": null,
+   "duracao": "1:43",
    "url": "https://www.uol.com.br/flash?c=6b077f1a86e8545f26fff73b",
    "materia": null,
    "perfis": [
