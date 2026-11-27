@@ -1,0 +1,7 @@
+# Opcional: publicar pela linha de comando em vez do painel da Cloudflare.
+#   cd worker
+#   npx wrangler login
+#   npx wrangler deploy
+name = "flash-radar"
+main = "flash-api.js"
+compatibility_date = "2026-11-01"

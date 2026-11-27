@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flash Radar — posts novos do UOL Flash</title>
-<meta name="description" content="Acompanhe os posts mais recentes do UOL Flash, atualizados automaticamente a cada 5 minutos. Projeto não oficial.">
+<meta name="description" content="Acompanhe os posts mais recentes do UOL Flash, atualizados ao vivo. Projeto não oficial.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23e8590c'/><path d='M18 4 8 18h7l-2 10 11-15h-7z' fill='white'/></svg>">
 <style>
 :root{
@@ -30,6 +30,14 @@ header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg
 .status{margin-left:auto;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:8px}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--new);box-shadow:0 0 0 3px var(--new-soft)}
 .dot.stale{background:#c98b00;box-shadow:0 0 0 3px #c98b0022}
+.dot.live{animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--new) 60%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
+@media (prefers-reduced-motion:reduce){.dot.live{animation:none}}
+.bell{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--muted)}
+.bell:hover{color:var(--fg);border-color:var(--muted)}
+.bell[aria-pressed=true]{color:var(--new);border-color:var(--new)}
+.bell[hidden]{display:none}
+@media (max-width:560px){.status span:last-child{max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 
 /* hero */
 .hero{padding:28px 0 8px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 24px}
@@ -94,13 +102,14 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 36px;font
 <header class="top"><div class="wrap bar">
   <a class="logo" href="./"><i>⚡</i>Flash Radar</a>
   <div class="status"><span class="dot" id="dot"></span><span id="status">Carregando…</span></div>
+  <button class="bell" id="bell" hidden aria-pressed="false" title="Ativar avisos de posts novos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button>
 </div></header>
 
 <main class="wrap">
   <section class="hero">
     <div>
       <h1>O que saiu de novo no UOL Flash</h1>
-      <p>Posts coletados automaticamente a cada 5 minutos; a página se atualiza sozinha. Os novos desde a sua última visita ficam em verde.</p>
+      <p>Ao vivo: a página confere o UOL Flash a cada 30 segundos e guarda o histórico a cada 5 minutos. Os novos desde a sua última visita ficam em verde.</p>
     </div>
     <div class="newbox" id="newbox" hidden>
       <b id="newCount">0</b><span>novos desde<br>sua última visita</span>
@@ -143,8 +152,10 @@ const hora = (iso) => new Date(iso).toLocaleTimeString("pt-BR", { hour: "2-digit
 const norm = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 
 function relativo(iso) {
-  const min = Math.round((Date.now() - Date.parse(iso)) / 6e4);
-  if (min < 1) return "agora";
+  const seg = Math.round((Date.now() - Date.parse(iso)) / 1e3);
+  if (seg < 10) return "agora";
+  if (seg < 60) return `há ${seg} s`;
+  const min = Math.round(seg / 60);
   if (min < 60) return `há ${min} min`;
   const h = Math.round(min / 60);
   return h < 24 ? `há ${h} h` : `há ${Math.round(h / 24)} d`;
@@ -214,13 +225,6 @@ function render() {
   document.title = n ? `(${n}) ${TITULO}` : TITULO;
 }
 
-function renderStatus() {
-  if (!dados) return;
-  const idadeMin = (Date.now() - Date.parse(dados.atualizado)) / 6e4;
-  $("#dot").classList.toggle("stale", idadeMin > 30);
-  $("#status").textContent = `Atualizado ${relativo(dados.atualizado)} · ${dados.total.toLocaleString("pt-BR")} posts no arquivo`;
-}
-
 $("#chips").addEventListener("click", (e) => {
   const b = e.target.closest(".chip"); if (!b) return;
   filtro = b.dataset.k; mostrando = PAGE; render();
@@ -233,30 +237,116 @@ $("#markRead").addEventListener("click", () => {
   render();
 });
 
+// ---------------------------------------------------------------------------
+// Dados: o arquivo do GitHub (histórico, a cada 5 min) + o Worker da Cloudflare
+// (ao vivo, a cada 30 s). Sem Worker configurado, a página usa só o arquivo.
+// ---------------------------------------------------------------------------
+const API_AO_VIVO = ""; // ex.: "https://flash-radar.SEU-SUBDOMINIO.workers.dev/posts"
+const API = ["localhost", "127.0.0.1"].includes(location.hostname) ? "http://localhost:8787/posts" : API_AO_VIVO;
+const VISTO_KEY = "flashRadar.vistoEm";
 const TITULO = document.title;
-async function carregar() {
+
+let arquivo = null, aoVivo = null, aoVivoEm = 0, aoVivoErro = false, assinatura = "";
+let vistoEm = {}; try { vistoEm = JSON.parse(localStorage.getItem(VISTO_KEY) || "{}"); } catch {}
+const conhecidos = new Set();
+let prontoParaAvisar = false;
+
+function juntar() {
+  const mapa = new Map();
+  for (const p of arquivo?.posts || []) mapa.set(p.id, { ...p });
+  const agora = new Date().toISOString();
+  for (const p of aoVivo?.posts || []) {
+    vistoEm[p.id] ||= agora;
+    const a = mapa.get(p.id);
+    mapa.set(p.id, a ? { ...a, ...p, publicado: p.publicado || a.publicado, coletado: a.coletado } : { ...p, coletado: vistoEm[p.id] });
+  }
+  // Se este navegador viu o post ao vivo antes do arquivo registrá-lo, vale a hora em que ele foi visto.
+  for (const p of mapa.values()) if (vistoEm[p.id] && vistoEm[p.id] < p.coletado) p.coletado = vistoEm[p.id];
+  const limite = new Date(Date.now() - 2 * 864e5).toISOString();
+  for (const [id, t] of Object.entries(vistoEm)) if (t < limite) delete vistoEm[id];
+  localStorage.setItem(VISTO_KEY, JSON.stringify(vistoEm));
+
+  const lista = [...mapa.values()].sort((a, b) => quando(b).localeCompare(quando(a)));
+  const assin = lista.map((p) => p.id + (p.duracao || "") + p.perfis?.length).join();
+  if (assin === assinatura) return renderStatus();
+  assinatura = assin;
+
+  const chegaram = prontoParaAvisar ? lista.filter((p) => !conhecidos.has(p.id)) : [];
+  lista.forEach((p) => conhecidos.add(p.id));
+  posts = lista;
+  // A próxima visita só destaca o que chegar depois de agora; nesta, os destaques continuam.
+  localStorage.setItem(LS_KEY, posts.reduce((m, p) => (p.coletado > m ? p.coletado : m), ultimaVisita));
+  render(); renderStatus();
+  if (chegaram.length) avisar(chegaram);
+}
+
+async function carregarArquivo() {
   try {
     const r = await fetch(`posts.json?t=${Date.now()}`, { cache: "no-store" });
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     const novo = await r.json();
-    if (dados && novo.atualizado === dados.atualizado) return renderStatus();
-    dados = novo;
-    posts = dados.posts.sort((a, b) => quando(b).localeCompare(quando(a)));
-    // A próxima visita só destaca o que chegar depois de agora; nesta, os destaques continuam.
-    const maisRecente = posts.reduce((m, p) => (p.coletado > m ? p.coletado : m), ultimaVisita);
-    localStorage.setItem(LS_KEY, maisRecente);
-    render(); renderStatus();
+    if (arquivo && novo.atualizado === arquivo.atualizado) return renderStatus();
+    arquivo = dados = novo;
+    juntar();
+    if (!API) prontoParaAvisar = true;
   } catch (e) {
-    if (dados) return; // falha numa atualização em segundo plano: mantém o que já está na tela
+    if (posts.length) return; // falha em segundo plano: mantém o que já está na tela
     $("#status").textContent = "Falha ao carregar";
     $("#feed").innerHTML = `<div class="error">Não foi possível carregar os posts (${esc(e.message)}).</div>`;
   }
 }
-carregar();
-setInterval(renderStatus, 30_000);
-// Com a aba aberta, confere a cada minuto se a coleta trouxe posts novos (e ao voltar para a aba).
-setInterval(() => { if (!document.hidden) carregar(); }, 60_000);
-document.addEventListener("visibilitychange", () => { if (!document.hidden) carregar(); });
+
+async function carregarAoVivo() {
+  if (!API) return;
+  try {
+    const r = await fetch(API, { cache: "no-store" });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    aoVivo = await r.json();
+    aoVivoEm = Date.now(); aoVivoErro = false;
+    juntar();
+    prontoParaAvisar = true;
+  } catch {
+    aoVivoErro = true; renderStatus();
+  }
+}
+
+function renderStatus() {
+  const vivo = API && aoVivoEm && Date.now() - aoVivoEm < 120_000;
+  const base = arquivo || aoVivo;
+  if (!base) return;
+  const total = arquivo ? ` · ${arquivo.total.toLocaleString("pt-BR")} posts no arquivo` : "";
+  $("#dot").className = "dot" + (vivo ? " live" : (arquivo && (Date.now() - Date.parse(arquivo.atualizado)) / 6e4 > 30) || aoVivoErro ? " stale" : "");
+  $("#status").textContent = vivo
+    ? `Ao vivo · verificado ${relativo(new Date(aoVivoEm).toISOString())}${total}`
+    : arquivo ? `${aoVivoErro ? "Ao vivo indisponível · " : ""}Arquivo atualizado ${relativo(arquivo.atualizado)}${total}` : "Conectando…";
+}
+
+// Avisos do navegador (opcional): só quando a aba está em segundo plano.
+const sino = $("#bell");
+function renderSino() {
+  if (!("Notification" in window)) return;
+  sino.hidden = false;
+  const ativo = Notification.permission === "granted";
+  sino.setAttribute("aria-pressed", ativo);
+  sino.title = ativo ? "Avisos ativados para posts novos" : Notification.permission === "denied" ? "Avisos bloqueados nas configurações do navegador" : "Ativar avisos de posts novos";
+}
+sino.addEventListener("click", async () => { await Notification.requestPermission(); renderSino(); });
+renderSino();
+function avisar(novos) {
+  if (!("Notification" in window) || Notification.permission !== "granted" || !document.hidden) return;
+  const n = new Notification(novos.length === 1 ? "Post novo no UOL Flash" : `${novos.length} posts novos no UOL Flash`, {
+    body: novos.slice(0, 3).map((p) => "• " + p.titulo).join("\n"),
+    icon: novos[0].imagens?.[0], tag: "flash-radar",
+  });
+  n.onclick = () => { window.focus(); n.close(); };
+}
+
+// Ciclo: ao vivo a cada 30 s (60 s com a aba em segundo plano); arquivo a cada 5 min.
+carregarArquivo().then(carregarAoVivo);
+(function ciclo() { setTimeout(() => carregarAoVivo().finally(ciclo), document.hidden ? 60_000 : 30_000); })();
+setInterval(carregarArquivo, 5 * 60_000);
+setInterval(renderStatus, 10_000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { carregarAoVivo(); renderStatus(); } });
 </script>
 </body>
 </html>

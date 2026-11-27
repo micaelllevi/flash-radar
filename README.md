@@ -10,17 +10,25 @@ no próprio repositório e publica a página no GitHub Pages. Não precisa de se
 ## Como funciona
 
 ```
-GitHub Actions (a cada 5 min)
+GitHub Actions (a cada 5 min)                 histórico
   └─ scripts/coletar.mjs
        ├─ recommend.flash.uol.com.br   feed cronológico (paginado por media_ids)
        ├─ c.jsuol.com.br/jupiter-feed  data de publicação, legenda, perfis
        └─ api.mais.uol.com.br          duração dos vídeos
   ├─ data/posts.json   histórico completo (commitado; até 5.000 posts)
   └─ site/posts.json   os 600 mais recentes → publicado com site/index.html no GitHub Pages
+
+Cloudflare Worker (a cada 30 s, com a página aberta)    ao vivo
+  └─ worker/flash-api.js   GET /posts → os 18 posts mais recentes, mesmo formato
 ```
 
+O feed do UOL só aceita pedidos vindos de `www.uol.com.br`, então o navegador não consegue lê-lo
+direto. O Worker faz essa leitura no servidor e libera o resultado só para o Flash Radar (não é um
+proxy aberto). A página junta o que vem ao vivo com o histórico; sem Worker, ela usa só o histórico.
+
 Na página, os posts que chegaram **desde a sua última visita** ficam em verde (guardado no
-navegador). Há busca, filtro por tipo (vídeo, carrossel, imagem) e agrupamento por dia.
+navegador), o título da aba mostra quantos são, e o sino 🔔 ativa avisos do navegador para posts
+novos com a aba em segundo plano. Há busca, filtro por tipo e agrupamento por dia.
 
 ## Colocar no ar (uma vez)
 
@@ -36,11 +44,24 @@ navegador). Há busca, filtro por tipo (vídeo, carrossel, imagem) e agrupamento
 
 Se a coleta falhar, o GitHub manda um e-mail e o run aparece em vermelho na aba Actions.
 
+## Tempo real (Cloudflare Worker, gratuito)
+
+1. Crie uma conta em [dash.cloudflare.com](https://dash.cloudflare.com/sign-up) (o plano Free basta:
+   100 mil pedidos por dia).
+2. **Workers & Pages → Create → Create Worker** (modelo "Hello World"), nome `flash-radar`, **Deploy**.
+3. **Edit code**, apague tudo, cole o conteúdo de [`worker/flash-api.js`](worker/flash-api.js) e clique **Deploy**.
+4. Abra `https://flash-radar.SEU-SUBDOMINIO.workers.dev/posts` — deve aparecer um JSON com posts.
+5. Em [`site/index.html`](site/index.html), preencha `API_AO_VIVO` com esse endereço e faça push.
+
+Se usar outro domínio para a página, inclua-o em `ORIGENS_PERMITIDAS` no Worker.
+Pela linha de comando: `cd worker`, `npx wrangler login`, `npx wrangler deploy`.
+
 ## Rodar localmente
 
 ```powershell
 node scripts/coletar.mjs
-node scripts/servir.mjs   # http://localhost:8080
+node scripts/servir.mjs        # página em http://localhost:8080
+node scripts/worker-local.mjs  # Worker em http://localhost:8787 (a página local usa ele)
 ```
 
 Requer Node 20 ou mais novo; não há dependências.
