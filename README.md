@@ -1,0 +1,54 @@
+# Flash Radar
+
+Acompanha os posts do [UOL Flash](https://www.uol.com.br/flash/) e mostra o que saiu de novo.
+Roda sozinho no GitHub: de hora em hora o GitHub Actions coleta os posts, guarda o histórico
+no próprio repositório e publica a página no GitHub Pages. Não precisa de servidor nem de PC ligado.
+
+> Projeto independente e não oficial, sem vínculo com o UOL. Usa endpoints públicos que o próprio
+> site usa; podem mudar sem aviso.
+
+## Como funciona
+
+```
+GitHub Actions (a cada hora)
+  └─ scripts/coletar.mjs
+       ├─ recommend.flash.uol.com.br   feed cronológico (paginado por media_ids)
+       ├─ c.jsuol.com.br/jupiter-feed  data de publicação, legenda, perfis
+       └─ api.mais.uol.com.br          duração dos vídeos
+  ├─ data/posts.json   histórico completo (commitado; até 5.000 posts)
+  └─ site/posts.json   os 600 mais recentes → publicado com site/index.html no GitHub Pages
+```
+
+Na página, os posts que chegaram **desde a sua última visita** ficam em verde (guardado no
+navegador). Há busca, filtro por tipo (vídeo, carrossel, imagem) e agrupamento por dia.
+
+## Colocar no ar (uma vez)
+
+1. Crie um repositório **público** vazio no GitHub (ex.: `flash-radar`). O GitHub Pages gratuito exige repositório público.
+2. Envie este projeto:
+   ```powershell
+   git remote add origin https://github.com/SEU-USUARIO/flash-radar.git
+   git push -u origin main
+   ```
+3. No repositório: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+4. Em **Actions**, abra *Coletar e publicar* e clique **Run workflow** (ou espere o próximo horário).
+5. A página fica em `https://SEU-USUARIO.github.io/flash-radar/`.
+
+Se a coleta falhar, o GitHub manda um e-mail e o run aparece em vermelho na aba Actions.
+
+## Rodar localmente
+
+```powershell
+node scripts/coletar.mjs
+node scripts/servir.mjs   # http://localhost:8080
+```
+
+Requer Node 20 ou mais novo; não há dependências.
+
+## Limites conhecidos
+
+- O servidor do feed recusa URLs acima de ~4 KB, então cada coleta enxerga no máximo ~150 posts
+  para trás — com coletas de hora em hora, sobra.
+- O agendamento do GitHub pode atrasar alguns minutos em horários de pico.
+- O GitHub desativa agendamentos de repositórios sem atividade por 60 dias; como cada coleta com
+  posts novos gera um commit, isso não deve acontecer.
