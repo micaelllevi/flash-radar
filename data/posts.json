@@ -1,6 +1,994 @@
 {
  "posts": [
   {
+   "id": "6b0a102ae2a05135069c88fc",
+   "tipo": "video",
+   "titulo": "Lula opta por indicar mulher ao STF e avisa a aliados que já tem nome, diz Dani Lima",
+   "publicado": "2026-11-27T23:20:10.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428899.jpg"
+   ],
+   "videoId": "17428899",
+   "duracao": "2:58",
+   "url": "https://www.uol.com.br/flash?c=6b0a102ae2a05135069c88fc",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099978",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b0a0fb6061fee454a3f7567",
+   "tipo": "video",
+   "titulo": "Levantamento mostra que inflação e poder de compra centram pessimismo para 2027",
+   "publicado": "2026-11-27T23:18:14.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428898.jpg"
+   ],
+   "videoId": "17428898",
+   "duracao": "2:52",
+   "url": "https://www.uol.com.br/flash?c=6b0a0fb6061fee454a3f7567",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Notícias",
+    "Política"
+   ],
+   "comentariosId": "21099970",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b0a0accce0738b8010b5e23",
+   "tipo": "video",
+   "titulo": "Abel Ferreira dá \"aula\" sobre o Estudiantes antes da final da Libertadores",
+   "publicado": "2026-11-27T22:57:16.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428897.jpg"
+   ],
+   "videoId": "17428897",
+   "duracao": "0:58",
+   "url": "https://www.uol.com.br/flash?c=6b0a0accce0738b8010b5e23",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b0a0a3a061fee80ef3f7563",
+   "tipo": "video",
+   "titulo": "O Carnaval no Uruguai é maior que o futebol e dura mais do que no Brasil",
+   "publicado": "2026-11-27T22:54:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428896.jpg"
+   ],
+   "videoId": "17428896",
+   "duracao": "1:26",
+   "url": "https://www.uol.com.br/flash?c=6b0a0a3a061fee80ef3f7563",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "b35416baddedb039426482312382eade20261127",
+   "tipo": "carousel",
+   "titulo": "Black Friday - Dolce Gusto com 30 cápsulas, celular Motorola e mais ofertas",
+   "publicado": "2026-11-27T22:47:31.000Z",
+   "legenda": "Black Friday entra nas últimas horas com uma lista de cinco ofertas que vai de cafeteira Dolce Gusto com 30 cápsulas a celular Motorola, além de itens pra casa e beleza.\nEntre os destaques, a cafeteira Nescafé Dolce Gusto Genio S Basic aparece com 17% OFF (de R$ 459,90 por R$ 379,00) e o ar-condicionado portátil Hisense 12.000 BTUs com 32% OFF (de R$ 3.099,00 por R$ 2.096,74).\nTambém entram na seleção o sérum Medicube com ácido kójico, cúrcuma e niacinamida (62% OFF, por R$ 102,45), o Motorola Moto g35 5G 128GB (7% OFF, por R$ 829,00) e a pipoqueira Tramontina Loreto (49% OFF, por R$ 89,90).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/38/2026/11/27/capa---ofertas-do-dia-amazon---27-11-2026-1795819583058_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/ae/2026/11/27/ofertas---arno-cafeteira-nescafe-dolce-gusto---27-11-2026-1795819587039_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/67/2026/11/27/ofertas---ar-condicionado-portatil-hisense-com-wi-fi-12000-btus---27-11-2026-1795819588556_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/8b/2026/11/27/ofertas---serum-de-acido-kojico---27-11-2026-1795819590832_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/cc/2026/11/27/ofertas---smartphone-motorola-moto-g35-5g---27-11-2026-1795819592766_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/55/2026/11/27/ofertas---tramontina-pipoqueira-loreto-em-aluminio-com-revestimento---27-11-2026-1795819594470_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=b35416baddedb039426482312382eade20261127",
+   "materia": "https://www.amazon.com.br/Tramontina-PIPOQUEIRA-20CM-LORETO-VERMELHO/dp/B09W4CSX53?th=1&linkCode=ll2&tag=uolflashofertas-20&linkId=95c5aa89efdbc0c72c0107f3d7476e3e&ref_=as_li_ss_tl",
+   "perfis": [],
+   "comentariosId": "21099928",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b0a07804e0f3ac186525a65",
+   "tipo": "video",
+   "titulo": "\"Bancada do PT vai dialogar com Trabuco e discutirá juros\", diz líder do partido na Câmara",
+   "publicado": "2026-11-27T22:43:12.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428891.jpg"
+   ],
+   "videoId": "17428891",
+   "duracao": "2:25",
+   "url": "https://www.uol.com.br/flash?c=6b0a07804e0f3ac186525a65",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099925",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b0a06bbdbb3d1cd321214ab",
+   "tipo": "video",
+   "titulo": "Ela vai casar! ? Deputada federal Ana Elisa é pedida em casamento durante visita ao Cristo Redentor",
+   "publicado": "2026-11-27T22:39:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428889.jpg"
+   ],
+   "videoId": "17428889",
+   "duracao": "0:51",
+   "url": "https://www.uol.com.br/flash?c=6b0a06bbdbb3d1cd321214ab",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09ff85dbb3d12bdb12149b",
+   "tipo": "carousel",
+   "titulo": "Globoplay lança novelinha vertical 'Ganhei um Amor de Natal'",
+   "publicado": "2026-11-27T22:09:09.000Z",
+   "legenda": "O Globoplay vai lançar a novelinha vertical 'Ganhei um Amor de Natal', com formato pensado pra celular e episódios de cerca de dois minutos.\nA estreia está marcada pra 1º de dezembro, e a plataforma vai liberar de uma vez os 51 capítulos curtos. No elenco, estão Carol Castro e Felipe Roque.\nNa trama, Beatriz Martinelli decide deixar a cidade grande depois de flagrar uma traição perto do Natal e vai pro interior, onde se hospeda na antiga casa da avó, hoje uma pousada administrada por Paulo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/15/2026/11/27/novelinha-globoplay-1795817331364_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/11/27/novelinha-globoplay-1795817341347_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/34/2026/11/27/globoplay-1795817346285_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d8/2026/11/27/novelinha-globoplay-1795817350179_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/11/27/globoplay-1795817354797_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/31/2026/11/27/globoplay-1795817360606_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/89/2026/11/27/novelinha-globoplay-1795817368125_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8a/2026/11/27/uol-1795817375467_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09ff85dbb3d12bdb12149b",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": "21099877",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09ff7e86e8543b79fff835",
+   "tipo": "video",
+   "titulo": "Alckmin é uma espécie de coringa no governo por ser leal e ter a confiança de Lula | Sakamoto",
+   "publicado": "2026-11-27T22:09:02.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428870.jpg"
+   ],
+   "videoId": "17428870",
+   "duracao": "2:59",
+   "url": "https://www.uol.com.br/flash?c=6b09ff7e86e8543b79fff835",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099874",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09fefe4e0f3a53c2525a4d",
+   "tipo": "video",
+   "titulo": "Lançamento histórico do GTA 6 gera explosão de atestados e faltas no trabalho",
+   "publicado": "2026-11-27T22:06:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428865.jpg"
+   ],
+   "videoId": "17428865",
+   "duracao": "1:42",
+   "url": "https://www.uol.com.br/flash?c=6b09fefe4e0f3a53c2525a4d",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Tilt",
+    "Notícias"
+   ],
+   "comentariosId": "21099866",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09fef7ce07383fd30b5e06",
+   "tipo": "video",
+   "titulo": "Lula enfrenta crítica de ala pequena, mas ruidosa contra Trabuco, diz Daniela Lima",
+   "publicado": "2026-11-27T22:06:47.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428866.jpg"
+   ],
+   "videoId": "17428866",
+   "duracao": "3:06",
+   "url": "https://www.uol.com.br/flash?c=6b09fef7ce07383fd30b5e06",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099867",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09feb9061feeda883f755e",
+   "tipo": "carousel",
+   "titulo": "91% torcem pelo sucesso de Lula, mas 60% querem mudanças, aponta pesquisa",
+   "publicado": "2026-11-27T22:05:45.000Z",
+   "legenda": "Pesquisa Nexus divulgada nesta sexta (27) aponta que 91% dos brasileiros torcem pelo sucesso do quarto mandato de Lula, mas 60% dizem querer mudanças no próximo governo.\nNa reta final do terceiro mandato, 49% aprovam o trabalho de Lula entre 2023 e 2026, e 47% desaprovam. Economia lidera preocupações (46%), seguida por saúde/SUS (34%) e segurança/crime (26%).\nEntre as prioridades, reduzir filas do SUS aparece com 47%, e combater o crime organizado e reforçar a segurança, com 39%. Já 71% defendem controle das contas públicas, mesmo com redução de gastos sociais.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/87/2026/11/27/1-1795817122977_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1a/2026/11/27/2-1795817125669_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/11/27/3-1795817127953_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fd/2026/11/27/4-1795817133053_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6a/2026/11/27/5-1795817141951_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/13/2026/11/27/6-1795817141984_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09feb9061feeda883f755e",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/27/91-torcem-pelo-sucesso-de-lula-mas-60-querem-mudancas.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099865",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09feb1dbb3d179e0121493",
+   "tipo": "video",
+   "titulo": "Veja a provável escalação do Palmeiras par a final da Libertadores contra o Estudiantes",
+   "publicado": "2026-11-27T22:05:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428863.jpg"
+   ],
+   "videoId": "17428863",
+   "duracao": "0:46",
+   "url": "https://www.uol.com.br/flash?c=6b09feb1dbb3d179e0121493",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21099868",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09fe0a4e0f3a13de525a48",
+   "tipo": "video",
+   "titulo": "Caos no Dia de Ação de Graças: Forte tempestade deixa mais de 900 mil sem luz nos EUA",
+   "publicado": "2026-11-27T22:02:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428860.jpg"
+   ],
+   "videoId": "17428860",
+   "duracao": "1:23",
+   "url": "https://www.uol.com.br/flash?c=6b09fe0a4e0f3a13de525a48",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21099864",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09fd67e2a05157799c88d0",
+   "tipo": "video",
+   "titulo": "Chegou nos streamings: 'Blade Runner 2099', filme de guerra na Netflix e mais novidades",
+   "publicado": "2026-11-27T22:00:07.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428850.jpg"
+   ],
+   "videoId": "17428850",
+   "duracao": "2:23",
+   "url": "https://www.uol.com.br/flash?c=6b09fd67e2a05157799c88d0",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21099873",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09fd0dce0738267f0b5dfc",
+   "tipo": "video",
+   "titulo": "Corinthians x Grêmio: o que está em jogo e o risco na reta final do Brasileirão",
+   "publicado": "2026-11-27T21:58:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428855.jpg"
+   ],
+   "videoId": "17428855",
+   "duracao": "1:05",
+   "url": "https://www.uol.com.br/flash?c=6b09fd0dce0738267f0b5dfc",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21099860",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09f9c086e85444bffff827",
+   "tipo": "video",
+   "titulo": "Lula diz que visitou FHC e comenta demência: ?Essa pessoa não vive, é um morto-vivo'",
+   "publicado": "2026-11-27T21:44:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428840.jpg"
+   ],
+   "videoId": "17428840",
+   "duracao": "1:23",
+   "url": "https://www.uol.com.br/flash?c=6b09f9c086e85444bffff827",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099835",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "1ebdb7e626531c2e2e95b62a365dbd20261127",
+   "tipo": "carousel",
+   "titulo": "Dólar tem queda de 4,00% e vai a R$ 5,515; Bovespa cai 0,13% e fecha com 176.573 pontos em 27/11/2026",
+   "publicado": "2026-11-27T21:35:52.000Z",
+   "legenda": "O dólar fechou em forte queda nesta sexta (27/11), com recuo de 4,00% e cotação a R$ 5,515 no comercial. No turismo, a baixa foi de 3,85%, a R$ 5,735.\nNa bolsa, o Ibovespa caiu 0,13% e terminou o dia aos 176.573 pontos. Já o euro recuou 4,31% e fechou cotado a R$ 6,03.\nEntre as maiores altas do dia no Ibovespa, Tenda (TEND3) subiu 13,02% e MRV (MRVE3) avançou 11,07%. Nas quedas, Natura (NATU3) caiu 6,54% e Braskem (BRKM5) recuou 6,45%.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/46/2026/11/27/cotacoes---capa-27-11-2026-1795815310179_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/42/2026/11/27/cotacoes---dolar-comercial-e-turismo-27-11-2026-1795815312360_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/db/2026/11/27/cotacoes---ibovespa-27-11-2026-1795815315385_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/dc/2026/11/27/cotacoes---euro-27-11-2026-1795815317390_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/97/2026/11/27/cotacoes---top-5-que-mais-subiram-na-bolsa-27-11-2026-1795815320393_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/1f/2026/11/27/cotacoes---top-5-que-mais-cairam-na-bolsa-27-11-2026-1795815323695_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=1ebdb7e626531c2e2e95b62a365dbd20261127",
+   "materia": "https://economia.uol.com.br/cotacoes/",
+   "perfis": [],
+   "comentariosId": "21099810",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09f5ad4e0f3af7f1525a36",
+   "tipo": "carousel",
+   "titulo": "Dino manda Senado suspender emendas parlamentares de Flávio",
+   "publicado": "2026-11-27T21:27:09.000Z",
+   "legenda": "O ministro do STF Flávio Dino mandou o Senado suspender as emendas parlamentares do senador Flávio Bolsonaro e deu cinco dias pra Casa prestar esclarecimentos sobre a representação política dele.\nSegundo a decisão, Flávio vai ser intimado por edital e pode, se quiser, se manifestar. O texto também diz que ele fugiu pros EUA depois de perder a eleição deste ano.\nO senador indicou R$ 79,3 milhões em 14 emendas pro Orçamento de 2027, que constam no PLOA. A proposta ainda depende de votação em sessão conjunta do Congresso, prevista pra 17 de dezembro.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d0/2026/11/27/dino-manda-senado-suspender-emendas-parlamentares-de-flavio-1-1795814806642_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9c/2026/11/27/dino-manda-senado-suspender-emendas-parlamentares-de-flavio-2-1795814806579_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9d/2026/11/27/dino-manda-senado-suspender-emendas-parlamentares-de-flavio-3-1795814806705_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0d/2026/11/27/dino-manda-senado-suspender-emendas-parlamentares-de-flavio-4-1795814807767_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09f5ad4e0f3af7f1525a36",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/27/dino-manda-senado-suspender-emendas-parlamentares-de-flavio.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099799",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09f54a061fee226d3f7547",
+   "tipo": "video",
+   "titulo": "Camilo Santana virou figura central da articulação de Lula e já é ministro da Casa Civil, diz Daniela Lima",
+   "publicado": "2026-11-27T21:25:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428836.jpg"
+   ],
+   "videoId": "17428836",
+   "duracao": "2:07",
+   "url": "https://www.uol.com.br/flash?c=6b09f54a061fee226d3f7547",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099800",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09ed88061feeb8b53f753a",
+   "tipo": "video",
+   "titulo": "Dino suspende emendas parlamentares indicadas por Flávio Bolsonaro, diz Daniela Lima",
+   "publicado": "2026-11-27T20:52:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428831.jpg"
+   ],
+   "videoId": "17428831",
+   "duracao": "1:28",
+   "url": "https://www.uol.com.br/flash?c=6b09ed88061feeb8b53f753a",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09eb2cdbb3d1282512145c",
+   "tipo": "carousel",
+   "titulo": "Moraes autoriza Mauro Cid a cumprir pena na casa do pai em Niterói",
+   "publicado": "2026-11-27T20:42:20.000Z",
+   "legenda": "Alexandre de Moraes autorizou Mauro Cid a cumprir pena na casa do pai, em Niterói, em decisão que trata da transferência do ex-ajudante de ordens de Jair Bolsonaro para prisão domiciliar.\nCid foi condenado a dois anos de prisão em setembro de 2025 por tentativa de golpe de Estado. A defesa pediu a mudança em 15 de novembro, citando razões econômicas e familiares.\nMoraes disse que os motivos foram comprovados e que a transferência não representa risco à ordem pública nem ao cumprimento da pena. A PGR foi favorável, e Cid vai ficar em casa das 20h às 6h e nos fins de semana.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/11/27/moraes-autoriza-mauro-cid-a-cumprir-pena-na-casa-do-pai-em-niteroi-1795812121916_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/81/2026/11/27/moraes-autoriza-mauro-cid-a-cumprir-pena-na-casa-do-pai-em-niteroi-1795812121798_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3e/2026/11/27/moraes-autoriza-mauro-cid-a-cumprir-pena-na-casa-do-pai-em-niteroi-1795812121816_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3f/2026/11/27/moraes-autoriza-mauro-cid-a-cumprir-pena-na-casa-do-pai-em-niteroi-1795812122458_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09eb2cdbb3d1282512145c",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/27/moraes-libera-cid-para-cumprir-pena-na-casa-do-pai-em-niteroi.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099729",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09ea6bdbb3d13c3d121458",
+   "tipo": "video",
+   "titulo": "Com vazão de 8,6 milhões de litros, Cataratas têm passarela fechada desde ontem",
+   "publicado": "2026-11-27T20:39:08.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428830.jpg"
+   ],
+   "videoId": "17428830",
+   "duracao": "0:41",
+   "url": "https://www.uol.com.br/flash?c=6b09ea6bdbb3d13c3d121458",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21099719",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09e7e8ce073878430b5dc7",
+   "tipo": "video",
+   "titulo": "Wallace, o ?Mandrake das Unhas?, concorre na categoria Moda e Beleza no TikTok Awards 2026",
+   "publicado": "2026-11-27T20:28:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428827.jpg"
+   ],
+   "videoId": "17428827",
+   "duracao": "2:45",
+   "url": "https://www.uol.com.br/flash?c=6b09e7e8ce073878430b5dc7",
+   "materia": null,
+   "perfis": [
+    "Beleza",
+    "Splash"
+   ],
+   "comentariosId": "21099707",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09e456e2a051b6889c8891",
+   "tipo": "carousel",
+   "titulo": "Camilo Santana vai assumir a Casa Civil de Lula em 2027",
+   "publicado": "2026-11-27T20:13:11.000Z",
+   "legenda": "Camilo Santana vai assumir a Casa Civil de Luiz Inácio Lula da Silva em 2027. A informação foi confirmada ao UOL por aliados do primeiro escalão do Palácio do Planalto e lideranças do PT.\nEx-governador do Ceará e ex-ministro da Educação, Camilo foi apontado como peça importante na campanha de Lula e na articulação política no estado, onde Elmano de Freitas venceu no primeiro turno.\nA Casa Civil coordena ações do governo federal e faz a articulação com o Congresso Nacional. A pasta é considerada uma das mais estratégicas e de maior projeção política na Esplanada.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/98/2026/11/27/camilo-santana-vai-assumir-a-casa-civil-de-lula-em-2027-1795810359250_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/11/27/camilo-santana-vai-assumir-a-casa-civil-de-lula-em-2027-1795810359302_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/99/2026/11/27/camilo-santana-vai-assumir-a-casa-civil-de-lula-em-2027-1795810359387_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/06/2026/11/27/camilo-santana-vai-assumir-a-casa-civil-de-lula-em-2027-1795810360097_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09e456e2a051b6889c8891",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/27/camilo-santana-ministro-casa-civil-presidente-lula.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099878",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "e0e81631aed7c08a2421a5d4aa3be82f20261127",
+   "tipo": "carousel",
+   "titulo": "Ofertas do dia Amazon: Pote hermético, aparador de pelos e mais - 27/11/26 17h04",
+   "publicado": "2026-11-27T20:10:36.000Z",
+   "legenda": "Ofertas de Black Friday na Amazon reúnem cinco produtos com até 52% off, entre itens pra casa, cuidados pessoais e games.\nO kit com 12 potes herméticos Electrolux aparece com 50% de desconto: de R$ 129,90 por R$ 64,90. Já a fechadura digital de sobrepor Touch Screen FR 101 Intelbras sai por R$ 237,40 à vista no Pix.\nTambém entram na lista o barbeador e aparador de pelos Philips Série 3000 9 em 1 (48% off), a máscara capilar Absolut Repair L'Oréal Professionnel (43% off) e o combo Nintendo Switch OLED + 'Super Mario Bros Wonder' (35% off).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/e8/2026/11/27/capa---ofertas-do-dia-amazon---27-11-2026-1795809861700_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/a3/2026/11/27/ofertas---electrolux---27-11-2026-1795809864381_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/6d/2026/11/27/ofertas---fechadura-digital-de-sobrepor-touch-screen-fr-101-preto---27-11-2026-1795809867403_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/c1/2026/11/27/ofertas---philips-aparador-e-barbeador-eletrico-serie-3000---27-11-2026-1795809869827_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/a4/2026/11/27/ofertas---loreal-professionnel-serie-expert-absolut-repair---27-11-2026-1795809871527_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/91/2026/11/27/ofertas---bundle-nintendo-switch-oled--super-mario-bros-wonder--3---27-11-2026-1795809873137_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=e0e81631aed7c08a2421a5d4aa3be82f20261127",
+   "materia": "https://www.amazon.com.br/Bundle-Nintendo-Switch-Wonder-Assinatura/dp/B0FR6PC1FB?linkCode=sl2&tag=uolflashofertas-20&linkId=57b75bfe1b7705f7cb5358ef7650530a&ref_=as_li_ss_tl&ascsubtag=srctok-5283670dedf79c56&btn_type=ss&btn_ref=srctok-5283670dedf79c56",
+   "perfis": [
+    "Guia de Compras"
+   ],
+   "comentariosId": "21099667",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09dff4061feee04a3f7530",
+   "tipo": "carousel",
+   "titulo": "Linha 3-Vermelha do Metrô de SP fecha neste domingo; veja alternativas",
+   "publicado": "2026-11-27T19:54:28.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/2d/2026/11/27/linha-3-vermelha-do-metro-de-sp-fecha-neste-domingo-1-1795809246690_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3b/2026/11/27/linha-3-vermelha-do-metro-de-sp-fecha-neste-domingo-2-1795809958385_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7b/2026/11/27/linha-3-vermelha-do-metro-de-sp-fecha-neste-domingo-3-1795809958339_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/05/2026/11/27/linha-3-vermelha-do-metro-de-sp-fecha-neste-domingo-4-1795809247882_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cc/2026/11/27/linha-3-vermelha-do-metro-de-sp-fecha-neste-domingo-5-1795809248079_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/95/2026/11/27/linha-3-vermelha-do-metro-de-sp-fecha-neste-domingo-6-1795809248279_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09dff4061feee04a3f7530",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/11/27/mudanca-operacao-linha-3-vermelha-metro-feriado.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21099642",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09db39ce073884f60b5d99",
+   "tipo": "carousel",
+   "titulo": "Of Monsters and Men apresenta clássicos do indie folk e músicas do novo álbum em SP",
+   "publicado": "2026-11-27T19:34:17.000Z",
+   "legenda": "Of Monsters and Men apresentou clássicos do indie folk e músicas do novo álbum em São Paulo, em duas noites na Audio.\nCom ingressos esgotados, a banda lotou a casa nas apresentações dos dias 25 e 26 de novembro.\nPra alegria dos fãs brasileiros, Nanna e Ragnar cantaram 'Yellow Light', que não tocavam ao vivo desde 2021, e o público acompanhou com lanternas dos celulares cobertas por celofane amarelo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c4/2026/11/27/of-monsters-and-men-apresenta-classicos-do-indie-folk-e-musicas-do-novo-album-em-sp-1795808087105_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/12/2026/11/27/of-monsters-and-men-apresenta-classicos-do-indie-folk-e-musicas-do-novo-album-em-sp-1795812516263_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/36/2026/11/27/of-monsters-and-men-apresenta-classicos-do-indie-folk-e-musicas-do-novo-album-em-sp-1795808100875_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/76/2026/11/27/of-monsters-and-men-apresenta-classicos-do-indie-folk-e-musicas-do-novo-album-em-sp-1795808097915_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09db39ce073884f60b5d99",
+   "materia": null,
+   "perfis": [
+    "Toca",
+    "Música",
+    "Shows e Festivais"
+   ],
+   "comentariosId": "21099713",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09d9404e0f3a43ff5259fb",
+   "tipo": "video",
+   "titulo": "No horário de pico, o trânsito tem até navio! ? Ilusão de ótica coloca cruzeiro entre carros em Santos (SP)",
+   "publicado": "2026-11-27T19:25:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428808.jpg"
+   ],
+   "videoId": "17428808",
+   "duracao": "0:55",
+   "url": "https://www.uol.com.br/flash?c=6b09d9404e0f3a43ff5259fb",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09d162479fff6e3acd6db4",
+   "tipo": "carousel",
+   "titulo": "Polícia aponta que David, atacante do Vasco, sabia de plano para matar ex-assessor",
+   "publicado": "2026-11-27T18:52:18.000Z",
+   "legenda": "A Polícia Civil do Espírito Santo afirma, em relatório final, que David Corrêa, atacante do Vasco, sabia de um plano para matar Raphael Marim de Lima, ex-assessor do jogador.\nSegundo o documento, o plano teria começado depois do rompimento entre David e Raphael, em 2023. O jogador acusa o ex-assessor de causar um prejuízo de cerca de R$ 700 mil.\nA polícia diz que a suposta trama de homicídio não chegou a ser executada. O caso ainda é investigado e não está na denúncia contra o jogador.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/0f/2026/11/27/uol-1795805441766_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0e/2026/11/27/uol-1795805441982_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0e/2026/11/27/uol-1795805441489_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/71/2026/11/27/uol-1795805442299_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09d162479fff6e3acd6db4",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21099517",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09d0cb3c9d80b5e57c0939",
+   "tipo": "carousel",
+   "titulo": "Entenda quem é Nathan Fielder e por que seu filme com Elizabeth Holmes é tão estranho",
+   "publicado": "2026-11-27T18:49:47.000Z",
+   "legenda": "Nathan Fielder transformou o constrangimento em método e agora assina o documentário 'Tudo Pode Ser Visto', que coloca Elizabeth Holmes no centro de um jogo entre o real e a performance.\nDirigido por Fielder e Lance Oppenheim, o filme chegou aos cinemas no Brasil depois de encerrar a 50ª Mostra de São Paulo. A história começa quando Holmes e Billy Evans procuram a A24 pra registrar a rotina.\nPra entender o estilo, a porta de entrada é 'Nathan For You' (Paramount+), além de 'O Ensaio' (HBO Max) e 'The Curse' (MUBI). Holmes fundou a Theranos aos 19 e hoje cumpre pena de 11 anos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/6c/2026/11/27/copia-de-flash-feed-post-curiosidades-1-1795805585056_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4f/2026/11/27/copia-de-flash-feed-post-curiosidades-2-1795805584979_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/10/2026/11/27/copia-de-flash-feed-post-curiosidades-3-1795805586063_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/11/2026/11/27/copia-de-flash-feed-post-curiosidades-4-1795805589489_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/50/2026/11/27/copia-de-flash-feed-post-curiosidades-5-1795805586157_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/11/27/copia-de-flash-feed-post-curiosidades-6-1795805587980_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0f/2026/11/27/copia-de-flash-feed-post-curiosidades-7-1795805587280_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/72/2026/11/27/copia-de-flash-feed-post-curiosidades-8-1795805588980_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/11/27/copia-de-flash-feed-post-curiosidades-9-1795805588892_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/64/2026/11/27/copia-de-flash-feed-post-curiosidades-10-1795805589863_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09d0cb3c9d80b5e57c0939",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21099543",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09d00c86e8545c5afff7fe",
+   "tipo": "video",
+   "titulo": "Homem atropela esposa durante apresentação de manobras radicais  em festival em Goiânia",
+   "publicado": "2026-11-27T18:46:36.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428801.jpg"
+   ],
+   "videoId": "17428801",
+   "duracao": "0:24",
+   "url": "https://www.uol.com.br/flash?c=6b09d00c86e8545c5afff7fe",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": "21099515",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09cead479fff15b2cd6da3",
+   "tipo": "carousel",
+   "titulo": "'Super El Niño' pode superar todos os episódios registrados desde 1950",
+   "publicado": "2026-11-27T18:40:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f1/2026/11/27/1-1795804830736_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/61/2026/11/27/2-1795804830819_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/79/2026/11/27/3-1795804830765_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/0c/2026/11/27/4-1795804831055_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/4e/2026/11/27/5-1795804831109_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/0d/2026/11/27/6-1795804831160_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09cead479fff15b2cd6da3",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Clima",
+    "Ciência",
+    "Notícias"
+   ],
+   "comentariosId": "21099522",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "20c726eef1961b239b269de52b976fc120261127",
+   "tipo": "carousel",
+   "titulo": "'Técnico' e 'mimimi': Trabuco na fazenda",
+   "publicado": "2026-11-27T18:37:29.000Z",
+   "legenda": "O nome de Luiz Carlos Trabuco Cappi é citado em meio a discussões sobre o Ministério da Fazenda, com leitores divididos entre a defesa de um perfil “técnico” e críticas ao que chamam de pressão do mercado.\nNos comentários, Braz Augustos de Campos diz: “Lula está certo, manter as conquistas para os mais pobres, porém agradar a classe média e o mercado”. Já Ronaldo Luiz Mincato afirma que Trabuco “só vai defender o mercado financeiro e os especuladores”.\nOutras mensagens falam em juros e rentismo, cobram um governo “mais plural” e criticam a relação com banqueiros. Também aparecem comparações com Meirelles e menções a BRB e CEF no debate.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/af/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-1-1795804539897_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/26/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-2-1795804539709_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/39/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-3-1795804539746_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/16/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-4-1795804539685_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/75/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-5-1795804539862_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d7/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-6-1795804539846_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/92/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-7-1795804539611_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/7d/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-8-1795804539713_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/3b/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-9-1795804539898_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/1c/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-10-1795804539712_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/6a/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-11-1795804539833_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/73/2026/11/27/tecnico-e-mimimi-trabuco-na-fazenda---card-12-1795804539714_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=20c726eef1961b239b269de52b976fc120261127",
+   "materia": "https://assine.uol.com.br/?utm_source=uol.com.br&utm_medium=card-flash&utm_campaign=carrossel-comentarios-flash&utm_content=mais",
+   "perfis": [
+    "Notícias",
+    "Política"
+   ],
+   "comentariosId": "21099473",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09cb6686e854144dfff7fa",
+   "tipo": "video",
+   "titulo": "Jovem de 19 anos é encontrado morto após 8 dias de buscas em Guarulhos",
+   "publicado": "2026-11-27T18:26:46.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428794.jpg"
+   ],
+   "videoId": "17428794",
+   "duracao": "0:29",
+   "url": "https://www.uol.com.br/flash?c=6b09cb6686e854144dfff7fa",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21099456",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09ca8ee2a05133ba9c8853",
+   "tipo": "carousel",
+   "titulo": "Cabeça humana é deixada em batalhão que recebeu coroas de flores no Rio",
+   "publicado": "2026-11-27T18:23:10.000Z",
+   "legenda": "Um crânio humano foi deixado no 18º Batalhão da Polícia Militar, no Rio, dias depois de a unidade receber coroas de flores em nome de agentes vivos.\nDepois do caso, a PM ocupou as comunidades dos Teixeiras e Jordão, em Jacarepaguá. O material estava em avançado estado de decomposição, e o local foi isolado pra perícia.\nA Delegacia de Homicídios da Capital apura o episódio, tratado como possível tentativa de intimidação. A ocupação foi determinada pelo coronel Sylvio Guerra e não tem prazo pra terminar.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/86/2026/11/27/card-1-1795804322295_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/11/27/card-2-1795804321472_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fd/2026/11/27/card-3-1795804318708_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/20/2026/11/27/card-4-1795804324482_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09ca8ee2a05133ba9c8853",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21099467",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09c8acdbb3d1ce8a1213e9",
+   "tipo": "carousel",
+   "titulo": "Palmeiras ou Estudiantes? Colunistas opinam quem vai ser o campeão da Libertadores",
+   "publicado": "2026-11-27T18:15:08.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09c8acdbb3d1ce8a1213e9",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21099453",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09c7cce2a0512ac59c884f",
+   "tipo": "video",
+   "titulo": "Nação Zumbi reafirma raízes em novo disco: \"Feito por humanos\"",
+   "publicado": "2026-11-27T18:11:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428783.jpg"
+   ],
+   "videoId": "17428783",
+   "duracao": "2:53",
+   "url": "https://www.uol.com.br/flash?c=6b09c7cce2a0512ac59c884f",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21099440",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09c7164e0f3a7f875259c1",
+   "tipo": "video",
+   "titulo": "Empresários celebram Trabuco na Fazenda, mas veem desafios no ajuste fiscal e no PT",
+   "publicado": "2026-11-27T18:08:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428786.jpg"
+   ],
+   "videoId": "17428786",
+   "duracao": "1:38",
+   "url": "https://www.uol.com.br/flash?c=6b09c7164e0f3a7f875259c1",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Economia"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09c5f1e2a05116d99c883d",
+   "tipo": "carousel",
+   "titulo": "Vitor Roque e Evangelista devem ser titular contra o Estudiantes, diz Latif",
+   "publicado": "2026-11-27T18:03:29.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09c5f1e2a05116d99c883d",
+   "materia": null,
+   "perfis": [
+    "Esporte",
+    "Futebol",
+    "Palmeiras"
+   ],
+   "comentariosId": "21099429",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09c37b479fff0364cd6d9a",
+   "tipo": "carousel",
+   "titulo": "'Sniper dos Jardins': polícia prende suspeito de atirar contra hotel de luxo em SP",
+   "publicado": "2026-11-27T17:52:59.000Z",
+   "legenda": "A Polícia Civil prendeu em flagrante o “Sniper dos Jardins”, suspeito de atirar esferas metálicas com arma de pressão contra janelas do Hotel InterContinental, nos Jardins, em São Paulo.\nSegundo a polícia, o homem estaria envolvido em uma série de ataques contra o hotel em março, setembro e novembro deste ano. Com ele, foram apreendidos arma de pressão a gás CO2, estilingues, facas e um machado.\nEm interrogatório, ele admitiu ter atacado o hotel, mas a motivação não está clara. O suspeito foi autuado em flagrante por dano qualificado por motivo egoístico, com fiança de R$ 1.000.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/7f/2026/11/27/sniper-dos-jardins-policia-prende-suspeito-de-atirar-contra-hotel-de-luxo-em-sp-1795801969637_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0d/2026/11/27/sniper-dos-jardins-policia-prende-suspeito-de-atirar-contra-hotel-de-luxo-em-sp-1795801969694_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0b/2026/11/27/sniper-dos-jardins-policia-prende-suspeito-de-atirar-contra-hotel-de-luxo-em-sp-1795801969628_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/11/27/sniper-dos-jardins-policia-prende-suspeito-de-atirar-contra-hotel-de-luxo-em-sp-1795801970367_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09c37b479fff0364cd6d9a",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/11/27/policia-prende-suspeito-de-atacar-hotel-intercontinental-com-esferas.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21099400",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09c366ce07385bc50b5d54",
+   "tipo": "video",
+   "titulo": "Leila promete apresentação de funk em caso de título da Libertadores",
+   "publicado": "2026-11-27T17:52:38.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428782.jpg"
+   ],
+   "videoId": "17428782",
+   "duracao": "0:43",
+   "url": "https://www.uol.com.br/flash?c=6b09c366ce07385bc50b5d54",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21099405",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09c2e5479fff337dcd6d97",
+   "tipo": "video",
+   "titulo": "Casamento de filha de deputado na Índia reúne 400 mil convidados",
+   "publicado": "2026-11-27T17:50:29.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428781.jpg"
+   ],
+   "videoId": "17428781",
+   "duracao": "1:14",
+   "url": "https://www.uol.com.br/flash?c=6b09c2e5479fff337dcd6d97",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Mundo",
+    "Cotidiano"
+   ],
+   "comentariosId": "21099399",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09bfd44e0f3a6e325259b5",
+   "tipo": "video",
+   "titulo": "Como o sertanejo e o imaginário rural moldam o Brasil",
+   "publicado": "2026-11-27T17:37:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428775.jpg"
+   ],
+   "videoId": "17428775",
+   "duracao": "2:37",
+   "url": "https://www.uol.com.br/flash?c=6b09bfd44e0f3a6e325259b5",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21099388",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09bf4f4e0f3a1e4d5259b2",
+   "tipo": "video",
+   "titulo": "?Cascata? de nuvens cobre o Cristo Redentor em fenômeno impressionante no Rio",
+   "publicado": "2026-11-27T17:35:11.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428779.jpg"
+   ],
+   "videoId": "17428779",
+   "duracao": "0:51",
+   "url": "https://www.uol.com.br/flash?c=6b09bf4f4e0f3a1e4d5259b2",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21099377",
+   "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
    "id": "6b09b8a5ce073836ad0b5d4e",
    "tipo": "video",
    "titulo": "STF: 'Uma mulher negra seria extremamente importante na composição da corte', comenta Ronilso",
@@ -100,8 +1088,28 @@
     "Notícias",
     "Esporte"
    ],
-   "comentariosId": null,
+   "comentariosId": "21099885",
    "coletado": "2026-11-27T17:38:26.698Z"
+  },
+  {
+   "id": "6b09b0984e0f3a1b9a5259a2",
+   "tipo": "video",
+   "titulo": "'Menina é mais tranquila!': Zoe quebra árvore de Natal em menos de uma hora",
+   "publicado": "2026-11-27T16:32:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428767.jpg"
+   ],
+   "videoId": "17428767",
+   "duracao": "0:16",
+   "url": "https://www.uol.com.br/flash?c=6b09b0984e0f3a1b9a5259a2",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": "21099587",
+   "coletado": "2026-11-28T00:14:47.763Z"
   },
   {
    "id": "6b09affe4e0f3a278f525998",
@@ -289,10 +1297,34 @@
    "url": "https://www.uol.com.br/flash?c=6b09a486e2a051b4849c87fd",
    "materia": null,
    "perfis": [
+    "Cris Guterres",
     "Universa"
    ],
    "comentariosId": "21099175",
    "coletado": "2026-11-27T16:34:55.567Z"
+  },
+  {
+   "id": "6b09a257dbb3d1d1ed1213b1",
+   "tipo": "carousel",
+   "titulo": "Abel dá 'aula' sobre Estudiantes e descarta novo trabalho na América do Sul",
+   "publicado": "2026-11-27T15:31:35.000Z",
+   "legenda": "Abel Ferreira falou sobre a preparação do Palmeiras pra final da Copa Libertadores e reforçou a importância de aproveitar o momento com o elenco.\nAntes da decisão, o técnico disse: \"Aproveitem o momento, grupo como este será difícil encontrar em mais algum lado. Aproveitem, desfrutem, porque é isso que vou fazer\".\nAbel também descartou um novo trabalho na América do Sul e citou o desgaste do calendário: \"América do Sul já chega. Brasil, já chega, Palmeiras, chega. Desde que sou treinador, não parei um ano\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/84/2026/11/27/abel-3-1795793417289_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/14/2026/11/27/abel-2-1795793417175_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/11/27/abel-1-1795793417010_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09a257dbb3d1d1ed1213b1",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21099516",
+   "coletado": "2026-11-28T00:14:47.763Z"
   },
   {
    "id": "6b099f39479fff06f5cd6d7f",
