@@ -1,6 +1,261 @@
 {
  "posts": [
   {
+   "id": "6b0af508dbb3d14ac712154e",
+   "tipo": "video",
+   "titulo": "Lula pede desculpas à família de FHC: 'Foi uma falha minha'",
+   "publicado": "2026-11-28T15:36:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428933.jpg"
+   ],
+   "videoId": "17428933",
+   "duracao": "0:47",
+   "url": "https://www.uol.com.br/flash?c=6b0af508dbb3d14ac712154e",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21100847",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "6b0aeb814e0f3a7cad525aed",
+   "tipo": "carousel",
+   "titulo": "Pai palmeirense surpreende filho de 9 anos com ingresso para final da Libertadores",
+   "publicado": "2026-11-28T14:56:01.000Z",
+   "legenda": "Leandro Falavigna preparou uma surpresa especial pro filho Miguel, de 9 anos: levar o menino pra assistir à final da Libertadores, em Montevidéu.\nSegundo a história, é a primeira vez que Leandro viaja pra acompanhar uma final de Libertadores.\nDesta vez, ele decidiu dividir a experiência com Miguel na decisão entre Palmeiras e Flamengo, transformando a viagem em um presente inesquecível.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/11/28/card-1-1795878147764_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b7/2026/11/28/card-1-1795878302609_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0aeb814e0f3a7cad525aed",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol"
+   ],
+   "comentariosId": "21100826",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "6b0ae959dbb3d1967312152f",
+   "tipo": "image",
+   "titulo": "Morre Ciro Fernandes aos 84 anos, grande mestre da xilogravura brasileira",
+   "publicado": "2026-11-28T14:46:49.000Z",
+   "legenda": "Morreu aos 84 anos Ciro Fernandes, considerado um grande mestre da xilogravura brasileira.\nO artista é citado como referência na arte brasileira, com trajetória ligada à cultura e à xilogravura.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0ae959dbb3d1967312152f",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/11/28/artista-plastico-e-xilogravador-ciro-fernandes-morre-aos-84-anos.ghtm",
+   "perfis": [
+    "Splash",
+    "Famosos"
+   ],
+   "comentariosId": "21100807",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "6b0ae8ae86e854562cfff853",
+   "tipo": "carousel",
+   "titulo": "Romeu Tuma e Raul Corrêa discutem durante votação no Corinthians",
+   "publicado": "2026-11-28T14:43:58.000Z",
+   "legenda": "O presidente do Conselho Deliberativo do Corinthians, Romeu Tuma Jr., expulsou do ginásio o ex-diretor Raul Corrêa neste sábado (28), durante a eleição que define o presidente do clube pro triênio 2027-2029.\nSegundo Tuma, Raul não era candidato nem representante de chapa e, por isso, não poderia permanecer no local. Ao ser retirado, o ex-diretor rebateu cobrando uma suposta dívida que Tuma teria com ele.\nA votação acontece em um dos momentos mais delicados da história do Corinthians. Pela primeira vez, o clube escolhe seu presidente enquanto a Justiça avalia um pedido do Ministério Público de São Paulo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/11/28/confusao-no-corinthians-1795878506238_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/37/2026/11/28/confusao-no-corinthians-1795878506217_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3e/2026/11/28/eleicao-no-corinthians-1795878513125_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0ae8ae86e854562cfff853",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Corinthians",
+    "Esporte"
+   ],
+   "comentariosId": "21100808",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "6b0ae535e2a0517b439c8992",
+   "tipo": "video",
+   "titulo": "?Estamos cada vez mais próximas?: Iza celebra Paolla Oliveira como sua sucessora na Imperatriz",
+   "publicado": "2026-11-28T14:29:09.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428928.jpg"
+   ],
+   "videoId": "17428928",
+   "duracao": "1:24",
+   "url": "https://www.uol.com.br/flash?c=6b0ae535e2a0517b439c8992",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash",
+    "Carnaval 2026"
+   ],
+   "comentariosId": "21100794",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "6b0ae1c33c9d808f527c097d",
+   "tipo": "carousel",
+   "titulo": "Do aeroporto ao estádio: o minuto a minuto das torcidas antes de Palmeiras x Estudiantes",
+   "publicado": "2026-11-28T14:14:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/11/28/libertadores-a-festa-das-torcidas-1795879280492_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0ae1c33c9d808f527c097d",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21100839",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "6b0ae182061feef3fb3f7578",
+   "tipo": "video",
+   "titulo": "Mariana Ximenes conta como lida com namoro à distância: ?Fundamental confiar?",
+   "publicado": "2026-11-28T14:13:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428926.jpg"
+   ],
+   "videoId": "17428926",
+   "duracao": "0:49",
+   "url": "https://www.uol.com.br/flash?c=6b0ae182061feef3fb3f7578",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21100775",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "6b0ac17f86e85444eafff84b",
+   "tipo": "video",
+   "titulo": "Sabrina Sato promete seguir na Vila Isabel mesmo quando não for mais rainha de bateria: ?Posso virar velha guarda?",
+   "publicado": "2026-11-28T11:56:47.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428920.jpg"
+   ],
+   "videoId": "17428920",
+   "duracao": "0:54",
+   "url": "https://www.uol.com.br/flash?c=6b0ac17f86e85444eafff84b",
+   "materia": null,
+   "perfis": [
+    "Carnaval 2026",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21100701",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "6b0abb07e2a05185349c8987",
+   "tipo": "carousel",
+   "titulo": "Linha 17-Ouro de SP é totalmente paralisada por falta de energia elétrica",
+   "publicado": "2026-11-28T11:29:11.000Z",
+   "legenda": "A Linha 17-Ouro de SP ficou totalmente paralisada por falta de energia elétrica, interrompendo a circulação do monotrilho em toda a extensão.\nO serviço está suspenso desde 6h15. Em nota, o Metrô informou que o problema aconteceu depois de uma queda de energia na subestação elétrica de Campo Belo.\nSegundo o Metrô, o Sistema Paese foi acionado e ainda não há previsão de normalização da operação.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/18/2026/11/28/linha-17-ouro-de-sp-e-totalmente-paralisada-por-falta-de-energia-eletrica-1795865330372_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a9/2026/11/28/linha-17-ouro-de-sp-e-totalmente-paralisada-por-falta-de-energia-eletrica-1795865330449_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0abb07e2a05185349c8987",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/11/28/linha-17-ouro-de-sp-e-totalmente-paralisada-por-falta-de-energia-eletrica.ghtm",
+   "perfis": [
+    "UOL SP",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "6c59e0435cc8ee554d295f6d781acf3f20261128",
+   "tipo": "carousel",
+   "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 28/11/2026",
+   "publicado": "2026-11-28T11:00:41.000Z",
+   "legenda": "Agenda de futebol deste sábado (28/11) traz duelos na Alemanha, Inglaterra e França, além de jogos pelo Espanhol, Libertadores e Série B, com horários e transmissões já definidos.\nÀs 11h30, HSV x BAY passa em SportyNet e OneFootball; ao meio-dia, MNU x BRE tem Disney+. Mais tarde, às 16h45, PSG x LOR vai em CazéTV, TV5 e Xsports.\nÀs 17h, RMA x ALA tem CazéTV, e PAL x EST (Libertadores) passa em Globo, ge, SporTV, Paramount+, ESPN e Disney+. Às 20h, FOR x CRI (Série B - 26) vai em RedeTV!, SportyNet, ESPN e Disney+.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/ee/2026/11/28/jogos-de-hoje-28-11-1-2-1795863621532_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/ca/2026/11/28/jogos-de-hoje-28-11-2-2-1795863621482_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6c59e0435cc8ee554d295f6d781acf3f20261128",
+   "materia": "https://www.uol.com.br/esporte/futebol/central-de-jogos/",
+   "perfis": [],
+   "comentariosId": "21100666",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "a448563e9e67676b5c1bfac8b39a81d720261123",
+   "tipo": "carousel",
+   "titulo": "Resumo dos capítulos de hoje (28/11) das novelas",
+   "publicado": "2026-11-28T11:00:00.000Z",
+   "legenda": "Hoje (28/11), 'Lá na Minha Terra' não vai ter capítulo: a novela não será exibida por causa da partida final da Copa CONMEBOL Libertadores.\nEm 'Por Você', Bela confessa a Lucas que está preocupada com o retorno de Aroldo. Gabriel avisa Vanessa sobre a liberdade de Junqueira, e Pérola tem um mal-estar que deixa Manoel preocupado.\nJá em 'Quem Ama Cuida', o delegado manda o castiçal pra exame pericial. Adriana depõe na reabertura do processo da morte de Arthur e provoca Pilar, perguntando se ela está pronta pra virar suspeita.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/60/2026/11/23/novelas-diario-sabado-28-de-novembro---la-na-minha-terra---23-11-a-28-11---1-1795465018516_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/96/2026/11/23/novelas-diario-sabado-28-de-novembro---por-voce---23-11-a-28-11---1-1795465020063_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/df/2026/11/23/novelas-diario-sabado-28-de-novembro---quem-ama-cuida---23-11-a-28-11---1-1795465021834_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=a448563e9e67676b5c1bfac8b39a81d720261123",
+   "materia": "https://www.uol.com.br/splash/novelas/quem-ama-cuida-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash",
+    "Novelas"
+   ],
+   "comentariosId": "21092454",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "ef7d8b399274e632d86f1d3832ee1a920261127",
+   "tipo": "carousel",
+   "titulo": "Termômetro dos ministérios: quem deve integrar o governo Lula 4",
+   "publicado": "2026-11-28T08:30:00.000Z",
+   "legenda": "O “termômetro dos ministérios” do novo governo Lula aponta nomes que despontam como favoritos pra postos-chave, citados no discurso da vitória e nas articulações por espaço na Esplanada.\nNa Fazenda, Luiz Carlos Trabuco Cappi foi confirmado como ministro no Lula 4; a escolha agradou o mercado e gerou opiniões conflitantes na esquerda e na oposição.\nCamilo Santana é apontado pra Casa Civil em 2027; Alckmin ganhou força no novo Ministério da Segurança. Também aparecem cotados Secom, Cidades, Ciência e Tecnologia e Relações Exteriores.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/f3/2026/11/27/termometro-dos-ministerios-1-1795814539633_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/8d/2026/11/27/termometro-dos-ministerios-2-1795814573810_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/a4/2026/11/27/termometro-dos-ministerios-3-1795814596596_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/71/2026/11/27/termometro-dos-ministerios-4-1795814634500_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/da/2026/11/27/termometro-dos-ministerios-5-1795814663649_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/7b/2026/11/27/termometro-dos-ministerios-6-1795814805608_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/88/2026/11/27/termometro-dos-ministerios-7-1795814728560_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/cd/2026/11/27/termometro-dos-ministerios-8-1795814847520_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/95/2026/11/27/termometro-dos-ministerios-9-1795814869380_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=ef7d8b399274e632d86f1d3832ee1a920261127",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099795",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
    "id": "6b0a3c8adbb3d12b801214d5",
    "tipo": "video",
    "titulo": "Brasil vence os EUA no Ibirapuera; veja a análise de Rômulo Mendonça e Bulgarelli",
@@ -127,7 +382,7 @@
    "tipo": "image",
    "titulo": "Classificação - Brasileirão 2026 - 27/11/2026 - 22h03",
    "publicado": "2026-11-28T01:04:15.000Z",
-   "legenda": "O Brasileirão 2026 tem nova atualização da tabela, com o Flamengo na liderança com 80 pontos em 36 jogos.\nO Palmeiras aparece em 2º, com 74 pontos em 37 partidas, seguido pelo Cruzeiro em 3º, com 69 pontos também em 37 jogos.\nNa sequência, o Fluminense é o 4º com 63 pontos em 37 jogos. Athletico-PR (57 em 36) e Bahia (54 em 36) completam o top 6.",
+   "legenda": "O Brasileirão 2026 tem nova atualização de tabela, com o Flamengo na liderança: 80 pontos em 36 jogos, com 24 vitórias.\nNa sequência aparecem Palmeiras (74 pontos em 37 jogos, 21 vitórias) e Cruzeiro (69 pontos em 37 jogos, 21 vitórias), fechando o top 3.\nO Fluminense é o 4º com 63 pontos em 37 jogos. Athletico-PR (57 em 36) e Bahia (54 em 36) completam as seis primeiras posições.",
    "imagens": [],
    "videoId": null,
    "duracao": null,
@@ -155,6 +410,27 @@
    "perfis": [],
    "comentariosId": "21100051",
    "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0ace7e479fff6fe3cd6df2",
+   "tipo": "video",
+   "titulo": "Com 121 ônibus, torcida do Estudiantes faz caravana rumo à final da Libertadores em Montevidéu",
+   "publicado": "2026-11-28T00:52:14.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428925.jpg"
+   ],
+   "videoId": "17428925",
+   "duracao": "1:03",
+   "url": "https://www.uol.com.br/flash?c=6b0ace7e479fff6fe3cd6df2",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-28T16:49:10.415Z"
   },
   {
    "id": "6b0a2300ce073865cb0b5e3d",
@@ -198,6 +474,47 @@
    "coletado": "2026-11-28T08:02:43.162Z"
   },
   {
+   "id": "6b0aca80061fee4c4d3f7572",
+   "tipo": "video",
+   "titulo": "Mulher usa guarda-chuva para bater em suspeitos durante assalto",
+   "publicado": "2026-11-28T00:35:12.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428923.jpg"
+   ],
+   "videoId": "17428923",
+   "duracao": "0:31",
+   "url": "https://www.uol.com.br/flash?c=6b0aca80061fee4c4d3f7572",
+   "materia": null,
+   "perfis": [
+    "Crimes",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21100755",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "6b0ac967ce07386aca0b5eb2",
+   "tipo": "video",
+   "titulo": "Iza diz que João Vitor é 'parceiro perfeito': 'Muito talentoso e trabalhador'",
+   "publicado": "2026-11-28T00:30:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428924.jpg"
+   ],
+   "videoId": "17428924",
+   "duracao": "0:30",
+   "url": "https://www.uol.com.br/flash?c=6b0ac967ce07386aca0b5eb2",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21100719",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
    "id": "6b0a1fefce0738409c0b5e33",
    "tipo": "video",
    "titulo": "Dani Lima: Fachin preferiu até então nem tomar conhecimento de relatório feito por afastados da PF",
@@ -220,23 +537,44 @@
   },
   {
    "id": "6b0a1fb5e2a051b9349c8908",
-   "tipo": "video",
-   "titulo": "?Nunca vi decoração tão feia, parece escola?",
+   "tipo": "carousel",
+   "titulo": "\"Nunca vi decoração tão feia, parece escola\"",
    "publicado": "2026-11-28T00:26:29.000Z",
-   "legenda": "",
+   "legenda": "Nunca vi decoração tão feia, parece escola. O comentário virou assunto e levantou debate sobre gosto, exagero e o que faz um ambiente parecer “infantil” pra algumas pessoas.",
    "imagens": [
-    "https://thumb.mais.uol.com.br/17428907.jpg"
+    "https://conteudo.imguol.com.br/c/flash/geral/16/2026/10/29/uol-30-anos-endcard-1793294924461_v2_1080x1350.jpg"
    ],
-   "videoId": "17428907",
+   "videoId": null,
    "duracao": "1:37",
    "url": "https://www.uol.com.br/flash?c=6b0a1fb5e2a051b9349c8908",
-   "materia": null,
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/11/28/prefeito-de-sp-pede-troca-de-enfeites-de-natal-apos-criticas-na-paulista.ghtm",
    "perfis": [
     "UOL SP",
     "Cotidiano"
    ],
    "comentariosId": "21100050",
    "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0ac586061fee6a1b3f7570",
+   "tipo": "video",
+   "titulo": "?Vão se surpreender?: Clara Moneke vive virgem que vira obsessão de Alexandre Nero em novela",
+   "publicado": "2026-11-28T00:13:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428921.jpg"
+   ],
+   "videoId": "17428921",
+   "duracao": "1:20",
+   "url": "https://www.uol.com.br/flash?c=6b0ac586061fee6a1b3f7570",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": "21100704",
+   "coletado": "2026-11-28T16:49:10.415Z"
   },
   {
    "id": "6b0a1c793c9d8041ee7c096d",
@@ -363,6 +701,28 @@
    "coletado": "2026-11-28T00:14:47.763Z"
   },
   {
+   "id": "6b0a081986e854024cfff83c",
+   "tipo": "carousel",
+   "titulo": "Rael abre intimidade e revela 'mergulho' na obra de Vinicius de Moraes",
+   "publicado": "2026-11-27T22:45:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/11/27/thumb-raek-1795819581546_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0a081986e854024cfff83c",
+   "materia": "https://www.uol.com.br/toca/noticias/2026/11/28/rael-abre-intimidade-e-revela-proximo-mergulho.htm",
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21100187",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
    "id": "6b0a07804e0f3ac186525a65",
    "tipo": "video",
    "titulo": "\"Bancada do PT vai dialogar com Trabuco e discutirá juros\", diz líder do partido na Câmara",
@@ -421,6 +781,32 @@
    ],
    "comentariosId": "21099919",
    "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0a0077ce0738a1130b5e0c",
+   "tipo": "carousel",
+   "titulo": "Por que animes sobre cosplay são tão sexualizados?",
+   "publicado": "2026-11-27T22:13:11.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/32/2026/11/27/por-que-animes-sobre-cosplay-sao-tao-sexualizados-1795817590192_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/11/27/por-que-animes-sobre-cosplay-sao-tao-sexualizados-1795817590289_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8b/2026/11/27/por-que-animes-sobre-cosplay-sao-tao-sexualizados-1795817590222_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/11/27/por-que-animes-sobre-cosplay-sao-tao-sexualizados-1795817592120_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/33/2026/11/27/por-que-animes-sobre-cosplay-sao-tao-sexualizados-1795817592940_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d9/2026/11/27/por-que-animes-sobre-cosplay-sao-tao-sexualizados-1795817593100_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a5/2026/11/27/por-que-animes-sobre-cosplay-sao-tao-sexualizados-1795817594378_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a6/2026/11/27/por-que-animes-sobre-cosplay-sao-tao-sexualizados-1795817594814_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0a0077ce0738a1130b5e0c",
+   "materia": null,
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21100171",
+   "coletado": "2026-11-28T16:49:10.415Z"
   },
   {
    "id": "6b09ff85dbb3d12bdb12149b",
@@ -579,6 +965,27 @@
    "coletado": "2026-11-28T00:14:47.763Z"
   },
   {
+   "id": "6b09fdb4dbb3d15bad12148d",
+   "tipo": "carousel",
+   "titulo": "O elevador do Martinelli: Zé do Caixão encontra os fantasmas da lenda de SP | Lendas de SP - Episódio 4",
+   "publicado": "2026-11-27T22:01:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/10/26/cta-flash-lendas-de-sp-1793040682265_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09fdb4dbb3d15bad12148d",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/11/28/os-fantasmas-do-ed-martinelli-ze-do-caixao-revive-as-lendas-urbanas-de-sp.htm",
+   "perfis": [
+    "UOL SP",
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21100185",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
    "id": "6b09fd67e2a05157799c88d0",
    "tipo": "video",
    "titulo": "Chegou nos streamings: 'Blade Runner 2099', filme de guerra na Netflix e mais novidades",
@@ -620,6 +1027,40 @@
    "coletado": "2026-11-28T00:14:47.763Z"
   },
   {
+   "id": "6b09fc84dbb3d10ebf121477",
+   "tipo": "carousel",
+   "titulo": "Lauryn Hill e Wyclef Jean celebram o Fugees em SP, veja história do grupo",
+   "publicado": "2026-11-27T21:56:20.000Z",
+   "legenda": "Lauryn Hill e Wyclef Jean celebram o legado do Fugees em SP, marcando 30 anos de 'The Score' e relembrando a trajetória do trio do estouro ao fim.\nO grupo nasceu em 1990, num subúrbio de Nova Jersey, com Lauryn, Wyclef Jean e Pras Michel. O primeiro álbum, 'Blunted On Reality' (1994), teve boas críticas e vendas modestas.\nO sucesso veio com 'The Score', que chegou ao nº 1 nos EUA, emplacou 'Killing Me Softly', 'Ready or Not' e 'Fu-Gee-La', ganhou dois Grammys e foi sete vezes Disco de Platina.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/87/2026/11/27/fugees-show-sp-1-1795816433514_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0f/2026/11/27/fugees-show-sp-2-1795816434240_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/43/2026/11/27/fugees-show-sp-3-1795816434147_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9d/2026/11/27/fugees-show-sp-4-1795816435080_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/33/2026/11/27/fugees-show-sp-5-1795816435480_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/11/27/fugees-show-sp-6-1795816435744_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d1/2026/11/27/fugees-show-sp-7-1795816437351_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9e/2026/11/27/fugees-show-sp-8-1795816437998_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/11/27/fugees-show-sp-9-1795816438139_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/11/27/fugees-show-sp-10-1795816438475_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/10/2026/11/27/fugees-show-sp-11-1795816439480_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/88/2026/11/27/fugees-show-sp-12-1795816439910_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/44/2026/11/27/fugees-show-sp-13-1795816439905_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09fc84dbb3d10ebf121477",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21100169",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
    "id": "6b09f9c086e85444bffff827",
    "tipo": "video",
    "titulo": "Lula diz que visitou FHC e comenta demência: ?Essa pessoa não vive, é um morto-vivo'",
@@ -638,6 +1079,34 @@
    ],
    "comentariosId": "21099835",
    "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09f883061fee83563f7558",
+   "tipo": "carousel",
+   "titulo": "?JOGOS VORAZES? NÃO FOI O PRIMEIRO: 8 anos antes, o Japão já tinha colocado jovens numa arena até a morte",
+   "publicado": "2026-11-27T21:39:15.000Z",
+   "legenda": "Antes de 'Jogos Vorazes' virar febre, o Japão já tinha levado jovens pra uma arena mortal em 'Battle Royale', lançado em 2000 e dirigido por Kinji Fukasaku, a partir do romance de Koushun Takami.\nNa trama, uma turma inteira do 9º ano vai pra uma ilha e é forçada a se caçar até sobrar só um sobrevivente. Cada aluno recebe uma arma aleatória e usa uma coleira que explode se tentar fugir.\nQuando 'Jogos Vorazes' estreou em 2012, o The New York Times citou acusações de plágio. Quentin Tarantino chamou o filme de cópia: \"'Battle Royale', só que para menores\". Suzanne Collins negou e disse ao New York Times que não conhecia a obra.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/68/2026/11/27/battle-royale-1-1795815594380_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fb/2026/11/27/battle-royale-2-1795815594131_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/12/2026/11/27/battle-royale-3-1795815594310_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/83/2026/11/27/battle-royale-4-1795815594901_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/69/2026/11/27/battle-royale-5-1795815595198_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/84/2026/11/27/battle-royale-6-1795815595387_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/76/2026/11/27/battle-royale-7-1795815595625_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/18/2026/11/27/battle-royale-8-1795815596008_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/73/2026/11/27/battle-royale-9-1795815596194_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09f883061fee83563f7558",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21100176",
+   "coletado": "2026-11-28T16:49:10.415Z"
   },
   {
    "id": "1ebdb7e626531c2e2e95b62a365dbd20261127",
@@ -813,6 +1282,26 @@
    "coletado": "2026-11-28T00:14:47.763Z"
   },
   {
+   "id": "6b09e4044e0f3a054f525a20",
+   "tipo": "video",
+   "titulo": "Vicentina Pede Desculpas por Flávia Guerra",
+   "publicado": "2026-11-27T20:11:48.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428821.jpg"
+   ],
+   "videoId": "17428821",
+   "duracao": "2:18",
+   "url": "https://www.uol.com.br/flash?c=6b09e4044e0f3a054f525a20",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21100172",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
    "id": "e0e81631aed7c08a2421a5d4aa3be82f20261127",
    "tipo": "carousel",
    "titulo": "Ofertas do dia Amazon: Pote hermético, aparador de pelos e mais - 27/11/26 17h04",
@@ -886,6 +1375,50 @@
    "coletado": "2026-11-28T00:14:47.763Z"
   },
   {
+   "id": "6b09db274e0f3a31d5525a02",
+   "tipo": "video",
+   "titulo": "Architects: peso, luto e reinvenção na trajetória do metalcore",
+   "publicado": "2026-11-27T19:33:59.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428811.jpg"
+   ],
+   "videoId": "17428811",
+   "duracao": "1:50",
+   "url": "https://www.uol.com.br/flash?c=6b09db274e0f3a31d5525a02",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21100173",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
+   "id": "6b09da89ce0738c2940b5d96",
+   "tipo": "video",
+   "titulo": "Hot Chip fala do seu novo álbum e destaca influência da música brasileira",
+   "publicado": "2026-11-27T19:31:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428809.jpg"
+   ],
+   "videoId": "17428809",
+   "duracao": "2:59",
+   "url": "https://www.uol.com.br/flash?c=6b09da89ce0738c2940b5d96",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21100158",
+   "coletado": "2026-11-28T16:49:10.415Z"
+  },
+  {
    "id": "6b09d9404e0f3a43ff5259fb",
    "tipo": "video",
    "titulo": "No horário de pico, o trânsito tem até navio! ? Ilusão de ótica coloca cruzeiro entre carros em Santos (SP)",
@@ -904,6 +1437,34 @@
    ],
    "comentariosId": null,
    "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b09d5474e0f3a606a5259e8",
+   "tipo": "carousel",
+   "titulo": "Passar no concurso, mas a que custo? Como a rotina de provas afeta a saúde",
+   "publicado": "2026-11-27T19:08:55.000Z",
+   "legenda": "Passar em concurso pode virar um peso quando a rotina de provas e estudos começa a cobrar da saúde mental. Jornadas solitárias, longas e sem prazo pra acabar podem aumentar o estresse.\nA pressão externa, julgamentos e falta de dinheiro entram na conta. “É um tempo que eu vou estudar, é um bloco de estudo que eu não quero perder”, diz Michelle (nome fictício), há 4 anos tentando vaga de procuradora.\nEspecialistas alertam pro risco de colocar na aprovação expectativas além da carreira. Insônia persistente, ansiedade intensa, isolamento e prejuízos à rotina pedem avaliação profissional e cuidado com sono, alimentação e descanso.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/11/27/1-1795806573464_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/73/2026/11/27/2-1795806601560_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/32/2026/11/27/3-1795806601438_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/33/2026/11/27/4-1795806601610_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/00/2026/11/27/5-1795806601939_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8e/2026/11/27/6-1795806602127_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/11/27/7-1795806602331_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/26/2026/11/27/8-1795806602576_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b09d5474e0f3a606a5259e8",
+   "materia": null,
+   "perfis": [
+    "Bem-estar",
+    "Saúde",
+    "VivaBem"
+   ],
+   "comentariosId": "21100184",
+   "coletado": "2026-11-28T16:49:10.415Z"
   },
   {
    "id": "6b09d162479fff6e3acd6db4",
