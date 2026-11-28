@@ -1,6 +1,264 @@
 {
  "posts": [
   {
+   "id": "6b0a3c8adbb3d12b801214d5",
+   "tipo": "video",
+   "titulo": "Brasil vence os EUA no Ibirapuera; veja a análise de Rômulo Mendonça e Bulgarelli",
+   "publicado": "2026-11-28T02:29:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428915.jpg"
+   ],
+   "videoId": "17428915",
+   "duracao": "1:01",
+   "url": "https://www.uol.com.br/flash?c=6b0a3c8adbb3d12b801214d5",
+   "materia": null,
+   "perfis": [
+    "Basquete",
+    "Esporte"
+   ],
+   "comentariosId": "21100098",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0a392e3c9d80e9077c0970",
+   "tipo": "video",
+   "titulo": "'Nenhum condenado é  remunerado': Marina Ruy Barbosa rebate críticas a 'Tremembé'",
+   "publicado": "2026-11-28T02:15:10.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428914.jpg"
+   ],
+   "videoId": "17428914",
+   "duracao": "1:33",
+   "url": "https://www.uol.com.br/flash?c=6b0a392e3c9d80e9077c0970",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21100097",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0a37674e0f3af0b4525a89",
+   "tipo": "video",
+   "titulo": "Famosos vão a lançamento de livro de Walcyr Carrasco; veja quem foi",
+   "publicado": "2026-11-28T02:07:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428913.jpg"
+   ],
+   "videoId": "17428913",
+   "duracao": "0:50",
+   "url": "https://www.uol.com.br/flash?c=6b0a37674e0f3af0b4525a89",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21100096",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0a3384ce0738c4fd0b5e49",
+   "tipo": "video",
+   "titulo": "Efeito Trabuco: empresas brasileiras ganham R$ 232 bilhões em valor de mercado",
+   "publicado": "2026-11-28T01:51:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428912.jpg"
+   ],
+   "videoId": "17428912",
+   "duracao": "2:54",
+   "url": "https://www.uol.com.br/flash?c=6b0a3384ce0738c4fd0b5e49",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21100093",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0a2d66e2a051047e9c8918",
+   "tipo": "video",
+   "titulo": "Bando cerca carro, abre fogo e realiza assalto cinematográfico no Peru",
+   "publicado": "2026-11-28T01:24:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428910.jpg"
+   ],
+   "videoId": "17428910",
+   "duracao": "0:45",
+   "url": "https://www.uol.com.br/flash?c=6b0a2d66e2a051047e9c8918",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21100076",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0a299fe2a05160789c8912",
+   "tipo": "video",
+   "titulo": "João Vitor Silva exalta Iza após especial de Roberto Carlos: 'Deslumbrante'",
+   "publicado": "2026-11-28T01:08:47.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428909.jpg"
+   ],
+   "videoId": "17428909",
+   "duracao": "1:02",
+   "url": "https://www.uol.com.br/flash?c=6b0a299fe2a05160789c8912",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21100059",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "f6ce3870afcf9e5a1091f60d86efc9920261127",
+   "tipo": "image",
+   "titulo": "Classificação - Brasileirão 2026 - 27/11/2026 - 22h03",
+   "publicado": "2026-11-28T01:04:15.000Z",
+   "legenda": "O Brasileirão 2026 tem nova atualização da tabela, com o Flamengo na liderança com 80 pontos em 36 jogos.\nO Palmeiras aparece em 2º, com 74 pontos em 37 partidas, seguido pelo Cruzeiro em 3º, com 69 pontos também em 37 jogos.\nNa sequência, o Fluminense é o 4º com 63 pontos em 37 jogos. Athletico-PR (57 em 36) e Bahia (54 em 36) completam o top 6.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=f6ce3870afcf9e5a1091f60d86efc9920261127",
+   "materia": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/",
+   "perfis": [],
+   "comentariosId": "21100058",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "38a2af764e681126353a1562a325b3720261127",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3840 - 27/11/2026",
+   "publicado": "2026-11-28T00:55:50.000Z",
+   "legenda": "O concurso 3840 da Lotofácil (27/11) teve dois ganhadores na faixa principal, com prêmio de R$ 3.753.137,51.\nOs números sorteados foram: 01, 02, 05, 06, 07, 08, 09, 12, 13, 14, 15, 17, 18, 23 e 25.\nNa premiação, 14 acertos teve 422 ganhadores (R$ 2.259,22) e 13 acertos teve 15.422 (R$ 35,00). A arrecadação total foi de R$ 41.221.810,00.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/3b/2026/11/27/saiu-vencedor---sorteio-3840---27-11-2026-1795827314332_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/de/2026/11/27/numeros-sorteados---sorteio-3840---27-11-2026-1795827318319_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/1e/2026/11/27/faixa-de-ganhadores---sorteio-3840---27-11-2026-1795827320789_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=38a2af764e681126353a1562a325b3720261127",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21100051",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0a2300ce073865cb0b5e3d",
+   "tipo": "video",
+   "titulo": "Tony Ramos cita cenas difíceis de homofobia e elogia João Victor Gonçalves em 'Quem Ama Cuida'",
+   "publicado": "2026-11-28T00:40:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428908.jpg"
+   ],
+   "videoId": "17428908",
+   "duracao": "2:44",
+   "url": "https://www.uol.com.br/flash?c=6b0a2300ce073865cb0b5e3d",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": "21100049",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0a22a1ce073873430b5e3b",
+   "tipo": "video",
+   "titulo": "Carreta porta-contêiner capota na Rodovia Anchieta, em São Bernardo do Campo",
+   "publicado": "2026-11-28T00:38:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428906.jpg"
+   ],
+   "videoId": "17428906",
+   "duracao": "0:22",
+   "url": "https://www.uol.com.br/flash?c=6b0a22a1ce073873430b5e3b",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21100048",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0a1fefce0738409c0b5e33",
+   "tipo": "video",
+   "titulo": "Dani Lima: Fachin preferiu até então nem tomar conhecimento de relatório feito por afastados da PF",
+   "publicado": "2026-11-28T00:27:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428903.jpg"
+   ],
+   "videoId": "17428903",
+   "duracao": "2:51",
+   "url": "https://www.uol.com.br/flash?c=6b0a1fefce0738409c0b5e33",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21100036",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0a1fb5e2a051b9349c8908",
+   "tipo": "video",
+   "titulo": "?Nunca vi decoração tão feia, parece escola?",
+   "publicado": "2026-11-28T00:26:29.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428907.jpg"
+   ],
+   "videoId": "17428907",
+   "duracao": "1:37",
+   "url": "https://www.uol.com.br/flash?c=6b0a1fb5e2a051b9349c8908",
+   "materia": null,
+   "perfis": [
+    "UOL SP",
+    "Cotidiano"
+   ],
+   "comentariosId": "21100050",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
+   "id": "6b0a1c793c9d8041ee7c096d",
+   "tipo": "video",
+   "titulo": "Marina Ruy Barbosa canta 'Dona de Mim' em participação surpresa em show de Iza",
+   "publicado": "2026-11-28T00:12:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428901.jpg"
+   ],
+   "videoId": "17428901",
+   "duracao": "1:35",
+   "url": "https://www.uol.com.br/flash?c=6b0a1c793c9d8041ee7c096d",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21100021",
+   "coletado": "2026-11-28T08:02:43.162Z"
+  },
+  {
    "id": "6b0a102ae2a05135069c88fc",
    "tipo": "video",
    "titulo": "Lula opta por indicar mulher ao STF e avisa a aliados que já tem nome, diz Dani Lima",
@@ -143,6 +401,26 @@
    ],
    "comentariosId": null,
    "coletado": "2026-11-28T00:14:47.763Z"
+  },
+  {
+   "id": "6b0a060ece07381de00b5e1d",
+   "tipo": "video",
+   "titulo": "Lula colocar Alckmin na Segurança é algo curioso por mostrar como a política dá voltas | Charleaux",
+   "publicado": "2026-11-27T22:37:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428919.jpg"
+   ],
+   "videoId": "17428919",
+   "duracao": "2:47",
+   "url": "https://www.uol.com.br/flash?c=6b0a060ece07381de00b5e1d",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21099919",
+   "coletado": "2026-11-28T08:02:43.162Z"
   },
   {
    "id": "6b09ff85dbb3d12bdb12149b",
