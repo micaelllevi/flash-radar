@@ -1,6 +1,405 @@
 {
  "posts": [
   {
+   "id": "6b0b51734e0f3a7fe1525b65",
+   "tipo": "video",
+   "titulo": "Navios parecem flutuar no ar em ilusão de ótica rara nos Emirados Árabes Unidos",
+   "publicado": "2026-11-28T22:10:59.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428953.jpg"
+   ],
+   "videoId": "17428953",
+   "duracao": "0:15",
+   "url": "https://www.uol.com.br/flash?c=6b0b51734e0f3a7fe1525b65",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21101199",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b4f3a4e0f3a2e72525b60",
+   "tipo": "carousel",
+   "titulo": "Câmara do Rio dará medalha à deputada que incentivou demissão de ?petistas?",
+   "publicado": "2026-11-28T22:01:30.000Z",
+   "legenda": "A Câmara Municipal do Rio aprovou a entrega da Medalha Chiquinha Gonzaga à deputada estadual Índia Armelau (PL-RJ), citada por incentivar a demissão de funcionários identificados como “petistas”.\nA proposta passou na quinta-feira (26), com 21 votos favoráveis, nove contrários e duas abstenções. A medalha, criada em 1999, homenageia mulheres que se destacam em causas democráticas, humanitárias, artísticas e culturais.\nA parlamentar foi processada pelo Ministério Público do Trabalho (MPT-RJ) por assédio eleitoral. O órgão entrou com ação civil pública e pediu condenação de R$ 500 mil por dano moral coletivo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/3c/2026/11/28/uol-flash-1795903281371_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/11/28/uol-flash-1795903281450_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4a/2026/11/28/uol-flash-1795903281488_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b7/2026/11/28/uol-flash-1795903282133_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0b4f3a4e0f3a2e72525b60",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b4e3bce0738e4c30b5f2b",
+   "tipo": "carousel",
+   "titulo": "\"Mais perigoso que o Brasil?': frase de presidente da FIA cria polêmica no Qatar",
+   "publicado": "2026-11-28T21:57:15.000Z",
+   "legenda": "O presidente da FIA, Mohammed Ben Sulayem, virou alvo de polêmica no GP do Qatar ao perguntar a Lando Norris e George Russell: \"O que é mais perigoso: vir pra cá ou pro México? Ou Brasil?\".\nDepois da classificação, os dois pilotos não responderam e trocaram olhares diante do questionamento feito no paddock.\nA provocação veio no contexto da controversa ida da Fórmula 1 ao Qatar e aos Emirados Árabes Unidos durante a guerra no Oriente Médio, que impacta principalmente países vizinhos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/3b/2026/11/28/presidente-da-fia-card-1-1795903024779_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/11/28/presidente-da-fia-card-2-1795903059146_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/11/28/presidente-da-fia-card-3-1795903093078_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/11/28/presidente-da-fia-card-4-1795903118819_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/49/2026/11/28/patrocinio-f1-1795903158855_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0b4e3bce0738e4c30b5f2b",
+   "materia": null,
+   "perfis": [
+    "Fórmula 1",
+    "Esporte"
+   ],
+   "comentariosId": "21101165",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b4873e2a05142cb9c89fd",
+   "tipo": "video",
+   "titulo": "Torcida do Palmeiras vai à loucura com gol de Sosa",
+   "publicado": "2026-11-28T21:32:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428952.jpg"
+   ],
+   "videoId": "17428952",
+   "duracao": "0:30",
+   "url": "https://www.uol.com.br/flash?c=6b0b4873e2a05142cb9c89fd",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21101156",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b40633c9d8017bb7c0990",
+   "tipo": "video",
+   "titulo": "Terremoto de magnitude 5 atinge região de Los Angeles na California; veja imagens",
+   "publicado": "2026-11-28T20:58:11.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428951.jpg"
+   ],
+   "videoId": "17428951",
+   "duracao": "1:06",
+   "url": "https://www.uol.com.br/flash?c=6b0b40633c9d8017bb7c0990",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21101126",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b3f44dbb3d170ae12159c",
+   "tipo": "image",
+   "titulo": "Patrão que xinga Bolsa-Família deveria tentar pagar melhor",
+   "publicado": "2026-11-28T20:53:24.000Z",
+   "legenda": "Leonardo Sakamoto defende que patrão que xinga o Bolsa Família deveria tentar pagar melhor, em uma coluna de opinião.\nO texto coloca o debate sobre salário e política social no centro da discussão, com foco no papel do programa Bolsa Família.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0b3f44dbb3d170ae12159c",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b3ddddbb3d17e81121593",
+   "tipo": "carousel",
+   "titulo": "Milei diz que não quer receber convite de Lula para a posse em Brasília",
+   "publicado": "2026-11-28T20:47:25.000Z",
+   "legenda": "Javier Milei disse que não tem interesse em receber convite de Lula pra posse marcada pra 5 de janeiro de 2027, em Brasília.\nO Palácio do Planalto decidiu não convidar o presidente argentino, depois de críticas de Milei ao processo eleitoral brasileiro. Ele chamou Lula de “corrupto” e questionou a anulação de condenações pelo STF.\nApesar das divergências políticas, Milei afirmou que a relação comercial entre Brasil e Argentina está intacta. O governo brasileiro pretende convidar Mauricio Macri, Alberto Fernández e governadores de províncias argentinas.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/11/28/uol-flash-1795898845465_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b5/2026/11/28/uol-flash-1795898845670_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/22/2026/11/28/uol-flash-1795898845657_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/47/2026/11/28/uol-flash-1795898846545_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0b3ddddbb3d17e81121593",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21101119",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b32a9479fff08e1cd6e05",
+   "tipo": "video",
+   "titulo": "Palmeirenses têm dificuldade pra entrar no estádio e xingam Conmebol; veja",
+   "publicado": "2026-11-28T19:59:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428950.jpg"
+   ],
+   "videoId": "17428950",
+   "duracao": "0:13",
+   "url": "https://www.uol.com.br/flash?c=6b0b32a9479fff08e1cd6e05",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21101072",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b32a8dbb3d178ed12158d",
+   "tipo": "carousel",
+   "titulo": "?Não vamos mais forçá-lo?: Zoo desiste de dieta para leopardo obeso de 19 anos",
+   "publicado": "2026-11-28T19:59:36.000Z",
+   "legenda": "O Zoológico do Parque de Panzhihua, na China, decidiu liberar o leopardo Pan Baobao, de 18 a 19 anos, da dieta por ele ter dificuldade em perder peso.\nSegundo um funcionário do zoológico, insistir no emagrecimento poderia prejudicar a saúde do animal. “Não vamos mais forçá-lo a emagrecer apenas por emagrecer”, disse.\nO leopardo segue com alimentação acompanhada por veterinários: pouco mais de 500 g de carne bovina por dia, além de uma pequena quantidade de frango.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/11/28/uol-oficial-1795895961814_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/46/2026/11/28/uol-oficial-1795895961949_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/11/28/uol-oficial-1795895961894_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/20/2026/11/28/uol-oficial-1795895962828_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0b32a8dbb3d178ed12158d",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21101077",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b2f85dbb3d11d5a121586",
+   "tipo": "video",
+   "titulo": "Manaus (AM) fica encoberta por fumaça de queimadas e registra qualidade do ar péssima",
+   "publicado": "2026-11-28T19:46:14.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428949.jpg"
+   ],
+   "videoId": "17428949",
+   "duracao": "0:32",
+   "url": "https://www.uol.com.br/flash?c=6b0b2f85dbb3d11d5a121586",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21101078",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b2bc54e0f3a8418525b3c",
+   "tipo": "video",
+   "titulo": "Você tomaria? Argentinos se preparam para a final da Libertadores com fernet com coca; veja",
+   "publicado": "2026-11-28T19:30:13.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428947.jpg"
+   ],
+   "videoId": "17428947",
+   "duracao": "0:42",
+   "url": "https://www.uol.com.br/flash?c=6b0b2bc54e0f3a8418525b3c",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21101058",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b25efce0738f5510b5f0a",
+   "tipo": "video",
+   "titulo": "Onda gigante atinge hóspede no 2º andar de hotel na Califórnia",
+   "publicado": "2026-11-28T19:05:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428945.jpg"
+   ],
+   "videoId": "17428945",
+   "duracao": "0:28",
+   "url": "https://www.uol.com.br/flash?c=6b0b25efce0738f5510b5f0a",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b1d61061fee0ec43f7596",
+   "tipo": "video",
+   "titulo": "Em Montevidéu, mãe e tias de Carlos Miguel revelam expectativa para o jogo",
+   "publicado": "2026-11-28T18:28:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428943.jpg"
+   ],
+   "videoId": "17428943",
+   "duracao": "1:12",
+   "url": "https://www.uol.com.br/flash?c=6b0b1d61061fee0ec43f7596",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21100999",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b1c16061feeeb3c3f7590",
+   "tipo": "video",
+   "titulo": "Torcida do Estudiantes chega em peso no estádio Centenário",
+   "publicado": "2026-11-28T18:23:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428942.jpg"
+   ],
+   "videoId": "17428942",
+   "duracao": "0:53",
+   "url": "https://www.uol.com.br/flash?c=6b0b1c16061feeeb3c3f7590",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21100994",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b19013c9d80b6d87c0988",
+   "tipo": "video",
+   "titulo": "Filhotes de tucano crescem saudáveis um mês após serem resgatados pelos bombeiros em MG",
+   "publicado": "2026-11-28T18:10:09.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428940.jpg"
+   ],
+   "videoId": "17428940",
+   "duracao": "0:47",
+   "url": "https://www.uol.com.br/flash?c=6b0b19013c9d80b6d87c0988",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21100983",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b105fdbb3d16aef121569",
+   "tipo": "carousel",
+   "titulo": "Palmeirenses procuram ingresso na porta do Centenário, e cambistas pedem até R$ 8 mil",
+   "publicado": "2026-11-28T17:33:19.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0b105fdbb3d16aef121569",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21100953",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b0e0edbb3d1d365121565",
+   "tipo": "video",
+   "titulo": "\"Tá ouvindo o joelho?\": Sheila Mello quebra tudo em show de Emanuelle Araújo",
+   "publicado": "2026-11-28T17:23:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428936.jpg"
+   ],
+   "videoId": "17428936",
+   "duracao": "1:38",
+   "url": "https://www.uol.com.br/flash?c=6b0b0e0edbb3d1d365121565",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Famosos"
+   ],
+   "comentariosId": "21100942",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0b0d514e0f3a74e4525b1d",
+   "tipo": "carousel",
+   "titulo": "Airbnb reduz moradia, encarece imóveis e pode afetar segurança, diz estudo",
+   "publicado": "2026-11-28T17:20:17.000Z",
+   "legenda": "Um estudo aponta que plataformas como o Airbnb reduzem a oferta de moradia fixa, pressionam os preços dos imóveis e podem afetar a segurança nos bairros.\nUma revisão sistemática publicada pelo grupo Nature compilou 53 pesquisas globais e concluiu que a quase ausência de regulação gerou um efeito dominó sobre moradias, economias e a convivência comunitária.\nEntre os impactos citados estão centros esvaziados, alta de aluguéis e gentrificação, além de mais atritos entre vizinhos e avanço de crimes patrimoniais em áreas com saturação de anúncios.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/42/2026/11/28/capa-1795886767389_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/11/28/2-1795886767487_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/41/2026/11/28/3-1795886766192_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/11/28/4-1795886766564_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/11/28/5-1795886767394_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/11/28/6-1795886768097_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0b0d514e0f3a74e4525b1d",
+   "materia": "https://noticias.uol.com.br/colunas/rodrigo-ratier/2026/11/28/airbnb-reduz-moradia-encarece-imoveis-e-pode-afetar-seguranca-diz-estudo.htm",
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21100960",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
+   "id": "6b0aff6ace073847810b5ee4",
+   "tipo": "video",
+   "titulo": "Sabrina Sato samba em minidesfile com barriga de oito meses de gravidez",
+   "publicado": "2026-11-28T16:20:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428935.jpg"
+   ],
+   "videoId": "17428935",
+   "duracao": "0:39",
+   "url": "https://www.uol.com.br/flash?c=6b0aff6ace073847810b5ee4",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21100934",
+   "coletado": "2026-11-28T22:38:37.203Z"
+  },
+  {
    "id": "6b0af508dbb3d14ac712154e",
    "tipo": "video",
    "titulo": "Lula pede desculpas à família de FHC: 'Foi uma falha minha'",
@@ -46,7 +445,7 @@
    "tipo": "image",
    "titulo": "Morre Ciro Fernandes aos 84 anos, grande mestre da xilogravura brasileira",
    "publicado": "2026-11-28T14:46:49.000Z",
-   "legenda": "Morreu aos 84 anos Ciro Fernandes, considerado um grande mestre da xilogravura brasileira.\nO artista é citado como referência na arte brasileira, com trajetória ligada à cultura e à xilogravura.",
+   "legenda": "Morreu Ciro Fernandes, aos 84 anos. Ele era considerado um grande mestre da xilogravura brasileira.",
    "imagens": [],
    "videoId": null,
    "duracao": null,
@@ -64,7 +463,7 @@
    "tipo": "carousel",
    "titulo": "Romeu Tuma e Raul Corrêa discutem durante votação no Corinthians",
    "publicado": "2026-11-28T14:43:58.000Z",
-   "legenda": "O presidente do Conselho Deliberativo do Corinthians, Romeu Tuma Jr., expulsou do ginásio o ex-diretor Raul Corrêa neste sábado (28), durante a eleição que define o presidente do clube pro triênio 2027-2029.\nSegundo Tuma, Raul não era candidato nem representante de chapa e, por isso, não poderia permanecer no local. Ao ser retirado, o ex-diretor rebateu cobrando uma suposta dívida que Tuma teria com ele.\nA votação acontece em um dos momentos mais delicados da história do Corinthians. Pela primeira vez, o clube escolhe seu presidente enquanto a Justiça avalia um pedido do Ministério Público de São Paulo.",
+   "legenda": "O presidente do Conselho Deliberativo do Corinthians, Romeu Tuma Jr., expulsou do ginásio o ex-diretor Raul Corrêa neste sábado (28), durante a eleição que vai definir o presidente do clube pro triênio 2027-2029.\nSegundo Tuma, Raul não era candidato nem representante de chapa e, por isso, não poderia permanecer no local. Ao ser retirado, o ex-diretor rebateu cobrando uma suposta dívida que Tuma teria com ele.\nA votação acontece em um dos momentos mais delicados da história do Corinthians. Pela primeira vez, o clube escolhe seu presidente enquanto a Justiça avalia um pedido do Ministério Público de São Paulo.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/11/28/confusao-no-corinthians-1795878506238_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/37/2026/11/28/confusao-no-corinthians-1795878506217_v2_1080x1350.png",
@@ -192,7 +591,7 @@
    "tipo": "carousel",
    "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 28/11/2026",
    "publicado": "2026-11-28T11:00:41.000Z",
-   "legenda": "Agenda de futebol deste sábado (28/11) traz duelos na Alemanha, Inglaterra e França, além de jogos pelo Espanhol, Libertadores e Série B, com horários e transmissões já definidos.\nÀs 11h30, HSV x BAY passa em SportyNet e OneFootball; ao meio-dia, MNU x BRE tem Disney+. Mais tarde, às 16h45, PSG x LOR vai em CazéTV, TV5 e Xsports.\nÀs 17h, RMA x ALA tem CazéTV, e PAL x EST (Libertadores) passa em Globo, ge, SporTV, Paramount+, ESPN e Disney+. Às 20h, FOR x CRI (Série B - 26) vai em RedeTV!, SportyNet, ESPN e Disney+.",
+   "legenda": "Agenda de futebol deste sábado (28/11) pelo mundo: HSV x BAY (11h30) no Alemão, com transmissão em SportyNet e OneFootball; e Manchester United x Brentford (12h) no Inglês, no Disney+.\nMais tarde, PSG x Lorient (16h45) pelo Francês passa na CazéTV, TV5 e Xsports. No Espanhol, Real Madrid x Alavés (17h) tem transmissão na CazéTV.\nPela Libertadores, Palmeiras x Estudiantes (17h) vai passar em Globo, ge, SporTV, Paramount+, ESPN e Disney+. Na Série B (rodada 26), Fortaleza x Criciúma (20h) tem RedeTV!, SportyNet, ESPN e Disney+.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/entretenimento/flash/ee/2026/11/28/jogos-de-hoje-28-11-1-2-1795863621532_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/entretenimento/flash/ca/2026/11/28/jogos-de-hoje-28-11-2-2-1795863621482_v2_1080x1350.png"
@@ -1031,7 +1430,7 @@
    "tipo": "carousel",
    "titulo": "Lauryn Hill e Wyclef Jean celebram o Fugees em SP, veja história do grupo",
    "publicado": "2026-11-27T21:56:20.000Z",
-   "legenda": "Lauryn Hill e Wyclef Jean celebram o legado do Fugees em SP, marcando 30 anos de 'The Score' e relembrando a trajetória do trio do estouro ao fim.\nO grupo nasceu em 1990, num subúrbio de Nova Jersey, com Lauryn, Wyclef Jean e Pras Michel. O primeiro álbum, 'Blunted On Reality' (1994), teve boas críticas e vendas modestas.\nO sucesso veio com 'The Score', que chegou ao nº 1 nos EUA, emplacou 'Killing Me Softly', 'Ready or Not' e 'Fu-Gee-La', ganhou dois Grammys e foi sete vezes Disco de Platina.",
+   "legenda": "Lauryn Hill e Wyclef Jean celebram o legado do Fugees em SP, em shows que marcam 30 anos de 'The Score', álbum que levou o trio ao topo e rendeu dois Grammys.\nAntes do estouro, o grupo lançou 'Blunted On Reality' (1994). Dois anos depois, 'The Score' chegou ao nº 1 nos EUA, com hits como 'Killing Me Softly', 'Ready or Not' e 'Fu-Gee-La'.\nA história do trio também teve rupturas e idas e vindas: em 1997, cada um seguiu seu caminho e o grupo nunca anunciou oficialmente o fim. Em 2026, Lauryn e Wyclef retomaram a parceria.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/87/2026/11/27/fugees-show-sp-1-1795816433514_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/0f/2026/11/27/fugees-show-sp-2-1795816434240_v2_1080x1350.png",
