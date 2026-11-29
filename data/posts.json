@@ -1,6 +1,47 @@
 {
  "posts": [
   {
+   "id": "6b0c0fdece0738103d0b5fde",
+   "tipo": "video",
+   "titulo": "Corpo de caminhoneiro que caiu dentro do rio Tietê é encontrado após 4 dias",
+   "publicado": "2026-11-29T11:43:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428968.jpg"
+   ],
+   "videoId": "17428968",
+   "duracao": "0:24",
+   "url": "https://www.uol.com.br/flash?c=6b0c0fdece0738103d0b5fde",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21101621",
+   "coletado": "2026-11-29T12:14:32.202Z"
+  },
+  {
+   "id": "6b0ba0344e0f3afd86525bb3",
+   "tipo": "video",
+   "titulo": "Saiba quais serão os primeiros atos de Janikian como presidente do Corinthians",
+   "publicado": "2026-11-29T03:47:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428967.jpg"
+   ],
+   "videoId": "17428967",
+   "duracao": "1:45",
+   "url": "https://www.uol.com.br/flash?c=6b0ba0344e0f3afd86525bb3",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21101401",
+   "coletado": "2026-11-29T12:14:32.202Z"
+  },
+  {
    "id": "6b0b96b0e2a051e1779c8a52",
    "tipo": "video",
    "titulo": "Rozallah fica em 2º em eleição do Corinthians e comenta decisão: ?A democracia é isso?",
