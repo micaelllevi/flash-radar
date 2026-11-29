@@ -1,6 +1,464 @@
 {
  "posts": [
   {
+   "id": "6b0c37b1479fff531acd6e1b",
+   "tipo": "video",
+   "titulo": "Chape, 10 anos: por que ainda dói rever os vídeos",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428984.jpg"
+   ],
+   "videoId": "17428984",
+   "duracao": "2:02",
+   "url": "https://www.uol.com.br/flash?c=6b0c37b1479fff531acd6e1b",
+   "materia": null,
+   "perfis": [
+    "Futebol"
+   ],
+   "comentariosId": "21101732",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c7362ce07380dbe0b6033",
+   "tipo": "video",
+   "titulo": "Chuva forte eleva nível de córrego em Poços de Caldas (MG) após alerta do Inmet",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429003.jpg"
+   ],
+   "videoId": "17429003",
+   "duracao": "0:35",
+   "url": "https://www.uol.com.br/flash?c=6b0c7362ce07380dbe0b6033",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21101990",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c6ca6ce073864940b6030",
+   "tipo": "carousel",
+   "titulo": "PCC muda estratégia e abre espaço para avanço do CV no Norte e Nordeste",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598611_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598645_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c3/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598668_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598993_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0c6ca6ce073864940b6030",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21101965",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c2d82dbb3d12d6f121645",
+   "tipo": "video",
+   "titulo": "Entre maternidade e separação, Iza usa ?ZAZA? como forma de reencontro para seguir em frente",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428982.jpg"
+   ],
+   "videoId": "17428982",
+   "duracao": "1:59",
+   "url": "https://www.uol.com.br/flash?c=6b0c2d82dbb3d12d6f121645",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash",
+    "Toca"
+   ],
+   "comentariosId": "21101706",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c66f54e0f3a422b525c44",
+   "tipo": "video",
+   "titulo": "Dança, roda e muito carisma: BABYMETAL encanta SP com 'metal do futuro'",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428991.jpg"
+   ],
+   "videoId": "17428991",
+   "duracao": "2:38",
+   "url": "https://www.uol.com.br/flash?c=6b0c66f54e0f3a422b525c44",
+   "materia": null,
+   "perfis": [
+    "Shows e Festivais",
+    "Música",
+    "Toca",
+    "Notícias",
+    "Splash"
+   ],
+   "comentariosId": "21101950",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c5e5bdbb3d1389b121667",
+   "tipo": "video",
+   "titulo": "Veja os bastidores da zona mista do Palmeiras após o tetra da Libertadores",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429005.jpg"
+   ],
+   "videoId": "17429005",
+   "duracao": "1:08",
+   "url": "https://www.uol.com.br/flash?c=6b0c5e5bdbb3d1389b121667",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21101895",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c59d286e854dfb9fff87f",
+   "tipo": "video",
+   "titulo": "Leila Pereira não conquistou um lugar; ela inventou um lugar",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428988.jpg"
+   ],
+   "videoId": "17428988",
+   "duracao": "2:11",
+   "url": "https://www.uol.com.br/flash?c=6b0c59d286e854dfb9fff87f",
+   "materia": null,
+   "perfis": [
+    "Milly Lacombe",
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21101874",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c488a479fff0bc6cd6e22",
+   "tipo": "image",
+   "titulo": "Morre Alvino Batista, o Sombra do Ratinho, aos 69 anos",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0c488a479fff0bc6cd6e22",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/11/29/morre-alvino-batista-o-sombra-do-ratinho-aos-69-anos.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c8c384e0f3a5e7c525c67",
+   "tipo": "video",
+   "titulo": "Homem se casa em UTI de hospital de Alagoas para realizar sonho da mãe, que morre três dias depois",
+   "publicado": "2026-11-29T20:34:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429013.jpg"
+   ],
+   "videoId": "17429013",
+   "duracao": "0:33",
+   "url": "https://www.uol.com.br/flash?c=6b0c8c384e0f3a5e7c525c67",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21102055",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c85a1479fff970bcd6e37",
+   "tipo": "video",
+   "titulo": "Mais de 150 chihuahuas são resgatados de criadouro clandestino no México",
+   "publicado": "2026-11-29T20:05:53.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429011.jpg"
+   ],
+   "videoId": "17429011",
+   "duracao": "0:58",
+   "url": "https://www.uol.com.br/flash?c=6b0c85a1479fff970bcd6e37",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Cotidiano"
+   ],
+   "comentariosId": "21102050",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c8513dbb3d165cd12167d",
+   "tipo": "video",
+   "titulo": "Clube da Áustria faz rachão na neve durante treino; veja",
+   "publicado": "2026-11-29T20:03:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429010.jpg"
+   ],
+   "videoId": "17429010",
+   "duracao": "0:27",
+   "url": "https://www.uol.com.br/flash?c=6b0c8513dbb3d165cd12167d",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21102043",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c8246e2a051558d9c8b01",
+   "tipo": "video",
+   "titulo": "Mãe que brincava com bebê é surpreendida por  terremoto na Califórnia",
+   "publicado": "2026-11-29T19:51:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429009.jpg"
+   ],
+   "videoId": "17429009",
+   "duracao": "0:26",
+   "url": "https://www.uol.com.br/flash?c=6b0c8246e2a051558d9c8b01",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c7cba86e854b3e5fff895",
+   "tipo": "video",
+   "titulo": "Pai e filho explicam comemoração viral do gol do tetra do Palmeiras",
+   "publicado": "2026-11-29T19:27:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429008.jpg"
+   ],
+   "videoId": "17429008",
+   "duracao": "0:34",
+   "url": "https://www.uol.com.br/flash?c=6b0c7cba86e854b3e5fff895",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21102012",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c7ad6ce07387f8a0b6044",
+   "tipo": "video",
+   "titulo": "Descalça, Paolla Oliveira estreia como rainha de bateria da Imperatriz Leopoldinense em minidesfile",
+   "publicado": "2026-11-29T19:19:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429007.jpg"
+   ],
+   "videoId": "17429007",
+   "duracao": "0:30",
+   "url": "https://www.uol.com.br/flash?c=6b0c7ad6ce07387f8a0b6044",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21102005",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c54c7dbb3d13fa112165d",
+   "tipo": "video",
+   "titulo": "Preços da alimentação no estádio assustam na final da Libertadores",
+   "publicado": "2026-11-29T16:37:27.000Z",
+   "legenda": "Preços da alimentação no estádio chamam atenção e assustam torcedores durante a final da Libertadores.\nO tema ganhou repercussão nas arquibancadas e nas redes, com relatos sobre valores cobrados por itens de comida e bebida no local da decisão.\nA discussão reacende o debate sobre o custo pra acompanhar grandes jogos no estádio, especialmente em finais, quando a demanda aumenta e o gasto do torcedor pesa no bolso.",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428987.jpg"
+   ],
+   "videoId": "17428987",
+   "duracao": "0:44",
+   "url": "https://www.uol.com.br/flash?c=6b0c54c7dbb3d13fa112165d",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21101846",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c4d99e2a051b65b9c8aca",
+   "tipo": "carousel",
+   "titulo": "Fogos pelo tetra do Palmeiras tiram o sono de vizinhos do Nubank Parque",
+   "publicado": "2026-11-29T16:06:49.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0c4d99e2a051b65b9c8aca",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21101837",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c45de061fee14503f75b4",
+   "tipo": "carousel",
+   "titulo": "Bebê de 18 meses morre afogado após pai adormecer no quintal nos EUA",
+   "publicado": "2026-11-29T15:33:50.000Z",
+   "legenda": "Um bebê de 18 meses morreu afogado depois que o pai adormeceu no quintal, nos EUA. A tragédia aconteceu no Dia de Ação de Graças, em Lake Havasu City, no Arizona.\nSegundo a polícia, o menino Lincoln caiu na piscina da família e ficou submerso até ser socorrido e levado ao hospital, onde a morte foi confirmada. O pai, Damian Trumble, estava sozinho com a criança.\nTrumble foi preso em flagrante. Investigadores apontaram um intervalo longo até a criança ser localizada e o resgate ser acionado; ele foi autuado por homicídio culposo e abuso infantil, com fiança de US$ 15 mil.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/24/2026/11/29/capa-1795966410693_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/11/29/2-1795966410892_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/85/2026/11/29/3-1795966410800_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0c45de061fee14503f75b4",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/11/29/pai-e-preso-no-arizona-apos-filho-de-18-meses-morrer-afogado-em-piscina.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21101802",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "63a4195f41a8d5d9fee2aed1f7fcc68120261129",
+   "tipo": "carousel",
+   "titulo": "Resultado Mega Sena: Sorteio 3092 - 29/11/2026",
+   "publicado": "2026-11-29T15:06:55.000Z",
+   "legenda": "A Mega-Sena acumulou no concurso 3092, sorteado em 29/11. O próximo prêmio está estimado em R$ 88.000.000,00, com sorteio marcado pra 01/12/2026.\nAs dezenas sorteadas foram: 03, 29, 30, 39, 44 e 51. A premiação detalhada aparece por faixas, com destaque pra quina e quadra.\nSegundo a tabela do concurso, ninguém acertou a sena. A quina teve 46 ganhadores (R$ 40.340,53) e a quadra, 3.240 (R$ 818,19); a arrecadação total foi de R$ 60.537.774,00.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/81/2026/11/29/acumulou---sorteio-3092---29-11-2026-1795964778445_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/35/2026/11/29/numeros-sorteados---sorteio-3092---29-11-2026-1795964781586_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e6/2026/11/29/faixa-de-ganhadores---sorteio-3092---29-11-2026-1795964785353_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=63a4195f41a8d5d9fee2aed1f7fcc68120261129",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21101770",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "c7d562edab6d6c0aa817222beb7555e20261129",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3841 - 29/11/2026",
+   "publicado": "2026-11-29T15:05:58.000Z",
+   "legenda": "Lotofácil 3841 (29/11): saiu um ganhador do prêmio principal, de R$ 1.435.245,13.\nOs números sorteados foram: 03, 04, 05, 08, 10, 12, 13, 14, 16, 17, 18, 21, 22, 23 e 25.\nNa premiação, 215 apostas fizeram 14 acertos (R$ 1.999,59). A arrecadação total do concurso foi de R$ 18.463.805,50, com faixas também pra 13, 12 e 11 acertos.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/77/2026/11/29/saiu-vencedor---sorteio-3841---29-11-2026-1795964720992_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/a1/2026/11/29/numeros-sorteados---sorteio-3841---29-11-2026-1795964723607_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/4d/2026/11/29/faixa-de-ganhadores---sorteio-3841---29-11-2026-1795964728035_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=c7d562edab6d6c0aa817222beb7555e20261129",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21101766",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c39b486e854688ffff878",
+   "tipo": "carousel",
+   "titulo": "Netanyahu e opositor negociam revezamento no poder de Israel",
+   "publicado": "2026-11-29T14:41:56.000Z",
+   "legenda": "Benjamin Netanyahu e o general da reserva Gadi Eisenkot abriram conversas diretas pra formar um governo de coalizão nacional em Israel, com alternância no cargo de primeiro-ministro.\nEm uma reunião de 2 horas em Tel Aviv, Netanyahu propôs que Eisenkot assuma primeiro como premiê e, pelo arranjo rotativo, ele governaria na sequência pra tentar evitar a paralisia política do país.\nAliados de Eisenkot desconfiam da oferta e citam divergências como uma investigação independente sobre as falhas do 7 de Outubro e os rumos da reforma judicial. Outro impasse é o alistamento religioso.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/06/2026/11/29/capa-1795963296800_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7e/2026/11/29/2-1795963296978_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5a/2026/11/29/3-1795963296992_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8f/2026/11/29/4-1795963297722_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5b/2026/11/29/5-1795963297943_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/90/2026/11/29/6-1795963297954_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0c39b486e854688ffff878",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/11/29/netanyahu-e-eisenkot-iniciam-negociacao-por-governo-de-unidade-em-israel.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21101737",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "abc9adf8bc94b0d98c3bdba5633c20261129",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7173 - 29/11/2026",
+   "publicado": "2026-11-29T14:36:46.000Z",
+   "legenda": "A Quina teve dois ganhadores no concurso 7173 (29/11), com prêmio de R$ 39.642.033,30 para quem acertou os cinco números.\nOs números sorteados foram: 01, 20, 48, 54 e 63. Na faixa de quatro acertos, 429 apostas levaram R$ 9.193,20 cada.\nNa premiação, 32.582 apostas fizeram três acertos e ganharam R$ 115,28. Outras 865.030 acertaram dois números e receberam R$ 4,34; a arrecadação total foi de R$ 85.774.785,50.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/4b/2026/11/29/saiu-vencedor---sorteio-7173---29-11-2026-1795962971850_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f8/2026/11/29/numeros-sorteados---sorteio-7173---29-11-2026-1795962975429_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/aa/2026/11/29/faixa-de-ganhadores---sorteio-7173---29-11-2026-1795962977773_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=abc9adf8bc94b0d98c3bdba5633c20261129",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21101729",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c2adcdbb3d146b4121642",
+   "tipo": "carousel",
+   "titulo": "Estudante de direito morre após ser esfaqueada por prima de 11 anos em SP",
+   "publicado": "2026-11-29T13:38:36.000Z",
+   "legenda": "Layza de Souza Simião, de 22 anos, estudante de direito, morreu depois de ser esfaqueada pela prima de 11 anos durante uma briga familiar em SP.\nA confusão começou quando a sobrinha de Layza, de 12 anos, disse ter medo de duas primas, de 11 e 19 anos, depois de um desentendimento. Uma amiga da família disse que havia ameaças e agressões havia pelo menos dez meses.\nLayza foi tirar satisfação e, durante a discussão, entrou em briga física com a prima de 19 anos. Em seguida, a menina de 11 anos pegou uma faca e atingiu Layza, que foi levada a uma unidade de saúde em Mauá, mas não resistiu.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f9/2026/11/29/estudante-de-direito-morre-apos-ser-esfaqueada-por-prima-de-11-anos-em-sp-1795960953530_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/11/29/estudante-de-direito-morre-apos-ser-esfaqueada-por-prima-de-11-anos-em-sp-1795960953576_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/48/2026/11/29/estudante-de-direito-morre-apos-ser-esfaqueada-por-prima-de-11-anos-em-sp-1795960953645_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a1/2026/11/29/estudante-de-direito-morre-apos-ser-esfaqueada-por-prima-de-11-anos-em-sp-1795960954301_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0c2adcdbb3d146b4121642",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/11/28/estudante-de-direito-morre-esfaqueada-prima-11-anos-sp.ghtm",
+   "perfis": [
+    "Crimes",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21101697",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
    "id": "6b0c0fdece0738103d0b5fde",
    "tipo": "video",
    "titulo": "Corpo de caminhoneiro que caiu dentro do rio Tietê é encontrado após 4 dias",
@@ -147,6 +605,47 @@
    "coletado": "2026-11-29T03:18:02.308Z"
   },
   {
+   "id": "6b0c1fe94e0f3ad0c4525c1d",
+   "tipo": "carousel",
+   "titulo": "Trio, sinalizador e grito pra Sosa: veja como foi a festa do tetra do Palmeiras",
+   "publicado": "2026-11-29T00:51:53.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/42/2026/11/29/trio-sinalizador-e-grito-pra-sosa-veja-como-foi-a-festa-do-tetra-do-palmeiras-1795956713425_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0c1fe94e0f3ad0c4525c1d",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21101672",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c1f89e2a051716f9c8aaa",
+   "tipo": "video",
+   "titulo": "Ao lado de ministros, Lula participa de corrida promovida pelo MEC em Brasília",
+   "publicado": "2026-11-29T00:50:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428971.jpg"
+   ],
+   "videoId": "17428971",
+   "duracao": "0:47",
+   "url": "https://www.uol.com.br/flash?c=6b0c1f89e2a051716f9c8aaa",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21101659",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
    "id": "6b0b70f3dbb3d17c151215c9",
    "tipo": "carousel",
    "titulo": "Abel Ferreira aponta melhor elenco desde que chegou ao Palmeiras após título da Libertadores",
@@ -168,6 +667,27 @@
    ],
    "comentariosId": "21101323",
    "coletado": "2026-11-29T03:18:02.308Z"
+  },
+  {
+   "id": "6b0c198d479ffffe26cd6e16",
+   "tipo": "video",
+   "titulo": "pov: Paolla Oliveira posa para fotógrafos como rainha da Imperatriz",
+   "publicado": "2026-11-29T00:24:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428970.jpg"
+   ],
+   "videoId": "17428970",
+   "duracao": "0:39",
+   "url": "https://www.uol.com.br/flash?c=6b0c198d479ffffe26cd6e16",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Carnaval 2026",
+    "Splash"
+   ],
+   "comentariosId": "21101652",
+   "coletado": "2026-11-29T20:42:36.216Z"
   },
   {
    "id": "6b0b66153c9d8090397c0993",
