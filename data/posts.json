@@ -1,11 +1,71 @@
 {
  "posts": [
   {
+   "id": "6b0d5e144e0f3aa9dc525d03",
+   "tipo": "carousel",
+   "titulo": "STF debate aumento de salário de ministros; Planalto não deve apoiar",
+   "publicado": "2026-11-30T11:29:24.000Z",
+   "legenda": "O STF debate enviar ao Congresso um projeto de lei pra aumentar o salário dos ministros, com reajuste do teto do funcionalismo público.\nA proposta, em discussão no tribunal, mexe diretamente no limite de remuneração do setor público e pode ter impacto em outras carreiras.\nA magistratura alega que a remuneração atual acumula defasagem de 37% desde 2003. Nos bastidores, a avaliação é que o Planalto não deve apoiar a iniciativa.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/11/30/stf-debate-aumento-de-salario-de-ministros-planalto-nao-deve-apoiar-1796038148297_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/62/2026/11/30/stf-debate-aumento-de-salario-de-ministros-planalto-nao-deve-apoiar-1796038148385_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0d5e144e0f3aa9dc525d03",
+   "materia": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/11/30/stf-avalia-mandar-ao-congresso-proposta-de-aumento-salarial-a-ministros.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21102551",
+   "coletado": "2026-11-30T11:51:18.080Z"
+  },
+  {
+   "id": "6b0cdb31061fee0daf3f75d7",
+   "tipo": "video",
+   "titulo": "Incêndio atinge fiação da Linha 11-Coral no Brás, passageiros caminham pelos trilhos; circulação é normalizada",
+   "publicado": "2026-11-30T02:10:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429032.jpg"
+   ],
+   "videoId": "17429032",
+   "duracao": "1:01",
+   "url": "https://www.uol.com.br/flash?c=6b0cdb31061fee0daf3f75d7",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21102284",
+   "coletado": "2026-11-30T11:51:18.080Z"
+  },
+  {
+   "id": "6b0cdb0e4e0f3ac54d525ca2",
+   "tipo": "video",
+   "titulo": "Veja os 4 melhores gols do dia na Libertadores Praia",
+   "publicado": "2026-11-30T02:10:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429031.jpg"
+   ],
+   "videoId": "17429031",
+   "duracao": "1:51",
+   "url": "https://www.uol.com.br/flash?c=6b0cdb0e4e0f3ac54d525ca2",
+   "materia": null,
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": "21102283",
+   "coletado": "2026-11-30T11:51:18.080Z"
+  },
+  {
    "id": "6b0cd627e2a05175579c8b2b",
    "tipo": "carousel",
    "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos",
    "publicado": "2026-11-30T01:49:27.000Z",
-   "legenda": "Morreu aos 74 anos Eunício Oliveira, ex-presidente do Senado e deputado federal (MDB-CE). Ele comandou a Casa entre 2017 e 2019.\nEunício iniciou a carreira política em 1998, quando foi eleito deputado federal pelo Ceará. Ele também presidiu o diretório estadual do MDB.\nSegundo o Senado, Davi Alcolumbre (União Brasil) decretou três dias de luto oficial. Na Câmara, Hugo Motta (Republicanos-PB) também decretou três dias de luto.",
+   "legenda": "Morreu aos 74 anos o deputado federal Eunício Oliveira (MDB-CE), ex-presidente do Senado entre 2017 e 2019.\nEunício iniciou a carreira política em 1998, quando foi eleito deputado federal pelo Ceará. Ele também presidiu o diretório estadual do MDB e chegou ao Senado em 2011.\nNo Senado, presidiu a Comissão de Constituição e Justiça (CCJ). Davi Alcolumbre (União Brasil) decretou três dias de luto oficial no Senado, e o velório vai ser no Salão Negro do Congresso Nacional.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/11/30/uol-flash-1796003350092_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/3a/2026/11/30/uol-flash-1796003348284_v2_1080x1350.png",
@@ -16,7 +76,10 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b0cd627e2a05175579c8b2b",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
    "comentariosId": "21102276",
    "coletado": "2026-11-30T02:14:57.465Z"
   },
@@ -37,7 +100,10 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b0ccb1f4e0f3a2667525c94",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
    "comentariosId": "21102256",
    "coletado": "2026-11-30T02:14:57.465Z"
   },
@@ -54,7 +120,10 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b0cc6fedbb3d13f17121692",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
    "comentariosId": "21102265",
    "coletado": "2026-11-30T02:14:57.465Z"
   },
@@ -86,7 +155,10 @@
    "duracao": "0:43",
    "url": "https://www.uol.com.br/flash?c=6b0cbbec86e854966ffff8a7",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
    "comentariosId": "21102213",
    "coletado": "2026-11-30T02:14:57.465Z"
   },
@@ -106,7 +178,11 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b0cb4ce4e0f3a2bf4525c91",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
    "comentariosId": "21102187",
    "coletado": "2026-11-30T02:14:57.465Z"
   },
@@ -123,7 +199,11 @@
    "duracao": "0:20",
    "url": "https://www.uol.com.br/flash?c=6b0cb3eee2a051fd9b9c8b1b",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
    "comentariosId": "21102186",
    "coletado": "2026-11-30T02:14:57.465Z"
   },
@@ -143,7 +223,10 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b0ca477ce073852690b605c",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
    "comentariosId": "21102134",
    "coletado": "2026-11-30T02:14:57.465Z"
   },
@@ -160,7 +243,11 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b0ca359479ffff833cd6e3e",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Flamengo",
+    "Futebol",
+    "Esporte"
+   ],
    "comentariosId": "21102130",
    "coletado": "2026-11-30T02:14:57.465Z"
   },
@@ -175,7 +262,10 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b0c94dce2a05141109c8b06",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
    "comentariosId": "21102087",
    "coletado": "2026-11-30T02:14:57.465Z"
   },
