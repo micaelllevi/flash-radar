@@ -1,172 +1,183 @@
 {
  "posts": [
   {
-   "id": "6b0c37b1479fff531acd6e1b",
-   "tipo": "video",
-   "titulo": "Chape, 10 anos: por que ainda dói rever os vídeos",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17428984.jpg"
-   ],
-   "videoId": "17428984",
-   "duracao": "2:02",
-   "url": "https://www.uol.com.br/flash?c=6b0c37b1479fff531acd6e1b",
-   "materia": null,
-   "perfis": [
-    "Futebol"
-   ],
-   "comentariosId": "21101732",
-   "coletado": "2026-11-29T20:42:36.216Z"
-  },
-  {
-   "id": "6b0c7362ce07380dbe0b6033",
-   "tipo": "video",
-   "titulo": "Chuva forte eleva nível de córrego em Poços de Caldas (MG) após alerta do Inmet",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17429003.jpg"
-   ],
-   "videoId": "17429003",
-   "duracao": "0:35",
-   "url": "https://www.uol.com.br/flash?c=6b0c7362ce07380dbe0b6033",
-   "materia": null,
-   "perfis": [
-    "Cotidiano",
-    "Notícias"
-   ],
-   "comentariosId": "21101990",
-   "coletado": "2026-11-29T20:42:36.216Z"
-  },
-  {
-   "id": "6b0c6ca6ce073864940b6030",
+   "id": "6b0cd627e2a05175579c8b2b",
    "tipo": "carousel",
-   "titulo": "PCC muda estratégia e abre espaço para avanço do CV no Norte e Nordeste",
-   "publicado": null,
-   "legenda": "",
+   "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos",
+   "publicado": "2026-11-30T01:49:27.000Z",
+   "legenda": "Morreu aos 74 anos Eunício Oliveira, ex-presidente do Senado e deputado federal (MDB-CE). Ele comandou a Casa entre 2017 e 2019.\nEunício iniciou a carreira política em 1998, quando foi eleito deputado federal pelo Ceará. Ele também presidiu o diretório estadual do MDB.\nSegundo o Senado, Davi Alcolumbre (União Brasil) decretou três dias de luto oficial. Na Câmara, Hugo Motta (Republicanos-PB) também decretou três dias de luto.",
    "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598611_v2_1080x1350.jpg",
-    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598645_v2_1080x1350.jpg",
-    "https://conteudo.imguol.com.br/c/flash/geral/c3/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598668_v2_1080x1350.jpg",
-    "https://conteudo.imguol.com.br/c/flash/geral/55/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598993_v2_1080x1350.jpg"
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/11/30/uol-flash-1796003350092_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3a/2026/11/30/uol-flash-1796003348284_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/11/30/uol-flash-1796003350685_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/51/2026/11/30/uol-flash-1796003349792_v2_1080x1350.png"
    ],
    "videoId": null,
    "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b0c6ca6ce073864940b6030",
+   "url": "https://www.uol.com.br/flash?c=6b0cd627e2a05175579c8b2b",
    "materia": null,
-   "perfis": [
-    "Cotidiano",
-    "Notícias"
-   ],
-   "comentariosId": "21101965",
-   "coletado": "2026-11-29T20:42:36.216Z"
+   "perfis": [],
+   "comentariosId": "21102276",
+   "coletado": "2026-11-30T02:14:57.465Z"
   },
   {
-   "id": "6b0c2d82dbb3d12d6f121645",
-   "tipo": "video",
-   "titulo": "Entre maternidade e separação, Iza usa ?ZAZA? como forma de reencontro para seguir em frente",
-   "publicado": null,
+   "id": "6b0ccb1f4e0f3a2667525c94",
+   "tipo": "carousel",
+   "titulo": "Presidente do PL cancela reunião com Lula para tratar de anistia",
+   "publicado": "2026-11-30T01:02:23.000Z",
+   "legenda": "Valdemar Costa Neto cancelou a reunião que teria com Lula na terça-feira (1º), marcada pra discutir caminhos para a anistia dos condenados pelos atos de 8 de Janeiro.\nO presidente do PL disse que o partido vai continuar na oposição ao governo e que nenhum deputado da sigla vai fazer parte da base aliada.\nEm nota, Valdemar afirmou: \"Diante da distorção deliberada do propósito da reunião, decidi cancelar o encontro com o presidente Lula. O Partido Liberal não abre mão da anistia e continuará trabalhando incansavelmente por ela. Nossa oposição ao governo é inegociável. Nossa luta pela anistia também.\"",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ca/2026/11/30/uol-flash-1796000742902_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5f/2026/11/30/uol-flash-1796000743666_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/36/2026/11/30/uol-flash-1796000744507_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/00/2026/11/30/uol-flash-1796000745117_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/11/30/uol-flash-1796000745747_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0ccb1f4e0f3a2667525c94",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21102256",
+   "coletado": "2026-11-30T02:14:57.465Z"
+  },
+  {
+   "id": "6b0cc6fedbb3d13f17121692",
+   "tipo": "carousel",
+   "titulo": "Inter vence em jogo marcado por briga no final, mas segue na luta contra o Z4",
+   "publicado": "2026-11-30T00:44:46.000Z",
    "legenda": "",
    "imagens": [
-    "https://thumb.mais.uol.com.br/17428982.jpg"
+    "https://conteudo.imguol.com.br/c/flash/geral/72/2026/11/30/placara-1795999367689_v2_1080x1350.png"
    ],
-   "videoId": "17428982",
-   "duracao": "1:59",
-   "url": "https://www.uol.com.br/flash?c=6b0c2d82dbb3d12d6f121645",
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0cc6fedbb3d13f17121692",
    "materia": null,
-   "perfis": [
-    "Famosos",
-    "Música",
-    "Splash",
-    "Toca"
-   ],
-   "comentariosId": "21101706",
-   "coletado": "2026-11-29T20:42:36.216Z"
+   "perfis": [],
+   "comentariosId": "21102265",
+   "coletado": "2026-11-30T02:14:57.465Z"
   },
   {
-   "id": "6b0c66f54e0f3a422b525c44",
-   "tipo": "video",
-   "titulo": "Dança, roda e muito carisma: BABYMETAL encanta SP com 'metal do futuro'",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17428991.jpg"
-   ],
-   "videoId": "17428991",
-   "duracao": "2:38",
-   "url": "https://www.uol.com.br/flash?c=6b0c66f54e0f3a422b525c44",
-   "materia": null,
-   "perfis": [
-    "Shows e Festivais",
-    "Música",
-    "Toca",
-    "Notícias",
-    "Splash"
-   ],
-   "comentariosId": "21101950",
-   "coletado": "2026-11-29T20:42:36.216Z"
-  },
-  {
-   "id": "6b0c5e5bdbb3d1389b121667",
-   "tipo": "video",
-   "titulo": "Veja os bastidores da zona mista do Palmeiras após o tetra da Libertadores",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17429005.jpg"
-   ],
-   "videoId": "17429005",
-   "duracao": "1:08",
-   "url": "https://www.uol.com.br/flash?c=6b0c5e5bdbb3d1389b121667",
-   "materia": null,
-   "perfis": [
-    "Futebol",
-    "Palmeiras",
-    "Esporte"
-   ],
-   "comentariosId": "21101895",
-   "coletado": "2026-11-29T20:42:36.216Z"
-  },
-  {
-   "id": "6b0c59d286e854dfb9fff87f",
-   "tipo": "video",
-   "titulo": "Leila Pereira não conquistou um lugar; ela inventou um lugar",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17428988.jpg"
-   ],
-   "videoId": "17428988",
-   "duracao": "2:11",
-   "url": "https://www.uol.com.br/flash?c=6b0c59d286e854dfb9fff87f",
-   "materia": null,
-   "perfis": [
-    "Milly Lacombe",
-    "Futebol",
-    "Palmeiras",
-    "Esporte"
-   ],
-   "comentariosId": "21101874",
-   "coletado": "2026-11-29T20:42:36.216Z"
-  },
-  {
-   "id": "6b0c488a479fff0bc6cd6e22",
+   "id": "192b1ae4127134d78ff5d75d31eec0b420261129",
    "tipo": "image",
-   "titulo": "Morre Alvino Batista, o Sombra do Ratinho, aos 69 anos",
-   "publicado": null,
-   "legenda": "",
+   "titulo": "Classificação - Brasileirão 2026 - 29/11/2026 - 21h33",
+   "publicado": "2026-11-30T00:34:13.000Z",
+   "legenda": "Classificação atualizada do Brasileirão 2026 mostra o Flamengo na liderança com 81 pontos em 37 jogos, seguido por Palmeiras (74) e Cruzeiro (69).\nNa sequência aparecem Fluminense, com 63 pontos, e a disputa segue apertada no G-6: Athletico-PR e Bahia somam 57 pontos, com 16 e 15 vitórias, respectivamente.\nO levantamento considera os seis primeiros colocados e foi atualizado em 29/11, às 21h33, com os números de pontos, jogos e vitórias de cada time.",
    "imagens": [],
    "videoId": null,
    "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b0c488a479fff0bc6cd6e22",
-   "materia": "https://www.uol.com.br/splash/noticias/2026/11/29/morre-alvino-batista-o-sombra-do-ratinho-aos-69-anos.ghtm",
-   "perfis": [
-    "Famosos",
-    "Splash"
+   "url": "https://www.uol.com.br/flash?c=192b1ae4127134d78ff5d75d31eec0b420261129",
+   "materia": "https://www.uol.com.br/esporte/futebol/campeonatos/brasileirao/",
+   "perfis": [],
+   "comentariosId": "21102243",
+   "coletado": "2026-11-30T02:14:57.465Z"
+  },
+  {
+   "id": "6b0cbbec86e854966ffff8a7",
+   "tipo": "video",
+   "titulo": "Torcedores protestam, e jogadores do Grêmio deixam campo abatidos após derrota; veja",
+   "publicado": "2026-11-29T23:57:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429023.jpg"
    ],
-   "comentariosId": null,
-   "coletado": "2026-11-29T20:42:36.216Z"
+   "videoId": "17429023",
+   "duracao": "0:43",
+   "url": "https://www.uol.com.br/flash?c=6b0cbbec86e854966ffff8a7",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21102213",
+   "coletado": "2026-11-30T02:14:57.465Z"
+  },
+  {
+   "id": "6b0cb4ce4e0f3a2bf4525c91",
+   "tipo": "carousel",
+   "titulo": "Direita conquista maioria nas eleições e derrota Sánchez na Espanha",
+   "publicado": "2026-11-29T23:27:10.000Z",
+   "legenda": "A direita conquistou maioria nas eleições na Espanha e derrotou o socialista PSOE, do primeiro-ministro Pedro Sánchez.\nCom 99% das urnas apuradas, o PP ficou com 132 cadeiras e o Vox garantiu 52. Juntos, os dois partidos somam 184 das 350 cadeiras do Congresso, acima das 176 necessárias.\nO partido de Sánchez ficou em terceiro lugar, com 115 cadeiras. A participação eleitoral chegou a 68,1%, maior índice em pelo menos quatro décadas, segundo dados divulgados durante a votação.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/5d/2026/11/29/uol-flash-1795994815791_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ff/2026/11/30/uol-flash-1796000440174_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4e/2026/11/30/uol-flash-1796000439559_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5e/2026/11/29/uol-flash-1795994816442_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0cb4ce4e0f3a2bf4525c91",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21102187",
+   "coletado": "2026-11-30T02:14:57.465Z"
+  },
+  {
+   "id": "6b0cb3eee2a051fd9b9c8b1b",
+   "tipo": "video",
+   "titulo": "Trump comemora derrota de Sánchez na Espanha: 'Fez um trabalho terrível'",
+   "publicado": "2026-11-29T23:23:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429022.jpg"
+   ],
+   "videoId": "17429022",
+   "duracao": "0:20",
+   "url": "https://www.uol.com.br/flash?c=6b0cb3eee2a051fd9b9c8b1b",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21102186",
+   "coletado": "2026-11-30T02:14:57.465Z"
+  },
+  {
+   "id": "6b0ca477ce073852690b605c",
+   "tipo": "carousel",
+   "titulo": "Pluxee cancela cartões virtuais após acesso a dados",
+   "publicado": "2026-11-29T22:17:27.000Z",
+   "legenda": "A Pluxee cancelou cartões virtuais de parte dos clientes no Brasil depois de um acesso não autorizado aos sistemas, com exposição de nomes, CPFs e números de cartões.\nA empresa diz que senhas e dados biométricos não foram acessados e que não há registro de transações indevidas ou tentativas de fraude ligadas ao caso.\nCartões físicos e saldos não foram afetados, e os serviços online já foram restabelecidos. Clientes afetados devem gerar novo cartão virtual no app e atualizar os dados de pagamento.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/71/2026/11/29/uol-flash-1795991264129_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/11/29/uol-flash-1795991264243_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8d/2026/11/29/uol-flash-1795991264225_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/30/2026/11/29/uol-flash-1795991264657_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0ca477ce073852690b605c",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21102134",
+   "coletado": "2026-11-30T02:14:57.465Z"
+  },
+  {
+   "id": "6b0ca359479ffff833cd6e3e",
+   "tipo": "carousel",
+   "titulo": "Flamengo busca virada, mas Coritiba reage e arranca empate em jogaço no Couto Pereira",
+   "publicado": "2026-11-29T22:12:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8a/2026/11/29/placar-1795989876607_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0ca359479ffff833cd6e3e",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21102130",
+   "coletado": "2026-11-30T02:14:57.465Z"
+  },
+  {
+   "id": "6b0c94dce2a05141109c8b06",
+   "tipo": "image",
+   "titulo": "Tragédia à vista com Fachin no comando",
+   "publicado": "2026-11-29T21:10:52.000Z",
+   "legenda": "Com Fachin no comando, o colunista Walter Maierovitch aponta “tragédia à vista” no cenário do Judiciário, em um alerta sobre os rumos do STF.\nA análise destaca a mudança de comando como fator central e levanta preocupação com os próximos passos e decisões que podem ter impacto amplo.\nO tema entra no radar político em meio a cobranças e disputas em torno do papel do tribunal, com expectativa sobre como a nova condução vai influenciar a agenda.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0c94dce2a05141109c8b06",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21102087",
+   "coletado": "2026-11-30T02:14:57.465Z"
   },
   {
    "id": "6b0c8c384e0f3a5e7c525c67",
@@ -290,6 +301,115 @@
    "coletado": "2026-11-29T20:42:36.216Z"
   },
   {
+   "id": "6b0c7362ce07380dbe0b6033",
+   "tipo": "video",
+   "titulo": "Chuva forte eleva nível de córrego em Poços de Caldas (MG) após alerta do Inmet",
+   "publicado": "2026-11-29T18:48:02.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429003.jpg"
+   ],
+   "videoId": "17429003",
+   "duracao": "0:35",
+   "url": "https://www.uol.com.br/flash?c=6b0c7362ce07380dbe0b6033",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21101990",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c6ca6ce073864940b6030",
+   "tipo": "carousel",
+   "titulo": "PCC muda estratégia e abre espaço para avanço do CV no Norte e Nordeste",
+   "publicado": "2026-11-29T18:19:18.000Z",
+   "legenda": "O PCC mudou a estratégia e passou a priorizar o comércio atacadista de drogas, reduzindo a atuação no controle de territórios e pontos de venda no Norte e no Nordeste.\nA mudança abriu espaço pro avanço do Comando Vermelho (CV) e de facções locais, segundo relatório da Abin e do Fórum Brasileiro de Segurança Pública.\nO levantamento aponta que o PCC predomina em apenas dois dos 16 estados das regiões: Roraima e Piauí. Em Alagoas e Tocantins, divide o protagonismo com o CV, mas vem perdendo força.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598611_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598645_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c3/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598668_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2026/11/29/pcc-muda-estrategia-e-abre-espaco-para-avanco-do-cv-no-norte-e-nordeste-1795976598993_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0c6ca6ce073864940b6030",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21101965",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c66f54e0f3a422b525c44",
+   "tipo": "video",
+   "titulo": "Dança, roda e muito carisma: BABYMETAL encanta SP com 'metal do futuro'",
+   "publicado": "2026-11-29T17:55:01.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428991.jpg"
+   ],
+   "videoId": "17428991",
+   "duracao": "2:38",
+   "url": "https://www.uol.com.br/flash?c=6b0c66f54e0f3a422b525c44",
+   "materia": null,
+   "perfis": [
+    "Shows e Festivais",
+    "Música",
+    "Toca",
+    "Notícias",
+    "Splash"
+   ],
+   "comentariosId": "21101950",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c5e5bdbb3d1389b121667",
+   "tipo": "video",
+   "titulo": "Veja os bastidores da zona mista do Palmeiras após o tetra da Libertadores",
+   "publicado": "2026-11-29T17:18:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17429005.jpg"
+   ],
+   "videoId": "17429005",
+   "duracao": "1:08",
+   "url": "https://www.uol.com.br/flash?c=6b0c5e5bdbb3d1389b121667",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21101895",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c59d286e854dfb9fff87f",
+   "tipo": "video",
+   "titulo": "Leila Pereira não conquistou um lugar; ela inventou um lugar",
+   "publicado": "2026-11-29T16:58:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428988.jpg"
+   ],
+   "videoId": "17428988",
+   "duracao": "2:11",
+   "url": "https://www.uol.com.br/flash?c=6b0c59d286e854dfb9fff87f",
+   "materia": null,
+   "perfis": [
+    "Milly Lacombe",
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21101874",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
    "id": "6b0c54c7dbb3d13fa112165d",
    "tipo": "video",
    "titulo": "Preços da alimentação no estádio assustam na final da Libertadores",
@@ -327,6 +447,24 @@
     "Esporte"
    ],
    "comentariosId": "21101837",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c488a479fff0bc6cd6e22",
+   "tipo": "image",
+   "titulo": "Morre Alvino Batista, o Sombra do Ratinho, aos 69 anos",
+   "publicado": "2026-11-29T15:45:14.000Z",
+   "legenda": "Morre Alvino Batista, conhecido como Sombra do Ratinho, aos 69 anos.\nAlvino ficou marcado na TV por atuar ao lado de Ratinho.\nA informação foi divulgada neste sábado.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b0c488a479fff0bc6cd6e22",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/11/29/morre-alvino-batista-o-sombra-do-ratinho-aos-69-anos.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": null,
    "coletado": "2026-11-29T20:42:36.216Z"
   },
   {
@@ -432,6 +570,47 @@
    "materia": null,
    "perfis": [],
    "comentariosId": "21101729",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c37b1479fff531acd6e1b",
+   "tipo": "video",
+   "titulo": "Chape, 10 anos: por que ainda dói rever os vídeos",
+   "publicado": "2026-11-29T14:33:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428984.jpg"
+   ],
+   "videoId": "17428984",
+   "duracao": "2:02",
+   "url": "https://www.uol.com.br/flash?c=6b0c37b1479fff531acd6e1b",
+   "materia": null,
+   "perfis": [
+    "Futebol"
+   ],
+   "comentariosId": "21101732",
+   "coletado": "2026-11-29T20:42:36.216Z"
+  },
+  {
+   "id": "6b0c2d82dbb3d12d6f121645",
+   "tipo": "video",
+   "titulo": "Entre maternidade e separação, Iza usa ?ZAZA? como forma de reencontro para seguir em frente",
+   "publicado": "2026-11-29T13:49:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17428982.jpg"
+   ],
+   "videoId": "17428982",
+   "duracao": "1:59",
+   "url": "https://www.uol.com.br/flash?c=6b0c2d82dbb3d12d6f121645",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash",
+    "Toca"
+   ],
+   "comentariosId": "21101706",
    "coletado": "2026-11-29T20:42:36.216Z"
   },
   {
