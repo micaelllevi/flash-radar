@@ -1,6 +1,1970 @@
 {
  "posts": [
   {
+   "id": "6b119e0c458023c89c85f672",
+   "tipo": "video",
+   "titulo": "Facções interiorizam e já estão em mais da metade das cidades da Amazônia",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430445.jpg"
+   ],
+   "videoId": "17430445",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b119e0c458023c89c85f672",
+   "materia": null,
+   "perfis": [
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21108768",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11f834415fd305d5727311",
+   "tipo": "video",
+   "titulo": "E a Rebecca Romijn, a Mística de X-Men, que homenageou o Patrick Stewart na CCXP?",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430632.jpg"
+   ],
+   "videoId": "17430632",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11f834415fd305d5727311",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21109548",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11f730f9adc34edc31857c",
+   "tipo": "video",
+   "titulo": "Teto de mercado desaba após chuvas intensas em Floriano, no Piauí",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430631.jpg"
+   ],
+   "videoId": "17430631",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11f730f9adc34edc31857c",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11f6eb415fd308e872730d",
+   "tipo": "video",
+   "titulo": "'Vereador sobe no corpo de morador de rua para fazer proselitismo político', diz Dani Lima sobre fala de Rubinho Nunes",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430630.jpg"
+   ],
+   "videoId": "17430630",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11f6eb415fd308e872730d",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109542",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11f6d83f4163cba68d56e8",
+   "tipo": "carousel",
+   "titulo": "Atriz Duda Almeida se despede da Viradouro após 4 anos na escola: 'Orgulho imenso'",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/5c/2026/12/03/1-1796339332846_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9c/2026/12/03/2-1796339332885_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/03/3-1796339332942_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8b/2026/12/03/4-1796339333907_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11f6d83f4163cba68d56e8",
+   "materia": null,
+   "perfis": [
+    "Carnaval 2026",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11f57d45802311a885f6cb",
+   "tipo": "video",
+   "titulo": "'Falso juiz' suspeito de extorquir quase R$ 200 mil de vítima é preso em SP",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430629.jpg"
+   ],
+   "videoId": "17430629",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11f57d45802311a885f6cb",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21109539",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11f306415fd35571727305",
+   "tipo": "video",
+   "titulo": "'Dalila humaniza o Peixe', diz Lívia Silva sobre romance de 'Por Você'",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430624.jpg"
+   ],
+   "videoId": "17430624",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11f306415fd35571727305",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21109556",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11f15617267a0bcd498c8e",
+   "tipo": "video",
+   "titulo": "'Só segura': Veja dublagem de Renato Gaúcho nos diálogos em Grêmio x Mirassol",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430623.jpg"
+   ],
+   "videoId": "17430623",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11f15617267a0bcd498c8e",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21109515",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11f03a17267abb8c498c8a",
+   "tipo": "video",
+   "titulo": "Lula nunca trabalhou por mulher no STF; faz agora por pressão, diz Charleaux",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430619.jpg"
+   ],
+   "videoId": "17430619",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11f03a17267abb8c498c8a",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109513",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11de8113203f5d47146969",
+   "tipo": "video",
+   "titulo": "Mulher bate em poste ao tentar escapar de temporal em Niterói (RJ)",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430583.jpg"
+   ],
+   "videoId": "17430583",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11de8113203f5d47146969",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21109443",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11dbb613203f36a8146963",
+   "tipo": "carousel",
+   "titulo": "O que é a PL das big techs? Câmara aprovou projeto de regulação dos mercados digitais no Brasil",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/93/2026/12/03/o-que-e-a-pl-das-big-techs-camara-aprovou-projeto-de-regulacao-dos-mercados-digitais-no-brasil-1796332456587_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/03/o-que-e-a-pl-das-big-techs-camara-aprovou-projeto-de-regulacao-dos-mercados-digitais-no-brasil-1796332456883_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/78/2026/12/03/o-que-e-a-pl-das-big-techs-camara-aprovou-projeto-de-regulacao-dos-mercados-digitais-no-brasil-1796332456094_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/a1/2026/12/03/o-que-e-a-pl-das-big-techs-camara-aprovou-projeto-de-regulacao-dos-mercados-digitais-no-brasil-1796332455786_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11dbb613203f36a8146963",
+   "materia": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/03/camara-pl-das-big-techs-mercados-digitais.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109345",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11d6c1f9adc32356318560",
+   "tipo": "video",
+   "titulo": "Lula tenta 'zerar jogo' e é aconselhado a insistir em mulher para STF, diz Daniela Lima",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430578.jpg"
+   ],
+   "videoId": "17430578",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11d6c1f9adc32356318560",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109310",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11d637415fd33af97272ca",
+   "tipo": "video",
+   "titulo": "STF deve validar Lei da Dosimetria: 'Desmoraliza o sistema judiciário brasileiro', diz Kotscho",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430572.jpg"
+   ],
+   "videoId": "17430572",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11d637415fd33af97272ca",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109305",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11d5cc17267a5160498c57",
+   "tipo": "video",
+   "titulo": "360 migrantes em cárcere de traficantes no México",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430571.jpg"
+   ],
+   "videoId": "17430571",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11d5cc17267a5160498c57",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21109306",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11d43a13203fbbb214695e",
+   "tipo": "video",
+   "titulo": "Drone russo danifica embaixada alemã em Kiev",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430569.jpg"
+   ],
+   "videoId": "17430569",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11d43a13203fbbb214695e",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21109299",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11d3d917267a3855498c53",
+   "tipo": "video",
+   "titulo": "Indicação de Trabuco foi ?cisne negro? para o mercado, diz CEO da AZ Quest",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430561.jpg"
+   ],
+   "videoId": "17430561",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11d3d917267a3855498c53",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Economia"
+   ],
+   "comentariosId": "21109322",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11d1a834b6657307d0f025",
+   "tipo": "video",
+   "titulo": "Suíça proíbe fogos de artifício",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430564.jpg"
+   ],
+   "videoId": "17430564",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11d1a834b6657307d0f025",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21109286",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11d0f713203ffb01146955",
+   "tipo": "video",
+   "titulo": "César Sampaio lamenta rebaixamento do Botafogo e destaca gratidão a Tite",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430562.jpg"
+   ],
+   "videoId": "17430562",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11d0f713203ffb01146955",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Santos"
+   ],
+   "comentariosId": "21109266",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11d02117267aa7de498c3a",
+   "tipo": "carousel",
+   "titulo": "Kit de reparo no lugar do estepe vira tendência no Brasil: veja como usar",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/08/2026/12/03/kit-de-reparo-no-lugar-do-estepe-vira-tendencia-no-brasil-veja-como-usar-1796329464006_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/03/kit-de-reparo-no-lugar-do-estepe-vira-tendencia-no-brasil-veja-como-usar-1796329496602_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/03/kit-de-reparo-no-lugar-do-estepe-vira-tendencia-no-brasil-veja-como-usar-1796329529978_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/03/kit-de-reparo-no-lugar-do-estepe-vira-tendencia-no-brasil-veja-como-usar-1796329593312_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/03/kit-de-reparo-no-lugar-do-estepe-vira-tendencia-no-brasil-veja-como-usar-1796329664401_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/48/2026/12/03/kit-de-reparo-no-lugar-do-estepe-vira-tendencia-no-brasil-veja-como-usar-1796329717531_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/83/2026/12/03/kit-de-reparo-no-lugar-do-estepe-vira-tendencia-no-brasil-veja-como-usar-1796329755908_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0b/2026/12/03/kit-de-reparo-no-lugar-do-estepe-vira-tendencia-no-brasil-veja-como-usar-1796329774125_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11d02117267aa7de498c3a",
+   "materia": null,
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21109721",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11d017458023696b85f6a5",
+   "tipo": "video",
+   "titulo": "Validação da Lei da Dosimetria coloca o STF sob suspeição, diz Charleaux",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430560.jpg"
+   ],
+   "videoId": "17430560",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11d017458023696b85f6a5",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109243",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11cfdbc8e2283249f73a51",
+   "tipo": "carousel",
+   "titulo": "Com Neymar na seleção do ano, veja os vencedores do Troféu Mesa Redonda",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/03/card-1-1796329395294_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9d/2026/12/03/card-2-1796329418920_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/87/2026/12/03/card-1-1796330937099_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/76/2026/12/03/card-4-1796329469405_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11cfdbc8e2283249f73a51",
+   "materia": null,
+   "perfis": [
+    "Flamengo",
+    "Palmeiras",
+    "Santos",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21109236",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11cdde34b6652a96d0f01d",
+   "tipo": "video",
+   "titulo": "18º tornado do ano no Paraná teve ventos de 120 km/h e deixou rastro de destruição",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430558.jpg"
+   ],
+   "videoId": "17430558",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11cdde34b6652a96d0f01d",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21109291",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11cc0634b665b1edd0f016",
+   "tipo": "video",
+   "titulo": "Rei do rolê aleatório? Brino conta que encontrou o Mike Tyson e fez amizade com o J Balvin",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430555.jpg"
+   ],
+   "videoId": "17430555",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11cc0634b665b1edd0f016",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21109193",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11cb4e34b66526e5d0f00f",
+   "tipo": "video",
+   "titulo": "Lei da Dosimetria tem Bolsonaro como destinatário claro, diz Daniela Lima",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430549.jpg"
+   ],
+   "videoId": "17430549",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11cb4e34b66526e5d0f00f",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109180",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11cb0d415fd3d15a7272a2",
+   "tipo": "carousel",
+   "titulo": "Gabigol faz posts em tom de despedida do Santos",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/41/2026/12/03/uol-esporte-1796328132269_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/03/uol-esporte-1796328132690_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11cb0d415fd3d15a7272a2",
+   "materia": null,
+   "perfis": [
+    "Santos",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21109221",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11cab6415fd3f13572729d",
+   "tipo": "video",
+   "titulo": "?Só fiz um vídeo vestida de bactéria': Mari Krüger celebra sucesso de seu conteúdo sobre ciência",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430551.jpg"
+   ],
+   "videoId": "17430551",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11cab6415fd3f13572729d",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Saúde",
+    "Ciência",
+    "Splash"
+   ],
+   "comentariosId": "21109174",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11caa3458023868d85f6a0",
+   "tipo": "video",
+   "titulo": "Seu cliente não disse que está caro. Ele disse que não entendeu",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430546.jpg"
+   ],
+   "videoId": "17430546",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11caa3458023868d85f6a0",
+   "materia": null,
+   "perfis": [
+    "Pollyana Felix",
+    "Empreender UOL"
+   ],
+   "comentariosId": "21109173",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b1231ea415fd3c77e7273ec",
+   "tipo": "carousel",
+   "titulo": "Neymar reencontra Ganso e compartilha registro nas redes sociais",
+   "publicado": "2026-12-04T03:22:18.000Z",
+   "legenda": "Neymar reencontrou Paulo Henrique Ganso e compartilhou um registro ao lado do ex-colega nas redes sociais, em uma publicação que levantou a pergunta: “Neymar e Ganso juntos de novo?”.\nA imagem mostra os dois com uniforme do Santos FC, em clima de comemoração, e a postagem destaca que o camisa 10 posou ao lado do ex-companheiro.\nEm outra publicação, Neymar Jr. apareceu em uma selfie com Fred Bruno, acompanhada da frase “+1 AVENGER 👀”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f7/2026/12/04/neymar-posta-foto-com-ganso-nas-redes-sociais-1796354603749_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/98/2026/12/04/neymar-posta-foto-com-ganso-nas-redes-sociais-1796354606314_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1231ea415fd3c77e7273ec",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Neymar",
+    "Santos",
+    "Esporte"
+   ],
+   "comentariosId": "21109690",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b1228d0f9adc375c8318593",
+   "tipo": "video",
+   "titulo": "Samuel Lino comenta saída de Leonardo Jardim do Flamengo e destaca papel do técnico em sua evolução",
+   "publicado": "2026-12-04T02:43:28.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430725.jpg"
+   ],
+   "videoId": "17430725",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1228d0f9adc375c8318593",
+   "materia": null,
+   "perfis": [
+    "Flamengo",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21109684",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b1224d217267a19f1498d08",
+   "tipo": "video",
+   "titulo": "Klara Castanho cai no choro com cena emocionante de Cauê Campos em 'Por Você'",
+   "publicado": "2026-12-04T02:26:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430719.jpg"
+   ],
+   "videoId": "17430719",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1224d217267a19f1498d08",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": "21109676",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b1217be3f416327568d5750",
+   "tipo": "video",
+   "titulo": "Revelação do Brasileirão, Renê fala sobre sonho de jogar na Europa durante premiação da CBF",
+   "publicado": "2026-12-04T01:30:38.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430702.jpg"
+   ],
+   "videoId": "17430702",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1217be3f416327568d5750",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21109663",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b12179834b665498fd0f0ff",
+   "tipo": "video",
+   "titulo": "Fã transforma cão de suporte em Batman e faz sucesso na CCXP como Coringa",
+   "publicado": "2026-12-04T01:30:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430696.jpg"
+   ],
+   "videoId": "17430696",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b12179834b665498fd0f0ff",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21109701",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b1214db415fd3492172736f",
+   "tipo": "video",
+   "titulo": "Churu? Não, banana! Gatinho Bilú tem um petisco favorito diferente",
+   "publicado": "2026-12-04T01:18:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430698.jpg"
+   ],
+   "videoId": "17430698",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1214db415fd3492172736f",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21109662",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b1213ac458023e7b585f6d7",
+   "tipo": "video",
+   "titulo": "Weverton projeta duelo com Palmeiras e reencontro com Carlos Miguel durante Prêmio Futebol do Brasil",
+   "publicado": "2026-12-04T01:13:16.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430701.jpg"
+   ],
+   "videoId": "17430701",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1213ac458023e7b585f6d7",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21109661",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b12137a415fd3183d727369",
+   "tipo": "video",
+   "titulo": "Vizinhança silenciosa! ? Homem aluga casa para pescar e acaba de frente para o cemitério",
+   "publicado": "2026-12-04T01:12:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430695.jpg"
+   ],
+   "videoId": "17430695",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b12137a415fd3183d727369",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "29ce9dbfb83bd8a22cc1d27195754d220261203",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7177 - 03/12/2026",
+   "publicado": "2026-12-04T00:45:51.000Z",
+   "legenda": "A Quina acumulou no concurso 7177 (03/12). Os números sorteados foram 34, 49, 50, 59 e 71, e a estimativa do próximo prêmio é de R$ 3.300.000,00.\nO próximo sorteio está marcado pra 04/12/2026. Nesta edição, ninguém acertou as cinco dezenas; 13 apostas fizeram quatro acertos e levaram R$ 22.601,33.\nTambém houve 1.583 ganhadores com três acertos (R$ 176,76) e 45.706 com dois acertos (R$ 6,12). A arrecadação total do concurso foi de R$ 6.390.180,00.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/eb/2026/12/03/acumulou---sorteio-7177---03-12-2026-1796345113875_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/b7/2026/12/03/numeros-sorteados---sorteio-7177---03-12-2026-1796345117310_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/a9/2026/12/03/faixa-de-ganhadores---sorteio-7177---03-12-2026-1796345120676_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=29ce9dbfb83bd8a22cc1d27195754d220261203",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21109622",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b120b66415fd3ae6972734c",
+   "tipo": "carousel",
+   "titulo": "Robert Downey Jr., cenas inéditas e mais: como foi o painel de ?Vingadores: Doutor Destino?  na CCXP",
+   "publicado": "2026-12-04T00:37:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/04/robert-downey-jr-cenas-ineditas-e-mais-como-foi-o-painel-de-vingadores-doutor-destino-na-ccxp-1796344665981_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/04/robert-downey-jr-cenas-ineditas-e-mais-como-foi-o-painel-de-vingadores-doutor-destino-na-ccxp-1796344666050_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/04/robert-downey-jr-cenas-ineditas-e-mais-como-foi-o-painel-de-vingadores-doutor-destino-na-ccxp-1796344666047_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f8/2026/12/04/robert-downey-jr-cenas-ineditas-e-mais-como-foi-o-painel-de-vingadores-doutor-destino-na-ccxp-1796344667011_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/62/2026/12/04/robert-downey-jr-cenas-ineditas-e-mais-como-foi-o-painel-de-vingadores-doutor-destino-na-ccxp-1796344667050_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/04/robert-downey-jr-cenas-ineditas-e-mais-como-foi-o-painel-de-vingadores-doutor-destino-na-ccxp-1796344667388_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/26/2026/12/04/robert-downey-jr-cenas-ineditas-e-mais-como-foi-o-painel-de-vingadores-doutor-destino-na-ccxp-1796344667715_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/92/2026/12/04/robert-downey-jr-cenas-ineditas-e-mais-como-foi-o-painel-de-vingadores-doutor-destino-na-ccxp-1796344667864_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b120b66415fd3ae6972734c",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21109645",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "438bee6e78a4dbc788e7a78055137e3020261203",
+   "tipo": "carousel",
+   "titulo": "Resultado Mega Sena: Sorteio 3094 - 03/12/2026",
+   "publicado": "2026-12-04T00:36:45.000Z",
+   "legenda": "A Mega-Sena acumulou no concurso 3094 (03/12). Os números sorteados foram 01, 09, 17, 22, 28 e 53.\nA estimativa do próximo prêmio é de R$ 130.000.000,00, com sorteio marcado pra 06/12/2026.\nNa premiação, não houve ganhadores na Sena. A Quina teve 98 apostas premiadas com R$ 20.333,05, e a Quadra registrou 5.748 ganhadores, com R$ 495,23.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/71/2026/12/03/acumulou---sorteio-3094---03-12-2026-1796344567918_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e6/2026/12/03/numeros-sorteados---sorteio-3094---03-12-2026-1796344571354_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e8/2026/12/03/faixa-de-ganhadores---sorteio-3094---03-12-2026-1796344574811_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=438bee6e78a4dbc788e7a78055137e3020261203",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21109619",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "fa308567dbc196a39d3e47d4e6be920261203",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3845 - 03/12/2026",
+   "publicado": "2026-12-04T00:35:49.000Z",
+   "legenda": "A Lotofácil acumulou no concurso 3845 (03/12), e o próximo prêmio está estimado em R$ 5.000.000,00, com sorteio em 04/12/2026.\nOs números sorteados foram: 02, 03, 04, 05, 06, 07, 08, 11, 13, 14, 17, 20, 21, 23 e 25.\nNa premiação, ninguém acertou os 15 números. Houve 229 apostas com 14 acertos (R$ 1.907,43) e arrecadação total de R$ 20.584.497,50.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/17/2026/12/03/acumulou---sorteio-3845---03-12-2026-1796344513310_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/4a/2026/12/03/numeros-sorteados---sorteio-3845---03-12-2026-1796344515444_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/69/2026/12/03/faixa-de-ganhadores---sorteio-3845---03-12-2026-1796344518898_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=fa308567dbc196a39d3e47d4e6be920261203",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21109617",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b1203c13f4163516b8d5708",
+   "tipo": "video",
+   "titulo": "Leila Pereira comenta especulação sobre Danilo após rebaixamento do Botafogo",
+   "publicado": "2026-12-04T00:05:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430664.jpg"
+   ],
+   "videoId": "17430664",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1203c13f4163516b8d5708",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21109595",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b1203653f416311ac8d5704",
+   "tipo": "video",
+   "titulo": "Rubio fala com Vieira e diz que espera Trump para reativar relação com Lula",
+   "publicado": "2026-12-04T00:03:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430663.jpg"
+   ],
+   "videoId": "17430663",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1203653f416311ac8d5704",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109596",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b12027717267a9490498ca7",
+   "tipo": "video",
+   "titulo": "Presidente do São Paulo diz que redução salarial é necessária para Lucas ficar",
+   "publicado": "2026-12-03T23:59:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430660.jpg"
+   ],
+   "videoId": "17430660",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b12027717267a9490498ca7",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "São Paulo",
+    "Esporte"
+   ],
+   "comentariosId": "21109589",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11fef7c8e2285629f73a84",
+   "tipo": "video",
+   "titulo": "'Cadu de Lula' escolhe mulher trans para chefiar secretaria pela primeira vez no estado do RN",
+   "publicado": "2026-12-03T23:44:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430655.jpg"
+   ],
+   "videoId": "17430655",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11fef7c8e2285629f73a84",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109571",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11fd2034b665644ed0f07d",
+   "tipo": "video",
+   "titulo": "Robert Downey Jr. e Pedro Pascal se empolgam com gritaria dos fãs na CCXP: 'Viva a América do Sul!'",
+   "publicado": "2026-12-03T23:37:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430652.jpg"
+   ],
+   "videoId": "17430652",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11fd2034b665644ed0f07d",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21109570",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11fc5ac8e2284787f73a81",
+   "tipo": "video",
+   "titulo": "Alexia Putellas: referência dentro e fora de campo, espanhola é um dos destaques da Copa de 2027",
+   "publicado": "2026-12-03T23:33:46.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430650.jpg"
+   ],
+   "videoId": "17430650",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11fc5ac8e2284787f73a81",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21109566",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11fc344580234fec85f6d0",
+   "tipo": "video",
+   "titulo": "'Representar um um jovem negro joalheiro é um marco para a TV', diz Gui Ferraz sobre 'Quem Ama Cuida'",
+   "publicado": "2026-12-03T23:33:08.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430651.jpg"
+   ],
+   "videoId": "17430651",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11fc344580234fec85f6d0",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21109572",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11faf817267a8692498c9f",
+   "tipo": "video",
+   "titulo": "?Se a rescisão acontecer, vai abrir a porteira?, diz Casão sobre caso Yuri Alberto",
+   "publicado": "2026-12-03T23:27:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430649.jpg"
+   ],
+   "videoId": "17430649",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11faf817267a8692498c9f",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Corinthians",
+    "Esporte"
+   ],
+   "comentariosId": "21109563",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11fa1434b6651225d0f074",
+   "tipo": "video",
+   "titulo": "Robert Downey Jr dá show de carisma em painel da Marvel na CCXP",
+   "publicado": "2026-12-03T23:24:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430644.jpg"
+   ],
+   "videoId": "17430644",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11fa1434b6651225d0f074",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21109560",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11f908415fd3af54727314",
+   "tipo": "video",
+   "titulo": "Engie vence leilão e investirá R$1,9 bi em armazenamento de energia em baterias na Bahia",
+   "publicado": "2026-12-03T23:19:36.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430641.jpg"
+   ],
+   "videoId": "17430641",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11f908415fd3af54727314",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Economia"
+   ],
+   "comentariosId": "21109557",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11ef80415fd3aeac7272f8",
+   "tipo": "video",
+   "titulo": "Crocodilo abocanha turista e tenta arrastá-lo para águas profundas no México",
+   "publicado": "2026-12-03T22:38:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430618.jpg"
+   ],
+   "videoId": "17430618",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11ef80415fd3aeac7272f8",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21109510",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11ef4c13203f6719146978",
+   "tipo": "video",
+   "titulo": "'Vocês fazem eu me sentir em casa': Pedro Pascal diz que estava com saudades do Brasil",
+   "publicado": "2026-12-03T22:38:04.000Z",
+   "legenda": "Pedro Pascal disse que estava com saudades do Brasil e se emocionou ao falar do carinho que recebe por aqui. “Vocês fazem eu me sentir em casa”, afirmou.\nA declaração reforça a relação do ator com o público brasileiro e virou assunto nas redes, com fãs repercutindo a mensagem e o tom afetuoso do agradecimento.",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430615.jpg"
+   ],
+   "videoId": "17430615",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11ef4c13203f6719146978",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21109523",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11ec5ac8e2282e9af73a74",
+   "tipo": "video",
+   "titulo": "Luciano Juba destaca a importância de representar o Nordeste no futebol",
+   "publicado": "2026-12-03T22:25:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430614.jpg"
+   ],
+   "videoId": "17430614",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11ec5ac8e2282e9af73a74",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21109498",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11ea7c34b6650b20d0f04c",
+   "tipo": "video",
+   "titulo": "Fachin e Gonet estão temperando um sapo para o público engolir, diz Charleaux",
+   "publicado": "2026-12-03T22:17:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430610.jpg"
+   ],
+   "videoId": "17430610",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11ea7c34b6650b20d0f04c",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109488",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11e88f415fd39db37272e7",
+   "tipo": "video",
+   "titulo": "Senador critica CEO da Nvidia: 'Não suspeitou de uma mulher atraente 20 anos mais jovem?\"",
+   "publicado": "2026-12-03T22:09:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430605.jpg"
+   ],
+   "videoId": "17430605",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11e88f415fd39db37272e7",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21109505",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11e7a4458023180485f6c4",
+   "tipo": "video",
+   "titulo": "Yuri Alberto pede rescisão de contrato com o Corinthians",
+   "publicado": "2026-12-03T22:05:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430600.jpg"
+   ],
+   "videoId": "17430600",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11e7a4458023180485f6c4",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte",
+    "Notícias"
+   ],
+   "comentariosId": "21109474",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11e6f13f4163269d8d56c8",
+   "tipo": "video",
+   "titulo": "Los Angeles constrói viaduto para travessia e proteção de vida selvagem",
+   "publicado": "2026-12-03T22:02:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430595.jpg"
+   ],
+   "videoId": "17430595",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11e6f13f4163269d8d56c8",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21109468",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11e373f9adc3819f318568",
+   "tipo": "carousel",
+   "titulo": "Lá na Minha Terra: em São Paulo, Rosenda encontra o marido perdido e sofre queda",
+   "publicado": "2026-12-03T21:47:31.000Z",
+   "legenda": "Em São Paulo, Rosenda ganha a ajuda de Ezequiel pra tentar uma oportunidade de trabalho no Jóquei - e cruza o caminho de Ismália pela primeira vez, já sob desconfiança.\nA tensão entre as duas aumenta quando Rosenda mostra intimidade com os cavalos. Ismália propõe que ela tente ladear um potro comprado pra Cesário e que nunca tinha sido montado.\nÉ aí que Cesário chega, vê Rosenda sobre o cavalo e os dois se reconhecem. Abalada, ela perde o controle do animal, cai e o chama pelo verdadeiro nome.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/97/2026/12/03/capa-1796334483615_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7a/2026/12/03/card-2-1796334486427_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/03/3-att-1796336395620_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/03/card-4-1796334493691_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/03/card-5-1796334496003_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11e373f9adc3819f318568",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": "21109433",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11e32c34b665a051d0f041",
+   "tipo": "carousel",
+   "titulo": "PL das big techs: Câmara aprova regulação econômica dos mercados digitais",
+   "publicado": "2026-12-03T21:46:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/09/02/leia-mais-canal-uol-1788386836004_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11e32c34b665a051d0f041",
+   "materia": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/03/camara-pl-das-big-techs-mercados-digitais.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109438",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11e01e3f416301718d56ba",
+   "tipo": "carousel",
+   "titulo": "MC Carol vive affair com criador de conteúdo adulto, diz jornal",
+   "publicado": "2026-12-03T21:33:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/81/2026/12/03/1-1796333567352_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/90/2026/12/03/2-1796333567363_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/12/03/4-1796333567380_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11e01e3f416301718d56ba",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/03/mc-carol-vive-affair-com-criador-de-conteudo-adulto-diz-jornal.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21109402",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "e1e54b52156b272f8f4d1225884dd20261203",
+   "tipo": "carousel",
+   "titulo": "Dólar valoriza 1,76% e vai a R$ 5,686; Bovespa cai 1,11% e fecha com 170.703 pontos em 03/12/2026",
+   "publicado": "2026-12-03T21:30:56.000Z",
+   "legenda": "O dólar comercial subiu 1,76% e fechou a R$ 5,686, enquanto o Ibovespa caiu 1,11% e terminou o dia aos 170.703 pontos nesta quarta (03/12).\nNo câmbio, o dólar turismo avançou 1,14% e foi a R$ 5,861. Já o euro valorizou 1,55% e fechou cotado a R$ 6,149.\nEntre as maiores altas do dia no Ibovespa, SLC Agricola (SLCE3) subiu 4,78% e Braskem (BRKM5) avançou 4,32%. Nas quedas, AZZAS 2154 (AZZA3) recuou 7,53% e Magazine Luiza (MGLU3) caiu 7,29%.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/3c/2026/12/03/cotacoes---capa-03-12-2026-1796333410910_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/c3/2026/12/03/cotacoes---dolar-comercial-e-turismo-03-12-2026-1796333414351_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/03/2026/12/03/cotacoes---ibovespa-03-12-2026-1796333416989_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/ec/2026/12/03/cotacoes---euro-03-12-2026-1796333420104_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/5e/2026/12/03/cotacoes---top-5-que-mais-subiram-na-bolsa-03-12-2026-1796333422077_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/3d/2026/12/03/cotacoes---top-5-que-mais-cairam-na-bolsa-03-12-2026-1796333425550_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=e1e54b52156b272f8f4d1225884dd20261203",
+   "materia": "https://economia.uol.com.br/cotacoes/",
+   "perfis": [],
+   "comentariosId": "21109383",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11cfb413203fa893146943",
+   "tipo": "carousel",
+   "titulo": "Por que Helena Rizzo não faz merchan da Havan? Chef e Hang dão versões diferentes",
+   "publicado": "2026-12-03T20:23:16.000Z",
+   "legenda": "Luciano Hang disse no Twitter/X que pediu à produção do MasterChef pra Helena Rizzo não fazer propagandas da Havan, alegando que ela não representa “valores e princípios” da empresa.\nEm nota à Splash, a equipe da chef afirma que ela não poderia fazer merchan por causa de um contrato anterior de exclusividade no mesmo segmento, com outro cliente.\nA Band também disse que, no MasterChef, os clientes definem quem vai estar associado à marca e que as decisões são tomadas em conjunto, considerando objetivos do programa e do anunciante.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/7e/2026/12/03/helena9-1796329484616_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/03/helena1-1796329482267_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/03/helena2-1796329482199_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9e/2026/12/03/helena3-1796329482145_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/03/helena4-1796329483090_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d8/2026/12/03/helena5-1796329483387_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/77/2026/12/03/helena6-1796329483531_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e9/2026/12/03/helena7-1796329483964_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/03/helena8-1796329484509_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11cfb413203fa893146943",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21109237",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11c8f1415fd3a75d727293",
+   "tipo": "video",
+   "titulo": "SP 0800: como assistir de graça às corridas de cavalo no Jockey?",
+   "publicado": "2026-12-03T19:54:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430554.jpg"
+   ],
+   "videoId": "17430554",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11c8f1415fd3a75d727293",
+   "materia": null,
+   "perfis": [
+    "UOL SP",
+    "São Paulo",
+    "Nossa"
+   ],
+   "comentariosId": "21109159",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11c4e03f416327488d5667",
+   "tipo": "video",
+   "titulo": "Após painel cheio de estrelas em San Diego, o que a Marvel pode levar à CCXP",
+   "publicado": "2026-12-03T19:37:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430531.jpg"
+   ],
+   "videoId": "17430531",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11c4e03f416327488d5667",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21109227",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11c48b3f41631d5a8d5665",
+   "tipo": "video",
+   "titulo": "Deputado do PL chama Cleitinho de 'Judas' e 'traidor' por encontro com o presidente Lula",
+   "publicado": "2026-12-03T19:35:39.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430533.jpg"
+   ],
+   "videoId": "17430533",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11c48b3f41631d5a8d5665",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21109116",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11c2c3458023463b85f693",
+   "tipo": "video",
+   "titulo": "CCXP 26: fãs enfrentam mais de 72h na fila para entrarem no painel da Marvel",
+   "publicado": "2026-12-03T19:28:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430532.jpg"
+   ],
+   "videoId": "17430532",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11c2c3458023463b85f693",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21109102",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11c0f9415fd31126727273",
+   "tipo": "carousel",
+   "titulo": "Justa causa informal: presença na festa da firma virou obrigação?",
+   "publicado": "2026-12-03T19:20:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/79/2026/12/03/festa-da-firma-1796325682376_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/03/festa-da-firma-1796325698109_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/03/festa-da-firma-1796325712556_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/03/festa-da-firma-1796325726763_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ff/2026/12/03/festa-da-firma-1796325749162_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11c0f9415fd31126727273",
+   "materia": null,
+   "perfis": [
+    "Empreender UOL",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21109720",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11c082415fd321eb727270",
+   "tipo": "video",
+   "titulo": "Na SIM SP, KondZilla defende narrativas sobre a periferia além da violência",
+   "publicado": "2026-12-03T19:18:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430517.jpg"
+   ],
+   "videoId": "17430517",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11c082415fd321eb727270",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21109068",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11bf80415fd34f6572726a",
+   "tipo": "carousel",
+   "titulo": "Plano Clima quer ampliar fontes de proteína, e não trocar carne por insetos",
+   "publicado": "2026-12-03T19:14:08.000Z",
+   "legenda": "É enganoso o post que diz que o governo Lula quer tirar a carne do prato e substituir por insetos e vegetais. O Plano Clima fala em ampliar e incentivar diferentes fontes de proteína, não em trocar carne por insetos.\nNa checagem, o plano aparece como um guia pra resposta do Brasil à crise climática entre 2024 e 2035. No tema alimentação, o texto cita o consumo excessivo de carne vermelha como fonte de gases do efeito estufa.\nAlém de insetos, o Plano Clima prevê estímulo ao aumento da produção de leguminosas, oleaginosas, fungos, peixes e aves. O documento também cita benefícios de insetos na dieta, segundo a ONU.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/03/copia-de-flash-feed-enganoso-1-1796325115057_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/3c/2026/12/03/copia-de-flash-feed-enganoso-2-1796325131067_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/fd/2026/12/03/copia-de-flash-feed-enganoso-3-1796325144753_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/fe/2026/12/03/copia-de-flash-feed-enganoso-4-1796325156901_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11bf80415fd34f6572726a",
+   "materia": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/03/plano-clima-quer-ampliar-fontes-de-proteina-e-nao-trocar-carne-por-insetos.ghtm",
+   "perfis": [
+    "UOL Confere"
+   ],
+   "comentariosId": "21109069",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11bf2617267a35e9498c17",
+   "tipo": "video",
+   "titulo": "Incêndio atinge academia e supermercado em Belo Horizonte",
+   "publicado": "2026-12-03T19:12:38.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430521.jpg"
+   ],
+   "videoId": "17430521",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11bf2617267a35e9498c17",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21109063",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11bdc9c8e22846a4f73a4a",
+   "tipo": "video",
+   "titulo": "Incêndio destrói mais de 200 casas e deixa 350 famílias desabrigadas nas Filipinas",
+   "publicado": "2026-12-03T19:06:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430515.jpg"
+   ],
+   "videoId": "17430515",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11bdc9c8e22846a4f73a4a",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21109105",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11bb92458023083b85f68c",
+   "tipo": "video",
+   "titulo": "Funcionários de supermercado registram incêndio em Belo Horizonte (MG)",
+   "publicado": "2026-12-03T18:57:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430539.jpg"
+   ],
+   "videoId": "17430539",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11bb92458023083b85f68c",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21109028",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11bb913f4163ab9f8d5637",
+   "tipo": "video",
+   "titulo": "Incêndio com explosões destrói até 40 veículos em fábrica petroquímica na Argentina",
+   "publicado": "2026-12-03T18:57:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430508.jpg"
+   ],
+   "videoId": "17430508",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11bb913f4163ab9f8d5637",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21109036",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11b6793f4163ea448d562a",
+   "tipo": "video",
+   "titulo": "Carisma que leva prêmio: barman do Astor tem cliente que só bebe drinque preparado por ele",
+   "publicado": "2026-12-03T18:35:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430496.jpg"
+   ],
+   "videoId": "17430496",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11b6793f4163ea448d562a",
+   "materia": null,
+   "perfis": [
+    "Bares e restaurantes",
+    "Comida",
+    "UOL SP",
+    "Nossa"
+   ],
+   "comentariosId": "21108956",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11b663f9adc32b8f318542",
+   "tipo": "video",
+   "titulo": "'Não vou perder dinheiro por ideologia', diz CEO da AZ Quest sobre Lula",
+   "publicado": "2026-12-03T18:35:15.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430493.jpg"
+   ],
+   "videoId": "17430493",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11b663f9adc32b8f318542",
+   "materia": null,
+   "perfis": [
+    "Economia",
+    "Política"
+   ],
+   "comentariosId": "21108960",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11b57517267afd0e498bef",
+   "tipo": "video",
+   "titulo": "Martinelli admite negociação anterior, mas desconversa sobre novo interesse do Palmeiras",
+   "publicado": "2026-12-03T18:31:17.000Z",
+   "legenda": "Martinelli admite que já houve negociação com o Palmeiras, mas desconversa sobre um possível novo interesse do clube.",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430497.jpg"
+   ],
+   "videoId": "17430497",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11b57517267afd0e498bef",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21108972",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11adcd3f41635dbf8d560b",
+   "tipo": "video",
+   "titulo": "População saqueia doces, cigarros e até geladeiras de cargueiro naufragado há 1 semana em Cuba",
+   "publicado": "2026-12-03T17:58:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430481.jpg"
+   ],
+   "videoId": "17430481",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11adcd3f41635dbf8d560b",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21109131",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11ac1f415fd3ac10727213",
+   "tipo": "carousel",
+   "titulo": "Quatro artistas que passaram pela SIM SP para ficar de olho",
+   "publicado": "2026-12-03T17:51:27.000Z",
+   "legenda": "Quatro artistas que já passaram pela SIM SP e merecem entrar no seu radar: Fitti, Os Cabides, Ryan Fidelis e Célia Sampaio.\nFitti, de Pernambuco, é cantor, compositor, ator e produtor, foi indicado ao Grammy Latino em 2025 e se tornou o primeiro cantor e compositor transmasculino nordestino a chegar lá. Já Os Cabides, de Florianópolis, misturam rock, psicodelia e música brasileira - e o disco 'Coisas Estranhas' (2024) ajudou a colocar a banda no mapa do rock independente.\nRyan Fidelis, também de Floripa, soma mais de 6 milhões de streams com o álbum 'ALMA' e o 'EP Noir' e lançou 'Tons de Marrom', seu 2º álbum. E Célia Sampaio, a Dama do Reggae, é apontada como a primeira mulher a gravar um disco de reggae no Brasil e foi redescoberta pela cena nacional depois de quatro décadas de carreira.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/03/4-nomes-da-sim-sp-2026-descubra-musica-toca-1-1796320198732_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/03/4-nomes-da-sim-sp-2026-descubra-musica-toca-2-1796320198738_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/03/4-nomes-da-sim-sp-2026-descubra-musica-toca-3-1796320198727_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bb/2026/12/03/4-nomes-da-sim-sp-2026-descubra-musica-toca-4-1796320199383_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d4/2026/12/03/4-nomes-da-sim-sp-2026-descubra-musica-toca-5-1796320199639_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/03/4-nomes-da-sim-sp-2026-descubra-musica-toca-6-1796320199831_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11ac1f415fd3ac10727213",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21108886",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11ab6e13203f32c7146939",
+   "tipo": "video",
+   "titulo": "Engavetamento com 50 veículos deixa 12 feridos em rodovia na Itália",
+   "publicado": "2026-12-03T17:48:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430477.jpg"
+   ],
+   "videoId": "17430477",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11ab6e13203f32c7146939",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21108897",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11ab6534b6655b11d0efa3",
+   "tipo": "carousel",
+   "titulo": "STF deve validar Lei da Dosimetria, com benefícios a Bolsonaro e outros 454",
+   "publicado": "2026-12-03T17:48:21.000Z",
+   "legenda": "O STF deve validar a Lei da Dosimetria, que reduz penas e facilita a progressão de regime para condenados pelos atos golpistas de 8 de janeiro, com impacto em casos como o de Jair Bolsonaro.\nO julgamento começa na sexta (4) e vai até 15 de dezembro, no plenário virtual. A nova lei deve beneficiar 455 condenados por crimes graves, incluindo Bolsonaro (PL), sentenciado a 27 anos e 3 meses.\nPela estimativa, a pena do ex-presidente pode cair pra algo entre 22 e 24 anos. Os benefícios não vão ser automáticos: cada condenação vai ser analisada individualmente pela Justiça.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/30/2026/12/03/stf-deve-validar-lei-da-dosimetria-com-beneficios-a-bolsonaro-e-outros-454-1796320305415_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/69/2026/12/03/stf-deve-validar-lei-da-dosimetria-com-beneficios-a-bolsonaro-e-outros-454-1796320305468_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f4/2026/12/03/stf-deve-validar-lei-da-dosimetria-com-beneficios-a-bolsonaro-e-outros-454-1796320305441_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5f/2026/12/03/stf-deve-validar-lei-da-dosimetria-com-beneficios-a-bolsonaro-e-outros-454-1796320306275_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11ab6534b6655b11d0efa3",
+   "materia": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/03/stf-deve-validar-lei-da-dosimetria-com-beneficios-a-bolsonaro-e-outros-454.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21108874",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11a8403f41634d988d55f5",
+   "tipo": "video",
+   "titulo": "Polícia apreende 600 fósseis pré-históricos usados como decoração de casa na Argentina",
+   "publicado": "2026-12-03T17:34:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430472.jpg"
+   ],
+   "videoId": "17430472",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11a8403f41634d988d55f5",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21108861",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11a6dd458023728985f685",
+   "tipo": "video",
+   "titulo": "Pablo & Luisão: Paulo Vieira diz que, na segunda temporada, perdeu o medo de chocar o público",
+   "publicado": "2026-12-03T17:29:01.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430471.jpg"
+   ],
+   "videoId": "17430471",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11a6dd458023728985f685",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21108853",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11a4a1415fd3ab0a7271f9",
+   "tipo": "video",
+   "titulo": "Leopardo de 19 anos que foi liberado da dieta ganha ainda mais fãs na China",
+   "publicado": "2026-12-03T17:19:29.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430467.jpg"
+   ],
+   "videoId": "17430467",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11a4a1415fd3ab0a7271f9",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21108839",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11a46534b6652a98d0ef8c",
+   "tipo": "carousel",
+   "titulo": "Flamengo: 'Nome do Rafinha aparece com muita força para gerente de futebol do clube', diz Joanna",
+   "publicado": "2026-12-03T17:18:29.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11a46534b6652a98d0ef8c",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Flamengo",
+    "Esporte"
+   ],
+   "comentariosId": "21108831",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11a3ef415fd369f17271f4",
+   "tipo": "carousel",
+   "titulo": "Lily Allen faz deboche com estilo: Como a cantora transformou referências ao fim do casamento em uma narrativa fashion",
+   "publicado": "2026-12-03T17:16:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/03/10-1796318218773_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/03/9-1796318222429_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/03/1-1796318191287_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5b/2026/12/03/2-1796318192384_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e9/2026/12/03/3-1796318193978_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/12/03/4-1796318198583_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5c/2026/12/03/5-1796318208944_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/03/6-1796318210096_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b4/2026/12/03/7-1796318210542_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11a3ef415fd369f17271f4",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música"
+   ],
+   "comentariosId": "21108840",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11a2b73f41633e6f8d55e7",
+   "tipo": "video",
+   "titulo": "Bombardeio russo contra shopping em Kiev deixa quatro mortos",
+   "publicado": "2026-12-03T17:11:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430462.jpg"
+   ],
+   "videoId": "17430462",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11a2b73f41633e6f8d55e7",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Mundo"
+   ],
+   "comentariosId": "21108822",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11a0d7f9adc34b59318534",
+   "tipo": "carousel",
+   "titulo": "K-pop com rap nacional: from20 e MC Soffia lançam música juntos",
+   "publicado": "2026-12-03T17:03:19.000Z",
+   "legenda": "O cantor sul-coreano from20 e a rapper brasileira MC Soffia lançaram juntos um remix em português de ‘F-Boy’, unindo K-pop e rap nacional na mesma faixa.\nNa música, from20 canta sobre a saudade de um relacionamento. Já no remix, MC Soffia dá voz à pessoa amada, que diz que o romance acabou e que vai seguir em frente.\nO lançamento acontece enquanto from20 está no Brasil pra turnê ‘Body Talk in Brazil’, com Kang Yuchan, que passa por nove cidades. MC Soffia participou do primeiro show, na terça (1), em São Paulo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/49/2026/12/03/from20-e-mc-soffia-1-1796317296519_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/91/2026/12/03/from20-e-mc-soffia-3-1796317296549_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/03/from20-e-mc-soffia-4-1796317296596_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9b/2026/12/03/from20-e-mc-soffia-5-1796317297424_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/03/from20-e-mc-soffia-6-1796317297379_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11a0d7f9adc34b59318534",
+   "materia": null,
+   "perfis": [
+    "K-pop",
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21108794",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b11a09b3f4163b5768d55d7",
+   "tipo": "carousel",
+   "titulo": "Gol de Vargas é eleito o mais bonito do Brasileirão; veja vencedores do Bola de Prata",
+   "publicado": "2026-12-03T17:02:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/12/03/2-1796317398244_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/03/3-1796317411970_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/03/4-1796317411886_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/03/5-1796317435226_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/03/6-1796317485616_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/03/7-1796317485449_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11a09b3f4163b5768d55d7",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Corinthians",
+    "Flamengo",
+    "São Paulo",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21108805",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b119fed34b6656d0ad0ef76",
+   "tipo": "video",
+   "titulo": "Presidente do Inter desabafa após queda: 'Jogadores vão para o Caribe, nós ficamos aqui'",
+   "publicado": "2026-12-03T16:59:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430454.jpg"
+   ],
+   "videoId": "17430454",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b119fed34b6656d0ad0ef76",
+   "materia": null,
+   "perfis": [
+    "Esporte",
+    "Futebol"
+   ],
+   "comentariosId": "21108904",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b119f45415fd37f2a7271db",
+   "tipo": "carousel",
+   "titulo": "Babymonster anuncia show em São Paulo para março de 2027",
+   "publicado": "2026-12-03T16:56:37.000Z",
+   "legenda": "O BABYMONSTER anunciou show em São Paulo em março de 2027, como parte da nova etapa da turnê mundial 2026-27 'CHOOM'.\nA apresentação está marcada para 18 de março, no Suhai Music Hall. A venda de ingressos começa em 9 de dezembro, com pré-venda Weverse para quem tem Weverse Membership.\nNa venda geral, a compra abre às 15h na Ticketmaster e às 16h na bilheteria no Shopping Ibirapuera, sem taxa de conveniência. O limite é de até seis ingressos por CPF, com no máximo duas meias.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/60/2026/12/03/babymonster-no-brasil-1-1796316984265_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/03/babymonster-no-brasil-2-1796316984391_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e2/2026/12/03/babymonster-no-brasil-3-1796316984297_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/57/2026/12/03/babymonster-no-brasil-4-1796316985136_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bb/2026/12/03/babymonster-no-brasil-5-1796316985211_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2026/12/03/babymonster-no-brasil-6-1796316985515_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/23/2026/12/03/babymonster-no-brasil-7-1796316986177_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/03/babymonster-no-brasil-8-1796316986245_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b119f45415fd37f2a7271db",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "K-pop",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21108789",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b119f3334b66592b8d0ef71",
+   "tipo": "carousel",
+   "titulo": "Brasil vence Marrocos por 2 a 0, avança pras quartas da Copa do Mundo sub-17 e agora encara a Itália",
+   "publicado": "2026-12-03T16:56:19.000Z",
+   "legenda": "O Brasil venceu o Marrocos por 2 a 0, avançou pras quartas da Copa do Mundo sub-17 e segue vivo na busca pelo penta.\nOs gols foram de Luca Caramico e Rodrigo Jr., garantindo a classificação brasileira no mata-mata do torneio.\nAgora, a seleção comandada pelo técnico Carlos Eduardo Patetuci encara a Itália na segunda (7), pelas quartas de final.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/03/placar-brasil-x-marrocos-sub17-1796316962540_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/56/2026/12/03/brasil-x-marrocos-sub17-1796316962896_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b119f3334b66592b8d0ef71",
+   "materia": null,
+   "perfis": [
+    "Seleção Brasileira",
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21108788",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b119ea13f4163dfb28d55c5",
+   "tipo": "video",
+   "titulo": "Dólar sobe a R$ 5,62 e Bolsa cai pressionados por fiscal e exterior",
+   "publicado": "2026-12-03T16:53:53.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430451.jpg"
+   ],
+   "videoId": "17430451",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b119ea13f4163dfb28d55c5",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Economia"
+   ],
+   "comentariosId": "21108777",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b119cda3f4163ccd88d55c1",
+   "tipo": "video",
+   "titulo": "Revelação de BH, Sarah Sampp leva o rap mineiro para a SIM SP",
+   "publicado": "2026-12-03T16:46:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430446.jpg"
+   ],
+   "videoId": "17430446",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b119cda3f4163ccd88d55c1",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21108769",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
    "id": "6b11990f4580237b7985f66a",
    "tipo": "carousel",
    "titulo": "Bitcoin cai até 14% após alerta do governo  dos EUA sobre criptografia",
@@ -107,6 +2071,7 @@
    "materia": null,
    "perfis": [
     "Toca",
+    "K-pop",
     "Música"
    ],
    "comentariosId": "21108704",
@@ -131,6 +2096,48 @@
    ],
    "comentariosId": null,
    "coletado": "2026-12-03T16:38:41.397Z"
+  },
+  {
+   "id": "6b11942d3f4163e9568d55a3",
+   "tipo": "video",
+   "titulo": "4 artistas nordestinos fora dos estereótipos sobre a região, conheça",
+   "publicado": "2026-12-03T16:09:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430426.jpg"
+   ],
+   "videoId": "17430426",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b11942d3f4163e9568d55a3",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21108748",
+   "coletado": "2026-12-04T09:03:30.179Z"
+  },
+  {
+   "id": "6b119407415fd3a84a7271c2",
+   "tipo": "video",
+   "titulo": "Jogadores do Corinthians gritam \"salário\" em vestiário após último jogo do ano contra o Remo; veja vídeo",
+   "publicado": "2026-12-03T16:08:39.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430425.jpg"
+   ],
+   "videoId": "17430425",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b119407415fd3a84a7271c2",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Esporte"
+   ],
+   "comentariosId": "21108742",
+   "coletado": "2026-12-04T09:03:30.179Z"
   },
   {
    "id": "6b118f5a17267ae71b498b84",
@@ -162,7 +2169,7 @@
     "https://thumb.mais.uol.com.br/17430419.jpg"
    ],
    "videoId": "17430419",
-   "duracao": null,
+   "duracao": "2:29",
    "url": "https://www.uol.com.br/flash?c=6b118cc6415fd3de927271ad",
    "materia": null,
    "perfis": [
@@ -183,7 +2190,7 @@
     "https://thumb.mais.uol.com.br/17430417.jpg"
    ],
    "videoId": "17430417",
-   "duracao": null,
+   "duracao": "0:47",
    "url": "https://www.uol.com.br/flash?c=6b118b223f41632ffb8d557c",
    "materia": null,
    "perfis": [
@@ -203,7 +2210,7 @@
     "https://thumb.mais.uol.com.br/17430415.jpg"
    ],
    "videoId": "17430415",
-   "duracao": null,
+   "duracao": "2:37",
    "url": "https://www.uol.com.br/flash?c=6b118acbf9adc35acc31852a",
    "materia": null,
    "perfis": [
@@ -223,7 +2230,7 @@
     "https://thumb.mais.uol.com.br/17430418.jpg"
    ],
    "videoId": "17430418",
-   "duracao": null,
+   "duracao": "1:20",
    "url": "https://www.uol.com.br/flash?c=6b118ac334b6658552d0ef3c",
    "materia": null,
    "perfis": [
@@ -243,7 +2250,7 @@
     "https://thumb.mais.uol.com.br/17430429.jpg"
    ],
    "videoId": "17430429",
-   "duracao": null,
+   "duracao": "2:12",
    "url": "https://www.uol.com.br/flash?c=6b11889d415fd3851d72719c",
    "materia": null,
    "perfis": [
@@ -263,7 +2270,7 @@
     "https://thumb.mais.uol.com.br/17430410.jpg"
    ],
    "videoId": "17430410",
-   "duracao": null,
+   "duracao": "2:07",
    "url": "https://www.uol.com.br/flash?c=6b118845415fd3d723727197",
    "materia": null,
    "perfis": [
@@ -284,7 +2291,7 @@
     "https://thumb.mais.uol.com.br/17430411.jpg"
    ],
    "videoId": "17430411",
-   "duracao": null,
+   "duracao": "0:50",
    "url": "https://www.uol.com.br/flash?c=6b1188233f416361478d556c",
    "materia": null,
    "perfis": [
@@ -314,6 +2321,7 @@
    "url": "https://www.uol.com.br/flash?c=6b11881f13203feb6e146925",
    "materia": null,
    "perfis": [
+    "K-pop",
     "Splash"
    ],
    "comentariosId": "21108618",
@@ -329,10 +2337,12 @@
     "https://thumb.mais.uol.com.br/17430412.jpg"
    ],
    "videoId": "17430412",
-   "duracao": null,
+   "duracao": "1:01",
    "url": "https://www.uol.com.br/flash?c=6b1187f017267a3c00498b69",
    "materia": null,
    "perfis": [
+    "Facundo Guerra",
+    "Divã de CNPJ",
     "Empreender UOL",
     "Economia"
    ],
@@ -349,11 +2359,12 @@
     "https://thumb.mais.uol.com.br/17430407.jpg"
    ],
    "videoId": "17430407",
-   "duracao": null,
+   "duracao": "2:40",
    "url": "https://www.uol.com.br/flash?c=6b11857e458023c85585f660",
    "materia": null,
    "perfis": [
     "Filmes e Séries",
+    "Anime",
     "Splash"
    ],
    "comentariosId": null,
@@ -369,7 +2380,7 @@
     "https://thumb.mais.uol.com.br/17430406.jpg"
    ],
    "videoId": "17430406",
-   "duracao": null,
+   "duracao": "0:58",
    "url": "https://www.uol.com.br/flash?c=6b11844c415fd38d98727180",
    "materia": null,
    "perfis": [
@@ -391,7 +2402,7 @@
     "https://thumb.mais.uol.com.br/17430402.jpg"
    ],
    "videoId": "17430402",
-   "duracao": null,
+   "duracao": "2:58",
    "url": "https://www.uol.com.br/flash?c=6b11827913203f89bb14691d",
    "materia": null,
    "perfis": [
@@ -404,9 +2415,9 @@
   {
    "id": "6b118106458023692a85f658",
    "tipo": "carousel",
-   "titulo": "Jade Picon vai à estreia de ?Duna? em Los Angeles e é comparada com Timothée Chalamet",
+   "titulo": "Jade Picon vai à estreia de 'Duna' em Los Angeles e é comparada com Timothée Chalamet",
    "publicado": "2026-12-03T14:47:34.000Z",
-   "legenda": "Jade Picon foi à estreia de 'Duna' em Los Angeles e acabou virando assunto nas redes pela comparação com Timothée Chalamet.\nEntre posts em inglês e francês, teve gente dizendo “Como é que isso não é o Timotheé Chalamet?!” e até brincando: “Se Timothee Chalamet fosse uma mina:”.\nO look escolhido, da marca C.Protocol, também entrou na conversa, com comentários sobre o recorte que deixou o abdômen à mostra e referências ao BBB e ao “lore” do umbigo.",
+   "legenda": "Jade Picon foi à estreia de 'Duna' em Los Angeles e acabou virando assunto nas redes por comparações com Timothée Chalamet.\nEntre posts e comentários, teve gente dizendo “Como é que isso não é o Timotheé Chalamet?!” e até brincadeira de “Se Timothee Chalamet fosse uma mina:”.\nO look escolhido, da marca C.Protocol, também entrou na conversa, com menções ao recorte que deixou o abdômen à mostra e referências a momentos antigos da Jade no BBB.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/03/jade-picon-e-timothee-chalamet-1796309354979_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/57/2026/12/03/jade-picon-e-timothee-chalamet-1796309342584_v2_1080x1350.png",
@@ -437,7 +2448,7 @@
     "https://thumb.mais.uol.com.br/17430396.jpg"
    ],
    "videoId": "17430396",
-   "duracao": null,
+   "duracao": "2:12",
    "url": "https://www.uol.com.br/flash?c=6b118064415fd38b44727168",
    "materia": null,
    "perfis": [
@@ -458,7 +2469,7 @@
     "https://thumb.mais.uol.com.br/17430398.jpg"
    ],
    "videoId": "17430398",
-   "duracao": null,
+   "duracao": "1:36",
    "url": "https://www.uol.com.br/flash?c=6b11805f3f4163c3cb8d5534",
    "materia": null,
    "perfis": [
@@ -479,7 +2490,7 @@
     "https://thumb.mais.uol.com.br/17430397.jpg"
    ],
    "videoId": "17430397",
-   "duracao": null,
+   "duracao": "0:22",
    "url": "https://www.uol.com.br/flash?c=6b117f7245802306ff85f654",
    "materia": null,
    "perfis": [
@@ -500,7 +2511,7 @@
     "https://thumb.mais.uol.com.br/17430394.jpg"
    ],
    "videoId": "17430394",
-   "duracao": null,
+   "duracao": "0:30",
    "url": "https://www.uol.com.br/flash?c=6b117e8517267a3b5f498b3a",
    "materia": null,
    "perfis": [
@@ -541,7 +2552,7 @@
     "https://thumb.mais.uol.com.br/17430384.jpg"
    ],
    "videoId": "17430384",
-   "duracao": null,
+   "duracao": "2:30",
    "url": "https://www.uol.com.br/flash?c=6b117bd43f4163105e8d551c",
    "materia": null,
    "perfis": [
@@ -561,7 +2572,7 @@
     "https://thumb.mais.uol.com.br/17430386.jpg"
    ],
    "videoId": "17430386",
-   "duracao": null,
+   "duracao": "2:36",
    "url": "https://www.uol.com.br/flash?c=6b117b6e34b665957ed0eef0",
    "materia": null,
    "perfis": [
@@ -581,7 +2592,7 @@
     "https://thumb.mais.uol.com.br/17430376.jpg"
    ],
    "videoId": "17430376",
-   "duracao": null,
+   "duracao": "0:47",
    "url": "https://www.uol.com.br/flash?c=6b11786b4580237cb185f64c",
    "materia": null,
    "perfis": [
@@ -626,7 +2637,7 @@
     "https://thumb.mais.uol.com.br/17430374.jpg"
    ],
    "videoId": "17430374",
-   "duracao": null,
+   "duracao": "2:49",
    "url": "https://www.uol.com.br/flash?c=6b1174e73f41636a028d5504",
    "materia": null,
    "perfis": [
@@ -647,7 +2658,7 @@
     "https://thumb.mais.uol.com.br/17430375.jpg"
    ],
    "videoId": "17430375",
-   "duracao": null,
+   "duracao": "0:48",
    "url": "https://www.uol.com.br/flash?c=6b117490415fd37b2572713f",
    "materia": null,
    "perfis": [
@@ -666,7 +2677,7 @@
     "https://thumb.mais.uol.com.br/17430373.jpg"
    ],
    "videoId": "17430373",
-   "duracao": null,
+   "duracao": "0:45",
    "url": "https://www.uol.com.br/flash?c=6b11734a34b665245ad0eed3",
    "materia": null,
    "perfis": [
@@ -710,7 +2721,7 @@
     "https://thumb.mais.uol.com.br/17430370.jpg"
    ],
    "videoId": "17430370",
-   "duracao": null,
+   "duracao": "0:54",
    "url": "https://www.uol.com.br/flash?c=6b11709c17267a217d498b15",
    "materia": null,
    "perfis": [
@@ -729,7 +2740,7 @@
     "https://thumb.mais.uol.com.br/17430371.jpg"
    ],
    "videoId": "17430371",
-   "duracao": null,
+   "duracao": "1:29",
    "url": "https://www.uol.com.br/flash?c=6b11701f458023fa1185f649",
    "materia": null,
    "perfis": [
@@ -770,7 +2781,7 @@
     "https://thumb.mais.uol.com.br/17430368.jpg"
    ],
    "videoId": "17430368",
-   "duracao": null,
+   "duracao": "1:32",
    "url": "https://www.uol.com.br/flash?c=6b116b6df9adc3a8ad318511",
    "materia": null,
    "perfis": [
@@ -856,7 +2867,7 @@
     "https://thumb.mais.uol.com.br/17430335.jpg"
    ],
    "videoId": "17430335",
-   "duracao": null,
+   "duracao": "1:10",
    "url": "https://www.uol.com.br/flash?c=6b115704458023708185f639",
    "materia": null,
    "perfis": [
@@ -875,7 +2886,7 @@
     "https://thumb.mais.uol.com.br/17430331.jpg"
    ],
    "videoId": "17430331",
-   "duracao": null,
+   "duracao": "1:33",
    "url": "https://www.uol.com.br/flash?c=6b1155183f4163cd458d5495",
    "materia": null,
    "perfis": [
@@ -1002,7 +3013,7 @@
     "https://thumb.mais.uol.com.br/17430233.jpg"
    ],
    "videoId": "17430233",
-   "duracao": null,
+   "duracao": "0:24",
    "url": "https://www.uol.com.br/flash?c=6b10fae5415fd3f4ea727052",
    "materia": null,
    "perfis": [
@@ -1023,7 +3034,7 @@
     "https://thumb.mais.uol.com.br/17430232.jpg"
    ],
    "videoId": "17430232",
-   "duracao": null,
+   "duracao": "0:28",
    "url": "https://www.uol.com.br/flash?c=6b10fa9c17267aadc0498a3a",
    "materia": null,
    "perfis": [
@@ -1044,7 +3055,7 @@
     "https://thumb.mais.uol.com.br/17430231.jpg"
    ],
    "videoId": "17430231",
-   "duracao": null,
+   "duracao": "0:13",
    "url": "https://www.uol.com.br/flash?c=6b10fa1617267a215c498a35",
    "materia": null,
    "perfis": [
@@ -1086,7 +3097,7 @@
     "https://thumb.mais.uol.com.br/17430226.jpg"
    ],
    "videoId": "17430226",
-   "duracao": null,
+   "duracao": "2:40",
    "url": "https://www.uol.com.br/flash?c=6b10f92534b665703fd0edf3",
    "materia": null,
    "perfis": [
@@ -1148,7 +3159,7 @@
     "https://thumb.mais.uol.com.br/17430187.jpg"
    ],
    "videoId": "17430187",
-   "duracao": null,
+   "duracao": "3:30",
    "url": "https://www.uol.com.br/flash?c=6b10ea4117267af58f498a01",
    "materia": null,
    "perfis": [
@@ -1185,7 +3196,7 @@
     "https://thumb.mais.uol.com.br/17430180.jpg"
    ],
    "videoId": "17430180",
-   "duracao": null,
+   "duracao": "2:12",
    "url": "https://www.uol.com.br/flash?c=6b10e5a8c8e228a2a5f73a14",
    "materia": null,
    "perfis": [
@@ -1231,7 +3242,7 @@
     "https://thumb.mais.uol.com.br/17430160.jpg"
    ],
    "videoId": "17430160",
-   "duracao": null,
+   "duracao": "2:22",
    "url": "https://www.uol.com.br/flash?c=6b10d9de17267a9c174989dc",
    "materia": null,
    "perfis": [
@@ -1250,7 +3261,7 @@
     "https://thumb.mais.uol.com.br/17430156.jpg"
    ],
    "videoId": "17430156",
-   "duracao": null,
+   "duracao": "2:40",
    "url": "https://www.uol.com.br/flash?c=6b10d87517267aaea64989da",
    "materia": null,
    "perfis": [
@@ -1286,7 +3297,7 @@
     "https://thumb.mais.uol.com.br/17430141.jpg"
    ],
    "videoId": "17430141",
-   "duracao": null,
+   "duracao": "0:33",
    "url": "https://www.uol.com.br/flash?c=6b10d25c17267a1ee14989ce",
    "materia": null,
    "perfis": [
@@ -1328,7 +3339,7 @@
     "https://thumb.mais.uol.com.br/17430129.jpg"
    ],
    "videoId": "17430129",
-   "duracao": null,
+   "duracao": "0:22",
    "url": "https://www.uol.com.br/flash?c=6b10c9233f4163b95d8d539b",
    "materia": null,
    "perfis": [
@@ -1348,7 +3359,7 @@
     "https://thumb.mais.uol.com.br/17430128.jpg"
    ],
    "videoId": "17430128",
-   "duracao": null,
+   "duracao": "1:05",
    "url": "https://www.uol.com.br/flash?c=6b10c80d34b66576b5d0ed76",
    "materia": null,
    "perfis": [
@@ -1390,7 +3401,7 @@
     "https://thumb.mais.uol.com.br/17430118.jpg"
    ],
    "videoId": "17430118",
-   "duracao": null,
+   "duracao": "0:21",
    "url": "https://www.uol.com.br/flash?c=6b10c3f7c8e2281df3f73a09",
    "materia": null,
    "perfis": [
@@ -1410,7 +3421,7 @@
     "https://thumb.mais.uol.com.br/17430119.jpg"
    ],
    "videoId": "17430119",
-   "duracao": null,
+   "duracao": "0:55",
    "url": "https://www.uol.com.br/flash?c=6b10c1cf17267a13764989a7",
    "materia": null,
    "perfis": [
@@ -1429,7 +3440,7 @@
     "https://thumb.mais.uol.com.br/17430113.jpg"
    ],
    "videoId": "17430113",
-   "duracao": null,
+   "duracao": "2:17",
    "url": "https://www.uol.com.br/flash?c=6b10c12934b6657103d0ed62",
    "materia": null,
    "perfis": [
