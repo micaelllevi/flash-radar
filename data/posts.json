@@ -1,6 +1,235 @@
 {
  "posts": [
   {
+   "id": "6b143bfec8e2283545f73b48",
+   "tipo": "video",
+   "titulo": "Como é apresentar um palco na CCXP? Vem ver os bastidores!",
+   "publicado": "2026-12-05T16:29:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431314.jpg"
+   ],
+   "videoId": "17431314",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b143bfec8e2283545f73b48",
+   "materia": null,
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21111828",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b143a5c415fd3023c727893",
+   "tipo": "carousel",
+   "titulo": "Corrida pela IA pode encarecer dólar e prolongar juros altos no Brasil",
+   "publicado": "2026-12-05T16:22:52.000Z",
+   "legenda": "A corrida global pra construir data centers e desenvolver inteligência artificial abre uma disputa por dinheiro e pode fortalecer o dólar, dificultando a queda dos juros no mundo e no Brasil.\nNesta semana, a moeda americana ganhou força frente ao real, mesmo com a recepção positiva do mercado ao novo ministro da Fazenda. Especialistas ligam o movimento ao otimismo com IA.\nMarco Antonio Caruso, economista-chefe do Santander, diz que “existe uma escassez relativa de capital no mundo inteiro” e que a IA virou “um bolso fundo procurando capital no mundo inteiro”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/7e/2026/12/05/corrida-pela-ia-pode-encarecer-dolar-e-prolongar-juros-altos-no-brasil-1796487829026_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bf/2026/12/05/corrida-pela-ia-pode-encarecer-dolar-e-prolongar-juros-altos-no-brasil-1796487832985_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1a/2026/12/05/corrida-pela-ia-pode-encarecer-dolar-e-prolongar-juros-altos-no-brasil-1796487838118_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/15/2026/12/05/corrida-pela-ia-pode-encarecer-dolar-e-prolongar-juros-altos-no-brasil-1796487843337_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2e/2026/12/05/corrida-pela-ia-pode-encarecer-dolar-e-prolongar-juros-altos-no-brasil-1796487848166_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/90/2026/12/05/corrida-pela-ia-pode-encarecer-dolar-e-prolongar-juros-altos-no-brasil-1796487854289_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b143a5c415fd3023c727893",
+   "materia": null,
+   "perfis": [
+    "Economia",
+    "Notícias",
+    "Dinheiro em Dia"
+   ],
+   "comentariosId": "21111821",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b14389e17267aa2564991ca",
+   "tipo": "video",
+   "titulo": "Dosimetria: Novo cálculo pode reduzir pena de Bolsonaro de 27 para 22 anos, diz advogado",
+   "publicado": "2026-12-05T16:15:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431304.jpg"
+   ],
+   "videoId": "17431304",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14389e17267aa2564991ca",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21111805",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b14385713203f70e7146a32",
+   "tipo": "video",
+   "titulo": "Brasil caminha para ?grande acordo nacional? entre golpistas e fisiológicos, diz professor",
+   "publicado": "2026-12-05T16:14:15.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431303.jpg"
+   ],
+   "videoId": "17431303",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14385713203f70e7146a32",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21111803",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b1434fe458023afab85f780",
+   "tipo": "video",
+   "titulo": "Veja como foi o treino aberto do Grêmio antes da final da Copa do Brasil",
+   "publicado": "2026-12-05T15:59:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431296.jpg"
+   ],
+   "videoId": "17431296",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1434fe458023afab85f780",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21111794",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b1428ff3f416368bd8d5bd7",
+   "tipo": "carousel",
+   "titulo": "Michelle diz que Bolsonaro está recuperado e deixará o hospital hoje",
+   "publicado": "2026-12-05T15:08:47.000Z",
+   "legenda": "Michelle Bolsonaro disse que Jair Bolsonaro está recuperado e vai deixar o hospital hoje, com retorno pra casa previsto pra tarde.\nSegundo ela, o ex-presidente foi diagnosticado com suboclusão intestinal e broncopneumonia e passou a receber alimentação pastosa por via oral.\nBolsonaro está internado na UTI do Hospital DF Star, em Brasília, desde o dia 20, depois de sentir fortes dores abdominais. Tomografia indicou inflamação e obstrução intestinal quase completa.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/79/2026/12/05/capa-1796483321881_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/96/2026/12/05/1-1796483321975_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8d/2026/12/05/2-1796483321737_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e2/2026/12/05/4-1796483322323_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1428ff3f416368bd8d5bd7",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/bolsonaro-alta.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21111752",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b142139415fd38c8f727875",
+   "tipo": "video",
+   "titulo": "Torcedores do Manchester United tentam impedir saída do time para jogo da Premier League",
+   "publicado": "2026-12-05T14:35:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431282.jpg"
+   ],
+   "videoId": "17431282",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b142139415fd38c8f727875",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b1420563f416337478d5bc3",
+   "tipo": "video",
+   "titulo": "Motorista escapa ileso de acidente, se ajoelha e reza em rodovia de SP",
+   "publicado": "2026-12-05T14:31:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431281.jpg"
+   ],
+   "videoId": "17431281",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1420563f416337478d5bc3",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21111732",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b141834415fd362fa72786e",
+   "tipo": "video",
+   "titulo": "Homem cai nos trilhos e é salvo segundos antes de trem passar no Vietnã",
+   "publicado": "2026-12-05T13:57:08.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431276.jpg"
+   ],
+   "videoId": "17431276",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b141834415fd362fa72786e",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21111693",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b13f4a4c8e2280aa7f73b41",
+   "tipo": "carousel",
+   "titulo": "EUA fazem hoje 1ª execução por fuzilamento de um militar desde a 2ª Guerra",
+   "publicado": "2026-12-05T11:25:24.000Z",
+   "legenda": "O Exército dos EUA deve executar hoje o ex-major Nidal Hasan por fuzilamento, na base de Fort Hood, no Texas. Vai ser a primeira execução desse tipo de um militar desde a 2ª Guerra.\nA execução está marcada pras 13h no horário local (16h em Brasília). Cerca de 70 pessoas devem assistir, incluindo familiares das vítimas e sobreviventes do ataque.\nHasan abriu fogo em 5 de novembro de 2009 contra soldados desarmados que aguardavam envio ao Afeganistão: 13 pessoas morreram e mais de 30 ficaram feridas. Donald Trump cancelou um plano de transmitir ao vivo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/fe/2026/12/05/capa-1796469915494_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/78/2026/12/05/1-1796469917578_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/05/2-1796469915582_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b13f4a4c8e2280aa7f73b41",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/05/condenado-por-matar-13-deve-ser-fuzilado-na-mesma-base-nos-eua.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21111596",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "bdf610cd406c40863226f379901b80f620261205",
+   "tipo": "carousel",
+   "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 05/12/2026",
+   "publicado": "2026-12-05T11:00:43.000Z",
+   "legenda": "Jogos de hoje (sábado, 05/12): veja os principais duelos do dia e onde assistir, com horários e transmissões.\nPelo Campeonato Inglês: 09h30 Chelsea x Liverpool (ESPN e Disney+); 12h00 Manchester United x Coventry City (CazéTV e Disney+); 17h00 Brentford x Manchester City (Disney+).\nNo Espanhol, às 17h00, FCB x RCC tem transmissão da CazéTV.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/15/2026/12/05/jogos-de-hoje-05-12-1-2-1796468421520_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/28/2026/12/05/jogos-de-hoje-05-12-2-2-1796468421573_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=bdf610cd406c40863226f379901b80f620261205",
+   "materia": "https://www.uol.com.br/esporte/futebol/central-de-jogos/",
+   "perfis": [],
+   "comentariosId": "21111589",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
    "id": "6b13880317267a49124990e7",
    "tipo": "carousel",
    "titulo": "De Doc Brown a Tio Chico: Christopher Lloyd celebra carreira na CCXP",
@@ -35,7 +264,7 @@
     "https://thumb.mais.uol.com.br/17431130.jpg"
    ],
    "videoId": "17431130",
-   "duracao": null,
+   "duracao": "0:53",
    "url": "https://www.uol.com.br/flash?c=6b137550c8e22817ebf73b3c",
    "materia": null,
    "perfis": [
@@ -57,7 +286,7 @@
     "https://thumb.mais.uol.com.br/17431126.jpg"
    ],
    "videoId": "17431126",
-   "duracao": null,
+   "duracao": "0:47",
    "url": "https://www.uol.com.br/flash?c=6b1373f44580231f6c85f776",
    "materia": null,
    "perfis": [
@@ -79,7 +308,7 @@
     "https://thumb.mais.uol.com.br/17431123.jpg"
    ],
    "videoId": "17431123",
-   "duracao": null,
+   "duracao": "0:27",
    "url": "https://www.uol.com.br/flash?c=6b13713d34b6654f33d0f4af",
    "materia": null,
    "perfis": [
@@ -100,7 +329,7 @@
     "https://thumb.mais.uol.com.br/17431122.jpg"
    ],
    "videoId": "17431122",
-   "duracao": null,
+   "duracao": "0:34",
    "url": "https://www.uol.com.br/flash?c=6b137106415fd36ce7727750",
    "materia": null,
    "perfis": [
@@ -120,7 +349,7 @@
     "https://thumb.mais.uol.com.br/17431120.jpg"
    ],
    "videoId": "17431120",
-   "duracao": null,
+   "duracao": "1:02",
    "url": "https://www.uol.com.br/flash?c=6b13703a3f4163308f8d5ab4",
    "materia": null,
    "perfis": [
@@ -140,7 +369,7 @@
     "https://thumb.mais.uol.com.br/17431117.jpg"
    ],
    "videoId": "17431117",
-   "duracao": null,
+   "duracao": "1:58",
    "url": "https://www.uol.com.br/flash?c=6b136f2717267a95a4499081",
    "materia": null,
    "perfis": [
@@ -160,7 +389,7 @@
     "https://thumb.mais.uol.com.br/17431110.jpg"
    ],
    "videoId": "17431110",
-   "duracao": null,
+   "duracao": "1:46",
    "url": "https://www.uol.com.br/flash?c=6b136b7234b6652c0cd0f4a7",
    "materia": null,
    "perfis": [
@@ -170,6 +399,55 @@
    ],
    "comentariosId": "21111390",
    "coletado": "2026-12-05T08:29:42.526Z"
+  },
+  {
+   "id": "6b1365e317267a0f4249907b",
+   "tipo": "video",
+   "titulo": "Mais de três takes? Samuel L. Jackson quer saber quem errou",
+   "publicado": "2026-12-05T01:16:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431100.jpg"
+   ],
+   "videoId": "17431100",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1365e317267a0f4249907b",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21111452",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b13618e415fd3f72c72772f",
+   "tipo": "carousel",
+   "titulo": "Quem são os ministros confirmados e cotados do quarto mandato do Lula",
+   "publicado": "2026-12-05T00:57:50.000Z",
+   "legenda": "Lula tem nomes confirmados e outros cotados pra compor o quarto mandato, com mudanças e permanências em áreas estratégicas do governo federal.\nNa Fazenda, o confirmado é Luiz Carlos Trabuco Cappi. Já a Segurança Pública vai ser criada em 2027 a partir da PEC da Segurança Pública, com Geraldo Alckmin confirmado pra comandar a pasta.\nTurismo fica com Moses Rodrigues e Integração e Desenvolvimento Regional com Pedro Lucas Fernandes. Entre os cotados, aparecem Camilo Santana (Casa Civil), Márcio Elias Rosa (Defesa), Rui Costa (Minas e Energia) e João Campos (Ciência e Tecnologia).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/05/quem-sao-os-ministros-confirmados-e-cotados-do-quarto-mandato-do-lula-1796432260527_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/1a/2026/12/05/quem-sao-os-ministros-confirmados-e-cotados-do-quarto-mandato-do-lula-1796432260400_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/6b/2026/12/05/quem-sao-os-ministros-confirmados-e-cotados-do-quarto-mandato-do-lula-1796432260588_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/81/2026/12/05/quem-sao-os-ministros-confirmados-e-cotados-do-quarto-mandato-do-lula-1796432260924_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/05/quem-sao-os-ministros-confirmados-e-cotados-do-quarto-mandato-do-lula-1796432261162_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/05/quem-sao-os-ministros-confirmados-e-cotados-do-quarto-mandato-do-lula-1796432261204_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/cc/2026/12/05/quem-sao-os-ministros-confirmados-e-cotados-do-quarto-mandato-do-lula-1796432261411_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/05/quem-sao-os-ministros-confirmados-e-cotados-do-quarto-mandato-do-lula-1796432261671_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/05/quem-sao-os-ministros-confirmados-e-cotados-do-quarto-mandato-do-lula-1796432261783_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b13618e415fd3f72c72772f",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21111482",
+   "coletado": "2026-12-05T17:27:41.752Z"
   },
   {
    "id": "ea54dc63b3a41b587625b8236a29a7c20261204",
@@ -189,6 +467,28 @@
    "perfis": [],
    "comentariosId": "21111364",
    "coletado": "2026-12-05T08:29:42.526Z"
+  },
+  {
+   "id": "6b1407b017267a127b4991a5",
+   "tipo": "carousel",
+   "titulo": "Defesa de Luigi Mangione pede pena de até 25 anos por morte de CEO",
+   "publicado": "2026-12-05T00:46:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/12/05/capa-1796474789879_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/12/2026/12/05/1-1796474789813_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b7/2026/12/05/2-1796474789772_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1407b017267a127b4991a5",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/05/defesa-de-luigi-mangione-pede-pena-de-ate-25-anos-por-morte-de-ceo.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21111642",
+   "coletado": "2026-12-05T17:27:41.752Z"
   },
   {
    "id": "bbbb33fb2ded0944389b2f5d4e482e20261204",
@@ -230,6 +530,50 @@
    "coletado": "2026-12-05T00:41:43.703Z"
   },
   {
+   "id": "6b13ff8a415fd3f41d727852",
+   "tipo": "carousel",
+   "titulo": "Prefeitura de São Paulo afasta fiscais de contratos da decoração de Natal",
+   "publicado": "2026-12-05T00:11:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/92/2026/12/05/capa-1796472708050_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/91/2026/12/05/1-1796472707859_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/05/2-1796472707940_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b13ff8a415fd3f41d727852",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/05/prefeitura-de-sao-paulo-decoracao-de-natal.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21111625",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b13557f4580235f1485f770",
+   "tipo": "video",
+   "titulo": "Como Led Zeppelin ajudou a redefinir o peso e a história do rock",
+   "publicado": "2026-12-05T00:06:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431057.jpg"
+   ],
+   "videoId": "17431057",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b13557f4580235f1485f770",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21111489",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
    "id": "6b13557d34b66511f0d0f48a",
    "tipo": "video",
    "titulo": "Em sua 1ª visita ao Brasil, Elijah Wood faz público ir à loucura  no painel de ?O Senhor dos Anéis?",
@@ -239,7 +583,7 @@
     "https://thumb.mais.uol.com.br/17431080.jpg"
    ],
    "videoId": "17431080",
-   "duracao": null,
+   "duracao": "0:42",
    "url": "https://www.uol.com.br/flash?c=6b13557d34b66511f0d0f48a",
    "materia": null,
    "perfis": [
@@ -398,14 +742,12 @@
   },
   {
    "id": "6b1346f334b6652b67d0f460",
-   "tipo": "video",
+   "tipo": "carousel",
    "titulo": "Roger Federer comparece a evento em São Paulo às vésperas de ação com Fonseca",
    "publicado": "2026-12-04T23:04:20.000Z",
    "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17431064.jpg"
-   ],
-   "videoId": "17431064",
+   "imagens": [],
+   "videoId": null,
    "duracao": "0:59",
    "url": "https://www.uol.com.br/flash?c=6b1346f334b6652b67d0f460",
    "materia": null,
@@ -481,6 +823,34 @@
    ],
    "comentariosId": "21111221",
    "coletado": "2026-12-05T00:41:43.703Z"
+  },
+  {
+   "id": "6b133feb415fd356567276f6",
+   "tipo": "carousel",
+   "titulo": "Árvore de Natal do Ibirapuera é inaugurada hoje (com a presença de Papai Noel)",
+   "publicado": "2026-12-04T22:34:19.000Z",
+   "legenda": "A Árvore de Natal do Ibirapuera, com 57 m de altura, é inaugurada neste sábado (5), com show de luzes e a chegada do Papai Noel.\nA estrutura tem mais de 200 mil LEDs e luzes estroboscópicas, capazes de emitir 40 mil flashes por minuto. A montagem levou 30 dias, com uma equipe de 72 profissionais.\nO evento começa às 19h, entre os portões 9 e 10. O Show do Lago rola todo dia às 19h30, 20h30 e 21h30, e o Natal do Ibira vai de 5 de dezembro a 3 de janeiro, grátis.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/5a/2026/12/04/uol-sp-arvore-ibira-2-1796423648451_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7f/2026/12/04/uol-sp-arvore-ibira-3-1796423648379_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/04/uol-sp-arvore-ibira-4-1796423648486_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bf/2026/12/04/uol-sp-arvore-ibira-5-1796423648976_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/76/2026/12/04/uol-sp-arvore-ibira-6-1796423649318_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/04/uol-sp-arvore-ibira-7-1796423649401_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fe/2026/12/04/uol-sp-arvore-ibira-8-1796423649965_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/04/uol-sp-arvore-ibira-9-1796423650055_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/04/uol-sp-arvore-ibira-10-1796423650463_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5b/2026/12/04/uol-sp-arvore-ibira-11-1796423650980_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b133feb415fd356567276f6",
+   "materia": null,
+   "perfis": [
+    "UOL SP"
+   ],
+   "comentariosId": "21111483",
+   "coletado": "2026-12-05T17:27:41.752Z"
   },
   {
    "id": "6b133fccc8e22858eff73b31",
@@ -948,6 +1318,27 @@
    "coletado": "2026-12-05T00:41:43.703Z"
   },
   {
+   "id": "6b132a9717267af1c2498fc3",
+   "tipo": "video",
+   "titulo": "Criada para ser dona de casa, Leila Pereira virou bilionária; a história da presidente do Palmeiras",
+   "publicado": "2026-12-04T21:03:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17430998.jpg"
+   ],
+   "videoId": "17430998",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b132a9717267af1c2498fc3",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21111479",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
    "id": "6b13297d415fd334547276a8",
    "tipo": "video",
    "titulo": "Momento mãe e filho no Pantanal: onça-pintada é flagrada tomando banho ao lado de seu filhote",
@@ -1198,6 +1589,35 @@
    "coletado": "2026-12-05T00:41:43.703Z"
   },
   {
+   "id": "6b1313dec8e2283ddff73ae9",
+   "tipo": "carousel",
+   "titulo": "Socorro, vai ter confraternização! Como negar convites de fim de ano sem sentir culpa",
+   "publicado": "2026-12-04T19:26:22.000Z",
+   "legenda": "Dezembro chega e, com ele, a sensação de obrigação pra aceitar convite de confraternização - mesmo quando a disposição some. Mas dá pra dizer não sem culpa.\nMariana Vieira, 32, de Salvador (BA), conta: \"Muitas vezes eu realmente me programava para sair, mas o desânimo surgia ao longo do dia, e eu desmarcava. Hoje sou mais sincera e falo que não estou a fim\".\nA psicóloga Larissa Fonseca lembra: \"Precisamos entender que podemos gostar muito de alguém e mesmo assim não queremos participar de tudo com ela. Sentir culpa não significa necessariamente que estamos fazendo algo errado\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d1/2026/12/04/confra-1796412363055_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/04/confra-de-fim-de-ano-1796412363055_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ef/2026/12/04/confra-de-fim-de-ano-1796412363080_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/06/2026/12/04/confra-de-fim-de-ano-1796412363451_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/94/2026/12/04/confra-de-fim-de-ano-1796412363450_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/6c/2026/12/04/confra-de-fim-de-ano-1796412363460_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/04/confra-de-fim-de-ano-1796412363827_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/04/confra-de-fim-de-ano-1796412363855_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/8f/2026/12/04/confra-de-fim-de-ano-1796412363830_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/90/2026/12/04/confra-de-fim-de-ano-1796412364187_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/f0/2026/12/04/confra-de-fim-de-ano-1796412364232_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1313dec8e2283ddff73ae9",
+   "materia": null,
+   "perfis": [
+    "Vida"
+   ],
+   "comentariosId": "21111477",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
    "id": "6b13129e13203f348f1469e0",
    "tipo": "carousel",
    "titulo": "Prestes a ser pai, Hugo Souza brinca e diz que vai pedir dicas pro Neymar",
@@ -1354,7 +1774,7 @@
     "https://thumb.mais.uol.com.br/17430952.jpg"
    ],
    "videoId": "17430952",
-   "duracao": null,
+   "duracao": "1:55",
    "url": "https://www.uol.com.br/flash?c=6b130b97f9adc376073185ec",
    "materia": null,
    "perfis": [
@@ -1374,7 +1794,7 @@
     "https://thumb.mais.uol.com.br/17430939.jpg"
    ],
    "videoId": "17430939",
-   "duracao": null,
+   "duracao": "0:28",
    "url": "https://www.uol.com.br/flash?c=6b1304e5458023e40185f72b",
    "materia": null,
    "perfis": [
@@ -1440,7 +1860,7 @@
     "https://thumb.mais.uol.com.br/17430929.jpg"
    ],
    "videoId": "17430929",
-   "duracao": null,
+   "duracao": "1:39",
    "url": "https://www.uol.com.br/flash?c=6b12ff9945802361d585f724",
    "materia": null,
    "perfis": [
@@ -1460,7 +1880,7 @@
     "https://thumb.mais.uol.com.br/17430927.jpg"
    ],
    "videoId": "17430927",
-   "duracao": null,
+   "duracao": "2:09",
    "url": "https://www.uol.com.br/flash?c=6b12fe7d415fd3039c7275bc",
    "materia": null,
    "perfis": [
@@ -1481,7 +1901,7 @@
     "https://thumb.mais.uol.com.br/17430925.jpg"
    ],
    "videoId": "17430925",
-   "duracao": null,
+   "duracao": "2:00",
    "url": "https://www.uol.com.br/flash?c=6b12fdd434b6652cb2d0f325",
    "materia": null,
    "perfis": [
@@ -1501,7 +1921,7 @@
     "https://thumb.mais.uol.com.br/17430924.jpg"
    ],
    "videoId": "17430924",
-   "duracao": null,
+   "duracao": "0:27",
    "url": "https://www.uol.com.br/flash?c=6b12fa7034b665fa02d0f31f",
    "materia": null,
    "perfis": [
@@ -1522,7 +1942,7 @@
     "https://thumb.mais.uol.com.br/17430923.jpg"
    ],
    "videoId": "17430923",
-   "duracao": null,
+   "duracao": "0:49",
    "url": "https://www.uol.com.br/flash?c=6b12fa4f458023318d85f720",
    "materia": null,
    "perfis": [
@@ -1542,7 +1962,7 @@
     "https://thumb.mais.uol.com.br/17430922.jpg"
    ],
    "videoId": "17430922",
-   "duracao": null,
+   "duracao": "0:50",
    "url": "https://www.uol.com.br/flash?c=6b12f9eb415fd3a1bf7275a7",
    "materia": null,
    "perfis": [
@@ -1561,7 +1981,7 @@
     "https://thumb.mais.uol.com.br/17430921.jpg"
    ],
    "videoId": "17430921",
-   "duracao": null,
+   "duracao": "0:41",
    "url": "https://www.uol.com.br/flash?c=6b12f9143f4163fc5f8d5932",
    "materia": null,
    "perfis": [
@@ -1582,7 +2002,7 @@
     "https://thumb.mais.uol.com.br/17430920.jpg"
    ],
    "videoId": "17430920",
-   "duracao": null,
+   "duracao": "1:44",
    "url": "https://www.uol.com.br/flash?c=6b12f78e415fd313ac72759f",
    "materia": null,
    "perfis": [
@@ -1602,7 +2022,7 @@
     "https://thumb.mais.uol.com.br/17430919.jpg"
    ],
    "videoId": "17430919",
-   "duracao": null,
+   "duracao": "2:50",
    "url": "https://www.uol.com.br/flash?c=6b12f6b8415fd3295572759b",
    "materia": null,
    "perfis": [
@@ -2043,6 +2463,29 @@
    "coletado": "2026-12-04T17:54:32.291Z"
   },
   {
+   "id": "6b12df3c34b6654f93d0f2c6",
+   "tipo": "carousel",
+   "titulo": "'Não ignorem': por que big techs emitiram alerta grave em criptografia e IA",
+   "publicado": "2026-12-04T15:41:48.000Z",
+   "legenda": "Big techs assinaram um alerta conjunto pedindo pra trocar “o mais rápido possível” a criptografia que protege senhas, bancos e mensagens na internet, no mesmo dia em que a NSA citou descobertas ligadas a IA.\nA agência diz que essas descobertas representam “uma ameaça significativa” a sistemas que protegem informações sigilosas e que adversários “já estão coletando informações criptografadas” pra decifrar no futuro.\nMatthew Prince, CEO da Cloudflare, escreveu no X: “Não ignorem isso. Não subestimem”. Já Gabriel Francisco Ribeiro diz que, pro usuário comum, “não há nada a fazer agora” e alerta pra “coleta antecipada”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/04/tilt-iagora-4-12-1-1796399013290_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cf/2026/12/04/tilt-iagora-4-12-2-1796399012978_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/04/tilt-iagora-4-12-3-1796399013667_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1c/2026/12/04/tilt-iagora-4-12-4-1796399013712_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b12df3c34b6654f93d0f2c6",
+   "materia": "https://www.uol.com.br/tilt/colunas/iagora/2026/12/03/nao-ignorem-por-que-big-techs-emitiram-alerta-grave-em-criptografia-e-ia.htm",
+   "perfis": [
+    "Ciência",
+    "Tilt"
+   ],
+   "comentariosId": "21111478",
+   "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
    "id": "6b12de69f9adc3137e3185c1",
    "tipo": "video",
    "titulo": "Na SIM SP, Alok fala da volta às raízes na música eletrônica: \"Quero furar bolhas\"",
@@ -2384,6 +2827,26 @@
    ],
    "comentariosId": "21110201",
    "coletado": "2026-12-04T17:54:32.291Z"
+  },
+  {
+   "id": "6b12cfc4415fd3eaf07274cb",
+   "tipo": "carousel",
+   "titulo": "BYD Dolphin Mini é o carro mais vendido do Brasil no varejo em novembro",
+   "publicado": "2026-12-04T14:35:48.000Z",
+   "legenda": "O BYD Dolphin Mini liderou as vendas no varejo no Brasil em novembro, com 6.238 unidades, segundo a Fenabrave. O GWM Haval H6 (5.307) e o Toyota Yaris Cross (4.305) completam o top 3.\nNo ranking do mês, o Chevrolet Onix aparece em 4º (4.262), seguido por Volkswagen T-Cross em 5º (4.190). Fiat Strada (3.590), Chevrolet Tracker (3.529) e Hyundai Creta (3.486) vêm na sequência.\nNo acumulado de janeiro a novembro de 2026 no varejo, o Dolphin Mini também fica em 1º, com 58.965 unidades. Hyundai Creta (44.151) e Volkswagen Tera (41.988) aparecem em 2º e 3º, de acordo com a Fenabrave.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b7/2026/12/04/byd-dolphin-mini-e-o-carro-mais-vendido-do-brasil-no-varejo-em-novembro-1796394913560_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/26/2026/12/04/byd-dolphin-mini-e-o-carro-mais-vendido-do-brasil-no-varejo-em-novembro-1796394928784_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b12cfc4415fd3eaf07274cb",
+   "materia": "https://www.uol.com.br/carros/noticias/redacao/2026/12/05/dolphin-mini-lidera-varejo-do-brasil-em-novembro-e-byd-encosta-na-vw.htm",
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21111476",
+   "coletado": "2026-12-05T17:27:41.752Z"
   },
   {
    "id": "6b12cdcb415fd337ad7274c5",
@@ -3539,7 +4002,7 @@
     "https://thumb.mais.uol.com.br/17430615.jpg"
    ],
    "videoId": "17430615",
-   "duracao": null,
+   "duracao": "0:21",
    "url": "https://www.uol.com.br/flash?c=6b11ef4c13203f6719146978",
    "materia": null,
    "perfis": [
@@ -3560,7 +4023,7 @@
     "https://thumb.mais.uol.com.br/17430614.jpg"
    ],
    "videoId": "17430614",
-   "duracao": null,
+   "duracao": "0:41",
    "url": "https://www.uol.com.br/flash?c=6b11ec5ac8e2282e9af73a74",
    "materia": null,
    "perfis": [
@@ -3580,7 +4043,7 @@
     "https://thumb.mais.uol.com.br/17430610.jpg"
    ],
    "videoId": "17430610",
-   "duracao": null,
+   "duracao": "2:49",
    "url": "https://www.uol.com.br/flash?c=6b11ea7c34b6650b20d0f04c",
    "materia": null,
    "perfis": [
@@ -3600,7 +4063,7 @@
     "https://thumb.mais.uol.com.br/17430606.jpg"
    ],
    "videoId": "17430606",
-   "duracao": null,
+   "duracao": "1:13",
    "url": "https://www.uol.com.br/flash?c=6b11ea21415fd3b6e57272ee",
    "materia": null,
    "perfis": [
@@ -3619,7 +4082,7 @@
     "https://thumb.mais.uol.com.br/17430605.jpg"
    ],
    "videoId": "17430605",
-   "duracao": null,
+   "duracao": "2:47",
    "url": "https://www.uol.com.br/flash?c=6b11e88f415fd39db37272e7",
    "materia": null,
    "perfis": [
@@ -3638,7 +4101,7 @@
     "https://thumb.mais.uol.com.br/17430600.jpg"
    ],
    "videoId": "17430600",
-   "duracao": null,
+   "duracao": "1:18",
    "url": "https://www.uol.com.br/flash?c=6b11e7a4458023180485f6c4",
    "materia": null,
    "perfis": [
@@ -3660,7 +4123,7 @@
     "https://thumb.mais.uol.com.br/17430595.jpg"
    ],
    "videoId": "17430595",
-   "duracao": null,
+   "duracao": "1:41",
    "url": "https://www.uol.com.br/flash?c=6b11e6f13f4163269d8d56c8",
    "materia": null,
    "perfis": [
@@ -4177,7 +4640,7 @@
     "https://thumb.mais.uol.com.br/17430554.jpg"
    ],
    "videoId": "17430554",
-   "duracao": null,
+   "duracao": "2:51",
    "url": "https://www.uol.com.br/flash?c=6b11c8f1415fd3a75d727293",
    "materia": null,
    "perfis": [
@@ -4198,7 +4661,7 @@
     "https://thumb.mais.uol.com.br/17430531.jpg"
    ],
    "videoId": "17430531",
-   "duracao": null,
+   "duracao": "1:25",
    "url": "https://www.uol.com.br/flash?c=6b11c4e03f416327488d5667",
    "materia": null,
    "perfis": [
@@ -4218,7 +4681,7 @@
     "https://thumb.mais.uol.com.br/17430533.jpg"
    ],
    "videoId": "17430533",
-   "duracao": null,
+   "duracao": "2:08",
    "url": "https://www.uol.com.br/flash?c=6b11c48b3f41631d5a8d5665",
    "materia": null,
    "perfis": [
@@ -4238,7 +4701,7 @@
     "https://thumb.mais.uol.com.br/17430532.jpg"
    ],
    "videoId": "17430532",
-   "duracao": null,
+   "duracao": "1:38",
    "url": "https://www.uol.com.br/flash?c=6b11c2c3458023463b85f693",
    "materia": null,
    "perfis": [
@@ -4283,7 +4746,7 @@
     "https://thumb.mais.uol.com.br/17430517.jpg"
    ],
    "videoId": "17430517",
-   "duracao": null,
+   "duracao": "2:39",
    "url": "https://www.uol.com.br/flash?c=6b11c082415fd321eb727270",
    "materia": null,
    "perfis": [
@@ -4327,7 +4790,7 @@
     "https://thumb.mais.uol.com.br/17430521.jpg"
    ],
    "videoId": "17430521",
-   "duracao": null,
+   "duracao": "0:38",
    "url": "https://www.uol.com.br/flash?c=6b11bf2617267a35e9498c17",
    "materia": null,
    "perfis": [
@@ -4347,7 +4810,7 @@
     "https://thumb.mais.uol.com.br/17430515.jpg"
    ],
    "videoId": "17430515",
-   "duracao": null,
+   "duracao": "0:59",
    "url": "https://www.uol.com.br/flash?c=6b11bdc9c8e22846a4f73a4a",
    "materia": null,
    "perfis": [
@@ -4368,7 +4831,7 @@
     "https://thumb.mais.uol.com.br/17430539.jpg"
    ],
    "videoId": "17430539",
-   "duracao": null,
+   "duracao": "0:51",
    "url": "https://www.uol.com.br/flash?c=6b11bb92458023083b85f68c",
    "materia": null,
    "perfis": [
@@ -4388,7 +4851,7 @@
     "https://thumb.mais.uol.com.br/17430508.jpg"
    ],
    "videoId": "17430508",
-   "duracao": null,
+   "duracao": "0:29",
    "url": "https://www.uol.com.br/flash?c=6b11bb913f4163ab9f8d5637",
    "materia": null,
    "perfis": [
@@ -4407,7 +4870,7 @@
     "https://thumb.mais.uol.com.br/17430496.jpg"
    ],
    "videoId": "17430496",
-   "duracao": null,
+   "duracao": "2:13",
    "url": "https://www.uol.com.br/flash?c=6b11b6793f4163ea448d562a",
    "materia": null,
    "perfis": [
@@ -4429,7 +4892,7 @@
     "https://thumb.mais.uol.com.br/17430493.jpg"
    ],
    "videoId": "17430493",
-   "duracao": null,
+   "duracao": "1:44",
    "url": "https://www.uol.com.br/flash?c=6b11b663f9adc32b8f318542",
    "materia": null,
    "perfis": [
@@ -4449,7 +4912,7 @@
     "https://thumb.mais.uol.com.br/17430497.jpg"
    ],
    "videoId": "17430497",
-   "duracao": null,
+   "duracao": "0:52",
    "url": "https://www.uol.com.br/flash?c=6b11b57517267afd0e498bef",
    "materia": null,
    "perfis": [
@@ -4470,7 +4933,7 @@
     "https://thumb.mais.uol.com.br/17430481.jpg"
    ],
    "videoId": "17430481",
-   "duracao": null,
+   "duracao": "2:15",
    "url": "https://www.uol.com.br/flash?c=6b11adcd3f41635dbf8d560b",
    "materia": null,
    "perfis": [
@@ -4517,7 +4980,7 @@
     "https://thumb.mais.uol.com.br/17430477.jpg"
    ],
    "videoId": "17430477",
-   "duracao": null,
+   "duracao": "1:02",
    "url": "https://www.uol.com.br/flash?c=6b11ab6e13203f32c7146939",
    "materia": null,
    "perfis": [
