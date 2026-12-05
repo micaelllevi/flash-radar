@@ -1,6 +1,698 @@
 {
  "posts": [
   {
+   "id": "6b149767415fd37cf172791a",
+   "tipo": "video",
+   "titulo": "Los Thuthanaka estreia no Brasil e agita Primavera Sound São Paulo",
+   "publicado": "2026-12-05T22:59:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431360.jpg"
+   ],
+   "videoId": "17431360",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b149767415fd37cf172791a",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21112120",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b1493a517267abf33499235",
+   "tipo": "video",
+   "titulo": "Cansou das passarelas? O que o público achou da modelo Cara Delevingne no Primavera",
+   "publicado": "2026-12-05T22:43:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431358.jpg"
+   ],
+   "videoId": "17431358",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1493a517267abf33499235",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash",
+    "Toca"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b148e5e13203f8461146a4f",
+   "tipo": "video",
+   "titulo": "Pedro Pascal chora ao falar sobre seu personagem em ?Behemoth!?",
+   "publicado": "2026-12-05T22:21:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431354.jpg"
+   ],
+   "videoId": "17431354",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b148e5e13203f8461146a4f",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21112081",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b148e3817267af82549922d",
+   "tipo": "video",
+   "titulo": "Sterblitch diz que ?Paraíso Perdido? tem 110 cenas de sexo: ?Todo mundo fica pelado?",
+   "publicado": "2026-12-05T22:20:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431357.jpg"
+   ],
+   "videoId": "17431357",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b148e3817267af82549922d",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21112115",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b148bbe34b6650d33d0f680",
+   "tipo": "image",
+   "titulo": "Black Friday do STF derruba o preço do golpe no Brasil",
+   "publicado": "2026-12-05T22:10:06.000Z",
+   "legenda": "O colunista Leonardo Sakamoto comenta a “Black Friday do STF” e diz que a decisão “derruba o preço do golpe no Brasil”.\nA avaliação relaciona o Supremo Tribunal Federal ao debate sobre tentativas de ruptura institucional e ao impacto dessas decisões no cenário político do país.\nO tema volta ao centro das discussões em Brasília, com o STF como foco de análises sobre os limites e as consequências de ataques à democracia no Brasil.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b148bbe34b6650d33d0f680",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21112076",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b14886713203f619f146a4b",
+   "tipo": "carousel",
+   "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras",
+   "publicado": "2026-12-05T21:55:51.000Z",
+   "legenda": "Lula retirou uma lesão no braço e passou por uma cirurgia nas pálpebras em São Paulo.\nSegundo a equipe médica, o presidente retirou uma lesão basocelular no braço direito. A cirurgia aconteceu no Hospital Sírio-Libanês.\nDe acordo com os médicos, os dois procedimentos foram feitos sem intercorrências.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d4/2026/12/05/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-1796507727391_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bb/2026/12/05/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-1796507728162_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14886713203f619f146a4b",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/lula-cirurgia-sp.ghtm",
+   "perfis": [
+    "Política"
+   ],
+   "comentariosId": "21112065",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b1486df34b665205cd0f67b",
+   "tipo": "video",
+   "titulo": "Clima pesou? Elenco de 'Arcanjo Renegado' brinca com tapas na CCXP",
+   "publicado": "2026-12-05T21:49:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431349.jpg"
+   ],
+   "videoId": "17431349",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1486df34b665205cd0f67b",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21112062",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b14820234b6657853d0f675",
+   "tipo": "video",
+   "titulo": "Róger Guedes discute com companheiro de time por cobrança de pênalti",
+   "publicado": "2026-12-05T21:28:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431347.jpg"
+   ],
+   "videoId": "17431347",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14820234b6657853d0f675",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21112049",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b1480563f41630a4b8d5c57",
+   "tipo": "video",
+   "titulo": "Confusão e tentativa de invasão: torcida do Palmeiras causa tumulto em hotel da delegação; veja",
+   "publicado": "2026-12-05T21:21:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431345.jpg"
+   ],
+   "videoId": "17431345",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1480563f41630a4b8d5c57",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21112046",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b148031f9adc3358b31866f",
+   "tipo": "video",
+   "titulo": "Diversidade subiu a rampa com Lula em 2023 e saiu pelas portas dos fundos, diz cientista político",
+   "publicado": "2026-12-05T21:20:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431344.jpg"
+   ],
+   "videoId": "17431344",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b148031f9adc3358b31866f",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21112055",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b147e9c17267ad342499215",
+   "tipo": "carousel",
+   "titulo": "'Maior que a emissora': filho de Miriam Leitão a defende após demissão da Globo",
+   "publicado": "2026-12-05T21:14:04.000Z",
+   "legenda": "Matheus Leitão publicou uma homenagem a Miriam Leitão depois do desligamento dela da TV Globo e da GloboNews, na última sexta-feira (4), após 31 anos de trabalho na emissora.\nNo texto, ele escreveu que viu de perto, na última eleição, como a atuação da jornalista foi “fundamental para a defesa da democracia brasileira” e afirmou: “você se tornou maior que a emissora”.\nSegundo a publicação, Miriam Leitão segue no jornal 'O Globo' e na rádio CBN.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/05/maior-que-a-emissora-filho-de-miriam-leitao-a-defende-apos-demissao-da-globo-1796504837383_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ff/2026/12/05/maior-que-a-emissora-filho-de-miriam-leitao-a-defende-apos-demissao-da-globo-1796504837485_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/05/maior-que-a-emissora-filho-de-miriam-leitao-a-defende-apos-demissao-da-globo-1796504838379_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/00/2026/12/05/maior-que-a-emissora-filho-de-miriam-leitao-a-defende-apos-demissao-da-globo-1796504838595_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b147e9c17267ad342499215",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21112039",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b147e31415fd33e92727903",
+   "tipo": "carousel",
+   "titulo": "Deputada eleita do PL é indiciada por transfobia contra Tifanny Abreu",
+   "publicado": "2026-12-05T21:12:17.000Z",
+   "legenda": "A Polícia Civil do Paraná indiciou a deputada estadual eleita Jessica Ramos Moreno (PL), a Jessicão, por transfobia após declarações contra a jogadora de vôlei Tifanny Abreu.\nSegundo a investigação, durante a Copa Brasil de vôlei em Londrina, Jessicão criticou nas redes sociais a presença de Tifanny na competição e tentou vetar a atuação da atleta.\nO inquérito foi enviado ao Ministério Público e está sob análise da 24ª Promotoria de Justiça de Londrina, que vai decidir se denuncia Jessicão. A tentativa de veto citou lei municipal derrubada pelo STF.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/05/deputada-eleita-do-pl-e-indiciada-por-transfobia-contra-tifanny-abreu-1796505182368_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8b/2026/12/05/deputada-eleita-do-pl-e-indiciada-por-transfobia-contra-tifanny-abreu-1796505183961_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/05/deputada-eleita-do-pl-e-indiciada-por-transfobia-contra-tifanny-abreu-1796505181761_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/05/deputada-eleita-do-pl-e-indiciada-por-transfobia-contra-tifanny-abreu-1796505182390_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b147e31415fd33e92727903",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/deputada-eleita-do-pl-e-indiciada-por-transfobia-contra-jogadora-tifanny.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Esporte"
+   ],
+   "comentariosId": "21112038",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b147afa3f4163573a8d5c53",
+   "tipo": "carousel",
+   "titulo": "Estudante relata assalto e agressão por cinco homens em campus da UFRJ",
+   "publicado": "2026-12-05T20:58:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/fe/2026/12/05/uol-flash-1796504297117_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c8/2026/12/05/uol-flash-1796504298078_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8a/2026/12/05/uol-flash-1796504297717_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2b/2026/12/05/uol-flash-1796504298588_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b147afa3f4163573a8d5c53",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21112031",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b14742317267ae212499208",
+   "tipo": "carousel",
+   "titulo": "Ex-major do Exército dos EUA é fuzilado por atentado a base militar",
+   "publicado": "2026-12-05T20:29:23.000Z",
+   "legenda": "Nidal Hasan, ex-major do Exército dos EUA, foi executado por fuzilamento na base militar de Fort Hood, no Texas, depois que a Justiça e a Suprema Corte dos EUA rejeitaram recursos da defesa.\nEle foi fuzilado na mesma base onde matou 13 pessoas a tiros em 2009. Na véspera da execução, a defesa protocolou um novo recurso, que também foi negado pela Justiça.\nAntes do ato, o Exército informou que um pelotão de soldados da base atiraria contra Hasan e que cerca de 70 testemunhas, incluindo parentes das vítimas e sobreviventes, poderiam acompanhar.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/27/2026/12/05/ex-major-do-exercito-dos-eua-e-fuzilado-por-atentado-a-base-militar-1796502546202_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2a/2026/12/05/ex-major-do-exercito-dos-eua-e-fuzilado-por-atentado-a-base-militar-1796502544569_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c7/2026/12/05/ex-major-do-exercito-dos-eua-e-fuzilado-por-atentado-a-base-militar-1796502543435_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3f/2026/12/05/ex-major-do-exercito-dos-eua-e-fuzilado-por-atentado-a-base-militar-1796502546426_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14742317267ae212499208",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/05/execucao-fuzilamento-ex-major.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21112015",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b146fe0458023ba2885f792",
+   "tipo": "carousel",
+   "titulo": "Filha de Gloria Maria se forma e homenageia a mãe: 'Sempre com você'",
+   "publicado": "2026-12-05T20:11:12.000Z",
+   "legenda": "Maria Matta, 18, primogênita de Gloria Maria, se formou no ensino médio e homenageou a mãe com a mensagem: \"Sempre com você mamãe\".\nEla publicou uma foto de uma formatura anterior, em 2022, ao lado de Gloria, e também compartilhou registros com amigos, recebendo carinho nos comentários.\nMaria e a irmã, Laura, foram adotadas por Gloria Maria em 2009, depois de a jornalista conhecer as meninas na Organização de Auxílio Fraterno (OAF).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e1/2026/12/05/filha-de-gloria-maria-se-forma-e-homenageia-a-mae-sempre-com-voce-1796501455723_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d1/2026/12/05/filha-de-gloria-maria-se-forma-e-homenageia-a-mae-sempre-com-voce-1796501458398_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/02/2026/12/05/filha-de-gloria-maria-se-forma-e-homenageia-a-mae-sempre-com-voce-1796501460296_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/16/2026/12/05/filha-de-gloria-maria-se-forma-e-homenageia-a-mae-sempre-com-voce-1796501463922_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b146fe0458023ba2885f792",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21112000",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b146a5b17267a951c4991fd",
+   "tipo": "carousel",
+   "titulo": "Ônibus capota em ribanceira na BR-040 e deixa 4 mortos e 23 feridos em MG",
+   "publicado": "2026-12-05T19:47:39.000Z",
+   "legenda": "Um ônibus capotou e caiu numa ribanceira na BR-040, em Juiz de Fora (MG), na madrugada deste sábado (5). O acidente deixou quatro mortos e 23 feridos.\nSegundo os bombeiros, passageiros foram encontrados espalhados pelo local: alguns caminhavam desnorteados e outros foram arremessados pra fora do veículo.\nOs feridos foram levados a hospitais da cidade. Entre eles, havia vítimas com traumatismo craniano e fraturas, e os casos mais graves foram encaminhados ao Hospital de Pronto Socorro.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/85/2026/12/05/uol-flash-1796500045091_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/05/uol-flash-1796500044947_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c6/2026/12/05/uol-flash-1796500044232_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b146a5b17267a951c4991fd",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21111981",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b1465c6415fd305927278d6",
+   "tipo": "carousel",
+   "titulo": "Atriz relata agressões e desmaios provocados por ex-namorado",
+   "publicado": "2026-12-05T19:28:06.000Z",
+   "legenda": "A atriz Camila Jeronymo relatou que sofreu pelo menos sete horas de agressões dentro do próprio apartamento, em São Paulo, e teve quatro desmaios provocados pelo ex-namorado.\nSegundo o relato, o agressor é o advogado e lutador de jiu-jitsu Vander Gaeta. Camila diz que as agressões começaram depois que ele exigiu dinheiro pra apostas online.\nCamila afirmou: \"Eu preciso de R$ 2.000 agora. Se você não me der esses R$ 2.000, vou começar a te agredir\". Ela também disse que foi mantida em cárcere privado e sofreu golpes de jiu-jitsu.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c5/2026/12/05/atriz-relata-agressoes-e-desmaios-provocados-por-ex-namorado-1796499083400_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/84/2026/12/05/atriz-relata-agressoes-e-desmaios-provocados-por-ex-namorado-1796499081505_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c4/2026/12/05/atriz-relata-agressoes-e-desmaios-provocados-por-ex-namorado-1796499082928_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/23/2026/12/05/atriz-relata-agressoes-e-desmaios-provocados-por-ex-namorado-1796499083396_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/24/2026/12/05/atriz-relata-agressoes-e-desmaios-provocados-por-ex-namorado-1796499084899_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1465c6415fd305927278d6",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/05/camila-jeronymo-entrevista.ghtm",
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21111966",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b146510f9adc32834318662",
+   "tipo": "carousel",
+   "titulo": "Maju Coutinho reflete sobre gravidez aos 48 anos: 'Achei que seria um caos'",
+   "publicado": "2026-12-05T19:25:04.000Z",
+   "legenda": "Maju Coutinho falou sobre a gravidez aos 48 anos e disse que achou que “seria um caos” por causa do rótulo de “gravidez geriátrica”, que ela afirma ter internalizado.\nEm entrevista ao jornal O Globo, Maju contou que está com 30 semanas e que, até agora, “não tive absolutamente nada. Só muito desejo por mexerica”.\nA jornalista e apresentadora está grávida de Malik, seu primeiro filho com o publicitário e artista plástico Agostinho Paulo Moura, de 61. A série 'Mães 40+' estreia amanhã no 'Fantástico'.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/15/2026/12/05/maju-coutinho-reflete-sobre-gravidez-aos-48-anos-achei-que-seria-um-caos-1796498567733_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/12/05/maju-coutinho-reflete-sobre-gravidez-aos-48-anos-achei-que-seria-um-caos-1796498553413_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/05/maju-coutinho-reflete-sobre-gravidez-aos-48-anos-achei-que-seria-um-caos-1796498567925_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d0/2026/12/05/maju-coutinho-reflete-sobre-gravidez-aos-48-anos-achei-que-seria-um-caos-1796498567914_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/05/maju-coutinho-reflete-sobre-gravidez-aos-48-anos-achei-que-seria-um-caos-1796498568783_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b146510f9adc32834318662",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21111960",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b146106415fd303ec7278d2",
+   "tipo": "video",
+   "titulo": "Temporal atinge Rodovia dos Bandeirantes e exige atenção dos motoristas em SP",
+   "publicado": "2026-12-05T19:07:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431326.jpg"
+   ],
+   "videoId": "17431326",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b146106415fd303ec7278d2",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21111937",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b145bfc415fd36cc67278cf",
+   "tipo": "video",
+   "titulo": "Morador diz que Prefeitura de Salinópolis (PA) 'devolveu' lixo com trator",
+   "publicado": "2026-12-05T18:46:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431324.jpg"
+   ],
+   "videoId": "17431324",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b145bfc415fd36cc67278cf",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21111927",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b145b8b3f41634b228d5c34",
+   "tipo": "image",
+   "titulo": "Seleção feminina sai na frente, sofre virada e perde para o Japão por 4 a 3",
+   "publicado": "2026-12-05T18:44:27.000Z",
+   "legenda": "A seleção feminina perdeu pro Japão por 4 a 3 na despedida do ano, depois de sair na frente e sofrer a virada.\nPelo lado japonês, Tanikawa marcou duas vezes, e Hamano e Ishikawa também balançaram a rede.\nO Brasil fez com Priscila, Gio Garbelini e Raissa Bahia, mas não conseguiu evitar o revés no placar.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b145b8b3f41634b228d5c34",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b145b4945802366dd85f78c",
+   "tipo": "video",
+   "titulo": "Será o fim de Miles Morales? Dublador brasileiro e diretores comentam 'Aranhaverso 3'",
+   "publicado": "2026-12-05T18:43:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431323.jpg"
+   ],
+   "videoId": "17431323",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b145b4945802366dd85f78c",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b145afe3f416343498d5c29",
+   "tipo": "carousel",
+   "titulo": "GP de Abu Dhabi: Hadjar conquista sua primeira pole; brasileiros enfrentam dificuldades",
+   "publicado": "2026-12-05T18:42:06.000Z",
+   "legenda": "Isack Hadjar conquista sua primeira pole no GP de Abu Dhabi. No grid de largada, ele vai dividir a primeira fila com Kimi Antonelli.\nGeorge Russell sai em 3º, seguido por Max Verstappen em 4º e Oscar Piastri em 5º. Lewis Hamilton larga em 6º, com Lando Norris em 7º e Charles Leclerc em 8º.\nEntre os brasileiros, Gabriel Bortoleto vai largar em 16º e Rafael Câmara em 18º. Fernando Alonso aparece em 19º, e Valtteri Bottas e Sergio Perez fecham o grid em 21º e 22º.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/05/1-1796496102544_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1b/2026/12/05/2-1796496103311_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c3/2026/12/05/3-1796496103301_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/05/4-1796496103962_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/36/2026/12/05/5-1796496105422_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/98/2026/12/05/6-1796496106253_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/05/7-1796496147936_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b145afe3f416343498d5c29",
+   "materia": null,
+   "perfis": [
+    "Fórmula 1"
+   ],
+   "comentariosId": "21111920",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b145a5b3f41634cdd8d5c26",
+   "tipo": "carousel",
+   "titulo": "Por que avião do Botafogo virou exemplo negativo para o Palmeiras no Mundial",
+   "publicado": "2026-12-05T18:39:23.000Z",
+   "legenda": "Uma viagem do Botafogo em 2024 virou alerta pro Palmeiras na logística do Mundial, depois de um voo pro Qatar que gerou queixas de dores e desgaste entre os jogadores.\nO clube tinha a promessa de 60 poltronas 100% reclináveis, mas encontrou assentos convencionais e só duas reclináveis: as do piloto e do copiloto. Atletas relataram revolta.\nPra evitar o mesmo cenário, o Palmeiras fretou um Boeing 777 da Qatar Airways, com 42 suítes pros jogadores e 230 poltronas pra delegação, além de protocolo contra fuso e desgaste.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/97/2026/12/05/1-1796495953462_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/81/2026/12/05/2-1796495953660_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a1/2026/12/05/3-1796495953977_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f0/2026/12/05/4-1796495956786_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/05/5-1796495955011_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ef/2026/12/05/6-1796495956191_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b145a5b3f41634cdd8d5c26",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21111919",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b1459c53f416378828d5c1f",
+   "tipo": "carousel",
+   "titulo": "Palmeiras renegocia contrato, e Sportingbet deixa patrocínio máster",
+   "publicado": "2026-12-05T18:36:53.000Z",
+   "legenda": "O Palmeiras renegociou o contrato e a Sportingbet deixou o patrocínio máster do clube, segundo informações divulgadas nesta sexta-feira.\nA mudança acontece depois da MP nº 1.394, que proibiu a exploração e a publicidade de apostas de quota fixa no Brasil. A empresa ainda pode seguir no uniforme em outra propriedade.\nO clube está perto de anunciar a Pierre Finance como nova patrocinadora máster, com R$ 100 milhões fixos por ano e até R$ 20 milhões em bônus por desempenho, por três temporadas.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/05/1-1796495737326_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/05/2-1796495736869_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/35/2026/12/05/3-1796495735777_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/95/2026/12/05/4-1796495736429_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1459c53f416378828d5c1f",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21111918",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b14578817267a4d8d4991ec",
+   "tipo": "video",
+   "titulo": "Canadense sobrevoa Cuba com cachorro e joga panfletos pedindo \"independência\"",
+   "publicado": "2026-12-05T18:27:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431320.jpg"
+   ],
+   "videoId": "17431320",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14578817267a4d8d4991ec",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21111917",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b14556d17267a43754991e8",
+   "tipo": "carousel",
+   "titulo": "Análise: Nunes inicia caminho à sucessão acuado por obstáculos e suspeitas",
+   "publicado": "2026-12-05T18:18:21.000Z",
+   "legenda": "Uma análise aponta que o prefeito de São Paulo, Ricardo Nunes, inicia o caminho pra sucessão sob obstáculos e suspeitas.\nArtur Rodrigues escreve que Nunes pretendia virar ministro de Flávio nos dois anos depois de deixar a prefeitura, pra não perder visibilidade.\nCom a mudança de cenário, o colunista diz que Nunes vai ter que confiar em marcas da própria gestão que não se apaguem nesse período.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1c/2026/12/05/nunes-inicia-caminho-a-sucessao-acuado-por-obstaculos-e-suspeitas-1796494688675_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/05/nunes-inicia-caminho-a-sucessao-acuado-por-obstaculos-e-suspeitas-1796494688603_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14556d17267a43754991e8",
+   "materia": "https://noticias.uol.com.br/colunas/artur-rodrigues/2026/12/05/nunes-inicia-caminho-a-sucessao-em-2028-acuado-por-obstaculos-e-suspeitas.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21111909",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b1453c3415fd39bb97278b7",
+   "tipo": "video",
+   "titulo": "Lula criticou Trump na prisão: até que ponto isso ainda molda a relação entre os dois?",
+   "publicado": "2026-12-05T18:11:16.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431318.jpg"
+   ],
+   "videoId": "17431318",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1453c3415fd39bb97278b7",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21111901",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b144d2513203fd176146a40",
+   "tipo": "video",
+   "titulo": "Torcida do Palmeiras faz festa e empurra time antes da final da Copa do Brasil; veja",
+   "publicado": "2026-12-05T17:43:01.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431317.jpg"
+   ],
+   "videoId": "17431317",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b144d2513203fd176146a40",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21111875",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b144959c8e228556cf73b4f",
+   "tipo": "carousel",
+   "titulo": "Tony Bellotto sobre câncer: 'Finitude fica próxima, ao alcance da mão'",
+   "publicado": "2026-12-05T17:26:49.000Z",
+   "legenda": "Tony Bellotto falou sobre o câncer e disse que a “finitude fica próxima, ao alcance da mão”. O músico e escritor, de 66 anos, contou que busca uma “convivência pacífica” com a doença.\nEm entrevista ao J10, da GloboNews, ele disse que o diagnóstico de câncer de pâncreas, em 2025, foi “um choque terrível” e explicou por que evita a ideia de “luta” contra a doença.\nTony também contou que precisou tornar o tratamento público ao interromper temporariamente os shows por causa de uma cirurgia. Ele disse que retomou a escrita de um livro e citou o companheirismo de Malu Mader.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/12/2026/12/05/tony-bellotto-sobre-cancer-finitude-fica-proxima-ao-alcance-da-mao-1796491616466_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/12/05/tony-bellotto-sobre-cancer-finitude-fica-proxima-ao-alcance-da-mao-1796491619651_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/05/tony-bellotto-sobre-cancer-finitude-fica-proxima-ao-alcance-da-mao-1796491622335_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e0/2026/12/05/tony-bellotto-sobre-cancer-finitude-fica-proxima-ao-alcance-da-mao-1796491624613_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b144959c8e228556cf73b4f",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21111862",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b1447f9f9adc385c6318652",
+   "tipo": "video",
+   "titulo": "Incêndio em caminhão dentro de túnel na China deixa dezenas de mortos",
+   "publicado": "2026-12-05T17:20:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431315.jpg"
+   ],
+   "videoId": "17431315",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1447f9f9adc385c6318652",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21111871",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
+   "id": "6b1441e7415fd34a617278a2",
+   "tipo": "video",
+   "titulo": "Cadê as figures de anime na CCXP26?",
+   "publicado": "2026-12-05T16:55:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431311.jpg"
+   ],
+   "videoId": "17431311",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1441e7415fd34a617278a2",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21111932",
+   "coletado": "2026-12-05T23:26:32.293Z"
+  },
+  {
    "id": "6b143bfec8e2283545f73b48",
    "tipo": "video",
    "titulo": "Como é apresentar um palco na CCXP? Vem ver os bastidores!",
@@ -10,7 +702,7 @@
     "https://thumb.mais.uol.com.br/17431314.jpg"
    ],
    "videoId": "17431314",
-   "duracao": null,
+   "duracao": "1:04",
    "url": "https://www.uol.com.br/flash?c=6b143bfec8e2283545f73b48",
    "materia": null,
    "perfis": [
@@ -55,7 +747,7 @@
     "https://thumb.mais.uol.com.br/17431304.jpg"
    ],
    "videoId": "17431304",
-   "duracao": null,
+   "duracao": "1:02",
    "url": "https://www.uol.com.br/flash?c=6b14389e17267aa2564991ca",
    "materia": null,
    "perfis": [
@@ -75,7 +767,7 @@
     "https://thumb.mais.uol.com.br/17431303.jpg"
    ],
    "videoId": "17431303",
-   "duracao": null,
+   "duracao": "1:32",
    "url": "https://www.uol.com.br/flash?c=6b14385713203f70e7146a32",
    "materia": null,
    "perfis": [
@@ -95,7 +787,7 @@
     "https://thumb.mais.uol.com.br/17431296.jpg"
    ],
    "videoId": "17431296",
-   "duracao": null,
+   "duracao": "0:47",
    "url": "https://www.uol.com.br/flash?c=6b1434fe458023afab85f780",
    "materia": null,
    "perfis": [
@@ -104,6 +796,26 @@
    ],
    "comentariosId": "21111794",
    "coletado": "2026-12-05T17:27:41.752Z"
+  },
+  {
+   "id": "6b1434e93f4163041a8d5bea",
+   "tipo": "video",
+   "titulo": "Motociclista cai dentro do globo da morte e é atingido pela moto em GO",
+   "publicado": "2026-12-05T15:59:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431299.jpg"
+   ],
+   "videoId": "17431299",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1434e93f4163041a8d5bea",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21111872",
+   "coletado": "2026-12-05T23:26:32.293Z"
   },
   {
    "id": "6b1428ff3f416368bd8d5bd7",
@@ -138,7 +850,7 @@
     "https://thumb.mais.uol.com.br/17431282.jpg"
    ],
    "videoId": "17431282",
-   "duracao": null,
+   "duracao": "0:45",
    "url": "https://www.uol.com.br/flash?c=6b142139415fd38c8f727875",
    "materia": null,
    "perfis": [
@@ -159,7 +871,7 @@
     "https://thumb.mais.uol.com.br/17431281.jpg"
    ],
    "videoId": "17431281",
-   "duracao": null,
+   "duracao": "0:46",
    "url": "https://www.uol.com.br/flash?c=6b1420563f416337478d5bc3",
    "materia": null,
    "perfis": [
@@ -179,7 +891,7 @@
     "https://thumb.mais.uol.com.br/17431276.jpg"
    ],
    "videoId": "17431276",
-   "duracao": null,
+   "duracao": "0:48",
    "url": "https://www.uol.com.br/flash?c=6b141834415fd362fa72786e",
    "materia": null,
    "perfis": [
@@ -410,7 +1122,7 @@
     "https://thumb.mais.uol.com.br/17431100.jpg"
    ],
    "videoId": "17431100",
-   "duracao": null,
+   "duracao": "1:38",
    "url": "https://www.uol.com.br/flash?c=6b1365e317267a0f4249907b",
    "materia": null,
    "perfis": [
@@ -561,7 +1273,7 @@
     "https://thumb.mais.uol.com.br/17431057.jpg"
    ],
    "videoId": "17431057",
-   "duracao": null,
+   "duracao": "1:49",
    "url": "https://www.uol.com.br/flash?c=6b13557f4580235f1485f770",
    "materia": null,
    "perfis": [
@@ -1327,7 +2039,7 @@
     "https://thumb.mais.uol.com.br/17430998.jpg"
    ],
    "videoId": "17430998",
-   "duracao": null,
+   "duracao": "2:19",
    "url": "https://www.uol.com.br/flash?c=6b132a9717267af1c2498fc3",
    "materia": null,
    "perfis": [
@@ -5022,7 +5734,7 @@
     "https://thumb.mais.uol.com.br/17430472.jpg"
    ],
    "videoId": "17430472",
-   "duracao": null,
+   "duracao": "1:04",
    "url": "https://www.uol.com.br/flash?c=6b11a8403f41634d988d55f5",
    "materia": null,
    "perfis": [
@@ -5041,7 +5753,7 @@
     "https://thumb.mais.uol.com.br/17430471.jpg"
    ],
    "videoId": "17430471",
-   "duracao": null,
+   "duracao": "2:05",
    "url": "https://www.uol.com.br/flash?c=6b11a6dd458023728985f685",
    "materia": null,
    "perfis": [
@@ -5062,7 +5774,7 @@
     "https://thumb.mais.uol.com.br/17430467.jpg"
    ],
    "videoId": "17430467",
-   "duracao": null,
+   "duracao": "0:55",
    "url": "https://www.uol.com.br/flash?c=6b11a4a1415fd3ab0a7271f9",
    "materia": null,
    "perfis": [
@@ -5129,7 +5841,7 @@
     "https://thumb.mais.uol.com.br/17430462.jpg"
    ],
    "videoId": "17430462",
-   "duracao": null,
+   "duracao": "1:45",
    "url": "https://www.uol.com.br/flash?c=6b11a2b73f41633e6f8d55e7",
    "materia": null,
    "perfis": [
@@ -5205,7 +5917,7 @@
     "https://thumb.mais.uol.com.br/17430454.jpg"
    ],
    "videoId": "17430454",
-   "duracao": null,
+   "duracao": "2:47",
    "url": "https://www.uol.com.br/flash?c=6b119fed34b6656d0ad0ef76",
    "materia": null,
    "perfis": [
@@ -5278,7 +5990,7 @@
     "https://thumb.mais.uol.com.br/17430451.jpg"
    ],
    "videoId": "17430451",
-   "duracao": null,
+   "duracao": "2:07",
    "url": "https://www.uol.com.br/flash?c=6b119ea13f4163dfb28d55c5",
    "materia": null,
    "perfis": [
@@ -5318,7 +6030,7 @@
     "https://thumb.mais.uol.com.br/17430446.jpg"
    ],
    "videoId": "17430446",
-   "duracao": null,
+   "duracao": "1:52",
    "url": "https://www.uol.com.br/flash?c=6b119cda3f4163ccd88d55c1",
    "materia": null,
    "perfis": [
@@ -5473,7 +6185,7 @@
     "https://thumb.mais.uol.com.br/17430426.jpg"
    ],
    "videoId": "17430426",
-   "duracao": null,
+   "duracao": "2:31",
    "url": "https://www.uol.com.br/flash?c=6b11942d3f4163e9568d55a3",
    "materia": null,
    "perfis": [
@@ -5495,7 +6207,7 @@
     "https://thumb.mais.uol.com.br/17430425.jpg"
    ],
    "videoId": "17430425",
-   "duracao": null,
+   "duracao": "0:25",
    "url": "https://www.uol.com.br/flash?c=6b119407415fd3a84a7271c2",
    "materia": null,
    "perfis": [
@@ -6930,7 +7642,7 @@
     "https://thumb.mais.uol.com.br/17430355.jpg"
    ],
    "videoId": "17430355",
-   "duracao": null,
+   "duracao": "2:45",
    "url": "https://www.uol.com.br/flash?c=6b1160f03f4163d5638d54a9",
    "materia": null,
    "perfis": [
@@ -6949,7 +7661,7 @@
     "https://thumb.mais.uol.com.br/17430104.jpg"
    ],
    "videoId": "17430104",
-   "duracao": null,
+   "duracao": "2:21",
    "url": "https://www.uol.com.br/flash?c=6b10b63a415fd32d28726fa6",
    "materia": null,
    "perfis": [
@@ -7030,7 +7742,7 @@
     "https://thumb.mais.uol.com.br/17430090.jpg"
    ],
    "videoId": "17430090",
-   "duracao": null,
+   "duracao": "0:49",
    "url": "https://www.uol.com.br/flash?c=6b10a9514580231b9785f625",
    "materia": null,
    "perfis": [
@@ -7070,7 +7782,7 @@
     "https://thumb.mais.uol.com.br/17430083.jpg"
    ],
    "videoId": "17430083",
-   "duracao": null,
+   "duracao": "1:24",
    "url": "https://www.uol.com.br/flash?c=6b10a28cf9adc3b4763184f1",
    "materia": null,
    "perfis": [
@@ -7091,7 +7803,7 @@
     "https://thumb.mais.uol.com.br/17430081.jpg"
    ],
    "videoId": "17430081",
-   "duracao": null,
+   "duracao": "1:42",
    "url": "https://www.uol.com.br/flash?c=6b10a07ec8e2285234f739ff",
    "materia": null,
    "perfis": [
@@ -7113,7 +7825,7 @@
     "https://thumb.mais.uol.com.br/17430079.jpg"
    ],
    "videoId": "17430079",
-   "duracao": null,
+   "duracao": "0:26",
    "url": "https://www.uol.com.br/flash?c=6b109efa13203f43631468eb",
    "materia": null,
    "perfis": [
@@ -7133,7 +7845,7 @@
     "https://thumb.mais.uol.com.br/17430078.jpg"
    ],
    "videoId": "17430078",
-   "duracao": null,
+   "duracao": "1:49",
    "url": "https://www.uol.com.br/flash?c=6b109e7e17267aafa5498989",
    "materia": null,
    "perfis": [
@@ -7154,7 +7866,7 @@
     "https://thumb.mais.uol.com.br/17430076.jpg"
    ],
    "videoId": "17430076",
-   "duracao": null,
+   "duracao": "2:59",
    "url": "https://www.uol.com.br/flash?c=6b109cc9415fd32486726f82",
    "materia": null,
    "perfis": [
@@ -7175,7 +7887,7 @@
     "https://thumb.mais.uol.com.br/17430075.jpg"
    ],
    "videoId": "17430075",
-   "duracao": null,
+   "duracao": "0:39",
    "url": "https://www.uol.com.br/flash?c=6b109cbd458023977185f616",
    "materia": null,
    "perfis": [
@@ -7196,7 +7908,7 @@
     "https://thumb.mais.uol.com.br/17430074.jpg"
    ],
    "videoId": "17430074",
-   "duracao": null,
+   "duracao": "0:27",
    "url": "https://www.uol.com.br/flash?c=6b109ca034b6653898d0ed41",
    "materia": null,
    "perfis": [
@@ -7242,7 +7954,7 @@
     "https://thumb.mais.uol.com.br/17430068.jpg"
    ],
    "videoId": "17430068",
-   "duracao": null,
+   "duracao": "1:42",
    "url": "https://www.uol.com.br/flash?c=6b109777c8e228a91df739f6",
    "materia": null,
    "perfis": [
@@ -7262,7 +7974,7 @@
     "https://thumb.mais.uol.com.br/17430066.jpg"
    ],
    "videoId": "17430066",
-   "duracao": null,
+   "duracao": "0:41",
    "url": "https://www.uol.com.br/flash?c=6b10965f415fd3ad37726f6e",
    "materia": null,
    "perfis": [
@@ -7352,7 +8064,7 @@
     "https://thumb.mais.uol.com.br/17430060.jpg"
    ],
    "videoId": "17430060",
-   "duracao": null,
+   "duracao": "0:51",
    "url": "https://www.uol.com.br/flash?c=6b10925f415fd3e614726f5a",
    "materia": null,
    "perfis": [
@@ -7374,7 +8086,7 @@
     "https://thumb.mais.uol.com.br/17430059.jpg"
    ],
    "videoId": "17430059",
-   "duracao": null,
+   "duracao": "1:02",
    "url": "https://www.uol.com.br/flash?c=6b1091f517267a44a7498958",
    "materia": null,
    "perfis": [
@@ -7414,7 +8126,7 @@
     "https://thumb.mais.uol.com.br/17430058.jpg"
    ],
    "videoId": "17430058",
-   "duracao": null,
+   "duracao": "0:21",
    "url": "https://www.uol.com.br/flash?c=6b109101c8e22831bff739f1",
    "materia": null,
    "perfis": [
@@ -7461,7 +8173,7 @@
     "https://thumb.mais.uol.com.br/17430054.jpg"
    ],
    "videoId": "17430054",
-   "duracao": null,
+   "duracao": "0:55",
    "url": "https://www.uol.com.br/flash?c=6b108f9c17267aa9ef498952",
    "materia": null,
    "perfis": [
@@ -7553,7 +8265,7 @@
     "https://thumb.mais.uol.com.br/17430044.jpg"
    ],
    "videoId": "17430044",
-   "duracao": null,
+   "duracao": "2:14",
    "url": "https://www.uol.com.br/flash?c=6b108a8f415fd367e5726f48",
    "materia": null,
    "perfis": [
@@ -7597,7 +8309,7 @@
     "https://thumb.mais.uol.com.br/17430040.jpg"
    ],
    "videoId": "17430040",
-   "duracao": null,
+   "duracao": "1:27",
    "url": "https://www.uol.com.br/flash?c=6b10862d6d83aa31a985bd90",
    "materia": null,
    "perfis": [
@@ -7617,7 +8329,7 @@
     "https://thumb.mais.uol.com.br/17430039.jpg"
    ],
    "videoId": "17430039",
-   "duracao": null,
+   "duracao": "1:09",
    "url": "https://www.uol.com.br/flash?c=6b10858d5567c29f29d9517f",
    "materia": null,
    "perfis": [
@@ -7663,7 +8375,7 @@
     "https://thumb.mais.uol.com.br/17430056.jpg"
    ],
    "videoId": "17430056",
-   "duracao": null,
+   "duracao": "2:43",
    "url": "https://www.uol.com.br/flash?c=6b1084cbb34c8364ea2647d4",
    "materia": null,
    "perfis": [
