@@ -1,6 +1,283 @@
 {
  "posts": [
   {
+   "id": "6b14d828415fd30251727965",
+   "tipo": "video",
+   "titulo": "The Strokes fecha o primeiro dia do Primavera Sound sem medo dos hits",
+   "publicado": "2026-12-06T03:36:08.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431383.jpg"
+   ],
+   "videoId": "17431383",
+   "duracao": "1:22",
+   "url": "https://www.uol.com.br/flash?c=6b14d828415fd30251727965",
+   "materia": null,
+   "perfis": [
+    "Shows e Festivais",
+    "Música",
+    "Toca",
+    "Notícias",
+    "Splash"
+   ],
+   "comentariosId": "21112203",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b14d4a4458023162985f7ab",
+   "tipo": "video",
+   "titulo": "The Strokes puxa coro de 'Viva Lula!' e dedica 'Going Shopping' ao presidente no Primavera Sound",
+   "publicado": "2026-12-06T03:21:08.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431382.jpg"
+   ],
+   "videoId": "17431382",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14d4a4458023162985f7ab",
+   "materia": null,
+   "perfis": [
+    "Shows e Festivais",
+    "Música",
+    "Toca",
+    "Notícias",
+    "Splash"
+   ],
+   "comentariosId": "21112202",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b14c9963f416363ce8d5cb0",
+   "tipo": "video",
+   "titulo": "Nathalia Dill sobre fantasma em Quem Ama Cuida: ?As aparições são muito fortes e movimentam a trama?",
+   "publicado": "2026-12-06T02:33:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431380.jpg"
+   ],
+   "videoId": "17431380",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14c9963f416363ce8d5cb0",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21112201",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b14bc4713203f2f56146a57",
+   "tipo": "video",
+   "titulo": "O que esperar de Tempesta e Soldier Boy na série derivada de ?The Boys?",
+   "publicado": "2026-12-06T01:37:11.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431377.jpg"
+   ],
+   "videoId": "17431377",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14bc4713203f2f56146a57",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21112188",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b14bbfd3f416393258d5ca7",
+   "tipo": "video",
+   "titulo": "Lily Allen transforma DR em espetáculo no Primavera Sound SP",
+   "publicado": "2026-12-06T01:35:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431376.jpg"
+   ],
+   "videoId": "17431376",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14bbfd3f416393258d5ca7",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21112189",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b14b8e4415fd380d4727948",
+   "tipo": "carousel",
+   "titulo": "Santarém (PA) tem mais de 400 casos de intoxicação por fumaça de queimadas",
+   "publicado": "2026-12-06T01:22:44.000Z",
+   "legenda": "Santarém (PA) já soma 434 casos de intoxicação por fumaça de queimadas neste ano. Só na sexta-feira (4), foram 42 novos atendimentos, e uma pessoa está internada.\nOs registros cresceram ao longo da semana: na quarta-feira (2), eram 276 casos. Em um único dia, a cidade contabilizou 58 ocorrências ligadas à exposição à fumaça.\nA qualidade do ar segue ruim, com índice médio de 98,31 pontos e pico de 187. As aulas presenciais da rede municipal foram suspensas até 11 de dezembro, com reavaliação prevista.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/06/uol-flash-1796520147755_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/06/uol-flash-1796520147679_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d8/2026/12/06/uol-flash-1796520147759_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/30/2026/12/06/uol-flash-1796520148308_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14b8e4415fd380d4727948",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21112186",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b14b0423f4163a1b98d5c8a",
+   "tipo": "carousel",
+   "titulo": "Torcedores de Grêmio e Palmeiras fazem festa em Brasília antes da final da Copa do Brasil; veja",
+   "publicado": "2026-12-06T00:45:54.000Z",
+   "legenda": "Brasília virou ponto de encontro de torcedores de Grêmio e Palmeiras antes da final da Copa do Brasil, com clima de festa nas ruas na véspera da decisão.\nAs duas torcidas se reuniram durante a noite, com cantos e instrumentos, enquanto a cidade recebia quem chegou pra acompanhar a partida.\nA final coloca frente a frente Grêmio FBPA e Palmeiras, e a movimentação fora do estádio já dá o tom do tamanho da expectativa pro jogo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/92/2026/12/06/torcidas-de-gremio-e-palmeiras-fazem-festa-antes-de-decisao-da-copa-do-brasil-1796519445425_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14b0423f4163a1b98d5c8a",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21112174",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b14ab9417267aff6d499251",
+   "tipo": "video",
+   "titulo": "FKA Twigs chama bailarinos de ballroom brasileiros no Primavera Sound SP",
+   "publicado": "2026-12-06T00:25:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431371.jpg"
+   ],
+   "videoId": "17431371",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14ab9417267aff6d499251",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21112164",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b14a78bf9adc369c6318673",
+   "tipo": "video",
+   "titulo": "Após cancelar vinda à CCXP, Stallone manda mensagem aos brasileiros",
+   "publicado": "2026-12-06T00:08:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431367.jpg"
+   ],
+   "videoId": "17431367",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14a78bf9adc369c6318673",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21112187",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b14a08f34b6651750d0f69e",
+   "tipo": "carousel",
+   "titulo": "Bolsonaro recebe alta hospitalar no DF",
+   "publicado": "2026-12-05T23:38:55.000Z",
+   "legenda": "Bolsonaro recebeu alta hospitalar no DF depois de 16 dias internado, segundo o Hospital DF Star.\nDe acordo com o hospital, o ex-presidente estava internado desde 20 de novembro e vai continuar o tratamento em casa.\nMais cedo, Michelle Bolsonaro tinha antecipado que Jair estava recuperado e pronto pra voltar pra casa.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/05/jair-bolsonaro-recebe-alta-apos-16-dias-internado-1796513925533_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2e/2026/12/05/jair-bolsonaro-recebe-alta-apos-16-dias-internado-1796513925765_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14a08f34b6651750d0f69e",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/bolsonaro-recebe-alta-hospitalar-apos-15-dias-internado.ghtm",
+   "perfis": [
+    "Política"
+   ],
+   "comentariosId": "21112144",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b14a0583f41638f8c8d5c77",
+   "tipo": "carousel",
+   "titulo": "Fundação FHC critica projeto de lei que muda regra de agências reguladoras",
+   "publicado": "2026-12-05T23:38:00.000Z",
+   "legenda": "A Fundação FHC criticou um projeto de lei que muda a regra de quarentena pra políticos assumirem cargos em agências reguladoras e disse ver risco de perda de independência dessas instituições.\nPela regra atual, a quarentena é de 3 anos. Um projeto aprovado na Câmara em 2022 reduz o prazo pra 30 dias; a proposta é de Celina Leão (PP), atual governadora do DF.\nNo Senado, a relatora Eliziane Gama propôs quarentena de 3 meses, e a oposição defende ao menos 6. A fundação alerta pra riscos à fiscalização, à segurança jurídica e à atração de investimentos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a5/2026/12/05/uol-flash-1796513862244_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/05/uol-flash-1796513862239_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/05/uol-flash-1796513862238_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/09/2026/12/05/uol-flash-1796513862938_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/12/05/uol-flash-1796513863107_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14a0583f41638f8c8d5c77",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21112142",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b14a00bc8e228aab7f73b5d",
+   "tipo": "video",
+   "titulo": "Carrinho de golf e dinheiro pro ar: Samuel L. Jackson chega no estilo ?Frisco King? à CCXP",
+   "publicado": "2026-12-05T23:36:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431363.jpg"
+   ],
+   "videoId": "17431363",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b14a00bc8e228aab7f73b5d",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21112143",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b1497db17267a010849923b",
+   "tipo": "carousel",
+   "titulo": "Ceni, Denílson, Paquetá e mais: os famosos que foram ver Federer x Fonseca",
+   "publicado": "2026-12-05T23:01:47.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1497db17267a010849923b",
+   "materia": null,
+   "perfis": [
+    "Tênis",
+    "Esporte"
+   ],
+   "comentariosId": "21112175",
+   "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
    "id": "6b149767415fd37cf172791a",
    "tipo": "video",
    "titulo": "Los Thuthanaka estreia no Brasil e agita Primavera Sound São Paulo",
@@ -10,7 +287,7 @@
     "https://thumb.mais.uol.com.br/17431360.jpg"
    ],
    "videoId": "17431360",
-   "duracao": null,
+   "duracao": "0:56",
    "url": "https://www.uol.com.br/flash?c=6b149767415fd37cf172791a",
    "materia": null,
    "perfis": [
@@ -32,7 +309,7 @@
     "https://thumb.mais.uol.com.br/17431358.jpg"
    ],
    "videoId": "17431358",
-   "duracao": null,
+   "duracao": "1:39",
    "url": "https://www.uol.com.br/flash?c=6b1493a517267abf33499235",
    "materia": null,
    "perfis": [
@@ -53,7 +330,7 @@
     "https://thumb.mais.uol.com.br/17431354.jpg"
    ],
    "videoId": "17431354",
-   "duracao": null,
+   "duracao": "2:25",
    "url": "https://www.uol.com.br/flash?c=6b148e5e13203f8461146a4f",
    "materia": null,
    "perfis": [
@@ -73,7 +350,7 @@
     "https://thumb.mais.uol.com.br/17431357.jpg"
    ],
    "videoId": "17431357",
-   "duracao": null,
+   "duracao": "1:08",
    "url": "https://www.uol.com.br/flash?c=6b148e3817267af82549922d",
    "materia": null,
    "perfis": [
@@ -108,7 +385,7 @@
    "tipo": "carousel",
    "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras",
    "publicado": "2026-12-05T21:55:51.000Z",
-   "legenda": "Lula retirou uma lesão no braço e passou por uma cirurgia nas pálpebras em São Paulo.\nSegundo a equipe médica, o presidente retirou uma lesão basocelular no braço direito. A cirurgia aconteceu no Hospital Sírio-Libanês.\nDe acordo com os médicos, os dois procedimentos foram feitos sem intercorrências.",
+   "legenda": "Lula retirou uma lesão no braço e passou por cirurgia nas pálpebras em SP.\nSegundo a equipe médica, o presidente retirou uma lesão basocelular no braço direito. A cirurgia aconteceu hoje no Hospital Sírio-Libanês.\nEle ainda foi submetido a outro procedimento nas pálpebras. De acordo com os médicos, as duas operações aconteceram sem intercorrências.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/d4/2026/12/05/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-1796507727391_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/bb/2026/12/05/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-1796507728162_v2_1080x1350.png"
@@ -133,7 +410,7 @@
     "https://thumb.mais.uol.com.br/17431349.jpg"
    ],
    "videoId": "17431349",
-   "duracao": null,
+   "duracao": "0:57",
    "url": "https://www.uol.com.br/flash?c=6b1486df34b665205cd0f67b",
    "materia": null,
    "perfis": [
@@ -154,7 +431,7 @@
     "https://thumb.mais.uol.com.br/17431347.jpg"
    ],
    "videoId": "17431347",
-   "duracao": null,
+   "duracao": "1:39",
    "url": "https://www.uol.com.br/flash?c=6b14820234b6657853d0f675",
    "materia": null,
    "perfis": [
@@ -176,7 +453,7 @@
     "https://thumb.mais.uol.com.br/17431345.jpg"
    ],
    "videoId": "17431345",
-   "duracao": null,
+   "duracao": "0:38",
    "url": "https://www.uol.com.br/flash?c=6b1480563f41630a4b8d5c57",
    "materia": null,
    "perfis": [
@@ -197,7 +474,7 @@
     "https://thumb.mais.uol.com.br/17431344.jpg"
    ],
    "videoId": "17431344",
-   "duracao": null,
+   "duracao": "1:26",
    "url": "https://www.uol.com.br/flash?c=6b148031f9adc3358b31866f",
    "materia": null,
    "perfis": [
@@ -282,7 +559,7 @@
    "tipo": "carousel",
    "titulo": "Ex-major do Exército dos EUA é fuzilado por atentado a base militar",
    "publicado": "2026-12-05T20:29:23.000Z",
-   "legenda": "Nidal Hasan, ex-major do Exército dos EUA, foi executado por fuzilamento na base militar de Fort Hood, no Texas, depois que a Justiça e a Suprema Corte dos EUA rejeitaram recursos da defesa.\nEle foi fuzilado na mesma base onde matou 13 pessoas a tiros em 2009. Na véspera da execução, a defesa protocolou um novo recurso, que também foi negado pela Justiça.\nAntes do ato, o Exército informou que um pelotão de soldados da base atiraria contra Hasan e que cerca de 70 testemunhas, incluindo parentes das vítimas e sobreviventes, poderiam acompanhar.",
+   "legenda": "O ex-major do Exército dos EUA Nidal Hasan foi executado por fuzilamento na base militar de Fort Hood, no Texas, depois que a Justiça e a Suprema Corte dos EUA rejeitaram recursos da defesa.\nSegundo as informações divulgadas, ele foi fuzilado na mesma base onde matou 13 pessoas a tiros em 2009. Na véspera, a defesa protocolou um novo recurso, que também foi negado.\nAntes da execução, o Exército informou que um pelotão de soldados da base atiraria contra Hasan e que cerca de 70 testemunhas, incluindo parentes das vítimas e sobreviventes, poderiam acompanhar.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/27/2026/12/05/ex-major-do-exercito-dos-eua-e-fuzilado-por-atentado-a-base-militar-1796502546202_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/2a/2026/12/05/ex-major-do-exercito-dos-eua-e-fuzilado-por-atentado-a-base-militar-1796502544569_v2_1080x1350.png",
@@ -350,7 +627,7 @@
    "tipo": "carousel",
    "titulo": "Atriz relata agressões e desmaios provocados por ex-namorado",
    "publicado": "2026-12-05T19:28:06.000Z",
-   "legenda": "A atriz Camila Jeronymo relatou que sofreu pelo menos sete horas de agressões dentro do próprio apartamento, em São Paulo, e teve quatro desmaios provocados pelo ex-namorado.\nSegundo o relato, o agressor é o advogado e lutador de jiu-jitsu Vander Gaeta. Camila diz que as agressões começaram depois que ele exigiu dinheiro pra apostas online.\nCamila afirmou: \"Eu preciso de R$ 2.000 agora. Se você não me der esses R$ 2.000, vou começar a te agredir\". Ela também disse que foi mantida em cárcere privado e sofreu golpes de jiu-jitsu.",
+   "legenda": "A atriz Camila Jeronymo diz que foi vítima de pelo menos 7 horas de agressões dentro do próprio apartamento em São Paulo, em novembro, e que teve 4 desmaios provocados pelo ex-namorado.\nSegundo o relato, o advogado e lutador de jiu-jitsu Vander Gaeta exigiu dinheiro pra apostas online antes de atacá-la e a vítima afirma que foi mantida em cárcere privado e sofreu golpes de jiu-jitsu.\nCamila diz que ele afirmou: \"eu preciso de R$ 2.000 agora. Se você não me der esses R$ 2.000, vou começar a te agredir\". Ele foi preso em flagrante, e a investigação aponta registros anteriores de violência doméstica.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/c5/2026/12/05/atriz-relata-agressoes-e-desmaios-provocados-por-ex-namorado-1796499083400_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/84/2026/12/05/atriz-relata-agressoes-e-desmaios-provocados-por-ex-namorado-1796499081505_v2_1080x1350.png",
@@ -402,7 +679,7 @@
     "https://thumb.mais.uol.com.br/17431326.jpg"
    ],
    "videoId": "17431326",
-   "duracao": null,
+   "duracao": "0:17",
    "url": "https://www.uol.com.br/flash?c=6b146106415fd303ec7278d2",
    "materia": null,
    "perfis": [
@@ -422,7 +699,7 @@
     "https://thumb.mais.uol.com.br/17431324.jpg"
    ],
    "videoId": "17431324",
-   "duracao": null,
+   "duracao": "0:30",
    "url": "https://www.uol.com.br/flash?c=6b145bfc415fd36cc67278cf",
    "materia": null,
    "perfis": [
@@ -461,7 +738,7 @@
     "https://thumb.mais.uol.com.br/17431323.jpg"
    ],
    "videoId": "17431323",
-   "duracao": null,
+   "duracao": "1:45",
    "url": "https://www.uol.com.br/flash?c=6b145b4945802366dd85f78c",
    "materia": null,
    "perfis": [
@@ -476,7 +753,7 @@
    "tipo": "carousel",
    "titulo": "GP de Abu Dhabi: Hadjar conquista sua primeira pole; brasileiros enfrentam dificuldades",
    "publicado": "2026-12-05T18:42:06.000Z",
-   "legenda": "Isack Hadjar conquista sua primeira pole no GP de Abu Dhabi. No grid de largada, ele vai dividir a primeira fila com Kimi Antonelli.\nGeorge Russell sai em 3º, seguido por Max Verstappen em 4º e Oscar Piastri em 5º. Lewis Hamilton larga em 6º, com Lando Norris em 7º e Charles Leclerc em 8º.\nEntre os brasileiros, Gabriel Bortoleto vai largar em 16º e Rafael Câmara em 18º. Fernando Alonso aparece em 19º, e Valtteri Bottas e Sergio Perez fecham o grid em 21º e 22º.",
+   "legenda": "No GP de Abu Dhabi, Isack Hadjar conquista sua primeira pole position na Fórmula 1, enquanto os brasileiros largam mais atrás no grid.\nA primeira fila tem Kimi Antonelli em 2º, com George Russell em 3º. Max Verstappen sai em 4º, e Oscar Piastri completa o top 5.\nGabriel Bortoleto vai largar em 16º, e Rafael Câmara em 18º. Lewis Hamilton aparece em 6º, seguido por Lando Norris em 7º e Charles Leclerc em 8º.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/05/1-1796496102544_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/1b/2026/12/05/2-1796496103311_v2_1080x1350.png",
@@ -556,7 +833,7 @@
     "https://thumb.mais.uol.com.br/17431320.jpg"
    ],
    "videoId": "17431320",
-   "duracao": null,
+   "duracao": "1:08",
    "url": "https://www.uol.com.br/flash?c=6b14578817267a4d8d4991ec",
    "materia": null,
    "perfis": [
@@ -598,7 +875,7 @@
     "https://thumb.mais.uol.com.br/17431318.jpg"
    ],
    "videoId": "17431318",
-   "duracao": null,
+   "duracao": "2:22",
    "url": "https://www.uol.com.br/flash?c=6b1453c3415fd39bb97278b7",
    "materia": null,
    "perfis": [
@@ -618,7 +895,7 @@
     "https://thumb.mais.uol.com.br/17431317.jpg"
    ],
    "videoId": "17431317",
-   "duracao": null,
+   "duracao": "0:38",
    "url": "https://www.uol.com.br/flash?c=6b144d2513203fd176146a40",
    "materia": null,
    "perfis": [
@@ -662,7 +939,7 @@
     "https://thumb.mais.uol.com.br/17431315.jpg"
    ],
    "videoId": "17431315",
-   "duracao": null,
+   "duracao": "0:53",
    "url": "https://www.uol.com.br/flash?c=6b1447f9f9adc385c6318652",
    "materia": null,
    "perfis": [
@@ -682,7 +959,7 @@
     "https://thumb.mais.uol.com.br/17431311.jpg"
    ],
    "videoId": "17431311",
-   "duracao": null,
+   "duracao": "1:42",
    "url": "https://www.uol.com.br/flash?c=6b1441e7415fd34a617278a2",
    "materia": null,
    "perfis": [
@@ -807,7 +1084,7 @@
     "https://thumb.mais.uol.com.br/17431299.jpg"
    ],
    "videoId": "17431299",
-   "duracao": null,
+   "duracao": "0:22",
    "url": "https://www.uol.com.br/flash?c=6b1434e93f4163041a8d5bea",
    "materia": null,
    "perfis": [
@@ -8396,7 +8673,7 @@
     "https://thumb.mais.uol.com.br/17430036.jpg"
    ],
    "videoId": "17430036",
-   "duracao": null,
+   "duracao": "0:53",
    "url": "https://www.uol.com.br/flash?c=6b1083d8e7fe51fd1369d822",
    "materia": null,
    "perfis": [
@@ -8447,7 +8724,7 @@
     "https://thumb.mais.uol.com.br/17430025.jpg"
    ],
    "videoId": "17430025",
-   "duracao": null,
+   "duracao": "1:51",
    "url": "https://www.uol.com.br/flash?c=6b107cbde7fe51e2c469d812",
    "materia": null,
    "perfis": [
@@ -8491,7 +8768,7 @@
     "https://thumb.mais.uol.com.br/17430023.jpg"
    ],
    "videoId": "17430023",
-   "duracao": null,
+   "duracao": "1:01",
    "url": "https://www.uol.com.br/flash?c=6b107b774c397fdd0f006545",
    "materia": null,
    "perfis": [
@@ -8511,7 +8788,7 @@
     "https://thumb.mais.uol.com.br/17430022.jpg"
    ],
    "videoId": "17430022",
-   "duracao": null,
+   "duracao": "1:15",
    "url": "https://www.uol.com.br/flash?c=6b107a1eb34c8373a22647d1",
    "materia": null,
    "perfis": [
@@ -8532,7 +8809,7 @@
     "https://thumb.mais.uol.com.br/17430020.jpg"
    ],
    "videoId": "17430020",
-   "duracao": null,
+   "duracao": "2:59",
    "url": "https://www.uol.com.br/flash?c=6b10777ae7fe5148a169d804",
    "materia": null,
    "perfis": [
@@ -8575,7 +8852,7 @@
     "https://thumb.mais.uol.com.br/17430018.jpg"
    ],
    "videoId": "17430018",
-   "duracao": null,
+   "duracao": "0:37",
    "url": "https://www.uol.com.br/flash?c=6b1075cc4c397f270600653c",
    "materia": null,
    "perfis": [
@@ -8595,7 +8872,7 @@
     "https://thumb.mais.uol.com.br/17430004.jpg"
    ],
    "videoId": "17430004",
-   "duracao": null,
+   "duracao": "0:38",
    "url": "https://www.uol.com.br/flash?c=6b106caa8c36eb01292fdef7",
    "materia": null,
    "perfis": [
@@ -8638,7 +8915,7 @@
     "https://thumb.mais.uol.com.br/17429991.jpg"
    ],
    "videoId": "17429991",
-   "duracao": null,
+   "duracao": "1:11",
    "url": "https://www.uol.com.br/flash?c=6b1066cd4c397f9fed006516",
    "materia": null,
    "perfis": [
@@ -8682,7 +8959,7 @@
     "https://thumb.mais.uol.com.br/17429982.jpg"
    ],
    "videoId": "17429982",
-   "duracao": null,
+   "duracao": "1:32",
    "url": "https://www.uol.com.br/flash?c=6b1063056d83aa96a285bd4c",
    "materia": null,
    "perfis": [
@@ -8703,7 +8980,7 @@
     "https://thumb.mais.uol.com.br/17429979.jpg"
    ],
    "videoId": "17429979",
-   "duracao": null,
+   "duracao": "1:38",
    "url": "https://www.uol.com.br/flash?c=6b106109b34c8354db2647bf",
    "materia": null,
    "perfis": [
@@ -8722,7 +8999,7 @@
     "https://thumb.mais.uol.com.br/17429978.jpg"
    ],
    "videoId": "17429978",
-   "duracao": null,
+   "duracao": "1:24",
    "url": "https://www.uol.com.br/flash?c=6b1060ac5567c26d43d950fc",
    "materia": null,
    "perfis": [
@@ -8789,7 +9066,7 @@
     "https://thumb.mais.uol.com.br/17429976.jpg"
    ],
    "videoId": "17429976",
-   "duracao": null,
+   "duracao": "2:03",
    "url": "https://www.uol.com.br/flash?c=6b105cf5b34c8351d22647ba",
    "materia": null,
    "perfis": [
@@ -8860,7 +9137,7 @@
     "https://thumb.mais.uol.com.br/17429972.jpg"
    ],
    "videoId": "17429972",
-   "duracao": null,
+   "duracao": "0:55",
    "url": "https://www.uol.com.br/flash?c=6b105a344c397fde910064d4",
    "materia": null,
    "perfis": [
@@ -8898,7 +9175,7 @@
     "https://thumb.mais.uol.com.br/17429970.jpg"
    ],
    "videoId": "17429970",
-   "duracao": null,
+   "duracao": "0:43",
    "url": "https://www.uol.com.br/flash?c=6b10576a8c36ebbe6a2fdee3",
    "materia": null,
    "perfis": [
@@ -8942,7 +9219,7 @@
     "https://thumb.mais.uol.com.br/17429969.jpg"
    ],
    "videoId": "17429969",
-   "duracao": null,
+   "duracao": "1:48",
    "url": "https://www.uol.com.br/flash?c=6b1053aa5567c26ee8d950d0",
    "materia": null,
    "perfis": [
@@ -8982,7 +9259,7 @@
     "https://thumb.mais.uol.com.br/17429968.jpg"
    ],
    "videoId": "17429968",
-   "duracao": null,
+   "duracao": "2:12",
    "url": "https://www.uol.com.br/flash?c=6b104fddb34c83513b2647a9",
    "materia": null,
    "perfis": [
@@ -9056,7 +9333,7 @@
     "https://thumb.mais.uol.com.br/17429964.jpg"
    ],
    "videoId": "17429964",
-   "duracao": null,
+   "duracao": "1:55",
    "url": "https://www.uol.com.br/flash?c=6b104b1f43decf709fcf614a",
    "materia": null,
    "perfis": [
@@ -9078,7 +9355,7 @@
     "https://thumb.mais.uol.com.br/17429963.jpg"
    ],
    "videoId": "17429963",
-   "duracao": null,
+   "duracao": "2:50",
    "url": "https://www.uol.com.br/flash?c=6b10498f5567c27f2fd950ad",
    "materia": null,
    "perfis": [
@@ -9099,7 +9376,7 @@
     "https://thumb.mais.uol.com.br/17429961.jpg"
    ],
    "videoId": "17429961",
-   "duracao": null,
+   "duracao": "2:42",
    "url": "https://www.uol.com.br/flash?c=6b10475e4c397fead0006497",
    "materia": null,
    "perfis": [
@@ -9145,7 +9422,7 @@
     "https://thumb.mais.uol.com.br/17429959.jpg"
    ],
    "videoId": "17429959",
-   "duracao": null,
+   "duracao": "2:19",
    "url": "https://www.uol.com.br/flash?c=6b1046d24c397f1964006492",
    "materia": null,
    "perfis": [
