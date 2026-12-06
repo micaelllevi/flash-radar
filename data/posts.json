@@ -1,6 +1,696 @@
 {
  "posts": [
   {
+   "id": "6b15c83f3f416369a08d5d9c",
+   "tipo": "video",
+   "titulo": "Gaby Amarantos homenageia brigadistas em ação contra fogo no norte: ?Incêndios criminosos?",
+   "publicado": "2026-12-06T20:40:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431479.jpg"
+   ],
+   "videoId": "17431479",
+   "duracao": "1:09",
+   "url": "https://www.uol.com.br/flash?c=6b15c83f3f416369a08d5d9c",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21112839",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15c41bf9adc36cb131869a",
+   "tipo": "video",
+   "titulo": "Marta é ovacionada na CCXP e se emociona ao falar de filme biográfico",
+   "publicado": "2026-12-06T20:22:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431472.jpg"
+   ],
+   "videoId": "17431472",
+   "duracao": "1:21",
+   "url": "https://www.uol.com.br/flash?c=6b15c41bf9adc36cb131869a",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21112821",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15c3c634b6657bb5d0f791",
+   "tipo": "carousel",
+   "titulo": "Ataque a tiros durante festa deixa dois mortos e cancela shows na Bahia",
+   "publicado": "2026-12-06T20:21:26.000Z",
+   "legenda": "Um ataque a tiros durante a Festa de Dezembro, em Antas (BA), deixou dois mortos e ao menos quatro feridos. Os disparos aconteceram na madrugada deste domingo (6), durante show da banda Forró da Ilha.\nAs vítimas foram identificadas como Marcos Iure Santana Oliveira, de 20 anos, e Douglas Alves de Santana Matos, de 43. Há divergência sobre o número de feridos: a polícia fala em seis, e a prefeitura cita quatro.\nA prefeitura cancelou os shows deste domingo, decretou três dias de luto e disse que a festa vai ser remarcada conforme a disponibilidade dos artistas, entre eles Zé Vaqueiro e Devinho Novaes.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/06/uol-flash-1796588691352_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fa/2026/12/06/uol-flash-1796588691150_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2026/12/06/uol-flash-1796588691199_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6c/2026/12/06/uol-flash-1796588691798_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15c3c634b6657bb5d0f791",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21112820",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15c03c3f416384828d5d90",
+   "tipo": "video",
+   "titulo": "Débora Falabella recria meme icônico de 'Avenida Brasil': 'Me serve, v*dia'",
+   "publicado": "2026-12-06T20:06:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431467.jpg"
+   ],
+   "videoId": "17431467",
+   "duracao": "0:43",
+   "url": "https://www.uol.com.br/flash?c=6b15c03c3f416384828d5d90",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21112819",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15bca634b665f2f4d0f78a",
+   "tipo": "video",
+   "titulo": "Nina e Carminha surgem em teaser inédito de Avenida Brasil 2 na CCXP",
+   "publicado": "2026-12-06T19:51:02.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431461.jpg"
+   ],
+   "videoId": "17431461",
+   "duracao": "0:57",
+   "url": "https://www.uol.com.br/flash?c=6b15bca634b665f2f4d0f78a",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": "21112801",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15bbf934b665705ad0f787",
+   "tipo": "carousel",
+   "titulo": "Diretor da CIA confirma que amante do CEO da Nvidia atuava como espiã chinesa",
+   "publicado": "2026-12-06T19:48:09.000Z",
+   "legenda": "O diretor da CIA, John Ratcliffe, disse que a amante do CEO da Nvidia, Jensen Huang, atuava como espiã chinesa e tinha ligações com a inteligência da China.\nSegundo o The New York Times, Alice Huang manteve contato com o Ministério da Segurança do Estado chinês e teria repassado informações à agência de espionagem.\nA CIA diz que monitorou as atividades da empresária e tentativas da China de obter chips avançados da Nvidia. Ratcliffe afirmou que Huang deveria ter informado às autoridades sobre o relacionamento.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/06/uol-flash-1796586660606_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/48/2026/12/06/uol-flash-1796586660584_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c4/2026/12/06/uol-flash-1796586660475_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/06/uol-flash-1796586662789_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/06/uol-flash-1796586662968_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/06/uol-flash-1796586662909_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15bbf934b665705ad0f787",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21112800",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15bbb513203f87d4146a74",
+   "tipo": "video",
+   "titulo": "\"Hora do Lobo\": Lobo-guará faz visita noturna à igreja em Minas Gerais",
+   "publicado": "2026-12-06T19:47:01.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431463.jpg"
+   ],
+   "videoId": "17431463",
+   "duracao": "0:32",
+   "url": "https://www.uol.com.br/flash?c=6b15bbb513203f87d4146a74",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21112805",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15b995415fd339bf727a1e",
+   "tipo": "carousel",
+   "titulo": "Mascote da Copa Feminina é apresentada durante a CCXP; veja",
+   "publicado": "2026-12-06T19:37:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/84/2026/12/06/zanara-1796586229924_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15b995415fd339bf727a1e",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte",
+    "Splash"
+   ],
+   "comentariosId": "21112795",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15b7d217267a8b26499329",
+   "tipo": "carousel",
+   "titulo": "Mulheres são presas por roubo de carro e 4 Lulus da Pomerânia no RJ",
+   "publicado": "2026-12-06T19:30:26.000Z",
+   "legenda": "A polícia prendeu duas mulheres suspeitas de participação em um roubo a residência e extorsão em Araruama, no Rio de Janeiro. Entre os itens levados estavam um carro e quatro cães da raça Lulu da Pomerânia.\nSegundo a polícia, também foram roubados equipamentos eletrônicos e duas impressoras 3D. O crime aconteceu em 17 de agosto, e as suspeitas foram presas no dia 2 de dezembro.\nDurante as diligências, os policiais recuperaram os quatro cães em Duque de Caxias e prenderam em flagrante um homem suspeito de receptação, que mantinha os animais pra venda. Parte dos bens foi anunciada na internet.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/be/2026/12/06/mulheres-sao-presas-por-roubo-de-carro-e-4-lulus-da-pomerania-no-rj-1796585406331_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/06/mulheres-sao-presas-por-roubo-de-carro-e-4-lulus-da-pomerania-no-rj-1796585405881_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/06/mulheres-sao-presas-por-roubo-de-carro-e-4-lulus-da-pomerania-no-rj-1796585405938_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/06/mulheres-sao-presas-por-roubo-de-carro-e-4-lulus-da-pomerania-no-rj-1796585405722_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15b7d217267a8b26499329",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/06/mulheres-sao-presas-por-roubo-de-carro-e-4-lulus-da-pomerania-em-casa-no-rj.ghtm",
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21112786",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15b30b34b66551aed0f77f",
+   "tipo": "video",
+   "titulo": "Qual é a mistura mais original do Primavera Sound? Público responde",
+   "publicado": "2026-12-06T19:10:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431455.jpg"
+   ],
+   "videoId": "17431455",
+   "duracao": "2:52",
+   "url": "https://www.uol.com.br/flash?c=6b15b30b34b66551aed0f77f",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21112774",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15b11334b6655c5ad0f77a",
+   "tipo": "video",
+   "titulo": "Primavera Sound SP conquista com novidades e nostalgias no primeiro dia",
+   "publicado": "2026-12-06T19:01:39.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431454.jpg"
+   ],
+   "videoId": "17431454",
+   "duracao": "2:12",
+   "url": "https://www.uol.com.br/flash?c=6b15b11334b6655c5ad0f77a",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21112765",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15b0e013203fe1ff146a72",
+   "tipo": "carousel",
+   "titulo": "Dos EUA, Flávio indicou R$ 39 mi para militares e forças de segurança do RJ",
+   "publicado": "2026-12-06T19:00:48.000Z",
+   "legenda": "Dos Estados Unidos, Flávio Bolsonaro indicou R$ 39 milhões em emendas para militares e forças de segurança do Rio de Janeiro, dentro do conjunto de recursos pro Orçamento de 2027.\nNo total, ele indicou R$ 79,4 milhões. Desse valor, R$ 20,9 milhões foram reservados pras polícias Civil e Militar, com previsão de financiar itens como armas, drones, coletes balísticos e viaturas.\nOutros R$ 16,4 milhões foram destinados às Forças Armadas, com parte do dinheiro prevendo investimentos em hospitais militares e na estrutura da Marinha, do Exército e da Aeronáutica.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/27/2026/12/06/uol-flash-1796583884281_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/06/uol-flash-1796583884365_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/44/2026/12/06/uol-flash-1796583884355_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/50/2026/12/06/uol-flash-1796583885427_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a9/2026/12/06/uol-flash-1796583885526_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6b/2026/12/06/uol-flash-1796583885533_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15b0e013203fe1ff146a72",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21112764",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15adf03f416383fd8d5d69",
+   "tipo": "carousel",
+   "titulo": "Ana Castela e Jon Vlogs são vistos em clima íntimo em festa de casamento",
+   "publicado": "2026-12-06T18:48:16.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4c/2026/12/06/ana-castela-e-jon-vlogs-sao-vistos-em-clima-intimo-em-festa-de-casamento-1796582877900_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/06/ana-castela-e-jon-vlogs-sao-vistos-em-clima-intimo-em-festa-de-casamento-1796582877728_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/06/ana-castela-e-jon-vlogs-sao-vistos-em-clima-intimo-em-festa-de-casamento-1796582877301_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15adf03f416383fd8d5d69",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/06/ana-castela-e-john-vlogs-sao-vistos-em-clima-intimo-em-festa-de-casamento.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21112783",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15ad88415fd31ced7279ff",
+   "tipo": "video",
+   "titulo": "The Strokes: o headliner millennial que levou a gen-z pro Primavera Sound",
+   "publicado": "2026-12-06T18:46:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431453.jpg"
+   ],
+   "videoId": "17431453",
+   "duracao": "1:55",
+   "url": "https://www.uol.com.br/flash?c=6b15ad88415fd31ced7279ff",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21112762",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15a8eb3f4163166e8d5d55",
+   "tipo": "carousel",
+   "titulo": "Milei acusa Lula de prejudicar Mercosul e critica encontro com líder iraniano",
+   "publicado": "2026-12-06T18:26:51.000Z",
+   "legenda": "Javier Milei voltou a criticar Lula nas redes sociais e acusou o presidente brasileiro de defender uma política protecionista que, segundo ele, prejudica o Mercosul.\nMilei também questionou o encontro de Lula com o presidente do Irã, Masoud Pezeshkian, na Turquia, e associou a reunião a atentados contra alvos israelenses e judaicos na Argentina, em 1992 e 1994.\nOs dois presidentes divergem sobre as regras comerciais do bloco: Milei defende acordos individuais, enquanto Lula prioriza negociações conjuntas e disse que o Brasil pode buscar acordos por conta própria.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/42/2026/12/06/uol-flash-1796581759201_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/06/uol-flash-1796581759398_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/26/2026/12/06/uol-flash-1796581759481_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/06/uol-flash-1796581760385_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/06/uol-flash-1796581760485_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15a8eb3f4163166e8d5d55",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21112738",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15a727415fd3e2167279f0",
+   "tipo": "carousel",
+   "titulo": "Filhos de Bolsonaro atacam aliados: 'Canalhas', 'bobinhos' e 'traíras'",
+   "publicado": "2026-12-06T18:19:19.000Z",
+   "legenda": "Filhos do ex-presidente Jair Bolsonaro fizeram postagens nas redes com críticas diretas e indiretas a ex-apoiadores, com ataques a aliados e a grupos da direita.\nSegundo as publicações, Carlos e Eduardo Bolsonaro miraram o humorista Danilo Gentili, enquanto Flávio Bolsonaro publicou um texto com reflexões sobre lealdade e ingratidão e disse que “traíras estão aí morrendo pela boca”.\nAs manifestações vieram depois de unfollows de Nikolas Ferreira (PL-MG) a Carlos, Jair Renan e Eduardo Bolsonaro. Gentili disse ao Iron Talks: “Eles queriam dar golpe de Estado desde o início. Eu nunca fui a favor disso.”",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/06/filhos-de-bolsonaro-atacam-aliados-canalhas-bobinhos-e-trairas-1796581139600_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/06/filhos-de-bolsonaro-atacam-aliados-canalhas-bobinhos-e-trairas-1796581145608_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/48/2026/12/06/filhos-de-bolsonaro-atacam-aliados-canalhas-bobinhos-e-trairas-1796581150053_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/12/06/filhos-de-bolsonaro-atacam-aliados-canalhas-bobinhos-e-trairas-1796581155493_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/06/filhos-de-bolsonaro-atacam-aliados-canalhas-bobinhos-e-trairas-1796581160790_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/41/2026/12/06/filhos-de-bolsonaro-atacam-aliados-canalhas-bobinhos-e-trairas-1796581165904_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15a727415fd3e2167279f0",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21112730",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15a5c517267a4c9549930e",
+   "tipo": "video",
+   "titulo": "O que os paulistanos acharam dos enfeites de Natal?",
+   "publicado": "2026-12-06T18:13:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431447.jpg"
+   ],
+   "videoId": "17431447",
+   "duracao": "2:48",
+   "url": "https://www.uol.com.br/flash?c=6b15a5c517267a4c9549930e",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21112734",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15a26a34b6657d13d0f765",
+   "tipo": "video",
+   "titulo": "Lula critica bets e Janones diz que vai trocar camisa do Palmeiras: 'Vai vir com patrocinador novo'",
+   "publicado": "2026-12-06T17:59:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431446.jpg"
+   ],
+   "videoId": "17431446",
+   "duracao": "1:46",
+   "url": "https://www.uol.com.br/flash?c=6b15a26a34b6657d13d0f765",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Palmeiras"
+   ],
+   "comentariosId": "21112739",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b159d8134b665bf30d0f761",
+   "tipo": "carousel",
+   "titulo": "Fundo pede despejo da Casas Bahia de seus 2 maiores centros de distribuição",
+   "publicado": "2026-12-06T17:38:09.000Z",
+   "legenda": "O fundo imobiliário Mauá Capital Logística entrou na Justiça pra pedir o despejo da Casas Bahia de três centros de distribuição e cobrar R$ 58,5 milhões em dívidas.\nO Mauá diz que esses valores não estariam sujeitos à recuperação judicial. Também afirma que o Grupo Pão de Açúcar (GPA), fiador dos contratos, se recusou a honrar garantias.\nA Casas Bahia diz que tem arcado normalmente com os aluguéis depois do pedido de recuperação judicial. A ação envolve galpões em Jundiaí (SP) e Duque de Caxias (RJ), que concentram 42% da área de armazenagem.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e6/2026/12/06/capa-1796578708110_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/22/2026/12/06/1-1796578708018_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9e/2026/12/06/2-1796578708017_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/47/2026/12/06/3-1796578708484_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b159d8134b665bf30d0f761",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/06/fundo-pede-despejo-da-casas-bahia-de-seus-2-maiores-centros-de-distribuicao.ghtm",
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21112684",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b159c80f9adc3015e31868c",
+   "tipo": "video",
+   "titulo": "Lula critica Macron e países da América Latina que são 'lambe-botas' dos EUA",
+   "publicado": "2026-12-06T17:33:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431442.jpg"
+   ],
+   "videoId": "17431442",
+   "duracao": "1:43",
+   "url": "https://www.uol.com.br/flash?c=6b159c80f9adc3015e31868c",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21112683",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15965834b665673dd0f74f",
+   "tipo": "video",
+   "titulo": "Sósia de The Rock se envolve em briga com vendedor no litoral de São Paulo",
+   "publicado": "2026-12-06T17:07:36.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431436.jpg"
+   ],
+   "videoId": "17431436",
+   "duracao": "1:32",
+   "url": "https://www.uol.com.br/flash?c=6b15965834b665673dd0f74f",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21112671",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b1588e1415fd37c517279d3",
+   "tipo": "video",
+   "titulo": "Lily Allen faz da fossa sucesso e transforma fãs em exército contra Harbour: 'Todo castigo é pouco'",
+   "publicado": "2026-12-06T16:10:09.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431423.jpg"
+   ],
+   "videoId": "17431423",
+   "duracao": "1:59",
+   "url": "https://www.uol.com.br/flash?c=6b1588e1415fd37c517279d3",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Música",
+    "Toca"
+   ],
+   "comentariosId": "21112618",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15883e34b665ebe2d0f746",
+   "tipo": "video",
+   "titulo": "Em live, Lula faz alerta, brinca sobre 'luta com Mike Tyson' e diz que não é um clone",
+   "publicado": "2026-12-06T16:07:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431424.jpg"
+   ],
+   "videoId": "17431424",
+   "duracao": "2:26",
+   "url": "https://www.uol.com.br/flash?c=6b15883e34b665ebe2d0f746",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b1584b213203f0eac146a69",
+   "tipo": "carousel",
+   "titulo": "Lei da Dosimetria: O que pode acontecer com pena de Bolsonaro?",
+   "publicado": "2026-12-06T15:52:18.000Z",
+   "legenda": "Com o STF se encaminhando pro aval à Lei da Dosimetria, pode se abrir caminho pra benefícios prisionais ao ex-presidente Jair Bolsonaro (PL), incluindo redução de pena e ida antecipada ao semiaberto.\nA pena atual é de 27 anos e 3 meses. Bolsonaro foi condenado por cinco crimes; dois deles, golpe de Estado e abolição violenta do Estado democrático de Direito, são citados como abrangidos pela lei.\nPela regra, quando os dois crimes forem cometidos no mesmo contexto, só a maior pena deve ser considerada, com acréscimo de um sexto até metade. Advogados estimam queda pra pouco mais de 19 anos; Moraes indicou margem pra manter a pena.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/06/lei-da-dosimetria-o-que-pode-acontecer-com-pena-de-bolsonaro-1796572318336_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a8/2026/12/06/lei-da-dosimetria-o-que-pode-acontecer-com-pena-de-bolsonaro-1796572321982_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/21/2026/12/06/lei-da-dosimetria-o-que-pode-acontecer-com-pena-de-bolsonaro-1796572325355_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/06/lei-da-dosimetria-o-que-pode-acontecer-com-pena-de-bolsonaro-1796572328912_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a8/2026/12/06/lei-da-dosimetria-o-que-pode-acontecer-com-pena-de-bolsonaro-1796572332444_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e8/2026/12/06/lei-da-dosimetria-o-que-pode-acontecer-com-pena-de-bolsonaro-1796572336693_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1584b213203f0eac146a69",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21112598",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b15815313203f3202146a64",
+   "tipo": "video",
+   "titulo": "Na CCXP, Otakus respondem: ser cosplayer ajuda ou atrapalha na hora da conquista?",
+   "publicado": "2026-12-06T15:37:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431420.jpg"
+   ],
+   "videoId": "17431420",
+   "duracao": "1:51",
+   "url": "https://www.uol.com.br/flash?c=6b15815313203f3202146a64",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21112595",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b157ec517267aad0c4992da",
+   "tipo": "carousel",
+   "titulo": "Sportivo Luqueño goleia Vasco e fica com o título da Libertadores de Praia",
+   "publicado": "2026-12-06T15:27:01.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b157ec517267aad0c4992da",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21112576",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b157a1734b6651a91d0f730",
+   "tipo": "carousel",
+   "titulo": "'Homem aranha é como um irmão pr mim', diz John Romita Jr.",
+   "publicado": "2026-12-06T15:07:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a6/2026/12/06/homem-aranha-e-como-um-irmao-pr-mim-diz-john-romita-jr-1796569389756_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bf/2026/12/06/homem-aranha-e-como-um-irmao-pr-mim-diz-john-romita-jr-1796569389779_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/80/2026/12/06/homem-aranha-e-como-um-irmao-pr-mim-diz-john-romita-jr-1796569389681_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/12/06/homem-aranha-e-como-um-irmao-pr-mim-diz-john-romita-jr-1796569727555_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b157a1734b6651a91d0f730",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21112575",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b1575a4c8e228bfd3f73b67",
+   "tipo": "carousel",
+   "titulo": "Adaptação em HQ de David Sala traz ecos de Gustav Klimt  e Van Gogh",
+   "publicado": "2026-12-06T14:48:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/06/adaptacao-em-hq-de-david-sala-traz-ecos-de-gustavklimt-e-vangogh-1796568486000_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a5/2026/12/06/adaptacao-em-hq-de-david-sala-traz-ecos-de-gustavklimt-e-vangogh-1796568486047_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/04/2026/12/06/adaptacao-em-hq-de-david-sala-traz-ecos-de-gustavklimt-e-vangogh-1796568486057_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/12/06/adaptacao-em-hq-de-david-sala-traz-ecos-de-gustavklimt-e-vangogh-1796568486426_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/05/2026/12/06/adaptacao-em-hq-de-david-sala-traz-ecos-de-gustavklimt-e-vangogh-1796568486474_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/06/adaptacao-em-hq-de-david-sala-traz-ecos-de-gustavklimt-e-vangogh-1796568486530_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1d/2026/12/06/adaptacao-em-hq-de-david-sala-traz-ecos-de-gustavklimt-e-vangogh-1796568486839_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1575a4c8e228bfd3f73b67",
+   "materia": null,
+   "perfis": [
+    "Livros Mudam Vidas"
+   ],
+   "comentariosId": "21112535",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "c586c5a9fd67a5709b9f727af3801e8820261206",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7179 - 06/12/2026",
+   "publicado": "2026-12-06T14:46:47.000Z",
+   "legenda": "A Quina acumulou no concurso 7179 (06/12), e o próximo prêmio está estimado em R$ 5.200.000,00, com sorteio marcado pra 07/12/2026.\nAs dezenas sorteadas foram: 16, 19, 20, 35 e 68.\nNa premiação, ninguém acertou os cinco números. Foram 39 apostas com quatro acertos (R$ 10.109,04), 3.654 com três (R$ 102,75) e 86.649 com dois (R$ 4,33). Arrecadação total: R$ 8.574.528,00.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/0b/2026/12/06/acumulou---sorteio-7179---06-12-2026-1796568372552_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e7/2026/12/06/numeros-sorteados---sorteio-7179---06-12-2026-1796568374741_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/07/2026/12/06/faixa-de-ganhadores---sorteio-7179---06-12-2026-1796568377066_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=c586c5a9fd67a5709b9f727af3801e8820261206",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21112532",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "4a6e20983fde751c609219c31c27d4d520261206",
+   "tipo": "carousel",
+   "titulo": "Resultado Mega Sena: Sorteio 3095 - 06/12/2026",
+   "publicado": "2026-12-06T14:45:51.000Z",
+   "legenda": "A Mega-Sena teve ganhador no concurso 3095 (06/12): uma aposta levou o prêmio de R$ 128.180.747,88.\nAs dezenas sorteadas foram 33, 36, 44, 46, 47 e 60. Na quina, 68 apostas ganharam R$ 38.499,07 cada.\nNa quadra, 4.579 apostas levaram R$ 816,75. A aposta vencedora da sena foi registrada em Brejo Santo (CE), e a arrecadação total foi de R$ 85.405.572,00.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/0c/2026/12/06/saiu-vencedor---sorteio-3095---06-12-2026-1796568314597_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/97/2026/12/06/numeros-sorteados---sorteio-3095---06-12-2026-1796568316971_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/44/2026/12/06/cidades-ganhadoras---sorteio-3095---06-12-2026-1796568320771_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=4a6e20983fde751c609219c31c27d4d520261206",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21112527",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "7ad2b6a5ba294bee876f58025af44420261206",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3847 - 06/12/2026",
+   "publicado": "2026-12-06T14:35:56.000Z",
+   "legenda": "O resultado da Lotofácil do concurso 3847 (06/12) teve um ganhador na faixa principal, com prêmio de R$ 1.862.078,17.\nOs números sorteados foram: 01, 02, 05, 08, 09, 11, 13, 14, 15, 16, 17, 18, 20, 23 e 24.\nNas demais faixas, foram 247 ganhadores com 14 acertos (R$ 2.258,15), 7.280 com 13 (R$ 35,00), 93.249 com 12 (R$ 14,00) e 518.774 com 11 (R$ 7,00). Arrecadação total: R$ 21.653.817,50.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e7/2026/12/06/saiu-vencedor---sorteio-3847---06-12-2026-1796567714913_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/72/2026/12/06/numeros-sorteados---sorteio-3847---06-12-2026-1796567719304_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e1/2026/12/06/faixa-de-ganhadores---sorteio-3847---06-12-2026-1796567723340_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=7ad2b6a5ba294bee876f58025af44420261206",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21112513",
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
+   "id": "6b156f2334b665d2abd0f726",
+   "tipo": "carousel",
+   "titulo": "STF forma maioria a favor da Dosimetria, que pode reduzir pena de Bolsonaro",
+   "publicado": "2026-12-06T14:20:21.000Z",
+   "legenda": "O STF formou maioria a favor da constitucionalidade da Lei da Dosimetria, o que pode reduzir as penas de Jair Bolsonaro (PL) e de outros 454 condenados pela tentativa de golpe de Estado.\nA efetividade da lei só vai ser conhecida depois da conclusão do julgamento no plenário virtual. A aplicação não vai ser automática: cada caso vai ser analisado separadamente pela Justiça.\nA maioria foi formada depois do voto de Flávio Dino, que se uniu a Alexandre de Moraes, Dias Toffoli, Gilmar Mendes, Cristiano Zanin e Nunes Marques. Os demais ministros têm até 15 de dezembro pra votar.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e1/2026/12/06/capa-1796566792613_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/06/1-1796566792663_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/35/2026/12/06/2-1796566792719_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b156f2334b665d2abd0f726",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/06/dosimetria-stf.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-06T21:29:38.039Z"
+  },
+  {
    "id": "6b1560de34b66524a1d0f719",
    "tipo": "video",
    "titulo": "Helicóptero cai no meio da rua em Gabriel Monteiro, no interior de SP; vídeo flagra queda",
