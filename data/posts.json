@@ -1,6 +1,106 @@
 {
  "posts": [
   {
+   "id": "6b1560de34b66524a1d0f719",
+   "tipo": "video",
+   "titulo": "Helicóptero cai no meio da rua em Gabriel Monteiro, no interior de SP; vídeo flagra queda",
+   "publicado": "2026-12-06T13:19:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431396.jpg"
+   ],
+   "videoId": "17431396",
+   "duracao": "0:45",
+   "url": "https://www.uol.com.br/flash?c=6b1560de34b66524a1d0f719",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21112447",
+   "coletado": "2026-12-06T13:36:58.557Z"
+  },
+  {
+   "id": "6b15609a34b6655255d0f714",
+   "tipo": "carousel",
+   "titulo": "Lexa aposta em look poderoso e arrasa no samba com a Dragões da Real",
+   "publicado": "2026-12-06T13:18:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/19/2026/12/06/1-1796563137157_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b2/2026/12/06/2-1796563137135_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/32/2026/12/06/1-1796563137114_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15609a34b6655255d0f714",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21112444",
+   "coletado": "2026-12-06T13:36:58.557Z"
+  },
+  {
+   "id": "6b154a7f34b66578b7d0f70c",
+   "tipo": "carousel",
+   "titulo": "Empresa quer autorização para cercar área e dificultar acesso à praia em PE",
+   "publicado": "2026-12-06T11:43:59.000Z",
+   "legenda": "Uma empresa pede autorização pra cercar uma área à beira-mar em Pernambuco, o que pode dificultar o acesso à Praia do Capitão (Mangue Seco), em Igarassu, na região metropolitana do Recife.\nA área pertence ao antigo Gavoa Praia Hotel, fechado desde 2020. Segundo a descrição do caso, a empresa quer cercar três hectares, incluindo cerca de 500 metros de faixa de areia.\nO local hoje é usado como estacionamento. O Gavoa diz que quer organizar o espaço e passar a cobrar, e afirma que vai manter uma passagem pra pedestres. Moradores arrancaram estacas em 3 de setembro, e o plano foi adiado.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/06/capa-1796557421741_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/13/2026/12/06/1-1796557421781_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/95/2026/12/06/2-1796557421598_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b154a7f34b66578b7d0f70c",
+   "materia": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/06/cerca-em-terreno-beira-mar-de-antigo-hotel-opoe-empresa-e-comunidade-de-pe.htm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21112381",
+   "coletado": "2026-12-06T13:36:58.557Z"
+  },
+  {
+   "id": "6b15450317267abc1b4992a5",
+   "tipo": "carousel",
+   "titulo": "Na Segurança, Alckmin rompe discrição e ganha status de presidenciável",
+   "publicado": "2026-12-06T11:20:35.000Z",
+   "legenda": "Geraldo Alckmin (PSB) vai pro Ministério da Segurança Pública e, com isso, deve ganhar mais protagonismo num dos temas mais populares do país.\nAliados avaliam que a nova vitrine, somada ao fato de que Lula não vai disputar mais a Presidência, coloca o vice como um nome forte pra próxima corrida eleitoral.\nUm aliado de primeira hora resume o cenário: \"Se o Geraldo tiver um bom desempenho, ele será o candidato da esquerda. E, se a esquerda não o quiser, ele pode virar automaticamente um candidato de centro\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/50/2026/12/06/capa-1796556018387_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/06/1-1796556018083_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15450317267abc1b4992a5",
+   "materia": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/06/na-seguranca-alckmin-rompe-discricao-e-ganha-status-de-presidenciavel.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-06T13:36:58.557Z"
+  },
+  {
+   "id": "ca2ba01d2f29fde6d4b4913af2e6aa20261206",
+   "tipo": "image",
+   "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 06/12/2026",
+   "publicado": "2026-12-06T11:00:31.000Z",
+   "legenda": "Domingo tem agenda cheia no futebol, com Athletic Club x Real Madrid, Tottenham x Arsenal e Grêmio x Palmeiras entre os destaques do dia.\nPelo Espanhol, Athletic Club x Real Madrid joga às 12h15, com transmissão da CazéTV. Já Tottenham x Arsenal, pelo Inglês, começa às 13h30, na ESPN e no Disney+.\nÀs 16h00, Grêmio x Palmeiras entra em campo pela Copa do Brasil - 26. A lista de transmissões inclui Globo, ge, Sportv, Premiere e Amazon Prime.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=ca2ba01d2f29fde6d4b4913af2e6aa20261206",
+   "materia": "https://www.uol.com.br/esporte/futebol/central-de-jogos/",
+   "perfis": [],
+   "comentariosId": "21112350",
+   "coletado": "2026-12-06T13:36:58.557Z"
+  },
+  {
    "id": "6b14d828415fd30251727965",
    "tipo": "video",
    "titulo": "The Strokes fecha o primeiro dia do Primavera Sound sem medo dos hits",
@@ -33,7 +133,7 @@
     "https://thumb.mais.uol.com.br/17431382.jpg"
    ],
    "videoId": "17431382",
-   "duracao": null,
+   "duracao": "1:01",
    "url": "https://www.uol.com.br/flash?c=6b14d4a4458023162985f7ab",
    "materia": null,
    "perfis": [
@@ -56,7 +156,7 @@
     "https://thumb.mais.uol.com.br/17431380.jpg"
    ],
    "videoId": "17431380",
-   "duracao": null,
+   "duracao": "1:31",
    "url": "https://www.uol.com.br/flash?c=6b14c9963f416363ce8d5cb0",
    "materia": null,
    "perfis": [
@@ -77,7 +177,7 @@
     "https://thumb.mais.uol.com.br/17431377.jpg"
    ],
    "videoId": "17431377",
-   "duracao": null,
+   "duracao": "1:18",
    "url": "https://www.uol.com.br/flash?c=6b14bc4713203f2f56146a57",
    "materia": null,
    "perfis": [
@@ -97,7 +197,7 @@
     "https://thumb.mais.uol.com.br/17431376.jpg"
    ],
    "videoId": "17431376",
-   "duracao": null,
+   "duracao": "1:18",
    "url": "https://www.uol.com.br/flash?c=6b14bbfd3f416393258d5ca7",
    "materia": null,
    "perfis": [
@@ -114,7 +214,7 @@
    "tipo": "carousel",
    "titulo": "Santarém (PA) tem mais de 400 casos de intoxicação por fumaça de queimadas",
    "publicado": "2026-12-06T01:22:44.000Z",
-   "legenda": "Santarém (PA) já soma 434 casos de intoxicação por fumaça de queimadas neste ano. Só na sexta-feira (4), foram 42 novos atendimentos, e uma pessoa está internada.\nOs registros cresceram ao longo da semana: na quarta-feira (2), eram 276 casos. Em um único dia, a cidade contabilizou 58 ocorrências ligadas à exposição à fumaça.\nA qualidade do ar segue ruim, com índice médio de 98,31 pontos e pico de 187. As aulas presenciais da rede municipal foram suspensas até 11 de dezembro, com reavaliação prevista.",
+   "legenda": "Santarém (PA) já soma 434 casos de intoxicação por fumaça de queimadas neste ano. Só na sexta-feira (4), foram 42 novos atendimentos, e uma pessoa está internada.\nOs registros cresceram ao longo da semana: na quarta-feira (2), eram 276. Em um único dia, a cidade contabilizou 58 casos, enquanto a qualidade do ar seguiu ruim.\nA rede municipal suspendeu as aulas presenciais até 11 de dezembro, com possibilidade de reavaliação. O Ministério da Saúde recomenda evitar exercícios ao ar livre e usar PFF2 ou N95 ao sair.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/06/uol-flash-1796520147755_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/06/uol-flash-1796520147679_v2_1080x1350.png",
@@ -131,6 +231,26 @@
    ],
    "comentariosId": "21112186",
    "coletado": "2026-12-06T04:12:36.168Z"
+  },
+  {
+   "id": "6b155baf3f41636b138d5cf2",
+   "tipo": "video",
+   "titulo": "Drone russo atinge pessoas perto de árvore de Natal na Ucrânia e deixa cinco feridos",
+   "publicado": "2026-12-06T00:57:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431393.jpg"
+   ],
+   "videoId": "17431393",
+   "duracao": "0:43",
+   "url": "https://www.uol.com.br/flash?c=6b155baf3f41636b138d5cf2",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21112437",
+   "coletado": "2026-12-06T13:36:58.557Z"
   },
   {
    "id": "6b14b0423f4163a1b98d5c8a",
@@ -163,7 +283,7 @@
     "https://thumb.mais.uol.com.br/17431371.jpg"
    ],
    "videoId": "17431371",
-   "duracao": null,
+   "duracao": "1:36",
    "url": "https://www.uol.com.br/flash?c=6b14ab9417267aff6d499251",
    "materia": null,
    "perfis": [
@@ -185,7 +305,7 @@
     "https://thumb.mais.uol.com.br/17431367.jpg"
    ],
    "videoId": "17431367",
-   "duracao": null,
+   "duracao": "0:58",
    "url": "https://www.uol.com.br/flash?c=6b14a78bf9adc369c6318673",
    "materia": null,
    "perfis": [
@@ -249,7 +369,7 @@
     "https://thumb.mais.uol.com.br/17431363.jpg"
    ],
    "videoId": "17431363",
-   "duracao": null,
+   "duracao": "0:40",
    "url": "https://www.uol.com.br/flash?c=6b14a00bc8e228aab7f73b5d",
    "materia": null,
    "perfis": [
@@ -1992,6 +2112,29 @@
    "coletado": "2026-12-05T00:41:43.703Z"
   },
   {
+   "id": "6b133b6a34b6658468d0f42c",
+   "tipo": "carousel",
+   "titulo": "Carro inflável de guerra: Como réplicas de picapes reais estão enganando drones em conflitos na África",
+   "publicado": "2026-12-04T22:15:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/04/1-1796422490837_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/04/3-1796422654904_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/04/4-1796422654927_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/73/2026/12/04/5-1796422654932_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/04/6-1796422655285_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b133b6a34b6658468d0f42c",
+   "materia": "https://www.uol.com.br/carros/noticias/redacao/2026/12/06/como-carros-inflaveis-estao-enganando-maquinas-de-matar-em-guerra-na-africa.htm",
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21112243",
+   "coletado": "2026-12-06T13:36:58.557Z"
+  },
+  {
    "id": "6b133ad83f416338248d5a2a",
    "tipo": "video",
    "titulo": "Botafogo demite Tite após rebaixamento! ?Me surpreende ter sido só agora?, diz Milly",
@@ -3346,6 +3489,29 @@
    ],
    "comentariosId": "21110388",
    "coletado": "2026-12-04T17:54:32.291Z"
+  },
+  {
+   "id": "6b12e2ab415fd3ef89727545",
+   "tipo": "carousel",
+   "titulo": "GTA lacrado por 28 anos escondia raridade e foi vendido por R$ 139 mil",
+   "publicado": "2026-12-04T15:56:27.000Z",
+   "legenda": "Um exemplar de 1998 do primeiro 'Grand Theft Auto' (GTA), que ficou lacrado por quase três décadas, foi vendido por US$ 25 mil (quase R$ 139 mil) em um leilão nos Estados Unidos.\nAlém do jogo, o comprador também recebeu um item raro: o documento original de 43 páginas sobre o desenvolvimento do título.\nA edição vendida é a 1ª versão do GTA pra PCs, antes mesmo da versão de PlayStation, e era de Howie Schwartz, produtor executivo do jogo, segundo o catálogo do leilão.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/04/tilt-micro-1-1796399741794_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/30/2026/12/04/tilt-micro-2-1796399741207_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8f/2026/12/04/tilt-micro-3-1796399741320_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/60/2026/12/04/tilt-micro-4-1796399741815_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b12e2ab415fd3ef89727545",
+   "materia": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/02/gta-que-ficou-28-anos-lacrado-e-vendido-por-us-25-mil.ghtm",
+   "perfis": [
+    "Ciência",
+    "Tilt"
+   ],
+   "comentariosId": "21112244",
+   "coletado": "2026-12-06T13:36:58.557Z"
   },
   {
    "id": "6b12e2193f4163dbfa8d58f4",
