@@ -1,6 +1,105 @@
 {
  "posts": [
   {
+   "id": "6b169b8317267a19b74993f1",
+   "tipo": "video",
+   "titulo": "Ventos fortes de até 75 km/h atingem São Paulo e provocam quedas de árvores",
+   "publicado": "2026-12-07T11:41:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431558.jpg"
+   ],
+   "videoId": "17431558",
+   "duracao": "1:27",
+   "url": "https://www.uol.com.br/flash?c=6b169b8317267a19b74993f1",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano",
+    "Clima"
+   ],
+   "comentariosId": "21113323",
+   "coletado": "2026-12-07T12:22:07.080Z"
+  },
+  {
+   "id": "3cc3e3ccd3c98c6fff612f156771986720261207",
+   "tipo": "carousel",
+   "titulo": "Horóscopo Semanal (06/12 a 13/12): veja o que os astros reservam para você",
+   "publicado": "2026-12-07T11:00:55.000Z",
+   "legenda": "A semana de 06/12 a 13/12 chega com previsões pros 12 signos, em leituras de Titi Vidal sobre decisões, encontros, rotina, trabalho e dinheiro.\nSagitário e Áries vivem clima de novos começos e escolhas; Leão ganha impulso pra criar e tirar ideias do papel. Aquário tem amizades e projetos em alta, e Libra vê conversas virarem oportunidade.\nCapricórnio entra em fase de reflexão e organização; Touro e Escorpião colocam finanças em foco. Gêmeos e Virgem ajustam acordos e relações, enquanto Câncer e Peixes pedem cuidado com rotina, limites e descanso.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/af/2026/12/07/horoscopo-card-1-06122026-13122026-1796641214987_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d2/2026/12/07/horoscopo-card-2-06122026-13122026-1796641222688_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/76/2026/12/07/horoscopo-card-3-06122026-13122026-1796641222612_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/5c/2026/12/07/horoscopo-card-4-06122026-13122026-1796641215027_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/19/2026/12/07/horoscopo-card-5-06122026-13122026-1796641222774_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/4b/2026/12/07/horoscopo-card-6-06122026-13122026-1796641222644_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/5e/2026/12/07/horoscopo-card-7-06122026-13122026-1796641222631_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/a3/2026/12/07/horoscopo-card-8-06122026-13122026-1796641222743_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/58/2026/12/07/horoscopo-card-9-06122026-13122026-1796641222649_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/17/2026/12/07/horoscopo-card-10-06122026-13122026-1796641222645_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/a8/2026/12/07/horoscopo-card-11-06122026-13122026-1796641222613_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e5/2026/12/07/horoscopo-card-12-06122026-13122026-1796641222777_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/5f/2026/12/07/horoscopo-card-13-06122026-13122026-1796641222800_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/44/2026/12/07/horoscopo-card-14-06122026-13122026-1796641222591_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=3cc3e3ccd3c98c6fff612f156771986720261207",
+   "materia": "https://assine.uol.com.br/?utm_source=uol.com.br&utm_medium=card-flash&utm_campaign=carrossel-horoscopo-flash&utm_content=mais",
+   "perfis": [
+    "Horóscopo"
+   ],
+   "comentariosId": "21113254",
+   "coletado": "2026-12-07T12:22:07.080Z"
+  },
+  {
+   "id": "6b16221d34b66544f3d0f849",
+   "tipo": "video",
+   "titulo": "Gorillaz faz show familiar debaixo de chuva no Primavera Sound",
+   "publicado": "2026-12-07T03:03:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431549.jpg"
+   ],
+   "videoId": "17431549",
+   "duracao": "1:36",
+   "url": "https://www.uol.com.br/flash?c=6b16221d34b66544f3d0f849",
+   "materia": null,
+   "perfis": [
+    "Shows e Festivais",
+    "Toca",
+    "Música",
+    "Splash"
+   ],
+   "comentariosId": "21113055",
+   "coletado": "2026-12-07T12:22:07.080Z"
+  },
+  {
+   "id": "6b1620c4415fd30375727aca",
+   "tipo": "carousel",
+   "titulo": "Harry Potter leva magia, trailer inédito e emoção na CCXP26",
+   "publicado": "2026-12-07T02:58:12.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e1/2026/12/07/harry-potter-leva-magia-trailer-inedito-e-emocao-na-ccxp26-1796615627692_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8a/2026/12/07/harry-potter-leva-magia-trailer-inedito-e-emocao-na-ccxp26-1796615627779_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/07/harry-potter-leva-magia-trailer-inedito-e-emocao-na-ccxp26-1796615628341_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/07/harry-potter-leva-magia-trailer-inedito-e-emocao-na-ccxp26-1796615628516_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/12/07/harry-potter-leva-magia-trailer-inedito-e-emocao-na-ccxp26-1796615627678_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1620c4415fd30375727aca",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21113056",
+   "coletado": "2026-12-07T12:22:07.080Z"
+  },
+  {
    "id": "6b1610fa34b66546cfd0f82f",
    "tipo": "video",
    "titulo": "Emoção e aplausos por um minuto: como foi a participação de Marta na CCXP",
