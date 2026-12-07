@@ -1,6 +1,577 @@
 {
  "posts": [
   {
+   "id": "6b1610fa34b66546cfd0f82f",
+   "tipo": "video",
+   "titulo": "Emoção e aplausos por um minuto: como foi a participação de Marta na CCXP",
+   "publicado": "2026-12-07T01:50:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431548.jpg"
+   ],
+   "videoId": "17431548",
+   "duracao": "2:07",
+   "url": "https://www.uol.com.br/flash?c=6b1610fa34b66546cfd0f82f",
+   "materia": null,
+   "perfis": [
+    "Seleção Brasileira",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21113045",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b161006c8e228529df73b98",
+   "tipo": "carousel",
+   "titulo": "Paulo Dantas renuncia ao governo de Alagoas para assumir vaga no TCE",
+   "publicado": "2026-12-07T01:46:46.000Z",
+   "legenda": "Paulo Dantas renunciou ao governo de Alagoas pra assumir uma vaga no TCE. A decisão foi comunicada à Assembleia Legislativa e passou a valer às 16h deste domingo (6).\nEm carta, ele agradeceu à população e disse: \"Depois de quase cinco anos à frente do Governo de Alagoas, comunico a vocês a minha decisão de renunciar ao cargo de governador do nosso Estado.\"\nA indicação é pra uma vaga de conselheiro do TCE-AL e envolve a aposentadoria de um dos integrantes do órgão. O governador eleito JHC (PSDB) disse que vai tentar barrar a indicação, e o PSDB acionou o STF.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/07/uol-flash-1796608022890_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b2/2026/12/07/uol-flash-1796608022811_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/07/uol-flash-1796608022808_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/87/2026/12/07/uol-flash-1796608023142_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/07/uol-flash-1796608023388_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b161006c8e228529df73b98",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21113044",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b160c2a3f416328bd8d5e14",
+   "tipo": "video",
+   "titulo": "Arca leva sua eletrônica experimental ao Primavera Sound SP",
+   "publicado": "2026-12-07T01:30:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431543.jpg"
+   ],
+   "videoId": "17431543",
+   "duracao": "0:45",
+   "url": "https://www.uol.com.br/flash?c=6b160c2a3f416328bd8d5e14",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21113039",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b160a1a34b66582ead0f827",
+   "tipo": "video",
+   "titulo": "Atarashii Gakko! transforma o Primavera Sound São Paulo em uma festa do pop japonês",
+   "publicado": "2026-12-07T01:21:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431542.jpg"
+   ],
+   "videoId": "17431542",
+   "duracao": "0:51",
+   "url": "https://www.uol.com.br/flash?c=6b160a1a34b66582ead0f827",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21113036",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b1604663f4163b9858d5e0c",
+   "tipo": "video",
+   "titulo": "Nem a chuva afasta o público do show de Yung Lean no Primavera Sound São Paulo",
+   "publicado": "2026-12-07T00:57:10.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431537.jpg"
+   ],
+   "videoId": "17431537",
+   "duracao": "1:04",
+   "url": "https://www.uol.com.br/flash?c=6b1604663f4163b9858d5e0c",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21113031",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15fab3415fd38305727aad",
+   "tipo": "carousel",
+   "titulo": "Fumaça de incêndios atinge área urbana de Macapá",
+   "publicado": "2026-12-07T00:15:47.000Z",
+   "legenda": "A fumaça de incêndios florestais chegou a áreas urbanas do Amapá, incluindo a capital Macapá, segundo o Corpo de Bombeiros Militar do estado.\nO Amapá registrou 3.455 focos de incêndio entre 1º de janeiro e 3 de dezembro de 2026, número que já supera o recorde anual de 3.413, de 2004.\nO tenente-coronel Helder Souza, do Corpo de Bombeiros Militar do Amapá, diz: \"Infelizmente, o estado todo está pegando fogo, toda a região Norte está enfrentando esse problema. Não é apenas na área rural, a área urbana também\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/11/2026/12/07/fumaca-de-incendios-atinge-area-urbana-de-macapa-1796602536698_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/10/2026/12/07/fumaca-de-incendios-atinge-area-urbana-de-macapa-1796602536600_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/65/2026/12/07/fumaca-de-incendios-atinge-area-urbana-de-macapa-1796602536634_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/66/2026/12/07/fumaca-de-incendios-atinge-area-urbana-de-macapa-1796602537444_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15fab3415fd38305727aad",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/06/amapa-incendios.ghtm",
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21113016",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15f31a3f41633cb08d5e04",
+   "tipo": "video",
+   "titulo": "Ebony critica entrega de medalha Chiquinha Gonzaga para Campopiano: ?Retrocesso muito grande?",
+   "publicado": "2026-12-06T23:43:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431530.jpg"
+   ],
+   "videoId": "17431530",
+   "duracao": "1:02",
+   "url": "https://www.uol.com.br/flash?c=6b15f31a3f41633cb08d5e04",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21112998",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15f2c134b6650d9fd0f814",
+   "tipo": "video",
+   "titulo": "Ficou pequeno pra Underscores: produtora e DJ, americana comanda plateia sozinha no Primavera Sound São Paulo",
+   "publicado": "2026-12-06T23:41:53.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431529.jpg"
+   ],
+   "videoId": "17431529",
+   "duracao": "0:56",
+   "url": "https://www.uol.com.br/flash?c=6b15f2c134b6650d9fd0f814",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21112994",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15f21d13203f530c146a95",
+   "tipo": "video",
+   "titulo": "Ícaro Silva conta desafios  de interpretar Robinho na 2ª temporada de ?Tremembé?",
+   "publicado": "2026-12-06T23:39:09.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431527.jpg"
+   ],
+   "videoId": "17431527",
+   "duracao": "0:59",
+   "url": "https://www.uol.com.br/flash?c=6b15f21d13203f530c146a95",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15edff415fd30258727aa2",
+   "tipo": "carousel",
+   "titulo": "Leila Pereira dança com Zanara, mascote da Copa Feminina de 2027; veja",
+   "publicado": "2026-12-06T23:21:35.000Z",
+   "legenda": "Leila Pereira dançou com Zanara, mascote da Copa Feminina de 2027, em um estádio.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/06/leila-pereira-danca-com-zanara-mascote-da-copa-feminina-de-2027-1796600335169_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15edff415fd30258727aa2",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21112978",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15edbbc8e2286256f73b91",
+   "tipo": "carousel",
+   "titulo": "Famosos vão a casamento de Camila Pitanga e Patrick Pessoa no Rio",
+   "publicado": "2026-12-06T23:20:27.000Z",
+   "legenda": "O casamento de Camila Pitanga e Patrick Pessoa, no Rio de Janeiro, reuniu uma lista de famosos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/06/camila-pitanga-se-casa-1796599213857_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/06/2026/12/06/camila-pitanga-se-casa-1796599215079_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/85/2026/12/06/camila-pitanga-se-casa-1796599215085_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/27/2026/12/06/camila-pitanga-se-casa-1796599213966_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/06/camila-pitanga-se-casa-1796599214983_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c5/2026/12/06/camila-pitanga-se-casa-1796599216889_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/86/2026/12/06/camila-pitanga-se-casa-1796599216383_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/06/camila-pitanga-se-casa-1796599216604_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/06/camila-pitanga-se-casa-1796599217398_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/12/06/camila-pitanga-se-casa-1796599217280_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/06/camila-pitanga-se-casa-1796599217591_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15edbbc8e2286256f73b91",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21112977",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15ec5e34b6654f4dd0f809",
+   "tipo": "carousel",
+   "titulo": "Eleições suplementares: veja os prefeitos eleitos em sete cidades hoje \"",
+   "publicado": "2026-12-06T23:14:38.000Z",
+   "legenda": "Eleitores de sete municípios de quatro estados voltaram às urnas neste domingo (6) em eleições suplementares pra escolher novos prefeitos e vices, com mandatos até 2028.\nEm São Paulo, Zinho Miranda (MDB) venceu em Conchas com 56,39% dos votos, e Moises Antunes (Podemos) foi eleito em Sarutaiá com 55,07%.\nEm Minas Gerais, foram eleitos Pedro Paulo Silva Costa (Podemos), em Buritis; Enezio (PP), em Grupiara; e Nilsinho (PSD), em Santo Antônio do Rio Abaixo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/5e/2026/12/06/uol-flash-1796598948584_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/06/uol-flash-1796598948414_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/78/2026/12/06/uol-flash-1796598948373_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/06/uol-flash-1796598949085_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/34/2026/12/06/uol-flash-1796598949279_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/06/uol-flash-1796598951134_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15ec5e34b6654f4dd0f809",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21112976",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15e76cf9adc344433186ac",
+   "tipo": "carousel",
+   "titulo": "Quem é Rogério Godoy, o homem que comemora títulos do Palmeiras de joelhos",
+   "publicado": "2026-12-06T22:53:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/77/2026/12/06/quem-e-rogerio-godoy-o-homem-que-celebra-titulos-do-palmeiras-de-joelhos-1796597787129_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5b/2026/12/06/quem-e-rogerio-godoy-o-homem-que-celebra-titulos-do-palmeiras-de-joelhos-1796597786174_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/06/quem-e-rogerio-godoy-o-homem-que-celebra-titulos-do-palmeiras-de-joelhos-1796597788257_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bf/2026/12/06/quem-e-rogerio-godoy-o-homem-que-celebra-titulos-do-palmeiras-de-joelhos-1796597860651_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15e76cf9adc344433186ac",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21112963",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15e6ac17267a7037499387",
+   "tipo": "video",
+   "titulo": "?É Como escolher um dos meus filhos?: elenco de ?Harry Potter? revela personagens favoritos",
+   "publicado": "2026-12-06T22:50:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431515.jpg"
+   ],
+   "videoId": "17431515",
+   "duracao": "1:06",
+   "url": "https://www.uol.com.br/flash?c=6b15e6ac17267a7037499387",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21112971",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15e2da3f4163ef948d5dd8",
+   "tipo": "carousel",
+   "titulo": "2ª fase da Fuvest tem 6% de abstenção, óculos inteligente e falta de luz",
+   "publicado": "2026-12-06T22:34:02.000Z",
+   "legenda": "O primeiro dia da segunda fase da Fuvest teve 6% de abstenção: dos cerca de 31 mil participantes esperados, 1.471 não compareceram.\nEntre as ocorrências, houve queda de energia na unidade Unip Marquês, em São Paulo, e o gerador precisou ser acionado. Uma pessoa foi desclassificada por escrever sete minutos além do horário.\nTambém houve desclassificações em outras cidades: em Sorocaba, fiscais identificaram o uso de relógio inteligente, e uma pessoa tentou entrar na sala com um óculos inteligente.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/5f/2026/12/06/2-fase-da-fuvest-tem-6-de-abstencao-oculos-inteligente-e-falta-de-luz-1796596310284_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/07/2026/12/06/2-fase-da-fuvest-tem-6-de-abstencao-oculos-inteligente-e-falta-de-luz-1796596310245_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5e/2026/12/06/2-fase-da-fuvest-tem-6-de-abstencao-oculos-inteligente-e-falta-de-luz-1796596310204_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/06/2-fase-da-fuvest-tem-6-de-abstencao-oculos-inteligente-e-falta-de-luz-1796596311299_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/06/2-fase-da-fuvest-tem-6-de-abstencao-oculos-inteligente-e-falta-de-luz-1796596311482_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15e2da3f4163ef948d5dd8",
+   "materia": "https://educacao.uol.com.br/noticias/2026/12/06/segunda-fase-fuvest.ghtm",
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21113034",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15e2b9415fd32e70727a73",
+   "tipo": "video",
+   "titulo": "Fofura! Gatinho cria método criativo para beber água da torneira",
+   "publicado": "2026-12-06T22:33:29.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431511.jpg"
+   ],
+   "videoId": "17431511",
+   "duracao": "0:40",
+   "url": "https://www.uol.com.br/flash?c=6b15e2b9415fd32e70727a73",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21112950",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15e23834b6659466d0f7e2",
+   "tipo": "video",
+   "titulo": "Gaby Amarantos critica falta de mulheres no topo dos mais ouvidos: ?Um Brasil que não dá mais?",
+   "publicado": "2026-12-06T22:31:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431510.jpg"
+   ],
+   "videoId": "17431510",
+   "duracao": "1:25",
+   "url": "https://www.uol.com.br/flash?c=6b15e23834b6659466d0f7e2",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21112948",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15e20a3f416398708d5dd1",
+   "tipo": "video",
+   "titulo": "Juana Molina leva folktrônica argentina ao Primavera Sound São Paulo",
+   "publicado": "2026-12-06T22:30:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431507.jpg"
+   ],
+   "videoId": "17431507",
+   "duracao": "0:46",
+   "url": "https://www.uol.com.br/flash?c=6b15e20a3f416398708d5dd1",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21113035",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15dd73458023d1a585f7d5",
+   "tipo": "video",
+   "titulo": "Monalisa morre em Avenida Brasil 2? Heloísa Périssé abre o jogo sobre retorno",
+   "publicado": "2026-12-06T22:10:59.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431499.jpg"
+   ],
+   "videoId": "17431499",
+   "duracao": "1:08",
+   "url": "https://www.uol.com.br/flash?c=6b15dd73458023d1a585f7d5",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21112929",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15da563f416360e88d5dc2",
+   "tipo": "carousel",
+   "titulo": "2026 já é o melhor ano da história do Palmeiras? PVC e Lavieri debatem",
+   "publicado": "2026-12-06T21:57:42.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15da563f416360e88d5dc2",
+   "materia": null,
+   "perfis": [
+    "Danilo Lavieri",
+    "PVC",
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21112916",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15d95817267abb70499363",
+   "tipo": "carousel",
+   "titulo": "Tatuador passa mal ao tentar atravessar 60 km de rio no ES",
+   "publicado": "2026-12-06T21:53:28.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/12/06/uol-flash-1796594066867_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/06/uol-flash-1796594071706_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ca/2026/12/06/uol-flash-1796594160080_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/30/2026/12/06/uol-flash-1796594160201_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15d95817267abb70499363",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21112903",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15d934f9adc37a3c3186a1",
+   "tipo": "video",
+   "titulo": "Passageiros caem uns sobre os outros após incidente em escada rolante da Estação Brás (SP)",
+   "publicado": "2026-12-06T21:52:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431489.jpg"
+   ],
+   "videoId": "17431489",
+   "duracao": "0:40",
+   "url": "https://www.uol.com.br/flash?c=6b15d934f9adc37a3c3186a1",
+   "materia": null,
+   "perfis": [
+    "UOL SP",
+    "Notícias"
+   ],
+   "comentariosId": "21112911",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15d8093f4163079c8d5db1",
+   "tipo": "video",
+   "titulo": "Bebe se você é homem\": manifestante é detido após oferecer suposta água da Sabesp para Tarcísio de Freitas",
+   "publicado": "2026-12-06T21:47:53.000Z",
+   "legenda": "Um manifestante foi detido depois de oferecer ao governador Tarcísio de Freitas uma suposta “água da Sabesp” e provocar: “Bebe se você é homem”.\nO caso aconteceu durante um ato e terminou com a abordagem e a detenção do homem, segundo a descrição do episódio.\nA frase dita ao governador circulou nas redes e virou o principal registro do momento, em meio a críticas envolvendo a Sabesp.",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431488.jpg"
+   ],
+   "videoId": "17431488",
+   "duracao": "0:28",
+   "url": "https://www.uol.com.br/flash?c=6b15d8093f4163079c8d5db1",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21112897",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15d684415fd320d9727a50",
+   "tipo": "video",
+   "titulo": "Emicida coloca todo mundo para cantar em painel de animes na CCXP26",
+   "publicado": "2026-12-06T21:41:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431484.jpg"
+   ],
+   "videoId": "17431484",
+   "duracao": "0:20",
+   "url": "https://www.uol.com.br/flash?c=6b15d684415fd320d9727a50",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21112888",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15cde934b6651f0ed0f7ac",
+   "tipo": "video",
+   "titulo": "Gaby Amarantos homenageia brigadistas em ação contra fogo no Norte: ?Incêndios criminosos?",
+   "publicado": "2026-12-06T21:04:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431482.jpg"
+   ],
+   "videoId": "17431482",
+   "duracao": "1:09",
+   "url": "https://www.uol.com.br/flash?c=6b15cde934b6651f0ed0f7ac",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21112873",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
+   "id": "6b15cbc63f4163185d8d5da0",
+   "tipo": "carousel",
+   "titulo": "Virginia e piloto da Stock Car aparecem juntos em bar de Goiânia",
+   "publicado": "2026-12-06T20:55:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b4/2026/12/06/virginia-e-cesar-ramos-aparecem-juntos-em-bar-de-goiania-1796590516090_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c6/2026/12/06/virginia-e-cesar-ramos-aparecem-juntos-em-bar-de-goiania-1796590516090_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/06/virginia-e-cesar-ramos-aparecem-juntos-em-bar-de-goiania-1796590516096_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15cbc63f4163185d8d5da0",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/06/virginia-e-cesar-ramos-trocam-beijos-e-carinhos-em-goiania-detalhes.ghtm",
+   "perfis": [
+    "Famosos"
+   ],
+   "comentariosId": "21112936",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
    "id": "6b15c83f3f416369a08d5d9c",
    "tipo": "video",
    "titulo": "Gaby Amarantos homenageia brigadistas em ação contra fogo no norte: ?Incêndios criminosos?",
@@ -87,6 +658,28 @@
    "coletado": "2026-12-06T21:29:38.039Z"
   },
   {
+   "id": "6b15bea617267ac15a499338",
+   "tipo": "carousel",
+   "titulo": "Palmeiras vence Grêmio por 2 a 1 e é campeão da Copa do Brasil; veja os gols",
+   "publicado": "2026-12-06T19:59:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4e/2026/12/06/kannemann-1796589965550_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/56/2026/12/06/placar-1796591043634_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b15bea617267ac15a499338",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21113040",
+   "coletado": "2026-12-07T02:50:39.944Z"
+  },
+  {
    "id": "6b15bca634b665f2f4d0f78a",
    "tipo": "video",
    "titulo": "Nina e Carminha surgem em teaser inédito de Avenida Brasil 2 na CCXP",
@@ -111,7 +704,7 @@
    "tipo": "carousel",
    "titulo": "Diretor da CIA confirma que amante do CEO da Nvidia atuava como espiã chinesa",
    "publicado": "2026-12-06T19:48:09.000Z",
-   "legenda": "O diretor da CIA, John Ratcliffe, disse que a amante do CEO da Nvidia, Jensen Huang, atuava como espiã chinesa e tinha ligações com a inteligência da China.\nSegundo o The New York Times, Alice Huang manteve contato com o Ministério da Segurança do Estado chinês e teria repassado informações à agência de espionagem.\nA CIA diz que monitorou as atividades da empresária e tentativas da China de obter chips avançados da Nvidia. Ratcliffe afirmou que Huang deveria ter informado às autoridades sobre o relacionamento.",
+   "legenda": "O diretor da CIA, John Ratcliffe, disse que Alice Huang, apontada como amante do CEO da Nvidia, Jensen Huang, atuava como espiã ligada à inteligência chinesa.\nSegundo o The New York Times, ela manteve contato com o Ministério da Segurança do Estado chinês e também teria repassado informações à agência de espionagem.\nA CIA diz que monitorou as atividades da empresária e as tentativas da China de obter chips avançados da Nvidia. O caso levantou preocupações sobre a segurança nacional dos Estados Unidos.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/06/uol-flash-1796586660606_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/48/2026/12/06/uol-flash-1796586660584_v2_1080x1350.png",
