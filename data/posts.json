@@ -1,6 +1,274 @@
 {
  "posts": [
   {
+   "id": "6b17ee1c3f416338908d60a8",
+   "tipo": "video",
+   "titulo": "Chuva causa alagamentos e deixa famílias ilhadas em Capivari, no interior de SP",
+   "publicado": "2026-12-08T11:46:36.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431799.jpg"
+   ],
+   "videoId": "17431799",
+   "duracao": "0:53",
+   "url": "https://www.uol.com.br/flash?c=6b17ee1c3f416338908d60a8",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21115148",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "6b17ecf0415fd34062727d47",
+   "tipo": "carousel",
+   "titulo": "Partidos vão ao STF para mudar cálculo de sobras eleitorais e trocar 36 deputados eleitos",
+   "publicado": "2026-12-08T11:41:36.000Z",
+   "legenda": "PSDB, PDT e Solidariedade acionaram o STF pra tentar mudar a regra de distribuição das sobras eleitorais, vagas que não são preenchidas na 1ª contagem de votos.\nOs partidos dizem que a regra atual favorece as siglas maiores em detrimento das menores. Se a mudança for aprovada, até 36 deputados podem perder a cadeira já na próxima legislatura.\nRelator das três ações, o ministro Gilmar Mendes disse a interlocutores que não pretende acelerar a decisão sobre o tema no Supremo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/2d/2026/12/08/partidos-vao-ao-stf-para-mudar-calculo-de-sobras-eleitorais-e-trocar-36-deputados-eleitos-1796730075760_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/71/2026/12/08/partidos-vao-ao-stf-para-mudar-calculo-de-sobras-eleitorais-e-trocar-36-deputados-eleitos-1796730075763_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/15/2026/12/08/partidos-vao-ao-stf-para-mudar-calculo-de-sobras-eleitorais-e-trocar-36-deputados-eleitos-1796730075985_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b17ecf0415fd34062727d47",
+   "materia": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/08/partidos-tentam-mudar-sobras-eleitorais-no-stf-com-impacto-em-36-deputados.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21115143",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "6b17eb8f4580230fbc85f877",
+   "tipo": "video",
+   "titulo": "Falhas afetam linhas 9-Esmeralda e 12-Safira e causam lotação em SP",
+   "publicado": "2026-12-08T11:35:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431930.jpg"
+   ],
+   "videoId": "17431930",
+   "duracao": "0:33",
+   "url": "https://www.uol.com.br/flash?c=6b17eb8f4580230fbc85f877",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": "21115132",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "6b17e82617267ac57e499643",
+   "tipo": "carousel",
+   "titulo": "Sob pressão fiscal, Copom se reúne com expectativa de manter Selic em 13,75%",
+   "publicado": "2026-12-08T11:21:10.000Z",
+   "legenda": "Sob pressão fiscal, o Copom se reúne com expectativa de manter a Selic em 13,75% ao ano, em mais uma decisão acompanhada de perto pelo mercado.\nOs diretores do Banco Central começam a definir nesta terça (8) o patamar em que a taxa básica de juros vai encerrar 2026.\nA projeção é de nova manutenção da Selic em 13,75%, diante dos riscos fiscais e da inflação ainda acima do teto da meta.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/14/2026/12/08/sob-pressao-fiscal-copom-se-reune-com-expectativa-de-manter-selic-em-13-75-1796728851718_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/70/2026/12/08/sob-pressao-fiscal-copom-se-reune-com-expectativa-de-manter-selic-em-13-75-1796728851650_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b17e82617267ac57e499643",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/08/comeca-283-reuniao-do-copom.ghtm",
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "8cbcb05b9839c8978d6f04498af27fb20261208",
+   "tipo": "carousel",
+   "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 08/12/2026",
+   "publicado": "2026-12-08T11:00:42.000Z",
+   "legenda": "Os principais jogos desta terça (08/12) pela Liga dos Campeões têm bola rolando a partir de 17h, com Bayern de Munique x Sparta Praga, Barcelona x Manchester City e Manchester United x RB Leipzig.\nAs transmissões indicadas são: Bayern x Sparta Praga na HBO Max; Barcelona x Manchester City no SBT, TNT e HBO Max; e Manchester United x RB Leipzig no Space e HBO Max.\nTambém às 17h, Aston Villa x PSG aparece na lista do dia, com exibição no TNT Sports Brasil (YouTube) e na HBO Max.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/ab/2026/12/08/jogos-de-hoje-08-12-1-2-1796727621278_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/53/2026/12/08/jogos-de-hoje-08-12-2-2-1796727621272_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=8cbcb05b9839c8978d6f04498af27fb20261208",
+   "materia": "https://www.uol.com.br/esporte/futebol/central-de-jogos/",
+   "perfis": [],
+   "comentariosId": "21115102",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "6b17e2c917267a87f4499639",
+   "tipo": "carousel",
+   "titulo": "Avião de milhões e estratégia contra o fuso: veja a chegada do Palmeiras ao Qatar",
+   "publicado": "2026-12-08T10:58:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d1/2026/12/08/aviao-de-milhoes-e-estrategia-contra-o-fuso-veja-a-chegada-do-palmeiras-ao-qatar-1796727457614_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b17e2c917267a87f4499639",
+   "materia": null,
+   "perfis": [
+    "Esporte",
+    "Futebol",
+    "Palmeiras"
+   ],
+   "comentariosId": "21115101",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "6b17dc7b3f416304ef8d6087",
+   "tipo": "carousel",
+   "titulo": "Torcedor troca final da Copa do Brasil por viagem a Doha para ver o Palmeiras no Intercontinental",
+   "publicado": "2026-12-08T10:31:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/08/torcedor-troca-final-da-copa-do-brasil-por-viagem-a-doha-para-ver-o-palmeiras-no-intercontinental-1796725849719_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b17dc7b3f416304ef8d6087",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21115062",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "6b17d8b8415fd33c68727d16",
+   "tipo": "carousel",
+   "titulo": "Médico do Palmeiras revela estratégia para driblar fuso e explica situação de Piquerez; veja",
+   "publicado": "2026-12-08T10:15:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/97/2026/12/08/medico-do-palmeiras-revela-estrategia-para-driblar-fuso-e-explica-situacao-de-piquerez-veja-1796724884354_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b17d8b8415fd33c68727d16",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21115046",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "6b17c38417267a024c4995f6",
+   "tipo": "carousel",
+   "titulo": "Leila diz ter gastado ?alguns milhões? com aeronave de luxo para garantir o conforto de atletas; veja",
+   "publicado": "2026-12-08T08:44:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/2a/2026/12/08/leila-diz-ter-gastado-alguns-milhoes-com-aeronave-de-luxo-para-garantir-o-conforto-de-atletas-veja-1796719451446_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b17c38417267a024c4995f6",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21114978",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "6b17765734b66584b5d0fa45",
+   "tipo": "carousel",
+   "titulo": "Garro desabafa após temporada conturbada e cobra responsabilidade no Corinthians",
+   "publicado": "2026-12-08T03:15:35.000Z",
+   "legenda": "Rodrigo Garro fez um desabafo nas redes sociais e alertou sobre o futuro do Corinthians, cobrando responsabilidade de quem ocupa cargos no clube.\nNa mensagem, o jogador escreveu: \"Que cada um, no lugar que ocupa, tenha a humildade, a responsabilidade e a coragem de colocar os interesses do Corinthians acima dos próprios\".\nO Corinthians vive uma temporada conturbada, com eliminação em todas as competições de mata-mata que disputou, luta contra o rebaixamento no Brasileirão e atrasos de salários e direitos de imagem, além de crise política.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/24/2026/12/08/rodrigo-garro-alertou-sobre-o-futuro-do-corinthians-em-tom-de-desabado-nas-redes-sociais-1796699844035_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/08/rodrigo-garro-alertou-sobre-o-futuro-do-corinthians-em-tom-de-desabado-nas-redes-sociais-1796699844026_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/08/rodrigo-garro-alertou-sobre-o-futuro-do-corinthians-em-tom-de-desabado-nas-redes-sociais-1796699844121_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b17765734b66584b5d0fa45",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21114825",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "6b17713a34b66501f4d0fa43",
+   "tipo": "video",
+   "titulo": "Neta de Carlos Alberto volta a acusar ex de traição durante câncer: 'Poderia ter me matado'",
+   "publicado": "2026-12-08T02:53:46.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431838.jpg"
+   ],
+   "videoId": "17431838",
+   "duracao": "0:57",
+   "url": "https://www.uol.com.br/flash?c=6b17713a34b66501f4d0fa43",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21114820",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "6b176c014580235beb85f86f",
+   "tipo": "video",
+   "titulo": "Máscara de cílios pode ser usada como sombra?",
+   "publicado": "2026-12-08T02:31:29.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431836.jpg"
+   ],
+   "videoId": "17431836",
+   "duracao": "1:16",
+   "url": "https://www.uol.com.br/flash?c=6b176c014580235beb85f86f",
+   "materia": null,
+   "perfis": [
+    "Vanessa Rozan",
+    "Universa"
+   ],
+   "comentariosId": "21114975",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
+   "id": "6b17623d17267a85a54995a0",
+   "tipo": "video",
+   "titulo": "Daniela Lima: \"Ataque em casarão de SP ocupado por mulheres é inaceitável\"",
+   "publicado": "2026-12-08T01:49:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17431830.jpg"
+   ],
+   "videoId": "17431830",
+   "duracao": "1:44",
+   "url": "https://www.uol.com.br/flash?c=6b17623d17267a85a54995a0",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Notícias"
+   ],
+   "comentariosId": "21114802",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
    "id": "6b175cee3f4163ef068d5fdb",
    "tipo": "video",
    "titulo": "Gato transforma árvore de Natal em parque de diversões e faz a festa",
@@ -158,6 +426,26 @@
    "coletado": "2026-12-08T02:25:45.060Z"
   },
   {
+   "id": "6b17fd1c34b665c521d0fb00",
+   "tipo": "carousel",
+   "titulo": "Palmeiras desembarca no Qatar para o Mundial! Flávio Latif conta tudo sobre a chegada do elenco",
+   "publicado": "2026-12-08T00:50:36.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b17fd1c34b665c521d0fb00",
+   "materia": null,
+   "perfis": [
+    "UOL News Esporte",
+    "Palmeiras",
+    "Esporte",
+    "Futebol"
+   ],
+   "comentariosId": "21115254",
+   "coletado": "2026-12-08T13:35:54.994Z"
+  },
+  {
    "id": "6b17539a3f416346de8d5fc8",
    "tipo": "video",
    "titulo": "Dani Lima: Bancos reagem a projeto que dificulta veto a bloqueio de contas de políticos suspeitos",
@@ -239,6 +527,26 @@
    ],
    "comentariosId": "21114734",
    "coletado": "2026-12-08T02:25:45.060Z"
+  },
+  {
+   "id": "6b17f7b813203f17f0146b45",
+   "tipo": "carousel",
+   "titulo": "Sucesso que fala? A Copa Feminina vendeu em 24h o que 2023 levou quase dois meses pra alcançar!!!",
+   "publicado": "2026-12-08T00:27:36.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b17f7b813203f17f0146b45",
+   "materia": null,
+   "perfis": [
+    "Seleção Brasileira",
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21115285",
+   "coletado": "2026-12-08T13:35:54.994Z"
   },
   {
    "id": "6b17480634b66570abd0fa12",
@@ -1372,7 +1680,7 @@
     "https://thumb.mais.uol.com.br/17431676.jpg"
    ],
    "videoId": "17431676",
-   "duracao": null,
+   "duracao": "0:33",
    "url": "https://www.uol.com.br/flash?c=6b16f0b3458023447685f822",
    "materia": null,
    "perfis": [
@@ -1392,7 +1700,7 @@
     "https://thumb.mais.uol.com.br/17431674.jpg"
    ],
    "videoId": "17431674",
-   "duracao": null,
+   "duracao": "1:28",
    "url": "https://www.uol.com.br/flash?c=6b16ef79c8e2281e98f73bc8",
    "materia": null,
    "perfis": [
@@ -1412,7 +1720,7 @@
     "https://thumb.mais.uol.com.br/17431669.jpg"
    ],
    "videoId": "17431669",
-   "duracao": null,
+   "duracao": "2:41",
    "url": "https://www.uol.com.br/flash?c=6b16eda13f416302dc8d5ebd",
    "materia": null,
    "perfis": [
@@ -1452,7 +1760,7 @@
     "https://thumb.mais.uol.com.br/17431667.jpg"
    ],
    "videoId": "17431667",
-   "duracao": null,
+   "duracao": "1:34",
    "url": "https://www.uol.com.br/flash?c=6b16eae013203f0333146ada",
    "materia": null,
    "perfis": [
@@ -1494,7 +1802,7 @@
     "https://thumb.mais.uol.com.br/17431665.jpg"
    ],
    "videoId": "17431665",
-   "duracao": null,
+   "duracao": "1:05",
    "url": "https://www.uol.com.br/flash?c=6b16e88434b665eaebd0f91b",
    "materia": null,
    "perfis": [
@@ -1513,7 +1821,7 @@
     "https://thumb.mais.uol.com.br/17431658.jpg"
    ],
    "videoId": "17431658",
-   "duracao": null,
+   "duracao": "0:29",
    "url": "https://www.uol.com.br/flash?c=6b16e5da4580239cc785f818",
    "materia": null,
    "perfis": [
@@ -1559,7 +1867,7 @@
     "https://thumb.mais.uol.com.br/17431655.jpg"
    ],
    "videoId": "17431655",
-   "duracao": null,
+   "duracao": "0:47",
    "url": "https://www.uol.com.br/flash?c=6b16e2de415fd31db1727b6d",
    "materia": null,
    "perfis": [
@@ -1582,7 +1890,7 @@
     "https://thumb.mais.uol.com.br/17431652.jpg"
    ],
    "videoId": "17431652",
-   "duracao": null,
+   "duracao": "1:41",
    "url": "https://www.uol.com.br/flash?c=6b16dd16f9adc32e7c3186e9",
    "materia": null,
    "perfis": [
@@ -1655,7 +1963,7 @@
     "https://thumb.mais.uol.com.br/17431650.jpg"
    ],
    "videoId": "17431650",
-   "duracao": null,
+   "duracao": "3:00",
    "url": "https://www.uol.com.br/flash?c=6b16d518f9adc3366f3186e5",
    "materia": null,
    "perfis": [
@@ -1676,7 +1984,7 @@
     "https://thumb.mais.uol.com.br/17431636.jpg"
    ],
    "videoId": "17431636",
-   "duracao": null,
+   "duracao": "2:46",
    "url": "https://www.uol.com.br/flash?c=6b16d3c3415fd37fb0727b4f",
    "materia": null,
    "perfis": [
@@ -1741,7 +2049,7 @@
     "https://thumb.mais.uol.com.br/17431629.jpg"
    ],
    "videoId": "17431629",
-   "duracao": null,
+   "duracao": "2:04",
    "url": "https://www.uol.com.br/flash?c=6b16cfa917267a59e8499456",
    "materia": null,
    "perfis": [
@@ -1761,7 +2069,7 @@
     "https://thumb.mais.uol.com.br/17431628.jpg"
    ],
    "videoId": "17431628",
-   "duracao": null,
+   "duracao": "0:42",
    "url": "https://www.uol.com.br/flash?c=6b16cea634b665b75ad0f8d5",
    "materia": null,
    "perfis": [
@@ -1781,7 +2089,7 @@
     "https://thumb.mais.uol.com.br/17431606.jpg"
    ],
    "videoId": "17431606",
-   "duracao": null,
+   "duracao": "1:37",
    "url": "https://www.uol.com.br/flash?c=6b16ce133f4163217b8d5e8a",
    "materia": null,
    "perfis": [
@@ -1803,7 +2111,7 @@
     "https://thumb.mais.uol.com.br/17431611.jpg"
    ],
    "videoId": "17431611",
-   "duracao": null,
+   "duracao": "2:41",
    "url": "https://www.uol.com.br/flash?c=6b16ccc413203f7f06146ad5",
    "materia": null,
    "perfis": [
@@ -1844,7 +2152,7 @@
     "https://thumb.mais.uol.com.br/17431614.jpg"
    ],
    "videoId": "17431614",
-   "duracao": null,
+   "duracao": "0:56",
    "url": "https://www.uol.com.br/flash?c=6b16c9e1415fd31545727b3a",
    "materia": null,
    "perfis": [
@@ -1898,7 +2206,7 @@
     "https://thumb.mais.uol.com.br/17431593.jpg"
    ],
    "videoId": "17431593",
-   "duracao": null,
+   "duracao": "2:43",
    "url": "https://www.uol.com.br/flash?c=6b16c3d334b6655073d0f8c3",
    "materia": null,
    "perfis": [
@@ -1940,7 +2248,7 @@
     "https://thumb.mais.uol.com.br/17431596.jpg"
    ],
    "videoId": "17431596",
-   "duracao": null,
+   "duracao": "1:25",
    "url": "https://www.uol.com.br/flash?c=6b16c302458023089085f802",
    "materia": null,
    "perfis": [
@@ -1960,7 +2268,7 @@
     "https://thumb.mais.uol.com.br/17431591.jpg"
    ],
    "videoId": "17431591",
-   "duracao": null,
+   "duracao": "1:14",
    "url": "https://www.uol.com.br/flash?c=6b16c0e134b665f10dd0f8b9",
    "materia": null,
    "perfis": [
@@ -1980,7 +2288,7 @@
     "https://thumb.mais.uol.com.br/17431590.jpg"
    ],
    "videoId": "17431590",
-   "duracao": null,
+   "duracao": "1:29",
    "url": "https://www.uol.com.br/flash?c=6b16c017c8e2288cb9f73bab",
    "materia": null,
    "perfis": [
@@ -2002,7 +2310,7 @@
     "https://thumb.mais.uol.com.br/17431589.jpg"
    ],
    "videoId": "17431589",
-   "duracao": null,
+   "duracao": "1:17",
    "url": "https://www.uol.com.br/flash?c=6b16c000458023495585f7fc",
    "materia": null,
    "perfis": [
@@ -2023,7 +2331,7 @@
     "https://thumb.mais.uol.com.br/17431584.jpg"
    ],
    "videoId": "17431584",
-   "duracao": null,
+   "duracao": "2:22",
    "url": "https://www.uol.com.br/flash?c=6b16bd5c34b665049ad0f8ad",
    "materia": null,
    "perfis": [
@@ -2118,7 +2426,7 @@
     "https://thumb.mais.uol.com.br/17431573.jpg"
    ],
    "videoId": "17431573",
-   "duracao": null,
+   "duracao": "1:55",
    "url": "https://www.uol.com.br/flash?c=6b16b1664580235b0385f7f9",
    "materia": null,
    "perfis": [
@@ -2391,7 +2699,7 @@
     "https://thumb.mais.uol.com.br/17431560.jpg"
    ],
    "videoId": "17431560",
-   "duracao": null,
+   "duracao": "0:59",
    "url": "https://www.uol.com.br/flash?c=6b16a64a3f41633ad08d5e56",
    "materia": null,
    "perfis": [
