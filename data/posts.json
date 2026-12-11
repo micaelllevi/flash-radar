@@ -1,6 +1,1287 @@
 {
  "posts": [
   {
+   "id": "6b1b5e3b34b665fed0d100a8",
+   "tipo": "video",
+   "titulo": "Rogério Caboclo responde a manifesto de sócias do São Paulo contra sua eleição",
+   "publicado": "2026-12-11T02:21:47.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432750.jpg"
+   ],
+   "videoId": "17432750",
+   "duracao": "0:37",
+   "url": "https://www.uol.com.br/flash?c=6b1b5e3b34b665fed0d100a8",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "São Paulo",
+    "Esporte"
+   ],
+   "comentariosId": "21120892",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b5b54c8e228f30bf73c95",
+   "tipo": "video",
+   "titulo": "Natanzinho Lima presenteia esposa com carro blindado de mais de R$ 2 milhões: 'Você merece'",
+   "publicado": "2026-12-11T02:09:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432748.jpg"
+   ],
+   "videoId": "17432748",
+   "duracao": "1:14",
+   "url": "https://www.uol.com.br/flash?c=6b1b5b54c8e228f30bf73c95",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21120889",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b528634b66580bad1009d",
+   "tipo": "video",
+   "titulo": "Sabrina Sato e Nicolas Prattes têm que lavar as roupas do bebê 2 vezes por causa de chuva",
+   "publicado": "2026-12-11T01:31:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432747.jpg"
+   ],
+   "videoId": "17432747",
+   "duracao": "0:37",
+   "url": "https://www.uol.com.br/flash?c=6b1b528634b66580bad1009d",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21120871",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b50113f416366c18d6677",
+   "tipo": "video",
+   "titulo": "Salto de Melody fica preso em vão no palco durante show no Prêmio Multishow",
+   "publicado": "2026-12-11T01:21:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432746.jpg"
+   ],
+   "videoId": "17432746",
+   "duracao": "0:22",
+   "url": "https://www.uol.com.br/flash?c=6b1b50113f416366c18d6677",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash"
+   ],
+   "comentariosId": "21120868",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b4b6d415fd3b415728310",
+   "tipo": "video",
+   "titulo": "'Amigos para sempre': Estátua de Trump e Epstein ganha decoração de Natal na Times Square",
+   "publicado": "2026-12-11T01:01:33.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432745.jpg"
+   ],
+   "videoId": "17432745",
+   "duracao": "0:39",
+   "url": "https://www.uol.com.br/flash?c=6b1b4b6d415fd3b415728310",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21120849",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "1aead377d037381274ede735337c9aa720261210",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7183 - 10/12/2026",
+   "publicado": "2026-12-11T00:38:17.000Z",
+   "legenda": "A Quina acumulou no concurso 7183 (10/12). O próximo prêmio está estimado em R$ 9.200.000,00, com sorteio marcado pra 11/12/2026.\nOs números sorteados foram: 24, 35, 40, 50 e 71. Não houve ganhador na faixa de cinco acertos.\nNa premiação, 41 apostas fizeram quatro acertos e levaram R$ 10.693,81. Outras 2.488 acertaram três números (R$ 167,83) e 71.093 fizeram dois acertos (R$ 5,87).",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/4f/2026/12/10/acumulou---sorteio-7183---10-12-2026-1796949465285_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/99/2026/12/10/numeros-sorteados---sorteio-7183---10-12-2026-1796949467349_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/98/2026/12/10/faixa-de-ganhadores---sorteio-7183---10-12-2026-1796949469623_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=1aead377d037381274ede735337c9aa720261210",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21120819",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "ccdaee33c1c9dac7b93363c39cb83a920261210",
+   "tipo": "carousel",
+   "titulo": "Resultado Mega Sena: Sorteio 3097 - 10/12/2026",
+   "publicado": "2026-12-11T00:37:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f7/2026/12/10/acumulou---sorteio-3097---10-12-2026-1796949403625_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d2/2026/12/10/numeros-sorteados---sorteio-3097---10-12-2026-1796949405895_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/df/2026/12/10/faixa-de-ganhadores---sorteio-3097---10-12-2026-1796949408577_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=ccdaee33c1c9dac7b93363c39cb83a920261210",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21120818",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "28895da33140dd113eb8474cc744f1020261210",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3851 - 10/12/2026",
+   "publicado": "2026-12-11T00:36:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/03/2026/12/10/acumulou---sorteio-3851---10-12-2026-1796949316220_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/c7/2026/12/10/numeros-sorteados---sorteio-3851---10-12-2026-1796949318289_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d7/2026/12/10/faixa-de-ganhadores---sorteio-3851---10-12-2026-1796949322234_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=28895da33140dd113eb8474cc744f1020261210",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21120816",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b430f3f4163b3368d6672",
+   "tipo": "video",
+   "titulo": "Israelenses celebram derrota de Netanyahu com champanhe, máscaras e fantasias de prisioneiro",
+   "publicado": "2026-12-11T00:25:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432744.jpg"
+   ],
+   "videoId": "17432744",
+   "duracao": "1:58",
+   "url": "https://www.uol.com.br/flash?c=6b1b430f3f4163b3368d6672",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21120811",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b40d8415fd3f06a728309",
+   "tipo": "video",
+   "titulo": "Cratera se abre em calçada e pedestres caem na zona norte de São Paulo",
+   "publicado": "2026-12-11T00:16:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432743.jpg"
+   ],
+   "videoId": "17432743",
+   "duracao": "0:58",
+   "url": "https://www.uol.com.br/flash?c=6b1b40d8415fd3f06a728309",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21120801",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b3b473f416374bb8d6656",
+   "tipo": "video",
+   "titulo": "'Fora do poder, Netanyahu deve encarar comissão de investigação', explica Charleaux",
+   "publicado": "2026-12-10T23:52:39.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432741.jpg"
+   ],
+   "videoId": "17432741",
+   "duracao": "2:59",
+   "url": "https://www.uol.com.br/flash?c=6b1b3b473f416374bb8d6656",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21120772",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b3a7217267a4494499c29",
+   "tipo": "video",
+   "titulo": "Drone registrou formação de nuvens antes de forte tempestade que atingiu Piracicaba (SP)",
+   "publicado": "2026-12-10T23:49:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432740.jpg"
+   ],
+   "videoId": "17432740",
+   "duracao": "0:37",
+   "url": "https://www.uol.com.br/flash?c=6b1b3a7217267a4494499c29",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21120770",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b38c734b6654df7d10092",
+   "tipo": "video",
+   "titulo": "'Caí no choro': Homem que perdeu mulher e filho em acidente que matou 6 na BA relatou angústia antes de viagem",
+   "publicado": "2026-12-10T23:41:59.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432738.jpg"
+   ],
+   "videoId": "17432738",
+   "duracao": "1:28",
+   "url": "https://www.uol.com.br/flash?c=6b1b38c734b6654df7d10092",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b365f17267abb96499c25",
+   "tipo": "carousel",
+   "titulo": "Colônia em Parelheiros: cratera, saga histórica e antigo cemitério alemão",
+   "publicado": "2026-12-10T23:31:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/16/2026/10/29/uol-30-anos-endcard-1793294924461_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b365f17267abb96499c25",
+   "materia": null,
+   "perfis": [
+    "UOL SP"
+   ],
+   "comentariosId": "21120756",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b30af415fd3f0527282e6",
+   "tipo": "video",
+   "titulo": "Janones diz esperar que Lula anuncie mais ministros em live: 'Tomara que ele atenda nosso pedido'",
+   "publicado": "2026-12-10T23:07:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432733.jpg"
+   ],
+   "videoId": "17432733",
+   "duracao": "0:39",
+   "url": "https://www.uol.com.br/flash?c=6b1b30af415fd3f0527282e6",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21120708",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b2fc6f9adc3d1d63187d8",
+   "tipo": "carousel",
+   "titulo": "O que muda para assinantes com a PL do streaming, aprovada pelo Senado",
+   "publicado": "2026-12-10T23:03:34.000Z",
+   "legenda": "O Senado aprovou a PL do streaming, que regulamenta os serviços no Brasil e cria novas obrigações pra plataformas como Netflix, Prime Video, HBO Max e Disney+. O texto agora depende de sanção do presidente.\nA proposta prevê que pelo menos 10% dos catálogos sejam de produções brasileiras, com metade dessa cota pra obras independentes. A mudança vai ser gradual: começa em 2% e sobe 1,6 p.p por ano até 10%.\nO projeto também exige mais visibilidade pras produções nacionais na página inicial, buscas e recomendações. Além disso, cria cobrança anual da Condecine, com alíquota progressiva de até 3% do faturamento bruto no Brasil; plataformas menores terão isenção.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d8/2026/12/10/1-1796943860700_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/12/10/2-1796943862480_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/10/3-1796943860153_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c6/2026/12/10/4-1796943861184_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/10/5-1796943862585_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b2fc6f9adc3d1d63187d8",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/10/pl-do-streaming-o-que-muda-para-assinantes-de-netflix-e-prime-video.ghtm",
+   "perfis": [
+    "Filmes e Séries",
+    "Notícias",
+    "Splash"
+   ],
+   "comentariosId": "21120698",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b2efa415fd329057282e1",
+   "tipo": "video",
+   "titulo": "'Janones catapultou Lula e, agora, capturou o presidente', diz Charleaux",
+   "publicado": "2026-12-10T23:00:10.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432732.jpg"
+   ],
+   "videoId": "17432732",
+   "duracao": "1:31",
+   "url": "https://www.uol.com.br/flash?c=6b1b2efa415fd329057282e1",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21120695",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b2a4c13203fcfde146b90",
+   "tipo": "video",
+   "titulo": "Homem que matou padre no ES indicou onde deixou corpo, diz delegado",
+   "publicado": "2026-12-10T22:40:12.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432730.jpg"
+   ],
+   "videoId": "17432730",
+   "duracao": "2:49",
+   "url": "https://www.uol.com.br/flash?c=6b1b2a4c13203fcfde146b90",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias",
+    "Crimes"
+   ],
+   "comentariosId": "21120724",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b285d415fd34fd27282d6",
+   "tipo": "video",
+   "titulo": "Lula se emociona em quarta diplomação como presidente do Brasil: 'Hoje se encerra um ciclo'",
+   "publicado": "2026-12-10T22:31:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432742.jpg"
+   ],
+   "videoId": "17432742",
+   "duracao": "2:01",
+   "url": "https://www.uol.com.br/flash?c=6b1b285d415fd34fd27282d6",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21120641",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b26233f4163435c8d6634",
+   "tipo": "video",
+   "titulo": "Mendonça é tão suspeito quanto Moraes, Kassio e Toffoli no caso Master, diz Charleaux",
+   "publicado": "2026-12-10T22:22:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432729.jpg"
+   ],
+   "videoId": "17432729",
+   "duracao": "2:13",
+   "url": "https://www.uol.com.br/flash?c=6b1b26233f4163435c8d6634",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Política"
+   ],
+   "comentariosId": "21120625",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b261417267a9475499c0f",
+   "tipo": "video",
+   "titulo": "Coluna de fumaça cobre céu e incêndio destrói lojas em Teresina (PI)",
+   "publicado": "2026-12-10T22:22:12.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432728.jpg"
+   ],
+   "videoId": "17432728",
+   "duracao": "1:19",
+   "url": "https://www.uol.com.br/flash?c=6b1b261417267a9475499c0f",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21120644",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b1fe7415fd335297282cd",
+   "tipo": "video",
+   "titulo": "Mulher de Cezinha de Madureira recebeu R$1,5 milhão de empresa ligada à Refit, diz PGR",
+   "publicado": "2026-12-10T21:55:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432725.jpg"
+   ],
+   "videoId": "17432725",
+   "duracao": "2:39",
+   "url": "https://www.uol.com.br/flash?c=6b1b1fe7415fd335297282cd",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias",
+    "Crimes"
+   ],
+   "comentariosId": "21120564",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b1fcf3f416385638d662e",
+   "tipo": "carousel",
+   "titulo": "Cadela é arrastada por motociclista no Rio Grande do Sul",
+   "publicado": "2026-12-10T21:55:27.000Z",
+   "legenda": "Câmeras de segurança registraram uma cadela sendo arrastada por um motociclista na tarde de quarta (9), em Alegrete, no Rio Grande do Sul.\nA cachorra teria sido arrastada por mais de cinco quadras depois de cair da moto. Um boletim de ocorrência foi encaminhado à Delegacia de Polícia, e o caso segue em investigação.\nSegundo laudo veterinário, o animal não teve escoriações graves. A Organização de Proteção Animal de Alegrete (Opaa), que acolheu a cadela, diz que ela teve ferimentos nas patas e vai passar por novos exames.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d5/2026/12/10/cadela-e-arrastada-por-motociclista-no-rio-grande-do-sul-1-1796939705712_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/10/cadela-e-arrastada-por-motociclista-no-rio-grande-do-sul-2-1796939705777_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/10/cadela-e-arrastada-por-motociclista-no-rio-grande-do-sul-3-1796939705750_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/34/2026/12/10/cadela-e-arrastada-por-motociclista-no-rio-grande-do-sul-4-1796939706394_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b1fcf3f416385638d662e",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/10/cachorro-e-arrastado-por-motociclista-no-rio-grande-do-sul.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21120555",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b1f5317267afcfe499bee",
+   "tipo": "video",
+   "titulo": "Tempestades no Paraguai deixam ao menos 12 mortos; presidente declara estado de emergência",
+   "publicado": "2026-12-10T21:53:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432721.jpg"
+   ],
+   "videoId": "17432721",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b1f5317267afcfe499bee",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21120573",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b1e7317267a3739499be3",
+   "tipo": "carousel",
+   "titulo": "Como uma fabricante de placas de videogame virou a empresa que move a IA",
+   "publicado": "2026-12-10T21:49:39.000Z",
+   "legenda": "O livro 'A Máquina que Pensa' conta como a Nvidia, que começou com placas de videogame, virou peça central da inteligência artificial ao apostar por anos em caminhos que poucos acreditavam.\nStephen Witt diz ter tido acesso raro a Jensen Huang, amigos e funcionários, e levanta a pergunta: dá pra separar “o gênio do tirano?”. A obra também relata erros, apostas de risco e a virada com o RIVA 128.\nO livro descreve uma cultura de pressão na empresa e cita frases atribuídas a Huang, como “Nossa empresa está a trinta dias de falir.” e “Devo ter a certeza de que estou suficientemente exausto de tanto trabalhar...”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/10/jensen-1-1796939468874_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/10/jensen-2-1796939468927_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c6/2026/12/10/jensen-3-1796939468914_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/d4/2026/12/10/jensen-4-1796939469270_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/10/jensen-5-1796939469479_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/10/jensen-6-1796939469487_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/10/jensen-7-1796939469682_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/be/2026/12/10/jensen-8-1796939469973_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/30/2026/12/10/jensen-9-1796939470061_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c7/2026/12/10/jensen-10-1796939470322_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/61/2026/12/10/jensen-11-1796939470550_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/04/2026/12/10/jensen-12-1796939470574_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/30/2026/12/10/jensen-13-1796939470876_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/10/jensen-14-1796939471038_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/32/2026/12/10/defenda-1796939603388_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b1e7317267a3739499be3",
+   "materia": "https://link.amazon/B03VyetpS",
+   "perfis": [
+    "Murilo Garavello",
+    "Livros Mudam Vidas",
+    "Splash"
+   ],
+   "comentariosId": "21120554",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "506b91dbc46f8d423482a91bf8cbc5620261210",
+   "tipo": "carousel",
+   "titulo": "Dólar valoriza 1,69% e vai a R$ 5,782; Bovespa cai 1,51% e fecha com 165.566 pontos em 10/12/2026",
+   "publicado": "2026-12-10T21:36:00.000Z",
+   "legenda": "O dólar fechou em alta de 1,69% e terminou o dia cotado a R$ 5,782, no fechamento do mercado desta quarta-feira (10/12).\nNa Bolsa, o Ibovespa caiu 1,51% e encerrou aos 165.566 pontos. Entre as maiores altas do dia, Marfrig (MBRF3) subiu 4,99% e Tenda (TEND3) avançou 1,11%.\nJá entre as maiores quedas, CSN (CSNA3) recuou 8,54% e Cosan (CSAN3) caiu 8,16%. O euro também subiu e fechou em alta de 0,65%, a R$ 6,225.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/5e/2026/12/10/cotacoes---capa-10-12-2026-1796938514426_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/b0/2026/12/10/cotacoes---dolar-comercial-e-turismo-10-12-2026-1796938518352_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f4/2026/12/10/cotacoes---ibovespa-10-12-2026-1796938520531_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/3e/2026/12/10/cotacoes---euro-10-12-2026-1796938523969_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/58/2026/12/10/cotacoes---top-5-que-mais-subiram-na-bolsa-10-12-2026-1796938527833_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/64/2026/12/10/cotacoes---top-5-que-mais-cairam-na-bolsa-10-12-2026-1796938531619_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=506b91dbc46f8d423482a91bf8cbc5620261210",
+   "materia": "https://economia.uol.com.br/cotacoes/",
+   "perfis": [],
+   "comentariosId": "21120520",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b19f317267aadb4499bda",
+   "tipo": "video",
+   "titulo": "De óculos escuros, Lula é diplomado presidente  do Brasil pelo TSE",
+   "publicado": "2026-12-10T21:30:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432720.jpg"
+   ],
+   "videoId": "17432720",
+   "duracao": "1:20",
+   "url": "https://www.uol.com.br/flash?c=6b1b19f317267aadb4499bda",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Política"
+   ],
+   "comentariosId": "21120514",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b1304415fd3260b7282a8",
+   "tipo": "video",
+   "titulo": "Dani Lima: Aliada de André Mendonça recebeu R$ 4 milhões de firmas com casos sob o ministro",
+   "publicado": "2026-12-10T21:00:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432719.jpg"
+   ],
+   "videoId": "17432719",
+   "duracao": "2:54",
+   "url": "https://www.uol.com.br/flash?c=6b1b1304415fd3260b7282a8",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21120442",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b10cd3f416387fc8d6608",
+   "tipo": "video",
+   "titulo": "Negociações do Congresso desajustam ajuste fiscal de Lula, diz Charleaux",
+   "publicado": "2026-12-10T20:51:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432722.jpg"
+   ],
+   "videoId": "17432722",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b10cd3f416387fc8d6608",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21120425",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b0b3f415fd34b1e728292",
+   "tipo": "video",
+   "titulo": "Qual é a probabilidade de uma guerra nuclear?",
+   "publicado": "2026-12-10T20:27:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/null.jpg"
+   ],
+   "videoId": "null",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b0b3f415fd34b1e728292",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21120370",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b0b06458023be5d85f8f3",
+   "tipo": "video",
+   "titulo": "Família Bolsonaro se perde com suas próprias pautas e causa confusão na direita, de Charleaux",
+   "publicado": "2026-12-10T20:26:46.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432713.jpg"
+   ],
+   "videoId": "17432713",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b0b06458023be5d85f8f3",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21120373",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b09fe415fd303ca728289",
+   "tipo": "carousel",
+   "titulo": "Alanis Morissette anuncia show único em São Paulo para novembro de 2027",
+   "publicado": "2026-12-10T20:22:22.000Z",
+   "legenda": "Alanis Morissette anunciou um show único em São Paulo, marcado pra 18 de novembro de 2027, no Nubank Parque.\nA apresentação faz parte de um projeto da 30e, apresentado pelo Itaú Live, e celebra 30 anos da primeira visita da cantora ao Brasil, em 1996.\nOs ingressos vão ser vendidos pela Eventim, com pré-venda exclusiva pra clientes Itaú a partir de 14/12 e venda geral em 16/12. Os preços vão de R$ 247,50 (meia) a R$ 995.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/57/2026/12/10/alanis-no-brasil-em-2027-toca-1-1796934081183_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/10/alanis-morissette-anuncia-show-unico-em-sao-paulo-para-novembro-de-2027-1796934064735_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/be/2026/12/10/alanis-no-brasil-em-2027-toca-3-1796934081193_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b09fe415fd303ca728289",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21120353",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b09813f416313d88d65ec",
+   "tipo": "carousel",
+   "titulo": "Fenômeno: ILLIT bate novo recorde com o miniálbum 'BREAK EVEN'",
+   "publicado": "2026-12-10T20:20:17.000Z",
+   "legenda": "O ILLIT bateu um novo recorde nos charts e, em 2026, foi o girl group que ficou mais tempo entre as mais tocadas nos EUA.\nLançado no fim de outubro, o miniálbum 'BREAK EVEN' completou cinco semanas consecutivas na Billboard 200, que reúne os lançamentos mais populares no país.\nA faixa 'You’re Under Arrest' também se destacou em outros rankings, com boas posições em plataformas e paradas como o Melon e o Spotify na Coreia do Sul.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/bb/2026/12/10/illit-recorde-2026-1-1796933798866_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/24/2026/12/10/illit-recorde-2026-2-1796933799049_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/10/illit-recorde-2026-4-1796933799045_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/27/2026/12/10/illit-recorde-2026-5-1796933800316_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b09813f416313d88d65ec",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b076117267a2119499bad",
+   "tipo": "video",
+   "titulo": "Cachorro aproveita pausa em sessão para tirar cochilo em Câmara no Tocantins",
+   "publicado": "2026-12-10T20:11:14.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432711.jpg"
+   ],
+   "videoId": "17432711",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b076117267a2119499bad",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b051617267a3e0c499ba9",
+   "tipo": "video",
+   "titulo": "Não dá pra jogar nada fora",
+   "publicado": "2026-12-10T20:01:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432708.jpg"
+   ],
+   "videoId": "17432708",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b051617267a3e0c499ba9",
+   "materia": null,
+   "perfis": [
+    "Tilt"
+   ],
+   "comentariosId": "21120336",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1b04dbf9adc33a713187cc",
+   "tipo": "video",
+   "titulo": "A maior floresta marinha tropical do mundo",
+   "publicado": "2026-12-10T20:00:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432710.jpg"
+   ],
+   "videoId": "17432710",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1b04dbf9adc33a713187cc",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21120342",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1aff4917267a38b0499b9e",
+   "tipo": "carousel",
+   "titulo": "Homem de 33 anos ganha R$ 1 milhão após colocar CPF na nota fiscal",
+   "publicado": "2026-12-10T19:36:41.000Z",
+   "legenda": "Um homem de 33 anos ganhou R$ 1 milhão ao colocar o CPF na nota fiscal em compras feitas no Paraná, pelo programa Nota Paraná.\nO prêmio foi entregue no último sorteio de 2026 do programa, realizado nesta quinta-feira (10). O ganhador mora em Uraí, no norte do estado, e a identidade não foi divulgada.\nEle concorreu com 103 bilhetes eletrônicos, e o número sorteado foi o 17.589.351. As notas fiscais usadas na premiação são de compras feitas em agosto deste ano.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/10/homem-de-33-anos-ganha-r-1-milhao-apos-colocar-cpf-na-nota-fiscal-1-1796931367384_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/10/homem-de-33-anos-ganha-r-1-milhao-apos-colocar-cpf-na-nota-fiscal-2-1796931367419_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/10/homem-de-33-anos-ganha-r-1-milhao-apos-colocar-cpf-na-nota-fiscal-3-1796931367256_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1aff4917267a38b0499b9e",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/10/homem-de-33-anos-ganha-r-1-milhao-apos-colocar-cpf-na-nota-fiscal.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21120523",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1afa8517267a8501499b95",
+   "tipo": "video",
+   "titulo": "Nova série de 'Harry Potter' vai mostrar histórias que ficaram fora dos filmes",
+   "publicado": "2026-12-10T19:16:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432703.jpg"
+   ],
+   "videoId": "17432703",
+   "duracao": "2:29",
+   "url": "https://www.uol.com.br/flash?c=6b1afa8517267a8501499b95",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21120207",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1af6ea34b6653945d0fff9",
+   "tipo": "video",
+   "titulo": "Bastidores do Prêmio Multishow 2026: artistas adiantam novidades",
+   "publicado": "2026-12-10T19:00:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432700.jpg"
+   ],
+   "videoId": "17432700",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1af6ea34b6653945d0fff9",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21120192",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1af6e73f41636ba58d65ca",
+   "tipo": "carousel",
+   "titulo": "Lazio x Roma: papa Leão pede respeito antes de clássico",
+   "publicado": "2026-12-10T19:00:55.000Z",
+   "legenda": "Antes do clássico entre Lazio e Roma, o papa Leão pediu paz e respeito aos jogadores e reforçou o recado de “sem brigas” para um dos duelos mais tensos do futebol italiano.\nO encontro aconteceu nesta quinta-feira (10), às vésperas do jogo do fim de semana. Na tabela da Série A, a Lazio lidera, e a Roma é vice-líder e pode assumir a ponta com uma vitória.\nO papa disse esperar que os times entrem em campo no domingo com “toda a paixão que a ocasião exige”, mas com respeito. A rivalidade entre os clubes costuma dividir até famílias em Roma.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/10/uol-esporte-1796929237474_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/12/10/uol-esporte-1796929237447_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/f5/2026/12/10/uol-esporte-1796929237513_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1af6e73f41636ba58d65ca",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21120181",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1af4c5415fd36956728257",
+   "tipo": "carousel",
+   "titulo": "Carregador de celular por indução sai a R$ 45 com cupom; vale a pena?",
+   "publicado": "2026-12-10T18:51:49.000Z",
+   "legenda": "Carregador de celular por indução universal aparece por R$ 45,43 com o cupom BENEFICIONOML (de R$ 119,90). A oferta informa que compras pelo link geram comissão.\nO produto soma nota 4,6, com mais de 3.700 avaliações e 10 mil vendas. O fabricante diz que funciona por indução ou com cabo USB-C, com carregamento rápido de até 15 W.\nEntre os pontos citados por consumidores estão formato, portabilidade e velocidade. Já nos pontos de atenção, há relatos de carregamento lento em algumas avaliações no Mercado Livre.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/10/capa-1796929931359_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/10/reviews-1796929952934_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f8/2026/12/10/dados-do-fabricante-1796929977304_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/10/positivos-1796930014094_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a1/2026/12/10/pontos-de-atencao-1796930033062_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f9/2026/12/10/o-que-diz-quem-comprou-1796930052385_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fa/2026/12/10/o-que-diz-quem-comprou-1796930084069_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4d/2026/12/10/curtiu-1796930113839_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1af4c5415fd36956728257",
+   "materia": "https://meli.la/1TUMmZ7",
+   "perfis": [
+    "Guia de Compras",
+    "Tilt"
+   ],
+   "comentariosId": "21120357",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1af00a17267a088e499b7e",
+   "tipo": "video",
+   "titulo": "Uma semana de trabalho e 5 looks para você se inspirar",
+   "publicado": "2026-12-10T18:31:38.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432695.jpg"
+   ],
+   "videoId": "17432695",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1af00a17267a088e499b7e",
+   "materia": null,
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1aee9217267a22ca499b77",
+   "tipo": "carousel",
+   "titulo": "Falha no Smart Sampa deixa câmeras inoperantes por mais de 75 mil horas",
+   "publicado": "2026-12-10T18:25:22.000Z",
+   "legenda": "Uma falha no Smart Sampa deixou câmeras de vigilância de São Paulo inoperantes por mais de 4 milhões de minutos, o equivalente a mais de 75 mil horas.\nA empresa Smart City, responsável pelo Smart Sampa, recebeu uma proposta de multa de R$ 17.566,11 por causa do problema, segundo as informações divulgadas sobre o caso.\nA penalidade cita descumprimento de contrato, que prevê operação sem falhas. O consórcio Smart City SP foi notificado e tem cinco dias pra apresentar defesa; são 20 mil câmeras sob responsabilidade do grupo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/9b/2026/12/10/falha-no-smart-sampa-deixa-cameras-inoperantes-por-mais-de-75-mil-horas-1-1796927107550_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/10/falha-no-smart-sampa-deixa-cameras-inoperantes-por-mais-de-75-mil-horas-2-1796927108951_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/10/falha-no-smart-sampa-deixa-cameras-inoperantes-por-mais-de-75-mil-horas-3-1796927110027_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1aee9217267a22ca499b77",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/10/smart-sampa-cameras-inoperantes.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21120106",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1aecc134b6655318d0ffe9",
+   "tipo": "carousel",
+   "titulo": "Posse de Janikian no Corinthians é suspensa pela Justiça",
+   "publicado": "2026-12-10T18:17:37.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1aecc134b6655318d0ffe9",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Corinthians",
+    "Esporte",
+    "Notícias",
+    "PVC"
+   ],
+   "comentariosId": "21120136",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ae93634b6658201d0ffe3",
+   "tipo": "carousel",
+   "titulo": "Simone Mendes nega unfollow em Léo Foguete: 'Não seguia'",
+   "publicado": "2026-12-10T18:02:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/bf/2026/12/10/flash-1796926066959_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1b/2026/12/10/flash-1796926008273_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/10/flash-1796926008310_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/10/flash-1796926062790_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9a/2026/12/10/flash-1796926065208_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ae93634b6658201d0ffe3",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21120077",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ae6883f4163514f8d65b4",
+   "tipo": "video",
+   "titulo": "Vídeo: homem sem CNH e embriagado atravessa parede com carro no DF",
+   "publicado": "2026-12-10T17:51:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432688.jpg"
+   ],
+   "videoId": "17432688",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ae6883f4163514f8d65b4",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": "21120031",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ae34234b6656067d0ffde",
+   "tipo": "carousel",
+   "titulo": "Prêmio UOL Carros: conheça o júri técnico para 10ª edição",
+   "publicado": "2026-12-10T17:37:06.000Z",
+   "legenda": "O Prêmio UOL Carros chega à 10ª edição e já tem júri técnico definido, reunindo jornalistas e criadores especializados no setor automotivo.\nEntre os nomes estão Alex Ruffo (Jovem Pan), André Schaun (Autoesporte), Camila Camanzi (Carros com Camanzi), Claudia Carsughi (Portal Carsughi) e Eduardo Passos (UOL Carros).\nTambém integram o time Eduardo Sodré (Folha de S.Paulo), Fabio Trindade (Motor1), Felipe Hil (Opinião Sincera), Giovanna Riato (Jornal do Carro) e Giu Brandão (UOL Carros).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/10/premio-uol-carros-conheca-o-juri-tecnico-para-10-edicao-1796924256636_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/47/2026/12/10/premio-uol-carros-conheca-o-juri-tecnico-para-10-edicao-1796924257094_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ef/2026/12/10/premio-uol-carros-conheca-o-juri-tecnico-para-10-edicao-1796924257231_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1a/2026/12/10/premio-uol-carros-conheca-o-juri-tecnico-para-10-edicao-1796924259008_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a1/2026/12/10/premio-uol-carros-conheca-o-juri-tecnico-para-10-edicao-1796924258978_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ae34234b6656067d0ffde",
+   "materia": null,
+   "perfis": [
+    "Carros de luxo",
+    "Carros"
+   ],
+   "comentariosId": "21120012",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ae0be3f416380318d65ac",
+   "tipo": "video",
+   "titulo": "Casão: \"A torcida tem que entender que vilões são os ex-presidentes e não os jogadores que não recebem salário\"",
+   "publicado": "2026-12-10T17:26:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432687.jpg"
+   ],
+   "videoId": "17432687",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ae0be3f416380318d65ac",
+   "materia": null,
+   "perfis": [
+    "Casagrande",
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21120001",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ae0423f41635be28d65a7",
+   "tipo": "carousel",
+   "titulo": "Flávio, Cleitinho e mais: veja quem votou contra a PEC do ajuste fiscal",
+   "publicado": "2026-12-10T17:24:18.000Z",
+   "legenda": "O Senado aprovou, em dois turnos, a PEC do ajuste fiscal, depois de um acordo entre Camilo Santana (PT-CE), relator da proposta, e a oposição, liderada por Rogério Marinho (PL-RN).\nNo 1º turno, o placar foi de 68 a 7. Flávio Bolsonaro (PL-RJ) participou de forma remota: votou “não” na primeira votação e, no segundo turno, se absteve.\nNo 2º turno, foram 66 votos a favor e 8 contrários. Cleitinho (Republicanos-MG), que não tinha votado no 1º turno, votou contra, e Efraim Filho (PL-PB) mudou de posição e disse “não”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/10/flavio-cleitinho-e-mais-veja-quem-votou-contra-a-pec-do-ajuste-fiscal-1796923435084_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/10/flavio-cleitinho-e-mais-veja-quem-votou-contra-a-pec-do-ajuste-fiscal-1796923435163_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/99/2026/12/10/o-senador-flavio-bolsonaro-pl-rj-1796924781190_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/18/2026/12/10/flavio-cleitinho-e-mais-veja-quem-votou-contra-a-pec-do-ajuste-fiscal-1796923436515_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1b/2026/12/10/flavio-cleitinho-e-mais-veja-quem-votou-contra-a-pec-do-ajuste-fiscal-1796923437794_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ae0423f41635be28d65a7",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/pec-ajuste-fiscal-como-votaram-os-senadores.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21119988",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ae001c8e22883f7f73c86",
+   "tipo": "carousel",
+   "titulo": "Justiça suspende posse de Sergio Janikian, presidente eleito do Corinthians",
+   "publicado": "2026-12-10T17:23:13.000Z",
+   "legenda": "A Justiça suspendeu a posse de Sergio Janikian, presidente eleito do Corinthians.\nA decisão prevê a nomeação de um perito pra auditar o processo eleitoral.\nOs efeitos da eleição ficam suspensos de forma provisória no que diz respeito à posse dos eleitos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/96/2026/12/10/corinthians-suspende-1-1796923478174_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/10/corinthians-suspende-2-1796923482330_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ae001c8e22883f7f73c86",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/10/justica-suspende-posse-de-sergio-janikian-presidente-eleito-do-corinthians.ghtm",
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21119989",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1adfa93f416395b78d65a2",
+   "tipo": "video",
+   "titulo": "Funcionários mortos em acidente com torre em MG caíram de mais de 30 metros",
+   "publicado": "2026-12-10T17:21:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432686.jpg"
+   ],
+   "videoId": "17432686",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1adfa93f416395b78d65a2",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21119990",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1adf6834b66570b0d0ffd0",
+   "tipo": "video",
+   "titulo": "Milei arranca letreiro do BC argentino e sanciona reforma",
+   "publicado": "2026-12-10T17:20:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432685.jpg"
+   ],
+   "videoId": "17432685",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1adf6834b66570b0d0ffd0",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21119983",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1adc2017267ada4d499b57",
+   "tipo": "video",
+   "titulo": "Flávio Bolsonaro: 'vota contra ajuste fiscal e é dúvida em reunião com Valdemar', informa Mari Sanches",
+   "publicado": "2026-12-10T17:06:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432684.jpg"
+   ],
+   "videoId": "17432684",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1adc2017267ada4d499b57",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Política"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ad83334b665d88cd0ffbd",
+   "tipo": "video",
+   "titulo": "Convite a Trump e exclusão de Milei expõem cinismo na posse de Lula, opina Josias de Souza",
+   "publicado": "2026-12-10T16:49:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432682.jpg"
+   ],
+   "videoId": "17432682",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ad83334b665d88cd0ffbd",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21119922",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ad47a415fd30656728219",
+   "tipo": "carousel",
+   "titulo": "Lula chama Trump para posse e descarta Netanyahu e Milei",
+   "publicado": "2026-12-10T16:34:02.000Z",
+   "legenda": "Lula chamou Donald Trump pra posse e deixou de fora Benjamin Netanyahu e Javier Milei, em meio à definição da lista de convidados para a cerimônia.\nO Planalto já enviou quase todos os convites. Entre os convidados estão os EUA, a China, a Rússia e a Venezuela, com Donald Trump, Xi Jinping, Vladimir Putin e Delcy Rodríguez citados.\nSegundo as informações divulgadas, Milei e integrantes do governo argentino foram vetados depois de ataques públicos a Lula. Já Israel segue como incógnita, em meio a transição política e desgaste diplomático.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/17/2026/12/10/lula-chama-trump-para-posse-e-descarta-netanyahu-e-milei-1796920423509_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a9/2026/12/10/lula-chama-trump-para-posse-e-descarta-netanyahu-e-milei-1796920423589_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/44/2026/12/10/lula-chama-trump-para-posse-e-descarta-netanyahu-e-milei-1796920423584_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/10/lula-chama-trump-para-posse-e-descarta-netanyahu-e-milei-1796920424479_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ad47a415fd30656728219",
+   "materia": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/10/lula-chama-trump-para-posse-e-descarta-netanyahu-e-milei-israel-e-duvida.htm",
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21119874",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ad47134b665307bd0ffb7",
+   "tipo": "video",
+   "titulo": "Lula chama Trump para posse e descarta Netanyahu e Milei; Israel é dúvida",
+   "publicado": "2026-12-10T16:33:53.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432680.jpg"
+   ],
+   "videoId": "17432680",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ad47134b665307bd0ffb7",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ad2eac8e228198bf73c84",
+   "tipo": "video",
+   "titulo": "Cotado para 'chefão' de Lula 4 quase atropela fim da 6x1 com jabuti, de Sakamoto",
+   "publicado": "2026-12-10T16:27:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432681.jpg"
+   ],
+   "videoId": "17432681",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ad2eac8e228198bf73c84",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21119886",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ad0b017267a7a55499b3d",
+   "tipo": "carousel",
+   "titulo": "Após acordo com oposição, PEC do ajuste fiscal passa no Senado em 2 turnos",
+   "publicado": "2026-12-10T16:17:52.000Z",
+   "legenda": "O Senado aprovou, em dois turnos, a PEC do ajuste fiscal depois de um acordo entre o relator Camilo Santana (PT-CE) e a oposição, liderada por Rogério Marinho (PL-RN).\nEntre as mudanças, o relatório fixa limite de crescimento real de 1,80% pras despesas de todos os Poderes quando o gatilho fiscal for acionado e reduz de 30% pra 10% o corte previsto nas emendas parlamentares.\nO texto também autoriza doações de empresas pra campanhas, com limite de 30% do valor destinado ao Fundo Eleitoral em 2026 e condicionadas ao gatilho fiscal. E foi retirado o trecho sobre descansos na escala 5x2.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/41/2026/12/10/capa-1796919457393_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/10/1-1796919457480_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a8/2026/12/10/2-1796919457558_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/91/2026/12/10/3-1796919458456_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ad0b017267a7a55499b3d",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/10/votacao-da-pec-do-ajuste-fiscal-no-senado-2-dia.ghtm",
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21119836",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1ace3d17267a6107499b37",
+   "tipo": "video",
+   "titulo": "Polícia Federal nunca foi pacificada e dificilmente será, afirma Leonardo Sakamoto",
+   "publicado": "2026-12-10T16:07:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432675.jpg"
+   ],
+   "videoId": "17432675",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ace3d17267a6107499b37",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21119827",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
+   "id": "6b1acbf7415fd34f6d728208",
+   "tipo": "video",
+   "titulo": "Ajuste fiscal: 'Camilo Santana notou da pior maneira que a genialidade tem limites', diz Josias",
+   "publicado": "2026-12-10T15:57:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432670.jpg"
+   ],
+   "videoId": "17432670",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1acbf7415fd34f6d728208",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
    "id": "6b1acbca17267a256e499b2d",
    "tipo": "video",
    "titulo": "Substituição de Andrei Rodrigues não deve ser decorrente de exigência corporativa de delegados, afirma Josias",
@@ -40,6 +1321,26 @@
    ],
    "comentariosId": "21119777",
    "coletado": "2026-12-10T16:00:39.460Z"
+  },
+  {
+   "id": "6b1ac78b415fd304117281f4",
+   "tipo": "video",
+   "titulo": "Vale aposta no cobre para crescer no mercado e reduzir dependência do minério de ferro",
+   "publicado": "2026-12-10T15:38:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432665.jpg"
+   ],
+   "videoId": "17432665",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ac78b415fd304117281f4",
+   "materia": null,
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21119941",
+   "coletado": "2026-12-11T08:00:42.205Z"
   },
   {
    "id": "6b1ac71d458023170885f8e5",
@@ -138,6 +1439,8 @@
    "url": "https://www.uol.com.br/flash?c=6b1abf8b3f4163539b8d6557",
    "materia": null,
    "perfis": [
+    "Facundo Guerra",
+    "Divã de CNPJ",
     "Empreender UOL",
     "Economia"
    ],
@@ -157,7 +1460,9 @@
    "duracao": "0:39",
    "url": "https://www.uol.com.br/flash?c=6b1abe3934b66528eed0ff96",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Virais"
+   ],
    "comentariosId": "21119694",
    "coletado": "2026-12-10T16:00:39.460Z"
   },
@@ -252,6 +1557,32 @@
    "coletado": "2026-12-10T16:00:39.460Z"
   },
   {
+   "id": "6b1aba5b458023db0485f8de",
+   "tipo": "carousel",
+   "titulo": "Perfume Calvin Klein está com 49% off: 'Meu favorito para a academia'",
+   "publicado": "2026-12-10T14:42:36.000Z",
+   "legenda": "O perfume CK One Essence, da Calvin Klein, aparece com 49% de desconto: de R$ 599,00 por R$ 305,10. Ao comprar pelo nosso link, ganhamos uma comissão.\nEntre as avaliações de consumidores, o produto soma nota 4,6, com mais de 1.500 reviews.\nSegundo o fabricante, é um Eau de Parfum de 100 ml, com bergamota italiana e laranja sanguínea na saída, chá-verde no corpo e base de sândalo natural e almíscar reciclado.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/98/2026/12/10/capa-1796914111751_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/92/2026/12/10/reviews-1796914141138_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/93/2026/12/10/o-que-diz-o-fabricante-1796914174265_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/94/2026/12/10/pontos-positivos-1796914198602_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/95/2026/12/10/pontos-de-atencao-1796914218296_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/10/o-que-diz-quem-comprou-1796914238548_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/96/2026/12/10/o-que-diz-quem-comprou-1796914258508_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b2/2026/12/10/curtiu-1796914280878_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1aba5b458023db0485f8de",
+   "materia": "https://www.amazon.com.br/Essence-Parfum-Intense-Unissex-100ml/dp/B0D8J3GFBS?&linkCode=ll2&tag=flashvaleapena-20&linkId=bb2f0916e891bcad77684364226b16db&ref_=as_li_ss_tl",
+   "perfis": [
+    "Guia de Compras"
+   ],
+   "comentariosId": "21120157",
+   "coletado": "2026-12-11T08:00:42.205Z"
+  },
+  {
    "id": "6b1ab889415fd381667281d5",
    "tipo": "video",
    "titulo": "PF vê indícios de crimes de Moraes, Toffoli e Nunes Marques e poupa Mendonça em relatório | Cézar Feitoza",
@@ -341,7 +1672,7 @@
     "https://thumb.mais.uol.com.br/17432646.jpg"
    ],
    "videoId": "17432646",
-   "duracao": null,
+   "duracao": "1:24",
    "url": "https://www.uol.com.br/flash?c=6b1ab3bf17267a0170499afa",
    "materia": null,
    "perfis": [
@@ -403,7 +1734,7 @@
    "tipo": "carousel",
    "titulo": "ViaMobilidade é multada em R$ 200 mil em meio a falhas em trens de SP",
    "publicado": "2026-12-10T14:03:04.000Z",
-   "legenda": "A ViaMobilidade foi multada em R$ 200 mil pela Artesp por falhas nas linhas 8-Diamante e 9-Esmeralda de trens em SP. A empresa tem 15 dias pra recorrer.\nA fiscalização da agência identificou falhas em alarmes e iluminação de emergência, elevadores inoperantes e riscos à circulação em quatro estações.\nO MP-SP também investiga problemas recorrentes nas linhas e possível omissão da agência na fiscalização. A Artesp diz que multas aplicadas ou em análise superam R$ 500 milhões.",
+   "legenda": "A ViaMobilidade foi multada em R$ 200 mil pela Artesp, agência reguladora de transportes de SP, em meio a falhas nas linhas 8-Diamante e 9-Esmeralda. A empresa tem 15 dias pra recorrer.\nSegundo a fiscalização, foram identificadas falhas em alarmes e iluminação de emergência, elevadores inoperantes e riscos à circulação em quatro estações. O MP-SP também investiga problemas recorrentes.\nA Artesp afirma que multas aplicadas ou em análise contra a concessionária por descumprimentos contratuais superam R$ 500 milhões. A ViaMobilidade diz que acompanha a fiscalização e trabalha pra corrigir os problemas.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/0d/2026/12/10/viamobilidade-e-multada-em-r-200-mil-em-meio-a-falhas-em-trens-de-sp-1796911569344_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/87/2026/12/10/viamobilidade-e-multada-em-r-200-mil-em-meio-a-falhas-em-trens-de-sp-1796911517482_v2_1080x1350.png",
@@ -431,7 +1762,7 @@
     "https://thumb.mais.uol.com.br/17432643.jpg"
    ],
    "videoId": "17432643",
-   "duracao": null,
+   "duracao": "1:41",
    "url": "https://www.uol.com.br/flash?c=6b1aaf053f4163ec828d651b",
    "materia": null,
    "perfis": [
@@ -451,7 +1782,7 @@
     "https://thumb.mais.uol.com.br/17432639.jpg"
    ],
    "videoId": "17432639",
-   "duracao": null,
+   "duracao": "1:15",
    "url": "https://www.uol.com.br/flash?c=6b1aad7417267a1990499ae0",
    "materia": null,
    "perfis": [
@@ -471,7 +1802,7 @@
     "https://thumb.mais.uol.com.br/17432638.jpg"
    ],
    "videoId": "17432638",
-   "duracao": null,
+   "duracao": "0:26",
    "url": "https://www.uol.com.br/flash?c=6b1aabba17267abdbf499add",
    "materia": null,
    "perfis": [
@@ -491,7 +1822,7 @@
     "https://thumb.mais.uol.com.br/17432636.jpg"
    ],
    "videoId": "17432636",
-   "duracao": null,
+   "duracao": "0:38",
    "url": "https://www.uol.com.br/flash?c=6b1aaadf3f416368908d6516",
    "materia": null,
    "perfis": [
@@ -512,7 +1843,7 @@
     "https://thumb.mais.uol.com.br/17432633.jpg"
    ],
    "videoId": "17432633",
-   "duracao": null,
+   "duracao": "0:43",
    "url": "https://www.uol.com.br/flash?c=6b1aa32f3f4163e7038d6510",
    "materia": null,
    "perfis": [
@@ -553,7 +1884,7 @@
     "https://thumb.mais.uol.com.br/17432622.jpg"
    ],
    "videoId": "17432622",
-   "duracao": null,
+   "duracao": "2:58",
    "url": "https://www.uol.com.br/flash?c=6b1a93d634b6655bb6d0ff54",
    "materia": null,
    "perfis": [
@@ -573,7 +1904,7 @@
     "https://thumb.mais.uol.com.br/17432621.jpg"
    ],
    "videoId": "17432621",
-   "duracao": null,
+   "duracao": "0:47",
    "url": "https://www.uol.com.br/flash?c=6b1a91ac415fd36aab728199",
    "materia": null,
    "perfis": [
@@ -698,7 +2029,7 @@
     "https://thumb.mais.uol.com.br/17432620.jpg"
    ],
    "videoId": "17432620",
-   "duracao": null,
+   "duracao": "1:42",
    "url": "https://www.uol.com.br/flash?c=6b1a414a17267a0f1b499aa3",
    "materia": null,
    "perfis": [
@@ -718,7 +2049,7 @@
     "https://thumb.mais.uol.com.br/17432618.jpg"
    ],
    "videoId": "17432618",
-   "duracao": null,
+   "duracao": "1:41",
    "url": "https://www.uol.com.br/flash?c=6b1a0af23f41633f5c8d64e7",
    "materia": null,
    "perfis": [
@@ -738,7 +2069,7 @@
     "https://thumb.mais.uol.com.br/17432617.jpg"
    ],
    "videoId": "17432617",
-   "duracao": null,
+   "duracao": "1:05",
    "url": "https://www.uol.com.br/flash?c=6b1a0aad415fd312c0728161",
    "materia": null,
    "perfis": [
@@ -759,7 +2090,7 @@
     "https://thumb.mais.uol.com.br/17432616.jpg"
    ],
    "videoId": "17432616",
-   "duracao": null,
+   "duracao": "2:21",
    "url": "https://www.uol.com.br/flash?c=6b1a0a3817267a562a499a95",
    "materia": null,
    "perfis": [
@@ -803,7 +2134,7 @@
     "https://thumb.mais.uol.com.br/17432613.jpg"
    ],
    "videoId": "17432613",
-   "duracao": null,
+   "duracao": "2:30",
    "url": "https://www.uol.com.br/flash?c=6b1a02403f416351408d64db",
    "materia": null,
    "perfis": [
@@ -1039,7 +2370,7 @@
     "https://thumb.mais.uol.com.br/17432623.jpg"
    ],
    "videoId": "17432623",
-   "duracao": null,
+   "duracao": "1:00",
    "url": "https://www.uol.com.br/flash?c=6b1a96c8415fd348d07281a2",
    "materia": null,
    "perfis": [
@@ -1250,7 +2581,7 @@
     "https://thumb.mais.uol.com.br/17432573.jpg"
    ],
    "videoId": "17432573",
-   "duracao": null,
+   "duracao": "2:19",
    "url": "https://www.uol.com.br/flash?c=6b19dd9f34b6657ed4d0fee5",
    "materia": null,
    "perfis": [
@@ -1265,7 +2596,7 @@
    "tipo": "carousel",
    "titulo": "Prejuízo de R$ 150 mil: Radares de trânsito viram novo alvo de ladrões",
    "publicado": "2026-12-09T22:53:26.000Z",
-   "legenda": "Radares de trânsito viraram alvo de ladrões, com prejuízo que pode passar de R$ 150 mil, segundo uma empresa que fornece os equipamentos ao poder público.\nOs criminosos buscam materiais valiosos usados na composição dos aparelhos e furtam componentes internos como câmeras, processadores e fios - ou até o conjunto inteiro.\nA CET diz que usa estruturas metálicas, como o “chapéu chinês” e apêndices em formato de pirâmide, pra dificultar o acesso à parte mais visada do poste e permitir acesso só a operadores.",
+   "legenda": "Radares de trânsito viraram novo alvo de ladrões, e o prejuízo pode passar de R$ 150 mil. Os furtos miram materiais valiosos usados na composição dos equipamentos eletrônicos.\nCriminosos levam componentes internos como câmeras, processadores e fios - e, em alguns casos, furtam o conjunto inteiro do aparelho de fiscalização, segundo a descrição do caso.\nProcurada pelo UOL Carros, a CET disse que usa estruturas como “chapéu chinês” e peças em formato de pirâmide pra dificultar o acesso, e que a instalação de novos cabos consome mais de 12 horas.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/7e/2026/12/09/1-1796857698783_v2_1080x1350.jpg",
     "https://conteudo.imguol.com.br/c/flash/geral/f7/2026/12/09/2-1796857697853_v2_1080x1350.jpg",
@@ -1400,7 +2731,7 @@
     "https://thumb.mais.uol.com.br/17432549.jpg"
    ],
    "videoId": "17432549",
-   "duracao": null,
+   "duracao": "1:26",
    "url": "https://www.uol.com.br/flash?c=6b19d5b43f41630cd18d6466",
    "materia": null,
    "perfis": [
@@ -1590,7 +2921,7 @@
     "https://thumb.mais.uol.com.br/17432521.jpg"
    ],
    "videoId": "17432521",
-   "duracao": null,
+   "duracao": "2:29",
    "url": "https://www.uol.com.br/flash?c=6b19c9b9415fd369b57280e9",
    "materia": null,
    "perfis": [
