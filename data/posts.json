@@ -1,6 +1,395 @@
 {
  "posts": [
   {
+   "id": "6b1d69fb3f4163ead28d68cd",
+   "tipo": "video",
+   "titulo": "Eleição no Santos: Marcelo Teixeira e Maruca vão  à Vila Belmiro para votar",
+   "publicado": "2026-12-12T15:36:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433010.jpg"
+   ],
+   "videoId": "17433010",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d69fb3f4163ead28d68cd",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Santos",
+    "Esporte"
+   ],
+   "comentariosId": "21123460",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1d694534b6655a0ad1030e",
+   "tipo": "carousel",
+   "titulo": "Emenda de cotado para Turismo pavimentou área onde família constrói resort",
+   "publicado": "2026-12-12T15:33:25.000Z",
+   "legenda": "Emenda do deputado federal Moses Rodrigues, cotado pra assumir o Ministério do Turismo, pavimentou a área onde a família dele constrói um resort no Ceará.\nO nome de Moses foi indicado como parte da negociação de Lula com o União Brasil e outros partidos do Centrão pra ampliar a base de apoio no Congresso.\nSegundo o UOL, ele enviou R$ 1,6 milhão em emendas pra melhorias no entorno do imóvel em Umirim (CE), incluindo R$ 955 mil pra pavimentar estradas de acesso e R$ 620 mil pra canalização em Carnaúbas (CE).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/12/1-1797089581406_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a6/2026/12/12/2-1797089583092_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3b/2026/12/12/3-1797089588775_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1b/2026/12/12/4-1797089591087_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d694534b6655a0ad1030e",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/emenda-de-cotado-para-turismo-asfaltou-regiao-onde-familia-constroi-resort.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21123457",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1d66f73f4163ca638d68c6",
+   "tipo": "video",
+   "titulo": "Ministro do Trabalho pede 'bom senso' após PGR sugerir adiar escala 5x2; vídeo",
+   "publicado": "2026-12-12T15:23:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433009.jpg"
+   ],
+   "videoId": "17433009",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d66f73f4163ca638d68c6",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1d6412c8e2289a53f73cd2",
+   "tipo": "carousel",
+   "titulo": "Prisões por violência doméstica no Brasil dobram em 5 anos",
+   "publicado": "2026-12-12T15:11:14.000Z",
+   "legenda": "As prisões por violência doméstica no Brasil dobraram em cinco anos e chegaram a 46 mil detenções de janeiro a novembro de 2026.\nUma das principais razões apontadas pra esse aumento é a mudança na lei que elevou a pena pra quem descumpre medidas protetivas.\nDados do CNJ (Conselho Nacional de Justiça) indicam que a violência doméstica já é a 4ª maior causa de prisões no país, com alta contínua entre 2018 e 2026.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/3a/2026/12/12/prisoes-por-violencia-domestica-no-brasil-dobram-em-5-anos-1797088590998_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1a/2026/12/12/prisoes-por-violencia-domestica-no-brasil-dobram-em-5-anos-1797088624879_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/12/prisoes-por-violencia-domestica-no-brasil-dobram-em-5-anos-1797088625488_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d6412c8e2289a53f73cd2",
+   "materia": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/12/prisao-por-violencia-domestica-duplica-em-5-anos-nova-lei-e-uma-das-razoes.htm",
+   "perfis": [
+    "Cotidiano",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21123445",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1d62c23f4163213c8d68c0",
+   "tipo": "video",
+   "titulo": "Palmeiras enfrenta Mamelodi em estádio que tem até oficina da Mercedes; veja",
+   "publicado": "2026-12-12T15:05:38.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433008.jpg"
+   ],
+   "videoId": "17433008",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d62c23f4163213c8d68c0",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1d557534b6655fa4d10307",
+   "tipo": "carousel",
+   "titulo": "Ex-jogador de futebol fatura R$ 15 milhões ao ano com rede de lavanderias",
+   "publicado": "2026-12-12T14:08:53.000Z",
+   "legenda": "O ex-jogador Alexandre Piccinini diz que a rede de lavanderias de autoatendimento Lavup faturou R$ 15 milhões no ano passado e hoje soma 224 unidades franqueadas.\nA empresa foi criada em 2021, em Lajeado (RS), já no modelo de franquias. Piccinini investiu R$ 260 mil e o negócio opera em loja de rua ou em container.\nSegundo a empresa, as franquias funcionam sem funcionários e exigem do franqueado de 30 a 60 minutos por dia. A expectativa, segundo Piccinini, é faturar R$ 35 milhões em 2026.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/12/1-1797084513666_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/12/2-1797084518140_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/12/3-1797084524837_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/18/2026/12/12/4-1797084528566_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d557534b6655fa4d10307",
+   "materia": "https://economia.uol.com.br/empreendedorismo/noticias/redacao/2026/12/10/lavup-rede-lavanderias-autonomas-franquias.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21123395",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1d4a6c34b6652b40d102fe",
+   "tipo": "video",
+   "titulo": "'Up' na vida real: casa voa com mais de 600 balões na Califórnia",
+   "publicado": "2026-12-12T13:21:48.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433007.jpg"
+   ],
+   "videoId": "17433007",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d4a6c34b6652b40d102fe",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1d2ee434b665f73bd102f6",
+   "tipo": "carousel",
+   "titulo": "Adeus à isenção: aplicações antes livres de IR serão taxadas; entenda",
+   "publicado": "2026-12-12T11:24:21.000Z",
+   "legenda": "Aplicações que eram isentas de Imposto de Renda vão passar a ser taxadas no Brasil, segundo as novas regras anunciadas para investimentos.\nLCI, LCA, LIG, CRI e CRA vão pagar 5% de IR sobre os rendimentos a partir de 1º de janeiro de 2027. A cobrança vale só pra novos títulos emitidos a partir dessa data.\nQuem investir até 31 de dezembro de 2026 continua isento até o vencimento. Outros investimentos seguem isentos pra pessoa física, e a mudança faz parte do ajuste fiscal aprovado no Congresso e que aguarda sanção do presidente Lula.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/12/adeus-a-isencao-aplicacoes-antes-livres-de-ir-serao-taxadas-entenda-1797074632321_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c4/2026/12/12/adeus-a-isencao-aplicacoes-antes-livres-de-ir-serao-taxadas-entenda-1797074632371_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2a/2026/12/12/adeus-a-isencao-aplicacoes-antes-livres-de-ir-serao-taxadas-entenda-1797074632386_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d2ee434b665f73bd102f6",
+   "materia": "https://economia.uol.com.br/mais/ultimas-noticias/2026/12/12/adeus-a-isencao-lca-lci-lig-cra-e-cri-pagarao-5-de-ir-a-partir-de-2027.htm",
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "642064c2a06026854141db65ed30175a20261212",
+   "tipo": "carousel",
+   "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 12/12/2026",
+   "publicado": "2026-12-12T11:00:44.000Z",
+   "legenda": "O sábado (12/12) tem futebol pela manhã e à tarde, com destaque pra jogos do Inglês e do Francês, além da Copa Intercontinental 2026.\nÀs 12h, LFC x LEE passa na ESPN e no Disney+. Às 13h15, PSG x PFC tem transmissão da CazéTV e da Xsports.\nÀs 14h, PAL x MSW (Copa Intercontinental 2026) passa na Globo, ge, CazéTV e Sportv. E às 14h30, Málaga x Barcelona e Manchester City x Chelsea têm transmissão da CazéTV.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/ba/2026/12/12/jogos-de-hoje-12-12-1-2-1797073224448_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/c2/2026/12/12/jogos-de-hoje-12-12-2-2-1797073224253_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=642064c2a06026854141db65ed30175a20261212",
+   "materia": "https://www.uol.com.br/esporte/futebol/central-de-jogos/",
+   "perfis": [],
+   "comentariosId": "21123293",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "b9e33d68561169e3c1f59c040d4be420261207",
+   "tipo": "carousel",
+   "titulo": "Resumo dos capítulos de hoje (12/12) das novelas",
+   "publicado": "2026-12-12T11:00:00.000Z",
+   "legenda": "Em 'Lá na Minha Terra', Rosenda diz aos filhos que não encontrou Severino e que a família está livre de sua sombra. Ismália vai com Alice à delegacia e Aluísio avisa Delfina que vai se mudar.\nEm 'Por Você', Iracema implora que Lia guarde seu segredo, e Vanessa fica impactada com a descoberta. Lucas é afastado da direção da escola após sindicância por agredir Aroldo.\nEm 'Quem Ama Cuida', Pedro decide ajudar André depois de saber que Ademir obrigou Dora a terminar. Adriana revela a Elisa que Brigitte não é filha de Rodolfo, e Pilar diz à filha que ele não era seu pai.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/a0/2026/12/08/novelas-diario-sabado-12-de-dezembro---la-na-minha-terra---07-12-a-12-12---1-1796750614486_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d6/2026/12/08/novelas-diario-sabado-12-de-dezembro---por-voce---07-12-a-12-12---1-1796750617436_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/b6/2026/12/08/novelas-diario-sabado-12-de-dezembro---quem-ama-cuida---07-12-a-12-12---1-1796750620167_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=b9e33d68561169e3c1f59c040d4be420261207",
+   "materia": "https://www.uol.com.br/splash/novelas/quem-ama-cuida-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21118231",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1d291c415fd344f072854e",
+   "tipo": "video",
+   "titulo": "Hilux 2028 é revelada e terá versões eletrificadas; veja preços e detalhes",
+   "publicado": "2026-12-12T10:59:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433002.jpg"
+   ],
+   "videoId": "17433002",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d291c415fd344f072854e",
+   "materia": null,
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21123390",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1d28cd13203f7abb146bb1",
+   "tipo": "video",
+   "titulo": "Explosão em complexo industrial na Sérvia deixa ao menos 700 feridos; VÍDEO",
+   "publicado": "2026-12-12T10:58:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433001.jpg"
+   ],
+   "videoId": "17433001",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d28cd13203f7abb146bb1",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21123296",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1d243d415fd3142c728549",
+   "tipo": "carousel",
+   "titulo": "GWM Ora 5 x BYD Dolphin: qual é o melhor entre os elétricos de R$ 150 mil",
+   "publicado": "2026-12-12T10:38:53.000Z",
+   "legenda": "GWM Ora 5 e BYD Dolphin disputam o posto de melhor elétrico na faixa dos R$ 150 mil, com versões próximas em preço e proposta no mercado brasileiro.\nO Ora 5 BEV45 chega por R$ 149.990 e, segundo a GWM, tem 177 cv, faz 0 a 100 km/h em 8,8 s e entrega 293 km de autonomia (Inmetro). A versão BEV58 custava R$ 169.990.\nO Dolphin GS sai por R$ 154.990 e segue como o 2º elétrico mais vendido do Brasil. Segundo a BYD, faz 0 a 100 km/h em 10,9 s e tem bateria de 44,9 kWh, com 291 km de autonomia (Inmetro).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/85/2026/12/12/duelo-ora-5-x-dolphin-1797071921440_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a1/2026/12/12/ora-5-x-dolphin-1797071991930_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/35/2026/12/12/ora-5-x-dolphin-1797071992190_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/86/2026/12/12/ora-5-x-dolphin-1797071989707_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2026/12/12/ora-5-x-dolphin-1797071990150_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/34/2026/12/12/ora-5-x-dolphin-1797071990729_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c3/2026/12/12/ora-5-x-dolphin-1797071990852_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/12/ora-5-x-dolphin-1797071991116_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/12/12/ora-5-x-dolphin-1797071989824_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/87/2026/12/12/ora-5-x-dolphin-1797071989959_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d243d415fd3142c728549",
+   "materia": "https://www.uol.com.br/carros/noticias/redacao/2026/12/12/gwm-ora-5-x-byd-dolphin-qual-e-o-melhor-eletrico-de-r-150-mil.ghtm",
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21123280",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1cb88a3f4163efbf8d6883",
+   "tipo": "carousel",
+   "titulo": "Retirado de novela, Belo deseja sorte a substituo e cita enorme respeito pela Globo",
+   "publicado": "2026-12-12T02:59:22.000Z",
+   "legenda": "Fora da próxima novela das sete, Belo disse que mantém “enorme carinho e respeito” pela Globo e desejou sorte a quem vai assumir o papel. Ele também afirmou que quer seguir atuando.\nNas últimas semanas, o cantor foi acusado de abuso psicológico pela ex, Gracyanne Barbosa, e teve vazado um áudio de uma briga com a atual, Rayane Figliuzzi. Ele evitou entrar em detalhes.\nBelo atribuiu a saída à dificuldade de conciliar gravações com a agenda de shows, sobretudo entre o fim de ano e o Carnaval. “Prefiro preservar a minha vida sentimental”, disse.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4f/2026/12/12/1-1797044339537_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/12/2-1797044339563_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/12/3-1797044339600_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/12/4-1797044340466_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/12/5-1797044340526_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/26/2026/12/12/6-1797044340671_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/33/2026/12/12/7-1797044341333_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1cb88a3f4163efbf8d6883",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/11/belo-diz-que-2026-consolidou-fase-como-ator-e-projeta-2027-com-mais-musica.ghtm",
+   "perfis": [
+    "Famosos",
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": "21122752",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1cb2cc415fd302c8728523",
+   "tipo": "video",
+   "titulo": "FURIA Novorizontino lança uniforme para 2027 com os símbolos das duas equipes",
+   "publicado": "2026-12-12T02:34:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432994.jpg"
+   ],
+   "videoId": "17432994",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1cb2cc415fd302c8728523",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21122745",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1ca5e13f416368708d687f",
+   "tipo": "video",
+   "titulo": "Ao propor adiar o fim da 6x1, Gonet ensina como levar trabalhadores às ruas | Sakamoto",
+   "publicado": "2026-12-12T01:39:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432993.jpg"
+   ],
+   "videoId": "17432993",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ca5e13f416368708d687f",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Notícias"
+   ],
+   "comentariosId": "21122726",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1ca25b34b6654419d102c3",
+   "tipo": "video",
+   "titulo": "Apoiador de Milei ameaça manifestantes opositores com motosserra durante protesto em Mar del Plata",
+   "publicado": "2026-12-12T01:24:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432989.jpg"
+   ],
+   "videoId": "17432989",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ca25b34b6654419d102c3",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21122716",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
+   "id": "6b1ca15e415fd33c6f728519",
+   "tipo": "video",
+   "titulo": "Homens roubam portão inteiro de casa na zona oeste de SP",
+   "publicado": "2026-12-12T01:20:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432990.jpg"
+   ],
+   "videoId": "17432990",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ca15e415fd33c6f728519",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21122715",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
    "id": "6b1ca0313f4163b0e58d6874",
    "tipo": "carousel",
    "titulo": "Brasil deve enfrentar passagem de 5 frentes frias até o Natal",
@@ -150,6 +539,23 @@
    "coletado": "2026-12-12T01:25:40.981Z"
   },
   {
+   "id": "6b1c995e415fd3211d72850b",
+   "tipo": "carousel",
+   "titulo": "Giovanni Vianna exalta amizade com Rayssa Leal: \"Pessoa totalmente iluminada\"",
+   "publicado": "2026-12-12T00:46:22.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1c995e415fd3211d72850b",
+   "materia": null,
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": "21122827",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
    "id": "2998911e653a18ed76aad3bda958f6620261211",
    "tipo": "carousel",
    "titulo": "Resultado Lotofácil: Sorteio 3852 - 11/12/2026",
@@ -262,6 +668,28 @@
    "coletado": "2026-12-12T01:25:40.981Z"
   },
   {
+   "id": "6b1d3b09c8e228967cf73cd0",
+   "tipo": "carousel",
+   "titulo": "Marinha convoca militar trans após STJ encerrar 14 anos de disputa",
+   "publicado": "2026-12-12T00:16:09.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c5/2026/12/12/marinha-convoca-militar-trans-apos-stj-encerrar-14-anos-de-disputa-1797079529308_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2b/2026/12/12/marinha-convoca-militar-trans-apos-stj-encerrar-14-anos-de-disputa-1797079612566_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/12/marinha-convoca-militar-trans-apos-stj-encerrar-14-anos-de-disputa-1797079613270_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d3b09c8e228967cf73cd0",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/11/marinha-militar-trans.htm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21123351",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
    "id": "6b1c914c3f416332a48d685d",
    "tipo": "video",
    "titulo": "Touro de 510 kg avança contra público durante leilão em Bagé (RS)",
@@ -280,6 +708,27 @@
    ],
    "comentariosId": "21122657",
    "coletado": "2026-12-12T01:25:40.981Z"
+  },
+  {
+   "id": "6b1c8c9e34b665852dd1029d",
+   "tipo": "video",
+   "titulo": "'Manifestação trágica': gritos de torcida italiana normalizam o fascismo",
+   "publicado": "2026-12-11T23:51:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432980.jpg"
+   ],
+   "videoId": "17432980",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1c8c9e34b665852dd1029d",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21122820",
+   "coletado": "2026-12-12T15:57:26.091Z"
   },
   {
    "id": "6b1c8758415fd35b427284f6",
@@ -389,6 +838,26 @@
    "coletado": "2026-12-12T01:25:40.981Z"
   },
   {
+   "id": "6b1c7b543f416369288d6841",
+   "tipo": "video",
+   "titulo": "Maldivas são atingidas por ciclone pela primeira vez em quase 150 anos",
+   "publicado": "2026-12-11T22:38:12.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432991.jpg"
+   ],
+   "videoId": "17432991",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1c7b543f416369288d6841",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21122554",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
    "id": "6b1c7b323f416368ac8d683f",
    "tipo": "video",
    "titulo": "Caso Master: Quatro ministros do STF têm que ser investigados, diz Charleaux",
@@ -449,6 +918,26 @@
    ],
    "comentariosId": "21122499",
    "coletado": "2026-12-12T01:25:40.981Z"
+  },
+  {
+   "id": "6b1c7305415fd335e47284d4",
+   "tipo": "video",
+   "titulo": "Sadovski explica como entender o universo Marvel antes do lançamento de 'Doutor Destino'",
+   "publicado": "2026-12-11T22:02:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432948.jpg"
+   ],
+   "videoId": "17432948",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1c7305415fd335e47284d4",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21122817",
+   "coletado": "2026-12-12T15:57:26.091Z"
   },
   {
    "id": "6b1c724734b6650d6ed10285",
@@ -560,6 +1049,26 @@
    "coletado": "2026-12-12T01:25:40.981Z"
   },
   {
+   "id": "6b1c68b034b66534cdd10264",
+   "tipo": "video",
+   "titulo": "Wagner Moura na Marvel?  Pedro Pascal já está em campanha",
+   "publicado": "2026-12-11T21:18:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432926.jpg"
+   ],
+   "videoId": "17432926",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1c68b034b66534cdd10264",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21122734",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
    "id": "6b1c659817267ae0d7499dc3",
    "tipo": "video",
    "titulo": "Até aqui, gabinete de Lula é branco, masculino e de direita, diz Charleaux",
@@ -569,7 +1078,7 @@
     "https://thumb.mais.uol.com.br/17432915.jpg"
    ],
    "videoId": "17432915",
-   "duracao": null,
+   "duracao": "2:04",
    "url": "https://www.uol.com.br/flash?c=6b1c659817267ae0d7499dc3",
    "materia": null,
    "perfis": [
@@ -615,7 +1124,7 @@
     "https://thumb.mais.uol.com.br/17432906.jpg"
    ],
    "videoId": "17432906",
-   "duracao": null,
+   "duracao": "2:51",
    "url": "https://www.uol.com.br/flash?c=6b1c62e9415fd346d27284b2",
    "materia": null,
    "perfis": [
@@ -627,6 +1136,31 @@
    "coletado": "2026-12-12T01:25:40.981Z"
   },
   {
+   "id": "6b1c62e834b6655dbdd10249",
+   "tipo": "carousel",
+   "titulo": "Koenigsegg CCXR Trevita: supercarro flex de carbono branco foi aposentado por conta da cor",
+   "publicado": "2026-12-11T20:54:00.000Z",
+   "legenda": "O Koenigsegg CCXR Trevita virou símbolo de raridade ao usar fibra de carbono branca, criada em 2009 pela marca sueca e descrita como um material que cintila ao sol.\nO nome Trevita vem de “três brancos” e fazia referência a uma tiragem anunciada em setembro de 2009. A Koenigsegg desenvolveu e patenteou o processo pra chegar ao tom branco.\nApesar do plano de três unidades, só duas foram produzidas. Segundo especialistas, a complexidade de fabricar a fibra de carbono branca tornou inviável fazer um terceiro exemplar.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8b/2026/12/11/koenigsegg-ccxr-trevita-supercarro-flex-de-carbono-branco-foi-aposentado-por-conta-da-cor-1797022350771_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/11/koenigsegg-ccxr-trevita-supercarro-flex-de-carbono-branco-foi-aposentado-por-conta-da-cor-1797022361416_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/21/2026/12/11/koenigsegg-ccxr-trevita-supercarro-flex-de-carbono-branco-foi-aposentado-por-conta-da-cor-1797022371915_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0a/2026/12/11/koenigsegg-ccxr-trevita-supercarro-flex-de-carbono-branco-foi-aposentado-por-conta-da-cor-1797022381557_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/12/11/koenigsegg-ccxr-trevita-supercarro-flex-de-carbono-branco-foi-aposentado-por-conta-da-cor-1797022402881_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a8/2026/12/11/koenigsegg-ccxr-trevita-supercarro-flex-de-carbono-branco-foi-aposentado-por-conta-da-cor-1797022415251_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0b/2026/12/11/koenigsegg-ccxr-trevita-supercarro-flex-de-carbono-branco-foi-aposentado-por-conta-da-cor-1797022425356_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1c62e834b6655dbdd10249",
+   "materia": "https://www.uol.com.br/carros/noticias/redacao/2026/12/12/supercarro-flex-de-r-27-mi-tinha-cor-tao-complexa-que-levou-ao-seu-fim.ghtm",
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21122816",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
    "id": "6b1c60b334b66592aad10242",
    "tipo": "video",
    "titulo": "Ativista joga farinha em deputado socialista da Albânia e o acusa de corrupção",
@@ -636,7 +1170,7 @@
     "https://thumb.mais.uol.com.br/17432903.jpg"
    ],
    "videoId": "17432903",
-   "duracao": null,
+   "duracao": "0:43",
    "url": "https://www.uol.com.br/flash?c=6b1c60b334b66592aad10242",
    "materia": null,
    "perfis": [
@@ -657,7 +1191,7 @@
     "https://thumb.mais.uol.com.br/17432902.jpg"
    ],
    "videoId": "17432902",
-   "duracao": null,
+   "duracao": "2:54",
    "url": "https://www.uol.com.br/flash?c=6b1c5d113f4163c49a8d67ef",
    "materia": null,
    "perfis": [
@@ -678,7 +1212,7 @@
     "https://thumb.mais.uol.com.br/17432901.jpg"
    ],
    "videoId": "17432901",
-   "duracao": null,
+   "duracao": "2:24",
    "url": "https://www.uol.com.br/flash?c=6b1c5cc83f4163d4098d67ec",
    "materia": null,
    "perfis": [
@@ -699,7 +1233,7 @@
     "https://thumb.mais.uol.com.br/17432899.jpg"
    ],
    "videoId": "17432899",
-   "duracao": null,
+   "duracao": "1:54",
    "url": "https://www.uol.com.br/flash?c=6b1c5b1a34b6658046d1022d",
    "materia": null,
    "perfis": [],
@@ -731,6 +1265,28 @@
    "coletado": "2026-12-12T01:25:40.981Z"
   },
   {
+   "id": "6b1c590d17267a288d499d99",
+   "tipo": "video",
+   "titulo": "Qual é o melhor pagode dos anos 90? Público elege clássicos em vídeo",
+   "publicado": "2026-12-11T20:11:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432897.jpg"
+   ],
+   "videoId": "17432897",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1c590d17267a288d499d99",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21122881",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
    "id": "6b1c579734b6651750d1021a",
    "tipo": "video",
    "titulo": "Gato Tom encontra cantinho inusitado na decoração de Natal para tirar uma soneca",
@@ -740,7 +1296,7 @@
     "https://thumb.mais.uol.com.br/17432895.jpg"
    ],
    "videoId": "17432895",
-   "duracao": null,
+   "duracao": "0:25",
    "url": "https://www.uol.com.br/flash?c=6b1c579734b6651750d1021a",
    "materia": null,
    "perfis": [],
@@ -757,7 +1313,7 @@
     "https://thumb.mais.uol.com.br/17432896.jpg"
    ],
    "videoId": "17432896",
-   "duracao": null,
+   "duracao": "1:17",
    "url": "https://www.uol.com.br/flash?c=6b1c54a4f9adc3a813318807",
    "materia": null,
    "perfis": [
@@ -815,7 +1371,7 @@
     "https://thumb.mais.uol.com.br/17432883.jpg"
    ],
    "videoId": "17432883",
-   "duracao": null,
+   "duracao": "0:41",
    "url": "https://www.uol.com.br/flash?c=6b1c50aa3f416383258d67c5",
    "materia": null,
    "perfis": [],
@@ -854,7 +1410,7 @@
     "https://thumb.mais.uol.com.br/17432881.jpg"
    ],
    "videoId": "17432881",
-   "duracao": null,
+   "duracao": "1:11",
    "url": "https://www.uol.com.br/flash?c=6b1c4f5a17267abad8499d76",
    "materia": null,
    "perfis": [
@@ -874,7 +1430,7 @@
     "https://thumb.mais.uol.com.br/17432877.jpg"
    ],
    "videoId": "17432877",
-   "duracao": null,
+   "duracao": "2:35",
    "url": "https://www.uol.com.br/flash?c=6b1c4cb1f9adc32df6318803",
    "materia": null,
    "perfis": [],
@@ -891,7 +1447,7 @@
     "https://thumb.mais.uol.com.br/17432868.jpg"
    ],
    "videoId": "17432868",
-   "duracao": null,
+   "duracao": "2:25",
    "url": "https://www.uol.com.br/flash?c=6b1c4bf017267a515b499d6f",
    "materia": null,
    "perfis": [
@@ -923,6 +1479,27 @@
    ],
    "comentariosId": "21122116",
    "coletado": "2026-12-12T01:25:40.981Z"
+  },
+  {
+   "id": "6b1c48c934b6656f3bd101e4",
+   "tipo": "carousel",
+   "titulo": "O que é a lenda das 13 Almas do Edifício Joelma que intriga São Paulo? | Lendas de SP - Episódio 5",
+   "publicado": "2026-12-11T19:02:33.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/10/26/cta-flash-lendas-de-sp-1793040682265_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1c48c934b6656f3bd101e4",
+   "materia": null,
+   "perfis": [
+    "UOL SP",
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21122828",
+   "coletado": "2026-12-12T15:57:26.091Z"
   },
   {
    "id": "6b1c485634b665bcccd101dc",
@@ -1034,6 +1611,26 @@
    "coletado": "2026-12-12T01:25:40.981Z"
   },
   {
+   "id": "6b1c3cb43f41635d678d6773",
+   "tipo": "video",
+   "titulo": "O que o Brasil ganha com uma mulher negra no STF?",
+   "publicado": "2026-12-11T18:11:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17432833.jpg"
+   ],
+   "videoId": "17432833",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1c3cb43f41635d678d6773",
+   "materia": null,
+   "perfis": [
+    "Universa",
+    "Política"
+   ],
+   "comentariosId": "21122821",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
    "id": "6b1c3c2234b6651a21d101bd",
    "tipo": "video",
    "titulo": "Tarcísio defende Trivia após falhas em trens",
@@ -1043,7 +1640,7 @@
     "https://thumb.mais.uol.com.br/17432832.jpg"
    ],
    "videoId": "17432832",
-   "duracao": null,
+   "duracao": "2:14",
    "url": "https://www.uol.com.br/flash?c=6b1c3c2234b6651a21d101bd",
    "materia": null,
    "perfis": [
@@ -1105,7 +1702,7 @@
     "https://thumb.mais.uol.com.br/17432813.jpg"
    ],
    "videoId": "17432813",
-   "duracao": null,
+   "duracao": "2:23",
    "url": "https://www.uol.com.br/flash?c=6b1c3480415fd3156f72840e",
    "materia": null,
    "perfis": [
@@ -1125,7 +1722,7 @@
     "https://thumb.mais.uol.com.br/17432812.jpg"
    ],
    "videoId": "17432812",
-   "duracao": null,
+   "duracao": "1:36",
    "url": "https://www.uol.com.br/flash?c=6b1c343e17267a73a6499d1c",
    "materia": null,
    "perfis": [
@@ -1146,7 +1743,7 @@
     "https://thumb.mais.uol.com.br/17432808.jpg"
    ],
    "videoId": "17432808",
-   "duracao": null,
+   "duracao": "1:28",
    "url": "https://www.uol.com.br/flash?c=6b1c30db17267a1e32499d14",
    "materia": null,
    "perfis": [
@@ -1223,6 +1820,29 @@
    "coletado": "2026-12-12T01:25:40.981Z"
   },
   {
+   "id": "6b1c2d06415fd349a67283fb",
+   "tipo": "carousel",
+   "titulo": "De Hitler a Amodei: por que ser Pessoa do Ano da Time não é sinal de elogio",
+   "publicado": "2026-12-11T17:04:06.000Z",
+   "legenda": "A escolha de Dario Amodei, CEO da Anthropic, como ‘Pessoa do Ano’ de 2026 pela revista Time reacende uma confusão antiga: muita gente lê a capa como homenagem, mas o título não é isso.\nA enxurrada de críticas mostra que o critério “para o bem ou para o mal” segue mal compreendido - e que a inteligência artificial virou um tema que mais divide opiniões neste fim de ano.\nA Time lembra que, dependendo de quem fala, Amodei é “o líder mais responsável da IA”, “o maior hipócrita do setor”, “a salvação da espécie” ou “o homem mais perigoso do mundo”. Gabriel Francisco Ribeiro diz: “Ser Pessoa do Ano não é elogio - mas, se a capa vai pra alguém em quem o dono da revista apostou dinheiro, é difícil convencer o público disso.”",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ff/2026/12/11/tilt-buraco-negro-1-1797006964465_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fe/2026/12/11/tilt-buraco-negro-2-1797006962674_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/11/tilt-buraco-negro-3-1797006964531_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/11/tilt-buraco-negro-4-1797006963659_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1c2d06415fd349a67283fb",
+   "materia": "https://www.uol.com.br/tilt/colunas/iagora/2026/12/11/de-hitler-a-amodei-por-que-ser-pessoa-do-ano-da-time-nao-e-sinal-de-elogio.htm",
+   "perfis": [
+    "Ciência",
+    "Tilt"
+   ],
+   "comentariosId": "21122815",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
    "id": "6b1c2cde17267a007b499d0c",
    "tipo": "video",
    "titulo": "Banho premium! Cachorrinha fica relaxada enquanto é ensaboada e cena conquista as redes",
@@ -1232,7 +1852,7 @@
     "https://thumb.mais.uol.com.br/17432805.jpg"
    ],
    "videoId": "17432805",
-   "duracao": null,
+   "duracao": "0:32",
    "url": "https://www.uol.com.br/flash?c=6b1c2cde17267a007b499d0c",
    "materia": null,
    "perfis": [
@@ -1252,7 +1872,7 @@
     "https://thumb.mais.uol.com.br/17432831.jpg"
    ],
    "videoId": "17432831",
-   "duracao": null,
+   "duracao": "1:14",
    "url": "https://www.uol.com.br/flash?c=6b1c2c7b34b6654300d1019c",
    "materia": null,
    "perfis": [
@@ -1294,7 +1914,7 @@
     "https://thumb.mais.uol.com.br/17432801.jpg"
    ],
    "videoId": "17432801",
-   "duracao": null,
+   "duracao": "2:21",
    "url": "https://www.uol.com.br/flash?c=6b1c2870415fd3ceaf7283eb",
    "materia": null,
    "perfis": [
@@ -1327,6 +1947,29 @@
    "coletado": "2026-12-12T01:25:40.981Z"
   },
   {
+   "id": "6b1c268534b6656658d10190",
+   "tipo": "carousel",
+   "titulo": "Centenas de buracos negros estão ajudando a revelar os segredos do Universo",
+   "publicado": "2026-12-11T16:36:21.000Z",
+   "legenda": "Centenas de colisões entre buracos negros estão ajudando cientistas a entender como esses objetos se formam, crescem e evoluem. Um novo catálogo de ondas gravitacionais reúne 390 eventos.\nOs dados apontam que a maioria envolve buracos negros com cerca de dez vezes a massa do Sol. Alguns giram muito rápido, o que pode indicar origem em fusões anteriores.\nO catálogo também traz objetos com mais de 100 massas solares, um resultado que desafia previsões sobre formação. Com mais detecções, os próximos levantamentos podem chegar a milhares de eventos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f5/2026/12/11/copia-de-tilt-buraco-negro-1-1797008265448_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/11/copia-de-tilt-buraco-negro-2-1797008263313_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e0/2026/12/11/copia-de-tilt-buraco-negro-3-1797008264705_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/01/2026/12/11/copia-de-tilt-buraco-negro-4-1797008264367_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1c268534b6656658d10190",
+   "materia": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/centenas-de-buracos-negros-estao-ajudando-a-revelar-os-segredos-do-universo.ghtm",
+   "perfis": [
+    "Ciência",
+    "Tilt"
+   ],
+   "comentariosId": "21122823",
+   "coletado": "2026-12-12T15:57:26.091Z"
+  },
+  {
    "id": "6b1c25eb415fd306c77283e3",
    "tipo": "video",
    "titulo": "Câmara retira trava do Senado e libera 100% de doações eleitorais privadas",
@@ -1336,7 +1979,7 @@
     "https://thumb.mais.uol.com.br/17432797.jpg"
    ],
    "videoId": "17432797",
-   "duracao": null,
+   "duracao": "2:58",
    "url": "https://www.uol.com.br/flash?c=6b1c25eb415fd306c77283e3",
    "materia": null,
    "perfis": [
@@ -1433,7 +2076,7 @@
     "https://thumb.mais.uol.com.br/17432800.jpg"
    ],
    "videoId": "17432800",
-   "duracao": null,
+   "duracao": "2:30",
    "url": "https://www.uol.com.br/flash?c=6b1c1aab3f4163408c8d6735",
    "materia": null,
    "perfis": [
@@ -1477,7 +2120,7 @@
     "https://thumb.mais.uol.com.br/17432791.jpg"
    ],
    "videoId": "17432791",
-   "duracao": null,
+   "duracao": "2:54",
    "url": "https://www.uol.com.br/flash?c=6b1c1a55415fd3d9497283c3",
    "materia": null,
    "perfis": [
@@ -1500,7 +2143,7 @@
     "https://thumb.mais.uol.com.br/17432789.jpg"
    ],
    "videoId": "17432789",
-   "duracao": null,
+   "duracao": "1:01",
    "url": "https://www.uol.com.br/flash?c=6b1c19ec17267abf89499cdd",
    "materia": null,
    "perfis": [
@@ -1543,7 +2186,7 @@
     "https://thumb.mais.uol.com.br/17432788.jpg"
    ],
    "videoId": "17432788",
-   "duracao": null,
+   "duracao": "2:36",
    "url": "https://www.uol.com.br/flash?c=6b1c175f415fd370427283bf",
    "materia": null,
    "perfis": [
@@ -1608,7 +2251,7 @@
     "https://thumb.mais.uol.com.br/17432784.jpg"
    ],
    "videoId": "17432784",
-   "duracao": null,
+   "duracao": "0:37",
    "url": "https://www.uol.com.br/flash?c=6b1c14d93f416371cf8d6724",
    "materia": null,
    "perfis": [
@@ -1628,7 +2271,7 @@
     "https://thumb.mais.uol.com.br/17432782.jpg"
    ],
    "videoId": "17432782",
-   "duracao": null,
+   "duracao": "2:38",
    "url": "https://www.uol.com.br/flash?c=6b1c142f415fd365277283b4",
    "materia": null,
    "perfis": [
@@ -1650,7 +2293,7 @@
     "https://thumb.mais.uol.com.br/17432780.jpg"
    ],
    "videoId": "17432780",
-   "duracao": null,
+   "duracao": "0:27",
    "url": "https://www.uol.com.br/flash?c=6b1c140a458023120585f90e",
    "materia": null,
    "perfis": [
@@ -1670,7 +2313,7 @@
     "https://thumb.mais.uol.com.br/17432779.jpg"
    ],
    "videoId": "17432779",
-   "duracao": null,
+   "duracao": "1:02",
    "url": "https://www.uol.com.br/flash?c=6b1c12c8415fd301e47283af",
    "materia": null,
    "perfis": [
@@ -1690,7 +2333,7 @@
     "https://thumb.mais.uol.com.br/17432781.jpg"
    ],
    "videoId": "17432781",
-   "duracao": null,
+   "duracao": "1:07",
    "url": "https://www.uol.com.br/flash?c=6b1c12bf34b665c595d10152",
    "materia": null,
    "perfis": [
@@ -1731,7 +2374,7 @@
     "https://thumb.mais.uol.com.br/17432778.jpg"
    ],
    "videoId": "17432778",
-   "duracao": null,
+   "duracao": "2:56",
    "url": "https://www.uol.com.br/flash?c=6b1c113c34b6653937d10142",
    "materia": null,
    "perfis": [
@@ -1753,7 +2396,7 @@
     "https://thumb.mais.uol.com.br/17432773.jpg"
    ],
    "videoId": "17432773",
-   "duracao": null,
+   "duracao": "2:45",
    "url": "https://www.uol.com.br/flash?c=6b1c10483f4163524a8d6708",
    "materia": null,
    "perfis": [
@@ -1773,7 +2416,7 @@
     "https://thumb.mais.uol.com.br/17432772.jpg"
    ],
    "videoId": "17432772",
-   "duracao": null,
+   "duracao": "1:44",
    "url": "https://www.uol.com.br/flash?c=6b1c0d71415fd3800972839a",
    "materia": null,
    "perfis": [
@@ -1795,7 +2438,7 @@
     "https://thumb.mais.uol.com.br/17432770.jpg"
    ],
    "videoId": "17432770",
-   "duracao": null,
+   "duracao": "1:26",
    "url": "https://www.uol.com.br/flash?c=6b1c0ba6415fd39a6b728395",
    "materia": null,
    "perfis": [
@@ -1816,7 +2459,7 @@
     "https://thumb.mais.uol.com.br/17432768.jpg"
    ],
    "videoId": "17432768",
-   "duracao": null,
+   "duracao": "1:35",
    "url": "https://www.uol.com.br/flash?c=6b1c073617267a77cf499ca7",
    "materia": null,
    "perfis": [
@@ -1838,7 +2481,7 @@
     "https://thumb.mais.uol.com.br/17432769.jpg"
    ],
    "videoId": "17432769",
-   "duracao": null,
+   "duracao": "1:56",
    "url": "https://www.uol.com.br/flash?c=6b1c070b3f4163467c8d66f0",
    "materia": null,
    "perfis": [
@@ -1880,7 +2523,7 @@
     "https://thumb.mais.uol.com.br/17432766.jpg"
    ],
    "videoId": "17432766",
-   "duracao": null,
+   "duracao": "2:19",
    "url": "https://www.uol.com.br/flash?c=6b1c050a3f41630ed58d66e7",
    "materia": null,
    "perfis": [
@@ -1993,7 +2636,7 @@
     "https://thumb.mais.uol.com.br/17432755.jpg"
    ],
    "videoId": "17432755",
-   "duracao": null,
+   "duracao": "1:45",
    "url": "https://www.uol.com.br/flash?c=6b1be0df17267a60d2499c78",
    "materia": null,
    "perfis": [
@@ -2235,7 +2878,7 @@
     "https://thumb.mais.uol.com.br/17432757.jpg"
    ],
    "videoId": "17432757",
-   "duracao": null,
+   "duracao": "0:25",
    "url": "https://www.uol.com.br/flash?c=6b1bf24a3f416374d98d66c9",
    "materia": null,
    "perfis": [
