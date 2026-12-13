@@ -1,6 +1,677 @@
 {
  "posts": [
   {
+   "id": "6b1f0bba415fd3add6728648",
+   "tipo": "video",
+   "titulo": "Huck faz balanço do Dança dos Famosos e Domingão em 2026: ?Histórias que conectam?",
+   "publicado": "2026-12-13T21:18:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433066.jpg"
+   ],
+   "videoId": "17433066",
+   "duracao": "1:46",
+   "url": "https://www.uol.com.br/flash?c=6b1f0bba415fd3add6728648",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Famosos"
+   ],
+   "comentariosId": "21124408",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1f09ec3f4163711c8d69c3",
+   "tipo": "image",
+   "titulo": "?Marta?: veja post exclusivo do filme biográfico da craque brasileira",
+   "publicado": "2026-12-13T21:11:08.000Z",
+   "legenda": "O filme biográfico 'Marta' ganhou um pôster exclusivo com Alice Carvalho no papel da craque, em uma imagem que destaca a camisa 10 da seleção brasileira.\nO material traz o slogan \"Você não nasce uma lenda. Você se torna uma.\" e informa que a produção é dirigida por Andrucha Waddington.\nO pôster também indica que o longa vai chegar \"somente nos cinemas\" e lista parcerias e apoios como Petrobras Cultural, Sony Pictures International Productions, Conspiração, Globo Filmes, BNDES, Ancine e Governo do Brasil.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1f09ec3f4163711c8d69c3",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21124411",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1f05873f4163b1ff8d69bd",
+   "tipo": "video",
+   "titulo": "Protesto exibe cartazes contra privatizações do metrô e da Sabesp em ato no MASP",
+   "publicado": "2026-12-13T20:52:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433065.jpg"
+   ],
+   "videoId": "17433065",
+   "duracao": "0:40",
+   "url": "https://www.uol.com.br/flash?c=6b1f05873f4163b1ff8d69bd",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1f024a4580234f0f85f94d",
+   "tipo": "carousel",
+   "titulo": "Apoiadores vão às ruas para defender princesa como imperatriz do Japão",
+   "publicado": "2026-12-13T20:38:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/3e/2026/12/13/1-1797194962885_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/63/2026/12/13/2-1797194963882_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/12/13/3-1797194964685_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7f/2026/12/13/4-1797194966512_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1f024a4580234f0f85f94d",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/13/apoiadores-vao-as-ruas-para-defender-princesa-como-imperatriz-do-japao.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21124390",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1f005e34b665127fd1042b",
+   "tipo": "carousel",
+   "titulo": "Sarney tem evolução, mas segue internado para tratar infecção urinária",
+   "publicado": "2026-12-13T20:30:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/12/13/1-1797193851181_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fd/2026/12/13/2-1797193853501_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2026/12/13/3-1797193856427_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1f005e34b665127fd1042b",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/13/sarney-se-recupera-bem-mas-segue-internado-para-tratar-infeccao-urinaria.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21124383",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1f0014415fd30c00728634",
+   "tipo": "carousel",
+   "titulo": "Juíza impõe revés a projeto de campo de golfe de Trump em Washington",
+   "publicado": "2026-12-13T20:29:08.000Z",
+   "legenda": "Uma juíza federal bloqueou por tempo indeterminado o plano de Donald Trump de fechar uma área de lazer perto da Casa Branca pra construir um campo de golfe, em Washington.\nA decisão impõe um novo revés à campanha de reurbanização da capital dos EUA e mantém o projeto travado enquanto o processo judicial sobre a obra segue em andamento.\nEm um texto de 67 páginas, a juíza distrital Ana Reyes ordenou que o governo Trump mantenha o East Potomac Park aberto ao público durante a disputa na Justiça.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/13/juiza-impoe-reves-a-projeto-de-campo-de-golfe-de-trump-em-washington-1797193633667_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b5/2026/12/13/juiza-impoe-reves-a-projeto-de-campo-de-golfe-de-trump-em-washington-1797193657898_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5e/2026/12/13/juiza-impoe-reves-a-projeto-de-campo-de-golfe-de-trump-em-washington-1797193685173_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1f0014415fd30c00728634",
+   "materia": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/13/juiza-impoe-reves-a-projeto-de-campo-de-golfe-de-trump-em-washington.htm?cmpid=copiaecola",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1efe66415fd39ab6728630",
+   "tipo": "carousel",
+   "titulo": "Veja quais jogos da Copa Feminina vão acontecer em cada uma das cidades-sede",
+   "publicado": "2026-12-13T20:21:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/3d/2026/12/13/jogos-rio-de-janeiro-copa-feminina-1797193304596_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/13/jogos-sao-paulo-copa-feminina-1797193304703_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b4/2026/12/13/jogos-brasilia-copa-feminina-1797193310935_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5d/2026/12/13/jogos-salvador-copa-feminina-1797193303458_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/12/13/jogos-fortaleza-copa-feminina-1797193308741_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/12/13/jogos-porto-alegre-copa-feminina-1797193310204_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/62/2026/12/13/jogos-belo-horizonte-copa-feminina-1797193314225_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fb/2026/12/13/jogos-recife-copa-feminina-1797193315483_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1efe66415fd39ab6728630",
+   "materia": null,
+   "perfis": [
+    "Seleção Brasileira",
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21124381",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ef63f17267aa264499f5d",
+   "tipo": "carousel",
+   "titulo": "Preso diz ter matado prefeito de Rio Bonito (RJ), por vingança e desavença",
+   "publicado": "2026-12-13T19:47:11.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ca/2026/12/13/preso-diz-ter-matado-prefeito-de-rio-bonito-rj-por-vinganca-e-desavenca-1797191219449_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/61/2026/12/13/preso-diz-ter-matado-prefeito-de-rio-bonito-rj-por-vinganca-e-desavenca-1797191247992_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ef63f17267aa264499f5d",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/13/rj-preso-diz-ter-matado-prefeito-de-rio-bonito-por-vinganca-e-desavenca.htm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21124368",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ef2ac17267a559e499f59",
+   "tipo": "carousel",
+   "titulo": "Anitta e Daniela Mercury curtem a noite na mangueira com mais famosos",
+   "publicado": "2026-12-13T19:31:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/52/2026/12/13/1-1797190387052_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/60/2026/12/13/2-1797190389980_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5c/2026/12/13/3-1797190391588_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3c/2026/12/13/4-1797190393984_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/13/5-1797190396147_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ef2ac17267a559e499f59",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21124357",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1eec033f4163856a8d69a9",
+   "tipo": "carousel",
+   "titulo": "Análises mostram piora nos indicadores de qualidade da água em São Paulo",
+   "publicado": "2026-12-13T19:03:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/fa/2026/12/13/analises-mostram-piora-nos-indicadores-de-qualidade-da-agua-em-sao-paulo-1797188599367_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c8/2026/12/13/analises-mostram-piora-nos-indicadores-de-qualidade-da-agua-em-sao-paulo-1797188623855_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5f/2026/12/13/analises-mostram-piora-nos-indicadores-de-qualidade-da-agua-em-sao-paulo-1797188645481_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3b/2026/12/13/analises-mostram-piora-nos-indicadores-de-qualidade-da-agua-em-sao-paulo-1797188676443_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1eec033f4163856a8d69a9",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/13/qualidade-da-agua-em-sp-e-a-pior-em-dez-anos-apontam-dados-da-prefeitura.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21124344",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ee23a34b6650adcd1041f",
+   "tipo": "image",
+   "titulo": "Morre Lee Majors, astro de 'O Homem de Seis Milhões de Dólares', aos 87 anos",
+   "publicado": "2026-12-13T18:21:46.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ee23a34b6650adcd1041f",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/13/astro-de-o-homem-de-seis-milhoes-de-dolares-morre-aos-87-anos.htm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21124319",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1edc2c34b6651fead1041b",
+   "tipo": "video",
+   "titulo": "Aglomeração no desembarque da Estação Tatuapé, Linha 12-Safira",
+   "publicado": "2026-12-13T17:55:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433063.jpg"
+   ],
+   "videoId": "17433063",
+   "duracao": "1:06",
+   "url": "https://www.uol.com.br/flash?c=6b1edc2c34b6651fead1041b",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21124308",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1edab63f41634dcc8d69a5",
+   "tipo": "video",
+   "titulo": "Chuva forte provoca enxurrada e arrasta pedras pelas ruas de Divino, em Minas Gerais",
+   "publicado": "2026-12-13T17:49:42.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433062.jpg"
+   ],
+   "videoId": "17433062",
+   "duracao": "0:25",
+   "url": "https://www.uol.com.br/flash?c=6b1edab63f41634dcc8d69a5",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21124301",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ed71a17267a04f1499f52",
+   "tipo": "video",
+   "titulo": "Marinheiro salva cachorro atropelado com massagem cardíaca nas Filipinas; vídeo",
+   "publicado": "2026-12-13T17:34:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433061.jpg"
+   ],
+   "videoId": "17433061",
+   "duracao": "0:49",
+   "url": "https://www.uol.com.br/flash?c=6b1ed71a17267a04f1499f52",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ed53234b665be10d1040c",
+   "tipo": "carousel",
+   "titulo": "Flávio Bolsonaro está isolado  e família perde influência,  diz Financial Times",
+   "publicado": "2026-12-13T17:26:10.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f7/2026/12/13/flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times-1797182762877_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c5/2026/12/13/flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times-1797182810396_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3a/2026/12/13/flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times-1797182841892_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c6/2026/12/13/flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times-1797182863862_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4f/2026/12/13/flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times-1797182886518_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ed53234b665be10d1040c",
+   "materia": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ed4db34b665215cd10408",
+   "tipo": "carousel",
+   "titulo": "Lula vai para o G20 nos EUA e deve levar o mesmo tom duro usado no Mercosul",
+   "publicado": "2026-12-13T17:24:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c4/2026/12/13/lula-vai-para-o-g20-nos-eua-e-deve-levar-o-mesmo-tom-duro-usado-no-mercosul-1797182662576_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b2/2026/12/13/lula-vai-para-o-g20-nos-eua-e-deve-levar-o-mesmo-tom-duro-usado-no-mercosul-1797182662682_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ed4db34b665215cd10408",
+   "materia": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/13/lula-vai-para-o-g20-nos-eua-e-deve-levar-o-mesmo-tom-duro-usado-no-mercosul.htm",
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ed49217267a021d499f4a",
+   "tipo": "carousel",
+   "titulo": "O fim do ciclo de Lula abre a disputa para a sucessão em 2030",
+   "publicado": "2026-12-13T17:23:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/13/o-fim-do-ciclo-de-lula-abre-a-disputa-para-a-sucessao-em-2030-1797182571138_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5a/2026/12/13/o-fim-do-ciclo-de-lula-abre-a-disputa-para-a-sucessao-em-2030-1797182571133_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ed49217267a021d499f4a",
+   "materia": "https://noticias.uol.com.br/colunas/balaio-do-kotscho/2026/12/13/o-fim-do-ciclo-de-lula-abre-a-disputa-para-a-sucessao-em-2030.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ed16c17267a2049499f45",
+   "tipo": "carousel",
+   "titulo": "Estreia brasileira no Rio e segundo jogo em Salvador: veja dias e sedes de todos os jogos da fase de grupos da Copa Feminina",
+   "publicado": "2026-12-13T17:10:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/13/grupo-a-copa-feminina-1797181785110_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f6/2026/12/13/grupo-b-copa-feminina-1797181791165_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5c/2026/12/13/grupo-c-copa-feminina-1797181791084_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/77/2026/12/13/grupo-d-copa-feminina-1797181788629_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/13/grupo-e-copa-feminina-1797181788463_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/76/2026/12/13/grupo-f-copa-feminina-1797181788263_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c3/2026/12/13/grupo-g-copa-feminina-1797181785418_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/13/grupo-h-copa-feminina-1797181785739_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ed16c17267a2049499f45",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/resultado-sorteio-copa-mundo-2027-grupos-definidos.ghtm",
+   "perfis": [
+    "Seleção Brasileira",
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21124257",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ecefc3f4163cf8a8d6994",
+   "tipo": "carousel",
+   "titulo": "Por que jogadores do Mamelodi fizeram 'L' no jogo contra o Palmeiras?",
+   "publicado": "2026-12-13T16:59:40.000Z",
+   "legenda": "O gesto de “L” feito por jogadores do Mamelodi Sundowns no jogo contra o Palmeiras tem relação direta com a identidade do clube.\nO símbolo aparece no escudo do time: uma mão com o polegar quase na horizontal e o dedo indicador apontado pra cima, formando a letra.\nO “L” representa o lema do Mamelodi, “O céu é o limite” (“The Sky is the Limit”). O gesto foi repetido antes e depois da partida e também na entrega das medalhas.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/13/por-que-jogadores-do-mamelodi-fizeram-l-no-jogo-contra-o-palmeiras-tela-1-1797181165280_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/13/por-que-jogadores-do-mamelodi-fizeram-l-no-jogo-contra-o-palmeiras-tela-2-1797181161598_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/13/por-que-jogadores-do-mamelodi-fizeram-l-no-jogo-contra-o-palmeiras-tela-3-1797181164883_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ecefc3f4163cf8a8d6994",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/13/mamelodi-sundowns-l-jogos.ghtm",
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21124247",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1eca03415fd3dca072860b",
+   "tipo": "video",
+   "titulo": "Helicóptero cai em parque nas Filipinas e deixa cinco feridos; vídeo",
+   "publicado": "2026-12-13T16:38:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433059.jpg"
+   ],
+   "videoId": "17433059",
+   "duracao": "0:44",
+   "url": "https://www.uol.com.br/flash?c=6b1eca03415fd3dca072860b",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21124229",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ec35b3f416318da8d6991",
+   "tipo": "carousel",
+   "titulo": "Controle de acesso às praias do Rio começa hoje; MPF vê risco de violações",
+   "publicado": "2026-12-13T16:10:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/13/1-1797178181176_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/13/2-1797178184159_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2026/12/13/3-1797178187064_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/35/2026/12/13/4-1797178189667_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ec35b3f416318da8d6991",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/13/procuradoria-rj-risco-violacao-direitos-prefeitura-comeca-revistas-hoje.htm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21124202",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ec2b03f416364cf8d698e",
+   "tipo": "carousel",
+   "titulo": "Mãe de 5, paranaense fez Enem pela 6ª vez para retomar curso de Medicina",
+   "publicado": "2026-12-13T16:07:12.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/12/13/1-1797178072745_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/34/2026/12/13/2-1797178074797_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5b/2026/12/13/3-1797178076617_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/13/4-1797178078804_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ec2b03f416364cf8d698e",
+   "materia": "https://educacao.uol.com.br/noticias/2026/12/11/mae-de-5-paranaense-faz-enem-pela-6-vez-para-retomar-curso-de-medicina.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21124201",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ec26334b6658b02d103fb",
+   "tipo": "carousel",
+   "titulo": "Cetesb, Unesp, Marinha e outros órgãos: concursos ofertam 37,6 mil vagas",
+   "publicado": "2026-12-13T16:05:55.000Z",
+   "legenda": "Concursos públicos abrem 37.645 vagas em todas as regiões do país, com oportunidades em órgãos como Cetesb, Unesp e Marinha.\nO maior edital citado tem quase 7 mil vagas na Prefeitura de Aparecida de Goiânia (GO). Já o salário mais alto informado chega a R$ 32,4 mil na Prefeitura de Extrema (MG).\nHá opções pra candidatos de todos os níveis de escolaridade. Entre as seleções mais procuradas, aparecem Cetesb, USP, Ministério da Saúde, Unesp e Polícia Militar.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/13/1-1797177932092_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/13/2-1797177934031_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5a/2026/12/13/3-1797177935929_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ec26334b6658b02d103fb",
+   "materia": "https://economia.uol.com.br/empregos-e-carreiras/noticias/redacao/2026/12/13/concursos-publicos.htm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21124196",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ec1c917267a37a7499f34",
+   "tipo": "video",
+   "titulo": "Lula defende aliança e diz que se as coisas derem errado 'todo mundo perde'",
+   "publicado": "2026-12-13T16:03:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433058.jpg"
+   ],
+   "videoId": "17433058",
+   "duracao": "2:06",
+   "url": "https://www.uol.com.br/flash?c=6b1ec1c917267a37a7499f34",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21124200",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1eb3ad34b665c45dd103f7",
+   "tipo": "video",
+   "titulo": "Trabalhadores chineses sobem em telhado em protesto por melhorias em fábrica da BYD na Bahia",
+   "publicado": "2026-12-13T15:03:09.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433057.jpg"
+   ],
+   "videoId": "17433057",
+   "duracao": "0:49",
+   "url": "https://www.uol.com.br/flash?c=6b1eb3ad34b665c45dd103f7",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21124165",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "7446792818127f5d5d592dc7dadf77420261213",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7185 - 13/12/2026",
+   "publicado": "2026-12-13T14:38:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/05/2026/12/13/acumulou---sorteio-7185---13-12-2026-1797172647073_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/36/2026/12/13/numeros-sorteados---sorteio-7185---13-12-2026-1797172650918_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e6/2026/12/13/faixa-de-ganhadores---sorteio-7185---13-12-2026-1797172654492_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=7446792818127f5d5d592dc7dadf77420261213",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21124143",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "ab6e5413d4ae63e23944e6df2f6169720261213",
+   "tipo": "carousel",
+   "titulo": "Resultado Mega Sena: Sorteio 3098 - 13/12/2026",
+   "publicado": "2026-12-13T14:37:08.000Z",
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/20/2026/12/13/acumulou---sorteio-3098---13-12-2026-1797172592069_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/cc/2026/12/13/numeros-sorteados---sorteio-3098---13-12-2026-1797172594073_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/fe/2026/12/13/faixa-de-ganhadores---sorteio-3098---13-12-2026-1797172596501_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=ab6e5413d4ae63e23944e6df2f6169720261213",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21124142",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "cfd1ddbd8db79d6a96c7a233d7211a20261213",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3853 - 13/12/2026",
+   "publicado": "2026-12-13T14:36:12.000Z",
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e3/2026/12/13/saiu-vencedor---sorteio-3853---13-12-2026-1797172535075_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e9/2026/12/13/numeros-sorteados---sorteio-3853---13-12-2026-1797172540112_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d0/2026/12/13/faixa-de-ganhadores---sorteio-3853---13-12-2026-1797172542519_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=cfd1ddbd8db79d6a96c7a233d7211a20261213",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21124141",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1eacfbf9adc30a09318823",
+   "tipo": "carousel",
+   "titulo": "Bruna Biancardi e Luana Piovani têm audiência marcada após treta envolvendo Neymar",
+   "publicado": "2026-12-13T14:34:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f4/2026/12/13/bruna-biancardi-e-luana-piovani-tem-audiencia-marcada-apos-treta-envolvendo-neymar-1797172950402_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/48/2026/12/13/bruna-biancardi-e-luana-piovani-tem-audiencia-marcada-apos-treta-envolvendo-neymar-1797172950808_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f5/2026/12/13/bruna-biancardi-e-luana-piovani-tem-audiencia-marcada-apos-treta-envolvendo-neymar-1797172951368_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/49/2026/12/13/bruna-biancardi-e-luana-piovani-tem-audiencia-marcada-apos-treta-envolvendo-neymar-1797172951820_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1eacfbf9adc30a09318823",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/12/bruna-e-piovani-tem-audiencia-marcada-apos-xingamento-em-rede-social.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash",
+    "Notícias"
+   ],
+   "comentariosId": "21124149",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1ea07234b6655c9bd103ee",
+   "tipo": "carousel",
+   "titulo": "SP: Estação da Luz fica sem luz, e passageiros relatam cheiro de queimado",
+   "publicado": "2026-12-13T13:41:06.000Z",
+   "legenda": "A Estação da Luz, em São Paulo, ficou sem energia, e passageiros relataram cheiro de queimado no local.\nSegundo a concessionária, a circulação dos trens da Linha 11-Coral ficou interrompida por cinco minutos por causa da falta de energia na região da estação.\nA empresa disse ainda que as falhas ocorreram “por um problema externo à estação”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/56/2026/12/13/estacao-da-luz-1797179658256_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ea07234b6655c9bd103ee",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/13/estacao-da-luz-interrupcao-de-energia-eletrica.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21124100",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1e770734b665e79ad103e2",
+   "tipo": "carousel",
+   "titulo": "Empresas fecham acessos e vendem praia como 'exclusiva' em Milagres (AL)",
+   "publicado": "2026-12-13T10:44:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/bf/2026/12/13/empresas-fecham-acessos-e-vendem-praia-como-exclusiva-em-milagres-al-1797158633969_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f2/2026/12/13/empresas-fecham-acessos-e-vendem-praia-como-exclusiva-em-milagres-al-1797158634029_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/73/2026/12/13/empresas-fecham-acessos-e-vendem-praia-como-exclusiva-em-milagres-al-1797158633921_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1e770734b665e79ad103e2",
+   "materia": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/13/praia-do-toque-milagres-acessos-fecahdos.htm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
    "id": "6b1e15c534b665b6c0d103c7",
    "tipo": "carousel",
    "titulo": "Darlin, Eduarda, Alfredo, Serginho e Ariela disputam Roça A em A Fazenda 18",
@@ -88,6 +759,49 @@
    ],
    "comentariosId": "21123857",
    "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1e95ba34b6656650d103ea",
+   "tipo": "carousel",
+   "titulo": "Filho de Eduardo Bolsonaro terá nome em homenagem a Olavo de Carvalho",
+   "publicado": "2026-12-13T00:55:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/13/filho-de-eduardo-bolsonaro-tera-nome-em-homenagem-a-olavo-de-carvalho-1797166501163_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/13/filho-de-eduardo-bolsonaro-tera-nome-em-homenagem-a-olavo-de-carvalho-1797166501261_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2026/12/13/filho-de-eduardo-bolsonaro-tera-nome-em-homenagem-a-olavo-de-carvalho-1797166501329_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/52/2026/12/13/filho-de-eduardo-bolsonaro-tera-nome-em-homenagem-a-olavo-de-carvalho-1797166502049_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1e95ba34b6656650d103ea",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/13/filho-de-eduardo-bolsonaro-tera-nome-em-homenagem-a-olavo-de-carvalho.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21124068",
+   "coletado": "2026-12-13T22:01:09.526Z"
+  },
+  {
+   "id": "6b1e8d6d458023b4dd85f948",
+   "tipo": "video",
+   "titulo": "Protesto convocado por Netanyahu termina em confronto com a polícia e prisões em Israel; vídeo",
+   "publicado": "2026-12-13T00:19:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433054.jpg"
+   ],
+   "videoId": "17433054",
+   "duracao": "1:06",
+   "url": "https://www.uol.com.br/flash?c=6b1e8d6d458023b4dd85f948",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21124048",
+   "coletado": "2026-12-13T22:01:09.526Z"
   },
   {
    "id": "6b1de3f134b6651601d103b6",
@@ -256,6 +970,26 @@
    ],
    "comentariosId": "21123762",
    "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dc2963f41632d7f8d6923",
+   "tipo": "carousel",
+   "titulo": "Ex-Palmeiras, Tabata desabafa após passagem frustrada: \"Não importa o que pensam de mim\"",
+   "publicado": "2026-12-12T21:54:30.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1dc2963f41632d7f8d6923",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21123948",
+   "coletado": "2026-12-13T22:01:09.526Z"
   },
   {
    "id": "6b1dc12834b665799ad10399",
