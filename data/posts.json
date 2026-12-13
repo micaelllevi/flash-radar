@@ -1,15 +1,798 @@
 {
  "posts": [
   {
-   "id": "6b1d69fb3f4163ead28d68cd",
-   "tipo": "video",
-   "titulo": "Eleição no Santos: Marcelo Teixeira e Maruca vão  à Vila Belmiro para votar",
-   "publicado": "2026-12-12T15:36:27.000Z",
+   "id": "6b1e15c534b665b6c0d103c7",
+   "tipo": "carousel",
+   "titulo": "Darlin, Eduarda, Alfredo, Serginho e Ariela disputam Roça A em A Fazenda 18",
+   "publicado": "2026-12-13T03:49:25.000Z",
    "legenda": "",
    "imagens": [
-    "https://thumb.mais.uol.com.br/17433010.jpg"
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/13/1-1797133857059_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/72/2026/12/13/2-1797133857097_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/be/2026/12/13/3-1797133864384_v2_1080x1350.jpg"
    ],
-   "videoId": "17433010",
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1e15c534b665b6c0d103c7",
+   "materia": null,
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21123874",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dfe0d415fd382197285d0",
+   "tipo": "carousel",
+   "titulo": "Michelle rebate críticas de Flávio Bolsonaro: 'Minha aliança é com o meu marido?",
+   "publicado": "2026-12-13T02:08:13.000Z",
+   "legenda": "Michelle Bolsonaro (PL-DF) rebateu críticas de Flávio Bolsonaro (PL-RJ) sobre sua lealdade a Jair Bolsonaro, depois de divergências sobre a disputa pela presidência do Senado em 2027.\nA crítica veio porque Michelle não declarou apoio a Rogério Marinho (PL-RN), escolhido por Jair Bolsonaro para disputar a presidência da Casa.\nFlávio disse: \"Ela está sendo incoerente. (...) Acho uma grande injustiça ela se posicionar dessa forma\". Nas redes sociais, Michelle respondeu: \"Continuo cuidando e amando o meu marido. Minha aliança é com ele\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/44/2026/12/13/1-1797127802758_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/50/2026/12/13/2-1797127600502_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2e/2026/12/13/3-1797127601654_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/51/2026/12/13/4-1797127602890_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/13/5-1797127603337_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1dfe0d415fd382197285d0",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21123865",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1df5cd3f416343b48d695a",
+   "tipo": "video",
+   "titulo": "?Nada a reclamar?: ex-goleiro Marcos comenta eliminação do Palmeiras",
+   "publicado": "2026-12-13T01:33:01.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433053.jpg"
+   ],
+   "videoId": "17433053",
+   "duracao": "0:26",
+   "url": "https://www.uol.com.br/flash?c=6b1df5cd3f416343b48d695a",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21123858",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1df47a17267a0783499f02",
+   "tipo": "carousel",
+   "titulo": "Após cortes no SBT e Globo, TV Cultura anuncia demissões e encerra programa",
+   "publicado": "2026-12-13T01:27:22.000Z",
+   "legenda": "A TV Cultura anunciou demissões e o fim do programa 'Linhas Cruzadas', em meio à onda de cortes na TV aberta que já atingiu SBT e Globo.\nA emissora demitiu os jornalistas e colunistas Luiz Felipe Pondé e Thaís Oyama. O 'Linhas Cruzadas' segue no ar até o fim de fevereiro, quando vai ser encerrado.\nEm nota, a TV Cultura disse que a decisão faz parte de uma “reestruturação de sua programação para 2027” e agradeceu a Pondé e Thaís Oyama “pela parceria e pelas contribuições”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/2d/2026/12/13/1-1797125441389_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/41/2026/12/13/2-1797125164427_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ef/2026/12/13/3-1797125164519_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/42/2026/12/13/4-1797125165453_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1df47a17267a0783499f02",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21123857",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1de3f134b6651601d103b6",
+   "tipo": "video",
+   "titulo": "Quem passa em cada grupo? Denise Thomaz Bastos palpita nos grupos da Copa Feminina",
+   "publicado": "2026-12-13T00:16:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433051.jpg"
+   ],
+   "videoId": "17433051",
+   "duracao": "0:38",
+   "url": "https://www.uol.com.br/flash?c=6b1de3f134b6651601d103b6",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21123828",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1de2e53f416351dc8d6944",
+   "tipo": "carousel",
+   "titulo": "Karaokê: Corinthians provoca Carlos Miguel com referência a vídeo antigo",
+   "publicado": "2026-12-13T00:12:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/13/capa-carrossel-1797120717432_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bb/2026/12/13/provocacao-corinthians-1797120717364_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6f/2026/12/13/campanha-uol-1797120717326_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1de2e53f416351dc8d6944",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21123822",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1de0cdf9adc3bc7a31881f",
+   "tipo": "carousel",
+   "titulo": "De 0 a 10, qual é a nota do Palmeiras em 2026?",
+   "publicado": "2026-12-13T00:03:25.000Z",
+   "legenda": "Depois da eliminação no Mundial de Clubes, colunistas deram notas pra temporada do Palmeiras em 2026 - e a avaliação ficou entre 7 e 9,5.\nWalter Casagrande deu nota 9 e disse: \"Porque jogou três torneios e ganhou dois (Libertadores e Copa do Brasil). Nenhum clube da América do Sul teve esses resultados\".\nSamir Carvalho e Arnaldo Ribeiro ficaram com 7. Já Joanna de Assis deu 9,5: \"Foi competitivo até o fim, levou três títulos no ano, mas caiu antes do esperado pelo cansaço\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a8/2026/12/13/colunistas-palmeiras-x-mamelodi-01-1797120642970_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6e/2026/12/13/colunistas-palmeiras-x-mamelodi-02-1797120643942_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/52/2026/12/13/colunistas-palmeiras-x-mamelodi-03-1797120644500_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/13/colunistas-palmeiras-x-mamelodi-04-1797120438767_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/12/13/colunistas-palmeiras-x-mamelodi-05-1797120438762_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3d/2026/12/13/colunistas-palmeiras-x-mamelodi-06-1797120442579_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/51/2026/12/13/colunistas-palmeiras-x-mamelodi-07-1797120443295_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4f/2026/12/13/colunistas-palmeiras-x-mamelodi-08-1797120443779_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/13/colunistas-palmeiras-x-mamelodi-09-1797120444810_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/13/colunistas-palmeiras-x-mamelodi-10-1797120445471_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3c/2026/12/13/colunistas-palmeiras-x-mamelodi-11-1797120438861_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1de0cdf9adc3bc7a31881f",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21123821",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dd57a3f416338218d693d",
+   "tipo": "carousel",
+   "titulo": "ICE terá controle inicial sobre apuração de tiroteios envolvendo  os próprios agentes",
+   "publicado": "2026-12-12T23:15:06.000Z",
+   "legenda": "O ICE vai ter controle inicial sobre a apuração de tiroteios e outros incidentes graves que envolvam os próprios agentes, segundo medida anunciada pelo secretário de Segurança Interna, Markwayne Mullin.\nEm memorando de 4 de dezembro, a determinação é que esses casos sejam investigados dentro do departamento, incluindo ocorrências que resultem em morte ou lesões corporais graves.\nSegundo o The New York Times, a HSI (Investigações de Segurança Interna), divisão do ICE, vai ficar à frente das investigações criminais. O jornal diz que o FBI só lideraria com autorização do ICE.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/3b/2026/12/12/1-1797117287409_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/12/2-1797117287333_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e9/2026/12/12/3-1797117287410_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/12/4-1797117288225_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1dd57a3f416338218d693d",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21123795",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dd50f3f41634f398d693a",
+   "tipo": "video",
+   "titulo": "Presidente Lula participa da cerimônia de abertura do Natal Alvorada, em Brasília",
+   "publicado": "2026-12-12T23:13:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433049.jpg"
+   ],
+   "videoId": "17433049",
+   "duracao": "0:39",
+   "url": "https://www.uol.com.br/flash?c=6b1dd50f3f41634f398d693a",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21123794",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dcd3b3f4163fb2c8d6933",
+   "tipo": "carousel",
+   "titulo": "Jantar entre Trump e Xi marcará fim da cúpula do G20",
+   "publicado": "2026-12-12T22:39:55.000Z",
+   "legenda": "Donald Trump vai jantar com Xi Jinping na noite de terça-feira, ao fim da cúpula do G20 em Miami, segundo a Casa Branca.\nA Casa Branca diz que o encontro vai ser um jantar bilateral restrito no Trump National Doral Miami, resort de golfe onde a cúpula acontece na segunda (14) e na terça-feira (15).\nSegundo um funcionário da Casa Branca, o jantar busca retribuir Xi por um almoço amigável em novembro, quando Trump visitou Shenzhen, na China, pra uma cúpula da Ásia-Pacífico.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/12/1-1797115122755_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/12/12/2-1797115122822_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2b/2026/12/12/3-1797115122819_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/12/4-1797115123554_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/12/5-1797115123707_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1dcd3b3f4163fb2c8d6933",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21123780",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dc67217267a21a7499ee8",
+   "tipo": "video",
+   "titulo": "Mamelodi deu mais sorte do que juízo! Não indica que vai fazer frente ao PSG na final! Diz Alicia",
+   "publicado": "2026-12-12T22:10:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433047.jpg"
+   ],
+   "videoId": "17433047",
+   "duracao": "2:38",
+   "url": "https://www.uol.com.br/flash?c=6b1dc67217267a21a7499ee8",
+   "materia": null,
+   "perfis": [
+    "Alicia Klein",
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21123762",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dc12834b665799ad10399",
+   "tipo": "video",
+   "titulo": "Arias: ?O dia de hoje não vai conseguir apagar o que fizemos durante o ano?",
+   "publicado": "2026-12-12T21:48:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433048.jpg"
+   ],
+   "videoId": "17433048",
+   "duracao": "1:18",
+   "url": "https://www.uol.com.br/flash?c=6b1dc12834b665799ad10399",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21123739",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dc051415fd37bae7285bb",
+   "tipo": "video",
+   "titulo": "Abel poderia ter pensado melhor nas substituições! Foi para os pênaltis sem Flaco e Sosa, diz Casagrande",
+   "publicado": "2026-12-12T21:44:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433043.jpg"
+   ],
+   "videoId": "17433043",
+   "duracao": "2:17",
+   "url": "https://www.uol.com.br/flash?c=6b1dc051415fd37bae7285bb",
+   "materia": null,
+   "perfis": [
+    "Esporte",
+    "Palmeiras",
+    "Futebol"
+   ],
+   "comentariosId": "21123736",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dbb3434b665b081d1037c",
+   "tipo": "video",
+   "titulo": "Palmeiras teve muitas chances, mas foi ineficiente! Fez tudo certo, menos o gol! Diz Alicia Klein",
+   "publicado": "2026-12-12T21:23:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433035.jpg"
+   ],
+   "videoId": "17433035",
+   "duracao": "1:36",
+   "url": "https://www.uol.com.br/flash?c=6b1dbb3434b665b081d1037c",
+   "materia": null,
+   "perfis": [
+    "Alicia Klein",
+    "Esporte",
+    "Futebol",
+    "Palmeiras"
+   ],
+   "comentariosId": "21123724",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dba733f41635b8c8d6916",
+   "tipo": "carousel",
+   "titulo": "Fim da 6X1, reforma do judiciário",
+   "publicado": "2026-12-12T21:19:47.000Z",
+   "legenda": "Lula falou sobre o fim da escala 6x1 e a reforma do Judiciário em uma live com André Janones. O presidente citou uma conversa com o procurador-geral Paulo Gonet sobre a discussão do tema.\nNa transmissão, Lula também comentou a possibilidade de anunciar novos ministros: \"Gente que não foi escolhida vai ficar chateada. Não quero anunciar e viajar, seria muito ruim da minha parte\".\nO presidente disse que não vai haver \"tolerância milimétrica\" com corrupção no mandato e afirmou que vai enviar ao Congresso um projeto de lei pra acabar com os altos salários no país.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e1/2026/12/12/fim-da-6x1-reforma-do-judiciario-1797110373716_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e2/2026/12/12/fim-da-6x1-reforma-do-judiciario-1797110400813_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/12/12/fim-da-6x1-reforma-do-judiciario-1797110437435_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/12/fim-da-6x1-reforma-do-judiciario-1797110541278_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/65/2026/12/12/fim-da-6x1-reforma-do-judiciario-1797110570860_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/66/2026/12/12/fim-da-6x1-reforma-do-judiciario-1797110598067_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1dba733f41635b8c8d6916",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/lula-critica-empresarios-fim-escala-6x1.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21123719",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dba0834b6651414d10374",
+   "tipo": "carousel",
+   "titulo": "Jogadores consolados e dancinha do Mamelodi: o que rolou após eliminação do Palmeiras",
+   "publicado": "2026-12-12T21:18:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b4/2026/12/12/palmeiras-eliminado-do-mundial-1797110317360_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4c/2026/12/12/placar-palmeiras-x-mamelodi-1797110358783_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1dba0834b6651414d10374",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/12/palmeiras-x-mamelodi-sundowns-como-foi-o-jogo-semifinal-mundial.ghtm",
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Futebol internacional",
+    "Esporte",
+    "Danilo Lavieri"
+   ],
+   "comentariosId": "21123728",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1db7503f4163f5908d690f",
+   "tipo": "video",
+   "titulo": "Marcelo Teixeira canta hino após ser reeleito presidente do Santos",
+   "publicado": "2026-12-12T21:06:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433052.jpg"
+   ],
+   "videoId": "17433052",
+   "duracao": "0:49",
+   "url": "https://www.uol.com.br/flash?c=6b1db7503f4163f5908d690f",
+   "materia": null,
+   "perfis": [
+    "Santos",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21123705",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1db7333f4163c17f8d690d",
+   "tipo": "carousel",
+   "titulo": "Bicho-preguiça é resgatado pela polícia em avenida na zona norte de SP",
+   "publicado": "2026-12-12T21:05:55.000Z",
+   "legenda": "Um bicho-preguiça foi resgatado por policiais militares depois de ser encontrado em uma avenida na zona norte de São Paulo, na sexta-feira (11). O animal estava na via pública e corria risco de ser atropelado.\nSegundo a PM, os policiais encontraram o bicho-preguiça durante patrulhamento pela Avenida Chica Luiza e fizeram o resgate no local.\nDepois, ele foi levado ao Centro de Manejo e Conservação de Animais Silvestres, onde ficou sob cuidados de uma equipe veterinária. A previsão é que seja solto depois em seu habitat natural.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/64/2026/12/12/1-1797109649610_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/12/2-1797109650808_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e0/2026/12/12/3-1797109651930_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1db7333f4163c17f8d690d",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/12/bicho-preguica-e-resgatado-de-avenida-na-zona-norte-de-sp.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21123704",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1db56a34b66564a0d1036a",
+   "tipo": "video",
+   "titulo": "Imagens aéreas mostram situação de ponte interditada sobre o Rio Araguaia entre Tocantins e Pará",
+   "publicado": "2026-12-12T20:58:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433033.jpg"
+   ],
+   "videoId": "17433033",
+   "duracao": "2:04",
+   "url": "https://www.uol.com.br/flash?c=6b1db56a34b66564a0d1036a",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21123699",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1db4ba3f41635afc8d690a",
+   "tipo": "video",
+   "titulo": "Palmeiras perde chances e é eliminado nos pênaltis para o Mamelodi no Mundial",
+   "publicado": "2026-12-12T20:55:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433032.jpg"
+   ],
+   "videoId": "17433032",
+   "duracao": "0:33",
+   "url": "https://www.uol.com.br/flash?c=6b1db4ba3f41635afc8d690a",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte",
+    "Notícias"
+   ],
+   "comentariosId": "21123691",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1db2edc8e228de68f73cd6",
+   "tipo": "carousel",
+   "titulo": "A internet não perdoa! Veja os memes após a eliminação do Palmeiras pelo Mamelodi no Mundial",
+   "publicado": "2026-12-12T20:47:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/43/2026/12/12/palmeiras-x-mamelodi-memes-01-1797108668086_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1db2edc8e228de68f73cd6",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21123684",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1db11a3f416356438d68fb",
+   "tipo": "video",
+   "titulo": "Policiais rodoviários federais salvam bebê de 11 meses após engasgo no Ceará",
+   "publicado": "2026-12-12T20:39:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433019.jpg"
+   ],
+   "videoId": "17433019",
+   "duracao": "1:01",
+   "url": "https://www.uol.com.br/flash?c=6b1db11a3f416356438d68fb",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21123671",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1daf1c34b66543aad1035e",
+   "tipo": "video",
+   "titulo": "Veja a reação dos palmeirenses nos arredores do Nubank Parque após eliminação",
+   "publicado": "2026-12-12T20:31:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433018.jpg"
+   ],
+   "videoId": "17433018",
+   "duracao": "0:18",
+   "url": "https://www.uol.com.br/flash?c=6b1daf1c34b66543aad1035e",
+   "materia": null,
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21123670",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dada33f416374778d68f6",
+   "tipo": "carousel",
+   "titulo": "Sandy, 15 anos depois, peço desculpas a você pela grosseria do prazer anal",
+   "publicado": "2026-12-12T20:25:07.000Z",
+   "legenda": "Adriana Negreiros escreve sobre uma entrevista que fez com Sandy em 2011 e, 15 anos depois, publica um pedido de desculpas pela forma como a conversa foi conduzida e repercutiu.\nNa coluna, ela relembra a edição de aniversário da revista Playboy que tinha Adriane Galisteu na capa e diz que, na época, uma declaração da cantora sobre prazer anal chamou atenção.\n“Hoje, eu jamais faria aquilo com você. Para escrever esse texto, reli a entrevista. Confesso que fiquei constrangida. Apenas falamos de sexo, do começo ao fim, ignorando todas as outras dimensões da sua existência” , escreve Adriana Negreiros.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/42/2026/12/12/3-1797107103527_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/24/2026/12/12/1-1797107103552_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/12/2-1797107103634_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/97/2026/12/12/4-1797107104049_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1dada33f416374778d68f6",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash",
+    "Vida"
+   ],
+   "comentariosId": "21123664",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1dac59415fd3ca5472859a",
+   "tipo": "carousel",
+   "titulo": "Santarém confirma segunda morte relacionada à fumaça das queimadas",
+   "publicado": "2026-12-12T20:19:37.000Z",
+   "legenda": "Santarém (PA) confirmou a segunda morte com exposição à fumaça das queimadas entre as causas apontadas na declaração de óbito.\nUma idosa de 73 anos morreu na noite de quinta-feira (10), no Hospital Municipal, depois de apresentar complicações cardiorrespiratórias. A primeira morte foi registrada no dia 7 de dezembro.\nO boletim diário divulgado neste sábado (12) registrou 72 atendimentos com sintomas ligados à exposição à fumaça; desde o início do monitoramento em 2026, foram 687. A Prefeitura suspendeu eventos públicos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/12/1-1797106761192_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/12/2-1797106761877_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/96/2026/12/12/3-1797106763788_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/61/2026/12/12/4-1797106766077_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1dac59415fd3ca5472859a",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/12/santarem-confirma-segunda-morte-relacionada-a-fumaca-das-queimadas.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21123659",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1da3b917267a2759499eb2",
+   "tipo": "carousel",
+   "titulo": "Ex-Corrida das Blogueiras Mady Beeong troca acusações com ex-fã por R$ 20 mil",
+   "publicado": "2026-12-12T19:42:49.000Z",
+   "legenda": "Mady Beeong, ex-participante de 'Corrida das Blogueiras', troca acusações com o ex-fã Zelk em uma polêmica que envolve mais de R$ 20 mil gastos, segundo ele, pra apoiar o influenciador.\nZelk diz que se decepcionou com a falta de reciprocidade. Já Mady afirma que nunca pediu ajuda financeira nem prometeu nada em troca e publicou prints de conversas pra sustentar a versão.\nNo X, Mady escreveu: \"Sempre deixei bem claro que eu não estava me vendendo, não daria nada em troca\". Ele também diz que acionou advogados e registrou boletim de ocorrência.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/32/2026/12/12/1-1797104433012_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/db/2026/12/12/2-1797104433314_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/da/2026/12/12/3-1797104432298_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/33/2026/12/12/4-1797104433560_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/93/2026/12/12/5-1797104762210_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/94/2026/12/12/7-1797105021096_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/21/2026/12/12/6-1797104434340_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1da3b917267a2759499eb2",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21123616",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1d9a9cc8e228a20ff73cd4",
+   "tipo": "carousel",
+   "titulo": "Milhares vão às ruas contra a extrema direita após eleição na Alemanha",
+   "publicado": "2026-12-12T19:03:56.000Z",
+   "legenda": "Milhares de pessoas foram às ruas na Alemanha contra a extrema direita, dias depois da eleição de Ulrich Siegmund, de 36 anos, filiado à Alternativa para a Alemanha (AfD), como governador da Saxônia-Anhalt.\nEle se tornou o primeiro governador de um partido de extrema direita no país desde o período nazista. Organizadores previram protestos em 40 localidades, incluindo Berlim, Hamburgo e Munique.\nEm Berlim, manifestantes se reuniram sob chuva e frio no Portão de Brandemburgo com cartazes como “Nunca mais” e “Não ao racismo”. A Campact pediu oposição ao governo da AfD e descartou cooperação.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/5c/2026/12/12/milhares-vao-as-ruas-contra-a-extrema-direita-apos-eleicao-na-alemanha-1797102295811_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/12/milhares-vao-as-ruas-contra-a-extrema-direita-apos-eleicao-na-alemanha-1797102345295_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/40/2026/12/12/milhares-vao-as-ruas-contra-a-extrema-direita-apos-eleicao-na-alemanha-1797102372034_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5d/2026/12/12/milhares-vao-as-ruas-contra-a-extrema-direita-apos-eleicao-na-alemanha-1797102394789_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d9a9cc8e228a20ff73cd4",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/12/milhares-vao-as-ruas-contra-a-extrema-direita-apos-eleicao-na-alemanha.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21123596",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1d919f17267a6180499e9f",
+   "tipo": "video",
+   "titulo": "Cleitinho retira R$ 15 milhões de patrocínio de estatal para Carnaval de BH",
+   "publicado": "2026-12-12T18:25:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433017.jpg"
+   ],
+   "videoId": "17433017",
+   "duracao": "2:02",
+   "url": "https://www.uol.com.br/flash?c=6b1d919f17267a6180499e9f",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21123571",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1d913b3f41632ce58d68de",
+   "tipo": "carousel",
+   "titulo": "Banco de A Praça É Nossa já foi colocado em leilão pelo SBT",
+   "publicado": "2026-12-12T18:23:55.000Z",
+   "legenda": "O banco de 'A Praça É Nossa' já foi leiloado pelo SBT durante o Teleton de 2014, e a história voltou a circular depois do anúncio de encerramento do programa.\nEm 8 de novembro de 2014, Carlos Alberto de Nóbrega doou o banco ao vivo no Teleton, com lances online no site do SBT. O item foi arrematado, mas a entrega atrasou por falta de um substituto na cenografia.\nO humorístico estreou no SBT em 7 de maio de 1987, como adaptação de 'A Praça da Alegria', criada por Manoel de Nóbrega nos anos 1950, e atravessou gerações com esquetes em torno do banco.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/12/banco-de-a-praca-e-nossa-ja-foi-colocado-em-leilao-pelo-sbt-1797099766543_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/12/banco-de-a-praca-e-nossa-ja-foi-colocado-em-leilao-pelo-sbt-1797099791256_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/12/banco-de-a-praca-e-nossa-ja-foi-colocado-em-leilao-pelo-sbt-1797099815391_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d913b3f41632ce58d68de",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/12/sabia-banco-de-a-praca-e-nossa-ja-foi-colocado-em-leilao-pelo-sbt.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Splash"
+   ],
+   "comentariosId": "21123565",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1d85553f4163e2708d68db",
+   "tipo": "video",
+   "titulo": "Posse de Lula terá Zeca Pagodinho e artistas internacionais",
+   "publicado": "2026-12-12T17:33:09.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433016.jpg"
+   ],
+   "videoId": "17433016",
+   "duracao": "2:16",
+   "url": "https://www.uol.com.br/flash?c=6b1d85553f4163e2708d68db",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21123536",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1d822b415fd3168b728582",
+   "tipo": "carousel",
+   "titulo": "Lula deve manter Messias na AGU até desfecho sobre futuro de Alcolumbre",
+   "publicado": "2026-12-12T17:19:39.000Z",
+   "legenda": "Lula decidiu manter Jorge Messias no comando da Advocacia-Geral da União (AGU) até fevereiro de 2027, enquanto aguarda a definição da eleição pra presidência do Senado.\nA decisão é vista de duas formas: como uma manobra pra tentar indicar Messias novamente ao STF ou como um adiamento da troca na AGU enquanto o Planalto prioriza outras articulações.\nDavi Alcolumbre reafirmou a Lula resistência ao nome de Messias pra vaga no STF, depois de já ter barrado a indicação em abril. Lula descartou indicar Rodrigo Pacheco e Luís Felipe Salomão.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/3e/2026/12/12/lula-deve-manter-messias-na-agu-ate-desfecho-sobre-futuro-de-alcolumbre-1797095977878_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3d/2026/12/12/lula-deve-manter-messias-na-agu-ate-desfecho-sobre-futuro-de-alcolumbre-1797096036341_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/12/lula-deve-manter-messias-na-agu-ate-desfecho-sobre-futuro-de-alcolumbre-1797096103076_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d822b415fd3168b728582",
+   "materia": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/12/lula-deve-manter-messias-na-agu-ate-desfecho-sobre-futuro-de-alcolumbre.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21123527",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1d7cd734b6657370d10321",
+   "tipo": "carousel",
+   "titulo": "Lula aparece com olhos vermelhos em live com Janones uma semana após cirurgia nas pálpebras",
+   "publicado": "2026-12-12T16:56:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8b/2026/12/12/lula-aparece-com-olhos-vermelhos-em-live-com-janones-uma-semana-apos-cirurgia-nas-palpebras-1797094392066_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d7cd734b6657370d10321",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21123517",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1d777013203f4986146bb3",
+   "tipo": "carousel",
+   "titulo": "Após boato de que teria sido substituído, Lula conhece homem apontado como clone",
+   "publicado": "2026-12-12T16:33:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8a/2026/12/12/apos-boato-de-que-teria-sido-substituido-lula-conhece-homem-apontado-como-clone-1797093618392_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/12/apos-boato-de-que-teria-sido-substituido-lula-conhece-homem-apontado-como-clone-1797093618593_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d777013203f4986146bb3",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21123506",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1d722a17267aee7e499e8f",
+   "tipo": "carousel",
+   "titulo": "'Obrigado por tudo', disse Milton Leite a empresário preso por elo com PCC",
+   "publicado": "2026-12-12T16:11:22.000Z",
+   "legenda": "Milton Leite enviou a mensagem “obrigado por tudo” ao empresário Pandora, preso por suspeita de elo com o PCC, segundo informações sobre trocas frequentes de mensagens entre os dois.\nOs diálogos, de acordo com o que foi divulgado, iam de mensagens afetuosas e fotos de cachorros a informações de bastidores sobre negócios milionários do transporte público de São Paulo.\nMilton está preso desde setembro na Operação Vectura Corrupta, que apura favorecimento a uma facção no transporte público. Pandora foi preso na Operação Fim da Linha; as defesas negam as acusações.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/12/obrigado-por-tudo-disse-milton-leite-a-empresario-preso-por-elo-com-pcc-1797091881867_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/89/2026/12/12/obrigado-por-tudo-disse-milton-leite-a-empresario-preso-por-elo-com-pcc-1797091930819_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3c/2026/12/12/obrigado-por-tudo-disse-milton-leite-a-empresario-preso-por-elo-com-pcc-1797091958672_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d722a17267aee7e499e8f",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/12/obrigado-por-tudo-disse-milton-leite-a-empresario-preso-por-elo-com-pcc.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1d6fea34b6655555d10311",
+   "tipo": "carousel",
+   "titulo": "El Niño: conta começa a chegar para o produtor rural e pode ser bilionária",
+   "publicado": "2026-12-12T16:01:46.000Z",
+   "legenda": "El Niño começa a pesar no bolso do produtor rural, e o impacto pode chegar a cifras bilionárias. Ainda não dá pra dimensionar o custo total, mas as projeções já acendem alerta no campo.\nUm estudo da Firjan estima perdas de até R$ 143 bilhões pra economia nacional em um ano, com as lavouras respondendo por mais de 70% do impacto projetado.\nO levantamento usa como base 2015/2016: a produção brasileira de grãos caiu mais de 10%, e os prejuízos de produtores de soja e milho somaram pelo menos R$ 16 bilhões.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/88/2026/12/12/1-1797091419240_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2026/12/12/2-1797091421484_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3b/2026/12/12/3-1797091422997_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cc/2026/12/12/4-1797091426190_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2d/2026/12/12/5-1797091427048_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1d6fea34b6655555d10311",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/12/el-nino-conta-comeca-a-chegar-para-o-produtor-rural-e-pode-ser-bilionaria.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21123480",
+   "coletado": "2026-12-13T06:21:38.402Z"
+  },
+  {
+   "id": "6b1d69fb3f4163ead28d68cd",
+   "tipo": "carousel",
+   "titulo": "Eleição no Santos: Marcelo Teixeira, Maruca e Ivan vão  à Vila Belmiro para votar",
+   "publicado": "2026-12-12T15:36:27.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b1d69fb3f4163ead28d68cd",
    "materia": null,
@@ -54,7 +837,7 @@
     "https://thumb.mais.uol.com.br/17433009.jpg"
    ],
    "videoId": "17433009",
-   "duracao": null,
+   "duracao": "1:33",
    "url": "https://www.uol.com.br/flash?c=6b1d66f73f4163ca638d68c6",
    "materia": null,
    "perfis": [
@@ -98,7 +881,7 @@
     "https://thumb.mais.uol.com.br/17433008.jpg"
    ],
    "videoId": "17433008",
-   "duracao": null,
+   "duracao": "1:09",
    "url": "https://www.uol.com.br/flash?c=6b1d62c23f4163213c8d68c0",
    "materia": null,
    "perfis": [
@@ -143,7 +926,7 @@
     "https://thumb.mais.uol.com.br/17433007.jpg"
    ],
    "videoId": "17433007",
-   "duracao": null,
+   "duracao": "0:29",
    "url": "https://www.uol.com.br/flash?c=6b1d4a6c34b6652b40d102fe",
    "materia": null,
    "perfis": [
@@ -224,7 +1007,7 @@
     "https://thumb.mais.uol.com.br/17433002.jpg"
    ],
    "videoId": "17433002",
-   "duracao": null,
+   "duracao": "3:01",
    "url": "https://www.uol.com.br/flash?c=6b1d291c415fd344f072854e",
    "materia": null,
    "perfis": [
@@ -243,7 +1026,7 @@
     "https://thumb.mais.uol.com.br/17433001.jpg"
    ],
    "videoId": "17433001",
-   "duracao": null,
+   "duracao": "1:10",
    "url": "https://www.uol.com.br/flash?c=6b1d28cd13203f7abb146bb1",
    "materia": null,
    "perfis": [
@@ -318,7 +1101,7 @@
     "https://thumb.mais.uol.com.br/17432994.jpg"
    ],
    "videoId": "17432994",
-   "duracao": null,
+   "duracao": "1:00",
    "url": "https://www.uol.com.br/flash?c=6b1cb2cc415fd302c8728523",
    "materia": null,
    "perfis": [
@@ -338,7 +1121,7 @@
     "https://thumb.mais.uol.com.br/17432993.jpg"
    ],
    "videoId": "17432993",
-   "duracao": null,
+   "duracao": "3:53",
    "url": "https://www.uol.com.br/flash?c=6b1ca5e13f416368708d687f",
    "materia": null,
    "perfis": [
@@ -358,7 +1141,7 @@
     "https://thumb.mais.uol.com.br/17432989.jpg"
    ],
    "videoId": "17432989",
-   "duracao": null,
+   "duracao": "0:48",
    "url": "https://www.uol.com.br/flash?c=6b1ca25b34b6654419d102c3",
    "materia": null,
    "perfis": [
@@ -378,7 +1161,7 @@
     "https://thumb.mais.uol.com.br/17432990.jpg"
    ],
    "videoId": "17432990",
-   "duracao": null,
+   "duracao": "0:35",
    "url": "https://www.uol.com.br/flash?c=6b1ca15e415fd33c6f728519",
    "materia": null,
    "perfis": [
@@ -719,7 +1502,7 @@
     "https://thumb.mais.uol.com.br/17432980.jpg"
    ],
    "videoId": "17432980",
-   "duracao": null,
+   "duracao": "1:59",
    "url": "https://www.uol.com.br/flash?c=6b1c8c9e34b665852dd1029d",
    "materia": null,
    "perfis": [
@@ -847,7 +1630,7 @@
     "https://thumb.mais.uol.com.br/17432991.jpg"
    ],
    "videoId": "17432991",
-   "duracao": null,
+   "duracao": "0:48",
    "url": "https://www.uol.com.br/flash?c=6b1c7b543f416369288d6841",
    "materia": null,
    "perfis": [
@@ -929,7 +1712,7 @@
     "https://thumb.mais.uol.com.br/17432948.jpg"
    ],
    "videoId": "17432948",
-   "duracao": null,
+   "duracao": "2:30",
    "url": "https://www.uol.com.br/flash?c=6b1c7305415fd335e47284d4",
    "materia": null,
    "perfis": [
@@ -1058,7 +1841,7 @@
     "https://thumb.mais.uol.com.br/17432926.jpg"
    ],
    "videoId": "17432926",
-   "duracao": null,
+   "duracao": "1:49",
    "url": "https://www.uol.com.br/flash?c=6b1c68b034b66534cdd10264",
    "materia": null,
    "perfis": [
@@ -1274,7 +2057,7 @@
     "https://thumb.mais.uol.com.br/17432897.jpg"
    ],
    "videoId": "17432897",
-   "duracao": null,
+   "duracao": "1:49",
    "url": "https://www.uol.com.br/flash?c=6b1c590d17267a288d499d99",
    "materia": null,
    "perfis": [
@@ -1620,7 +2403,7 @@
     "https://thumb.mais.uol.com.br/17432833.jpg"
    ],
    "videoId": "17432833",
-   "duracao": null,
+   "duracao": "2:49",
    "url": "https://www.uol.com.br/flash?c=6b1c3cb43f41635d678d6773",
    "materia": null,
    "perfis": [
