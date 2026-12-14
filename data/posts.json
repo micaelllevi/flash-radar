@@ -1,6 +1,245 @@
 {
  "posts": [
   {
+   "id": "6b1fb6a613203f0fdd146bbf",
+   "tipo": "video",
+   "titulo": "Incêndio atinge prédios na região da rua 25 de Março, em SP",
+   "publicado": "2026-12-14T09:28:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433077.jpg"
+   ],
+   "videoId": "17433077",
+   "duracao": "1:34",
+   "url": "https://www.uol.com.br/flash?c=6b1fb6a613203f0fdd146bbf",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21124672",
+   "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
+   "id": "6b1f5fc8415fd359b3728678",
+   "tipo": "carousel",
+   "titulo": "Tadeu Schmidt sorteia dez participantes para uma vaga no BBB 27",
+   "publicado": "2026-12-14T03:17:28.000Z",
+   "legenda": "Tadeu Schmidt sorteou dez participantes pra disputar uma vaga no BBB 27, durante o 'Fantástico'.\nNo programa, ele retirou os nomes e explicou os próximos passos do processo, com inscritos de regiões Sul, Sudeste e Nordeste.\n\"As dez pessoas sorteadas hoje aqui no Fantástico vão ser entrevistadas pela equipe do Big Brother. Dessas dez, o nosso time vai escolher duas. Essas duas vão pro voto popular e a mais votada pelo público entra no BBB 27.\"",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/6e/2026/12/14/tadeu-schmidt-sorteia-dez-participantes-para-uma-vaga-no-bbb-27-1797218371219_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2026/12/14/tadeu-schmidt-sorteia-dez-participantes-para-uma-vaga-no-bbb-27-1797218371100_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/14/tadeu-schmidt-sorteia-dez-participantes-para-uma-vaga-no-bbb-27-1797218370515_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1f5fc8415fd359b3728678",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Reality Shows",
+    "Splash"
+   ],
+   "comentariosId": "21124519",
+   "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
+   "id": "6b1f4be33f41631e8a8d69ee",
+   "tipo": "video",
+   "titulo": "É namoro? Bianca Andrade revela status de relação com Giovana Cordeiro após Dança dos Famosos",
+   "publicado": "2026-12-14T01:52:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433075.jpg"
+   ],
+   "videoId": "17433075",
+   "duracao": "1:39",
+   "url": "https://www.uol.com.br/flash?c=6b1f4be33f41631e8a8d69ee",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Famosos"
+   ],
+   "comentariosId": "21124505",
+   "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
+   "id": "6b1f48e517267a1db5499f99",
+   "tipo": "video",
+   "titulo": "Mell comemora vitória no Dança com apoio do também campeão Marcello: ?A importância de escolher bem?",
+   "publicado": "2026-12-14T01:39:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433074.jpg"
+   ],
+   "videoId": "17433074",
+   "duracao": "1:21",
+   "url": "https://www.uol.com.br/flash?c=6b1f48e517267a1db5499f99",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Famosos"
+   ],
+   "comentariosId": "21124498",
+   "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
+   "id": "6b1f306a3f4163398b8d69e5",
+   "tipo": "video",
+   "titulo": "Mell Muzzillo é a vencedora do Dança dos Famosos 2026",
+   "publicado": "2026-12-13T23:55:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433073.jpg"
+   ],
+   "videoId": "17433073",
+   "duracao": "1:19",
+   "url": "https://www.uol.com.br/flash?c=6b1f306a3f4163398b8d69e5",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21124471",
+   "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
+   "id": "6b1f29b24580238dd885f950",
+   "tipo": "carousel",
+   "titulo": "Bibliotecas viram passarelas em nova tendência do mundo da moda",
+   "publicado": "2026-12-13T23:26:42.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/13/bibliotecas-viram-passarelas-em-nova-tendencia-do-mundo-da-moda-1797204629770_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bf/2026/12/13/bibliotecas-viram-passarelas-em-nova-tendencia-do-mundo-da-moda-1797204630592_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/85/2026/12/13/bibliotecas-viram-passarelas-em-nova-tendencia-do-mundo-da-moda-1797204741191_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/84/2026/12/13/bibliotecas-viram-passarelas-em-nova-tendencia-do-mundo-da-moda-1797204630629_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/13/bibliotecas-viram-passarelas-em-nova-tendencia-do-mundo-da-moda-1797204631020_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1f29b24580238dd885f950",
+   "materia": null,
+   "perfis": [
+    "Livros Mudam Vidas",
+    "Vida"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
+   "id": "6b1f26e534b665721ad10445",
+   "tipo": "video",
+   "titulo": "Veja golaço de Vini Jr. em goleada do Real Madrid sobre o Osasuna",
+   "publicado": "2026-12-13T23:14:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433067.jpg"
+   ],
+   "videoId": "17433067",
+   "duracao": "0:11",
+   "url": "https://www.uol.com.br/flash?c=6b1f26e534b665721ad10445",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21124456",
+   "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
+   "id": "6b1f252013203f2a83146bbd",
+   "tipo": "carousel",
+   "titulo": "Rojas, ex-Vasco, é visto com camisa do Corinthians três semanas depois de deixar o Cruz-maltino",
+   "publicado": "2026-12-13T23:07:12.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/83/2026/12/13/rojas-ex-vasco-e-visto-com-camisa-do-corinthians-tres-semanas-depois-de-deixar-o-cruz-maltino-tela-1-1797203422694_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bb/2026/12/13/rojas-ex-vasco-e-visto-com-camisa-do-corinthians-tres-semanas-depois-de-deixar-o-cruz-maltino-tela-2-1797203422289_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1f252013203f2a83146bbd",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21124450",
+   "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
+   "id": "6b1f1c3bc8e228739af73cde",
+   "tipo": "carousel",
+   "titulo": "Buscas por 15 desaparecidos em naufrágio no RS abrangem 6 mil km²",
+   "publicado": "2026-12-13T22:29:15.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/13/buscas-por-15-desaparecidos-em-naufragio-no-rs-abrangem-6-mil-km-1797200961597_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/64/2026/12/13/buscas-por-15-desaparecidos-em-naufragio-no-rs-abrangem-6-mil-km-1797200996643_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cf/2026/12/13/buscas-por-15-desaparecidos-em-naufragio-no-rs-abrangem-6-mil-km-1797201031324_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/67/2026/12/13/buscas-por-15-desaparecidos-em-naufragio-no-rs-abrangem-6-mil-km-1797201063423_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1f1c3bc8e228739af73cde",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/13/naufragio-no-rs-buscas-por-15-desaparecidos-cobrem-area-de-6-mil-km.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21124433",
+   "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
+   "id": "6b1f1c0a415fd32c26728652",
+   "tipo": "video",
+   "titulo": "Léo Foguete nega briga com Simone Mendes",
+   "publicado": "2026-12-13T22:28:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433068.jpg"
+   ],
+   "videoId": "17433068",
+   "duracao": "0:35",
+   "url": "https://www.uol.com.br/flash?c=6b1f1c0a415fd32c26728652",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash"
+   ],
+   "comentariosId": "21124461",
+   "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
+   "id": "6b1f1756415fd39ecf72864d",
+   "tipo": "carousel",
+   "titulo": "Lee Majors leva com ele um naco da infância da Geração X",
+   "publicado": "2026-12-13T22:08:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/43/2026/12/13/lee-majors-leva-com-ele-um-naco-da-infancia-da-geracao-x-1797199925127_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/63/2026/12/13/lee-majors-leva-com-ele-um-naco-da-infancia-da-geracao-x-1797199924971_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/65/2026/12/13/lee-majors-leva-com-ele-um-naco-da-infancia-da-geracao-x-1797199925161_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/13/lee-majors-leva-com-ele-um-naco-da-infancia-da-geracao-x-1797199928421_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/13/lee-majors-leva-com-ele-um-naco-da-infancia-da-geracao-x-1797199926208_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ff/2026/12/13/lee-majors-leva-com-ele-um-naco-da-infancia-da-geracao-x-1797199928847_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/00/2026/12/13/lee-majors-leva-com-ele-um-naco-da-infancia-da-geracao-x-1797200081988_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1f1756415fd39ecf72864d",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21124428",
+   "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
    "id": "6b1f0bba415fd3add6728648",
    "tipo": "video",
    "titulo": "Huck faz balanço do Dança dos Famosos e Domingão em 2026: ?Histórias que conectam?",
@@ -25,7 +264,7 @@
    "tipo": "image",
    "titulo": "?Marta?: veja post exclusivo do filme biográfico da craque brasileira",
    "publicado": "2026-12-13T21:11:08.000Z",
-   "legenda": "O filme biográfico 'Marta' ganhou um pôster exclusivo com Alice Carvalho no papel da craque, em uma imagem que destaca a camisa 10 da seleção brasileira.\nO material traz o slogan \"Você não nasce uma lenda. Você se torna uma.\" e informa que a produção é dirigida por Andrucha Waddington.\nO pôster também indica que o longa vai chegar \"somente nos cinemas\" e lista parcerias e apoios como Petrobras Cultural, Sony Pictures International Productions, Conspiração, Globo Filmes, BNDES, Ancine e Governo do Brasil.",
+   "legenda": "O filme biográfico 'Marta' ganhou um pôster exclusivo, com Alice Carvalho no papel da craque brasileira e o lema: \"Você não nasce uma lenda. Você se torna uma\".\nA produção é assinada por Andrucha Waddington e tem parcerias como Conspiração e Sony Pictures International Productions, além de Globo Filmes.\nO material também destaca o apoio de Petrobras Cultural, BNDES, Ancine e Governo do Brasil. A divulgação informa que o longa vai chegar \"somente nos cinemas\".",
    "imagens": [],
    "videoId": null,
    "duracao": null,
@@ -35,7 +274,7 @@
     "Filmes e Séries",
     "Splash"
    ],
-   "comentariosId": "21124411",
+   "comentariosId": "21124412",
    "coletado": "2026-12-13T22:01:09.526Z"
   },
   {
@@ -55,7 +294,7 @@
     "Política",
     "Notícias"
    ],
-   "comentariosId": null,
+   "comentariosId": "21124396",
    "coletado": "2026-12-13T22:01:09.526Z"
   },
   {
@@ -321,7 +560,7 @@
     "Política",
     "Notícias"
    ],
-   "comentariosId": null,
+   "comentariosId": "21124280",
    "coletado": "2026-12-13T22:01:09.526Z"
   },
   {
@@ -401,7 +640,7 @@
    "tipo": "carousel",
    "titulo": "Por que jogadores do Mamelodi fizeram 'L' no jogo contra o Palmeiras?",
    "publicado": "2026-12-13T16:59:40.000Z",
-   "legenda": "O gesto de “L” feito por jogadores do Mamelodi Sundowns no jogo contra o Palmeiras tem relação direta com a identidade do clube.\nO símbolo aparece no escudo do time: uma mão com o polegar quase na horizontal e o dedo indicador apontado pra cima, formando a letra.\nO “L” representa o lema do Mamelodi, “O céu é o limite” (“The Sky is the Limit”). O gesto foi repetido antes e depois da partida e também na entrega das medalhas.",
+   "legenda": "Jogadores do Mamelodi Sundowns fizeram o gesto de “L” antes e depois do jogo contra o Palmeiras, e a comemoração chamou a atenção nas arquibancadas.\nO sinal faz parte do escudo do clube: no símbolo, aparece uma mão com o polegar quase na horizontal e o dedo indicador apontado pra cima, formando a letra.\nO “L” representa o lema do time, “O céu é o limite” (“The Sky is the Limit”), frase que também está presente no escudo do Mamelodi Sundowns.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/13/por-que-jogadores-do-mamelodi-fizeram-l-no-jogo-contra-o-palmeiras-tela-1-1797181165280_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/13/por-que-jogadores-do-mamelodi-fizeram-l-no-jogo-contra-o-palmeiras-tela-2-1797181161598_v2_1080x1350.png",
