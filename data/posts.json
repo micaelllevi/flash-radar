@@ -1,21 +1,2356 @@
 {
  "posts": [
   {
+   "id": "6b205175415fd30ab57287bb",
+   "tipo": "carousel",
+   "titulo": "PF muda regras para tirar passaporte veja o que muda a partir desta segunda (14)",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/97/2026/12/14/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-1-1797280101677_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7b/2026/12/14/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-2-1797280101613_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/14/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-3-1797280102127_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b4/2026/12/14/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-4-1797280103436_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/14/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-5-1797280103821_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/06/2026/12/14/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-6-1797280103582_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b205175415fd30ab57287bb",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/pf-muda-regras-para-tirar-passaporte-a-partir-de-hoje-veja-o-que-muda.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21125944",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20a0ed4580234f0585f97d",
+   "tipo": "carousel",
+   "titulo": "CBF muda regulamento do Brasileirão após polêmica na briga contra o Z4",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4c/2026/12/15/cbf-muda-regulamento-para-o-brasileirao-2027-1797300931336_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9a/2026/12/15/cbf-muda-regulamento-para-o-brasileirao-2027-1797300931413_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20a0ed4580234f0585f97d",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21126433",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b209e663f41633de98d6b71",
+   "tipo": "carousel",
+   "titulo": "'Quem Ama Cuida': Pilar revela que Brigitte é filha de Ademir e público surta; veja reações",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/49/2026/12/15/1-1797299803681_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/15/2-1797299803593_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/15/3-1797299803673_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b209e663f41633de98d6b71",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": "21126426",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b204ba3c8e2280254f73cf3",
+   "tipo": "carousel",
+   "titulo": "Morre cacique Raoni Metyktire: Líder indígena subiu a rampa do Planalto com Lula em 2023",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/09/02/leia-mais-canal-uol-1788386836004_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b204ba3c8e2280254f73cf3",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/morre-cacique-raoni-aos-94-anos.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21125882",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2092f1415fd30178728833",
+   "tipo": "video",
+   "titulo": "Como será a nova estrutura de futebol do Flamengo? Rodrigo Mattos explica",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433194.jpg"
+   ],
+   "videoId": "17433194",
+   "duracao": "2:15",
+   "url": "https://www.uol.com.br/flash?c=6b2092f1415fd30178728833",
+   "materia": null,
+   "perfis": [
+    "Rodrigo Mattos",
+    "Futebol",
+    "Flamengo",
+    "Esporte"
+   ],
+   "comentariosId": "21126392",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2030413f4163610f8d6a99",
+   "tipo": "carousel",
+   "titulo": "Lula critica Trump durante discurso no G20: 'Aceitar tarifaço equivale a usar comércio como arma'",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/09/02/leia-mais-canal-uol-1788386836004_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2030413f4163610f8d6a99",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/discurso-lula-g20-estados-unidos.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21125640",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2091853f416330b68d6b6b",
+   "tipo": "carousel",
+   "titulo": "SC: Pai é morto na frente das filhas no dia do aniversário delas",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/97/2026/12/15/sc-pai-e-morto-na-frente-das-filhas-no-dia-do-aniversario-delas-1-1797296716423_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/92/2026/12/15/sc-pai-e-morto-na-frente-das-filhas-no-dia-do-aniversario-delas-2-1797296765691_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/15/sc-pai-e-morto-na-frente-das-filhas-no-dia-do-aniversario-delas-3-1797296743515_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2091853f416330b68d6b6b",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/pai-e-morto-na-frente-das-filhas-no-dia-do-aniversario-delas-em-sc.htm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21126388",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20904617267a4e8749a0dd",
+   "tipo": "video",
+   "titulo": "Rafa Justus comemora e dedica entrada em universidade dos EUA à mãe, Ticiane Pinheiro",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433193.jpg"
+   ],
+   "videoId": "17433193",
+   "duracao": "0:17",
+   "url": "https://www.uol.com.br/flash?c=6b20904617267a4e8749a0dd",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21126378",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20904317267a3ed549a0db",
+   "tipo": "carousel",
+   "titulo": "?Lista da vergonha?: Justiça proíbe empresa de expor funcionários em SP",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/fa/2026/12/15/justica-proibe-empresa-de-expor-funcionarios-em-sp-1-1797296227213_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c8/2026/12/15/justica-proibe-empresa-de-expor-funcionarios-em-sp-2-1797296227655_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/15/justica-proibe-empresa-de-expor-funcionarios-em-sp-3-1797296203139_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/46/2026/12/15/justica-proibe-empresa-de-expor-funcionarios-em-sp-4-1797296204548_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/15/justica-proibe-empresa-de-expor-funcionarios-em-sp-5-1797296206317_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/18/2026/12/15/justica-proibe-empresa-de-expor-funcionarios-em-sp-6-1797296207216_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c7/2026/12/15/justica-proibe-empresa-de-expor-funcionarios-em-sp-7-1797296208013_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20904317267a3ed549a0db",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/justica-proibe-empresa-de-expor-funcionarios-em-lista-da-vergonha-em-sp.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21126362",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "f37e3bd762824beef0a294bb3bd446320261214",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3854 - 14/12/2026",
+   "publicado": "2026-12-15T00:50:58.000Z",
+   "legenda": "A Lotofácil teve um ganhador no concurso 3854, sorteado em 14/12, com prêmio de R$ 1.333.151,62.\nAs dezenas sorteadas foram: 01, 03, 04, 06, 08, 10, 13, 14, 18, 19, 21, 22, 23, 24 e 25.\nNa premiação, 205 apostas fizeram 14 acertos (R$ 1.947,95) e 8.250 fizeram 13 acertos (R$ 35,00). A arrecadação total foi de R$ 20.276.007,50.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/db/2026/12/14/saiu-vencedor---sorteio-3854---14-12-2026-1797295816991_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/fa/2026/12/14/numeros-sorteados---sorteio-3854---14-12-2026-1797295822923_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/8d/2026/12/14/faixa-de-ganhadores---sorteio-3854---14-12-2026-1797295825483_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=f37e3bd762824beef0a294bb3bd446320261214",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21126347",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "9582434b7e1570dc497d5f7a9bc3a3f20261214",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7186 - 14/12/2026",
+   "publicado": "2026-12-15T00:45:51.000Z",
+   "legenda": "A Quina acumulou no concurso 7.186, sorteado em 14/12. O próximo prêmio estimado é de R$ 16.300.000,00, com sorteio marcado pra 15/12.\nOs números sorteados foram: 22, 23, 39, 41 e 72.\nNa premiação, ninguém acertou os cinco números. Foram 35 apostas com quatro acertos (R$ 13.844,46), 3.600 com três (R$ 128,18) e 95.781 com dois (R$ 4,81). Arrecadação total: R$ 11.072.025,00.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/5c/2026/12/14/acumulou---sorteio-7186---14-12-2026-1797295516403_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/87/2026/12/14/numeros-sorteados---sorteio-7186---14-12-2026-1797295519726_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/71/2026/12/14/faixa-de-ganhadores---sorteio-7186---14-12-2026-1797295522025_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=9582434b7e1570dc497d5f7a9bc3a3f20261214",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21126344",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b207e9017267a4f0149a0d8",
+   "tipo": "video",
+   "titulo": "\"O Boston Celtics é um dos cinco candidatos ao título porque Mazzulla é o melhor técnico da NBA\"",
+   "publicado": "2026-12-14T23:41:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433192.jpg"
+   ],
+   "videoId": "17433192",
+   "duracao": "1:10",
+   "url": "https://www.uol.com.br/flash?c=6b207e9017267a4f0149a0d8",
+   "materia": null,
+   "perfis": [
+    "Basquete",
+    "Esporte"
+   ],
+   "comentariosId": "21126290",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b207e4a34b6651514d105fb",
+   "tipo": "video",
+   "titulo": "\"Lula estabeleceu antítese com Trump que vai muito além do tarifaço\"",
+   "publicado": "2026-12-14T23:39:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433191.jpg"
+   ],
+   "videoId": "17433191",
+   "duracao": "1:52",
+   "url": "https://www.uol.com.br/flash?c=6b207e4a34b6651514d105fb",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21126288",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b207a3d17267a773a49a0d2",
+   "tipo": "video",
+   "titulo": "SP: Passageiros andam nos trilhos após mais uma falha na Linha 9-Esmeralda",
+   "publicado": "2026-12-14T23:22:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433189.jpg"
+   ],
+   "videoId": "17433189",
+   "duracao": "1:06",
+   "url": "https://www.uol.com.br/flash?c=6b207a3d17267a773a49a0d2",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21126270",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20787417267a9e4e49a0cb",
+   "tipo": "video",
+   "titulo": "Orçamento de 2027 ganha R$ 15,1 bilhões em receita após pacote fiscal | Jéssica Sant'Ana",
+   "publicado": "2026-12-14T23:15:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433186.jpg"
+   ],
+   "videoId": "17433186",
+   "duracao": "2:20",
+   "url": "https://www.uol.com.br/flash?c=6b20787417267a9e4e49a0cb",
+   "materia": null,
+   "perfis": [
+    "Economia",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20784c3f416313de8d6b5b",
+   "tipo": "carousel",
+   "titulo": "Caio Vieira, diretor de clipes de estrelas pop, morre após infecção por mpox aos 30",
+   "publicado": "2026-12-14T23:14:20.000Z",
+   "legenda": "Caio Vieira, diretor de clipes de estrelas pop, morreu aos 30 anos depois de uma infecção por mpox. A informação foi divulgada pela família em nota.\nSegundo o comunicado, ele teve complicações por ADEM (Encefalomielite Disseminada Aguda) depois da infecção. A morte ocorreu na sexta (11).\nCaio era conhecido por trabalhos com Marina Sena e Iza e, na carreira internacional, colaborou com Carly Rae Jepsen nos clipes de 'On Wires' e 'Motivation', além de projetos do Katseye.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c5/2026/12/14/1-1797290040004_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f9/2026/12/14/2-1797290040041_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c6/2026/12/14/3-1797290040081_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20784c3f416313de8d6b5b",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/14/diretor-de-clipes-caio-vieira-morre-aos-30-anos.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20779634b6652420d105f1",
+   "tipo": "video",
+   "titulo": "'Trump usa reunião do G20 para mobilizar público interno dos EUA', opina Sakamoto",
+   "publicado": "2026-12-14T23:11:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433185.jpg"
+   ],
+   "videoId": "17433185",
+   "duracao": "2:12",
+   "url": "https://www.uol.com.br/flash?c=6b20779634b6652420d105f1",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21126247",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2074ac34b6651710d105ed",
+   "tipo": "video",
+   "titulo": "Gilmar explicita tentativa de usurpação de processos no STF que estão em outro colegiado, diz Daniela Lima",
+   "publicado": "2026-12-14T22:58:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433184.jpg"
+   ],
+   "videoId": "17433184",
+   "duracao": "3:04",
+   "url": "https://www.uol.com.br/flash?c=6b2074ac34b6651710d105ed",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21126230",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2071fac8e2287972f73cfe",
+   "tipo": "video",
+   "titulo": "Huck elogia filhos e brinca sobre Eva: 'Angélica pariu uma mini Cláudia Raia'",
+   "publicado": "2026-12-14T22:47:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433181.jpg"
+   ],
+   "videoId": "17433181",
+   "duracao": "1:18",
+   "url": "https://www.uol.com.br/flash?c=6b2071fac8e2287972f73cfe",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21126219",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b207161415fd3564a728810",
+   "tipo": "carousel",
+   "titulo": "Humorista de 'A Praça É Nossa' critica fim do programa: 'Cortaram as duas pernas dele'",
+   "publicado": "2026-12-14T22:44:49.000Z",
+   "legenda": "Maurício Manfrini, conhecido como Paulinho Gogó, criticou o SBT depois do fim de ‘A Praça É Nossa’ e da aposentadoria de Carlos Alberto de Nóbrega.\nEle disse que Nóbrega não queria se aposentar e relembrou a última gravação dos dois juntos, na quinta (10). Segundo Manfrini, o apresentador estava feliz e não imaginava que deixaria a atração.\n“Isso aconteceu um pouco antes de ‘cortarem’ as duas pernas dele [Carlos Alberto]. Departamento Comercial: em 2 anos, teve 12 diretores. ‘A Praça é Nossa’: em 39 anos, teve o mesmo apresentador. O problema está aonde?”, disse Manfrini.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/14/1-1797288263598_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/43/2026/12/14/2-1797288263704_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/14/3-1797288263485_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/93/2026/12/14/4-1797288264703_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b207161415fd3564a728810",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/14/humorista-de-a-praca-e-nossa-faz-critica-nao-houve-despedida.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b206fc8415fd33796728804",
+   "tipo": "video",
+   "titulo": "Lula tem razão e está bem acompanhado nas críticas aos tarifaços de Trump | Charleaux",
+   "publicado": "2026-12-14T22:38:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433180.jpg"
+   ],
+   "videoId": "17433180",
+   "duracao": "2:42",
+   "url": "https://www.uol.com.br/flash?c=6b206fc8415fd33796728804",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Mundo"
+   ],
+   "comentariosId": "21126200",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b206e49f9adc39029318849",
+   "tipo": "video",
+   "titulo": "Titãs relembram os momentos mais importantes do Acústico de 1997",
+   "publicado": "2026-12-14T22:31:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433182.jpg"
+   ],
+   "videoId": "17433182",
+   "duracao": "2:03",
+   "url": "https://www.uol.com.br/flash?c=6b206e49f9adc39029318849",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21126287",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b206dde34b665c66ad105de",
+   "tipo": "carousel",
+   "titulo": "Fernanda Torres negocia papel em filme com Cate Blanchett e Penélope Cruz, diz revista",
+   "publicado": "2026-12-14T22:29:50.000Z",
+   "legenda": "Fernanda Torres está em negociações pra um papel na nova adaptação pro cinema de 'As Criadas', peça do francês Jean Genet. Cate Blanchett e Penélope Cruz também conversam sobre integrar o elenco.\nA história acompanha as irmãs Solange e Claire, empregadas domésticas de uma socialite rica, a Madame. Quando ficam sozinhas, elas trocam de papéis e fantasiam sobre matar a patroa pra escapar da submissão.\nCate Blanchett já interpretou Claire no teatro e trabalhou com Haynes nos filmes 'Não Estou Lá' e 'Carol'. O longa deve iniciar a pré-produção entre março e maio de 2027, com filmagens de junho a setembro.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/14/1-1797287366066_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/14/2-1797287365965_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f8/2026/12/14/3-1797287365995_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/13/2026/12/14/4-1797287366807_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b206dde34b665c66ad105de",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/14/fernanda-torres-negocia-papel-em-nova-versao-de-as-criadas-diz-revista.ghtm",
+   "perfis": [
+    "Famosos",
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b206c9617267ab07149a0b8",
+   "tipo": "video",
+   "titulo": "Receita de fim de ano: pudim de chocotone com geleia de frutas vermelhas",
+   "publicado": "2026-12-14T22:24:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433179.jpg"
+   ],
+   "videoId": "17433179",
+   "duracao": "1:21",
+   "url": "https://www.uol.com.br/flash?c=6b206c9617267ab07149a0b8",
+   "materia": null,
+   "perfis": [
+    "Comida"
+   ],
+   "comentariosId": "21126189",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b206b97415fd317c97287fd",
+   "tipo": "video",
+   "titulo": "Dani Lima: Lula dá recado direto a Trump no G20 ao dizer que tem outras cartas à disposição",
+   "publicado": "2026-12-14T22:20:07.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433177.jpg"
+   ],
+   "videoId": "17433177",
+   "duracao": "1:52",
+   "url": "https://www.uol.com.br/flash?c=6b206b97415fd317c97287fd",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Música"
+   ],
+   "comentariosId": "21126161",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b206b8813203f6152146bd4",
+   "tipo": "carousel",
+   "titulo": "CSKA, da Rússia, cancela acordo de até R$ 166 milhões por Viveros, do Athletico-PR",
+   "publicado": "2026-12-14T22:19:52.000Z",
+   "legenda": "O CSKA, da Rússia, cancelou o acordo de até R$ 166 milhões pelo atacante Viveros, do Athletico, e a negociação não vai seguir.\nO jogador já estava no país pra fazer exames médicos e assinar contrato quando o clube russo alegou que “restrições” impediram a autorização de trabalho.\nPelo que estava previsto, o negócio tinha R$ 123 milhões fixos e mais R$ 43 milhões em bônus, mas acabou interrompido antes da assinatura.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/3f/2026/12/14/cska-cancelou-acordo-milionario-por-viveros-do-athletico-1797286777781_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/92/2026/12/14/cska-cancelou-acordo-milionario-por-viveros-do-athletico-1797286777870_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b206b8813203f6152146bd4",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Mercado da Bola",
+    "Esporte"
+   ],
+   "comentariosId": "21126166",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20689c415fd320a67287f4",
+   "tipo": "video",
+   "titulo": "Caso Jaques Wagner tende a redimensionar força do PT baiano no Lula 4, diz Daniela Lima",
+   "publicado": "2026-12-14T22:07:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433169.jpg"
+   ],
+   "videoId": "17433169",
+   "duracao": "1:51",
+   "url": "https://www.uol.com.br/flash?c=6b20689c415fd320a67287f4",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21126145",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20663113203f184a146bd1",
+   "tipo": "carousel",
+   "titulo": "Polícia prende suspeito de esfaquear mulher 12 vezes após desafio na internet",
+   "publicado": "2026-12-14T21:57:05.000Z",
+   "legenda": "A Polícia Civil prendeu Fabiano Junior Rodrigues de Souza, de 21 anos, suspeito de esfaquear uma mulher de 19 anos em Guarulhos, na Grande São Paulo, depois de um desafio na internet.\nSegundo a TV Globo, ele foi preso no domingo (13) em um hostel na Vila Mariana, em São Paulo. A polícia também apreendeu três facas, drogas e R$ 4,5 mil em espécie.\nA vítima, que sobreviveu a 12 facadas, disse que tinha acabado de descer de um ônibus quando percebeu um homem caminhando perto. Ela reagiu e teve ajuda; ficou internada por quatro dias.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/14/suspeito-de-esfaquear-mulher-em-guarulhos-e-preso-na-zona-sul-de-sp-1-1797285499078_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/12/2026/12/14/suspeito-de-esfaquear-mulher-em-guarulhos-e-preso-na-zona-sul-de-sp-2-1797285428110_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/be/2026/12/14/suspeito-de-esfaquear-mulher-em-guarulhos-e-preso-na-zona-sul-de-sp-3-1797285427983_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20663113203f184a146bd1",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/13/suspeito-de-esfaquear-mulher-em-guarulhos-e-preso-na-zona-sul-de-sp.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21126129",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20655dc8e22802f9f73cfb",
+   "tipo": "carousel",
+   "titulo": "Banco Central Europeu escolhe aves e rios para novas cédulas de euro",
+   "publicado": "2026-12-14T21:53:33.000Z",
+   "legenda": "O Banco Central Europeu anunciou nesta segunda-feira (14) a primeira renovação visual do euro desde o lançamento da moeda, em 2002, com aves e paisagens fluviais como tema.\nAs novas cédulas devem entrar em circulação em 2030 e, segundo o BCE, vão ser mais difíceis de falsificar e menos poluentes do que as atuais.\nA frente traz seis aves emblemáticas do continente; no verso, a proposta é destacar as principais instituições europeias, em notas de 5 a 200 euros.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/14/novas-notas-euro-1797285428778_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/83/2026/12/14/novas-notas-euro-1797285429759_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/84/2026/12/14/novas-notas-euro-1797285432172_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/f4/2026/12/14/novas-notas-euro-1797285478321_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/14/novas-notas-euro-1797285429537_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/9d/2026/12/14/novas-notas-euro-1797285430267_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/91/2026/12/14/novas-notas-euro-1797285430759_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/14/novas-notas-euro-1797285431569_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20655dc8e22802f9f73cfb",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21126137",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20637f415fd391e87287e0",
+   "tipo": "video",
+   "titulo": "Não existe possibilidade de uso legal de bomba atômica | Charleaux",
+   "publicado": "2026-12-14T21:45:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433162.jpg"
+   ],
+   "videoId": "17433162",
+   "duracao": "2:43",
+   "url": "https://www.uol.com.br/flash?c=6b20637f415fd391e87287e0",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Mundo"
+   ],
+   "comentariosId": "21126105",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2062d117267a5ded49a0a9",
+   "tipo": "video",
+   "titulo": "Alex Sandro, do Flamengo, é homenageado pela Juventus",
+   "publicado": "2026-12-14T21:42:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433164.jpg"
+   ],
+   "videoId": "17433164",
+   "duracao": "0:29",
+   "url": "https://www.uol.com.br/flash?c=6b2062d117267a5ded49a0a9",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21126095",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2060dd415fd329947287d4",
+   "tipo": "video",
+   "titulo": "'Cacique Raoni nunca soltou minha mão', diz Marina Silva ao contar conversa em português",
+   "publicado": "2026-12-14T21:34:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433168.jpg"
+   ],
+   "videoId": "17433168",
+   "duracao": "2:41",
+   "url": "https://www.uol.com.br/flash?c=6b2060dd415fd329947287d4",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21126077",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "42515d78672ecafbdaa65f0133f6720261214",
+   "tipo": "carousel",
+   "titulo": "Dólar valoriza 0,41% e vai a R$ 5,773; Bovespa cai 0,98% e fecha com 163.550 pontos em 14/12/2026",
+   "publicado": "2026-12-14T21:31:10.000Z",
+   "legenda": "Fechamento do mercado em 14/12: o dólar comercial subiu 0,41% e terminou o dia a R$ 5,773; no turismo, a alta foi de 0,42%, a R$ 5,999.\nNa bolsa, o Ibovespa caiu 0,98% e fechou aos 163.550 pontos. Já o euro teve leve alta de 0,04% e encerrou cotado a R$ 6,203.\nEntre as maiores altas do dia no índice, BHIA3 avançou 6,67% e COGN3, 4,71%. Nas quedas, HAPV3 recuou 8,91% e AMOB3, 6,05%.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/c3/2026/12/14/cotacoes---capa-14-12-2026-1797283826342_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/06/2026/12/14/cotacoes---dolar-comercial-e-turismo-14-12-2026-1797283829663_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/95/2026/12/14/cotacoes---ibovespa-14-12-2026-1797283831872_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/7a/2026/12/14/cotacoes---euro-14-12-2026-1797283835252_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/99/2026/12/14/cotacoes---top-5-que-mais-subiram-na-bolsa-14-12-2026-1797283837412_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/3b/2026/12/14/cotacoes---top-5-que-mais-cairam-na-bolsa-14-12-2026-1797283840644_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=42515d78672ecafbdaa65f0133f6720261214",
+   "materia": "https://economia.uol.com.br/cotacoes/",
+   "perfis": [],
+   "comentariosId": "21126066",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b205fb617267a28b049a09e",
+   "tipo": "video",
+   "titulo": "Bella Longuinho rebate críticas sobre sua transição: 'Querem invalidar'",
+   "publicado": "2026-12-14T21:29:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433158.jpg"
+   ],
+   "videoId": "17433158",
+   "duracao": "2:09",
+   "url": "https://www.uol.com.br/flash?c=6b205fb617267a28b049a09e",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21126065",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b205e2f13203f05f1146bcf",
+   "tipo": "video",
+   "titulo": "Sakamoto: \"Poupem notas de pesar pela morte de Raoni e demarquem as terras indígenas\"",
+   "publicado": "2026-12-14T21:22:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433165.jpg"
+   ],
+   "videoId": "17433165",
+   "duracao": "2:22",
+   "url": "https://www.uol.com.br/flash?c=6b205e2f13203f05f1146bcf",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Notícias"
+   ],
+   "comentariosId": "21126124",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b205b20415fd37c057287cc",
+   "tipo": "carousel",
+   "titulo": "'Quem Ama Cuida': Pedro e Brigitte são irmãos? Pilar revela segredo sobre paternidade da filha",
+   "publicado": "2026-12-14T21:09:52.000Z",
+   "legenda": "Em 'Quem Ama Cuida', a relação entre Pedro e Brigitte vira alvo de suspeitas, enquanto Pilar revela um segredo sobre a paternidade da filha.\nNo capítulo de sábado (12), Brigitte volta à antiga casa da família Brandão com Pedro e diz que os bens que ainda estavam no nome de Pilar, incluindo a parte no imóvel, agora pertencem a ela.\nNo confronto, Pilar diz que Rodolfo não era o verdadeiro pai de Brigitte. Pedro confirma ao contar que achou exames antigos que indicam incompatibilidade sanguínea entre os dois.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/0d/2026/12/14/capa-1797282855830_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/31/2026/12/14/2-1797282858356_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8d/2026/12/14/3-1797282860708_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/32/2026/12/14/4-1797282863147_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8e/2026/12/14/5-1797282865894_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b205b20415fd37c057287cc",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2059b417267adb4349a09a",
+   "tipo": "video",
+   "titulo": "Kate Winslet e Anya Taylor-Joy estão no trailer de 'O Senhor dos Anéis: A Caçada por Gollum'",
+   "publicado": "2026-12-14T21:03:48.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433156.jpg"
+   ],
+   "videoId": "17433156",
+   "duracao": "1:24",
+   "url": "https://www.uol.com.br/flash?c=6b2059b417267adb4349a09a",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21126046",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2057a717267a036d49a097",
+   "tipo": "video",
+   "titulo": "Dani Lima: Cacique Raoni deixa legado incalculável para o Brasil e para o mundo",
+   "publicado": "2026-12-14T20:55:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433155.jpg"
+   ],
+   "videoId": "17433155",
+   "duracao": "1:24",
+   "url": "https://www.uol.com.br/flash?c=6b2057a717267a036d49a097",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21125989",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2055f434b665682ad1059a",
+   "tipo": "carousel",
+   "titulo": "Maitê Proença, Renata Sorrah e mais famosos lamentam a morte do cacique Raoni",
+   "publicado": "2026-12-14T20:47:48.000Z",
+   "legenda": "Personalidades como Maitê Proença, Renata Sorrah, Sônia Bridi, Bruna Lombardi, Manuela d’Ávila e Gilberto Gil lamentaram a morte do cacique Raoni Metuktire, aos 94 anos, nesta segunda (14).\nNas homenagens, elas destacaram a trajetória de Raoni na defesa dos povos indígenas e da Amazônia. “Foi-se nosso Raoni Metuktire. Minha solidariedade ao povo kayapó e a todos os indígenas por quem ele lutou bravamente”, escreveu Maitê Proença.\nRenata Sorrah disse que Raoni “deixa um legado imenso”, e Gilberto Gil afirmou: “Raoni partiu, mas nos deixou sua luta para manter de pé a floresta e preservar o direito de os povos originários falarem por si”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/12/14/1-1797281246522_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9a/2026/12/14/2-1797281246641_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/14/3-1797281246422_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2d/2026/12/14/4-1797281247319_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/89/2026/12/14/5-1797281247813_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/08/2026/12/14/6-1797281248227_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/14/7-1797281248330_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/12/14/8-1797281253922_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2055f434b665682ad1059a",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/14/famosos-lamentam-morte-de-cacique-raoni.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2055b8415fd301067287bf",
+   "tipo": "video",
+   "titulo": "Gracyanne Barbosa revela ter cachê do Dança dos Famosos bloqueado por dívida de Belo, seu ex-marido",
+   "publicado": "2026-12-14T20:46:48.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433154.jpg"
+   ],
+   "videoId": "17433154",
+   "duracao": "2:13",
+   "url": "https://www.uol.com.br/flash?c=6b2055b8415fd301067287bf",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21126011",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2054d63f4163097f8d6afe",
+   "tipo": "carousel",
+   "titulo": "Imprensa internacional destaca legado de Raoni na defesa da Amazônia",
+   "publicado": "2026-12-14T20:43:02.000Z",
+   "legenda": "A imprensa internacional repercute a morte do cacique Raoni Metuktire, lembrado como “pioneiro na defesa dos povos indígenas” e “símbolo mundial da luta pela Amazônia”.\nO The New York Times destaca que ele nasceu antes de o povo Kayapó ter contato regular com a sociedade ocidental e ajudou a liderar a luta global pela proteção de terras e culturas indígenas.\nReuters lembra que Raoni ganhou projeção mundial ao lado do músico Sting nos anos 1980. El País e Associated Press também citam o papel do líder na defesa do meio ambiente e contra o desmatamento.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/98/2026/12/14/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia-1797280918477_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/12/14/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia-1797280918525_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b5/2026/12/14/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia-1797280919045_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/07/2026/12/14/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia-1797280919147_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2a/2026/12/14/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia-1797280919650_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/14/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia-1797280918339_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2054d63f4163097f8d6afe",
+   "materia": "https://www.lefigaro.fr/international/bresil-deces-du-chef-indigene-raoni-defenseur-emblematique-de-l-amazonie-20261214",
+   "perfis": [
+    "Mundo",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21125975",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b204d2e17267abbd049a086",
+   "tipo": "video",
+   "titulo": "Militar passa ?climão? ao tentar abrir porta do carro de premiê italiana Giorgia Meloni no G20",
+   "publicado": "2026-12-14T20:10:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433150.jpg"
+   ],
+   "videoId": "17433150",
+   "duracao": "0:43",
+   "url": "https://www.uol.com.br/flash?c=6b204d2e17267abbd049a086",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b204cb6415fd302f87287ab",
+   "tipo": "carousel",
+   "titulo": "\"Gangue da pedrada\": SP lidera ranking de vidro quebrado por roubo no Brasil",
+   "publicado": "2026-12-14T20:08:22.000Z",
+   "legenda": "São Paulo lidera o ranking de trocas de vidro lateral associadas a roubo no Brasil. Na capital, 71% dos vidros laterais trocados em carros têm a violência como motivo, segundo a Autoglass.\nO índice é o maior entre 11 cidades analisadas. No recorte por cidade, São Paulo aparece com 70,9%, seguida por Belo Horizonte (49,2%) e Brasília (47,8%); a média nacional é de 40,8%.\nDesde 2022, a cidade acumula relatos da “gangue da pedrada”. De janeiro a julho, foram 1.602 ocorrências na capital, segundo a SSP-SP; o entorno da praça Dom José Gaspar lidera.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b2/2026/12/14/gangue-da-pedrada-sp-lidera-ranking-de-vidro-quebrado-por-roubo-no-brasil-1797278779477_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/78/2026/12/14/gangue-da-pedrada-sp-lidera-ranking-de-vidro-quebrado-por-roubo-no-brasil-1797278799210_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/79/2026/12/14/gangue-da-pedrada-sp-lidera-ranking-de-vidro-quebrado-por-roubo-no-brasil-1797278814605_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9e/2026/12/14/gangue-da-pedrada-sp-lidera-ranking-de-vidro-quebrado-por-roubo-no-brasil-1797278824945_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/84/2026/12/14/gangue-da-pedrada-sp-lidera-ranking-de-vidro-quebrado-por-roubo-no-brasil-1797278836141_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/14/gangue-da-pedrada-sp-lidera-ranking-de-vidro-quebrado-por-roubo-no-brasil-1797278852652_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/85/2026/12/14/gangue-da-pedrada-sp-lidera-ranking-de-vidro-quebrado-por-roubo-no-brasil-1797278865839_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/86/2026/12/14/gangue-da-pedrada-sp-lidera-ranking-de-vidro-quebrado-por-roubo-no-brasil-1797278882539_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b204cb6415fd302f87287ab",
+   "materia": "https://www.uol.com.br/carros/noticias/redacao/2026/12/14/gangue-da-pedrada-7-em-cada-10-vidros-trocados-em-sp-tem-ligacao-com-roubo.ghtm",
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21125923",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b204c153f41633c1c8d6ae0",
+   "tipo": "carousel",
+   "titulo": "Cacique Raoni, que morreu aos 94, já se encontrou com Anitta, DiCaprio, Huck e mais",
+   "publicado": "2026-12-14T20:05:41.000Z",
+   "legenda": "Uma das maiores lideranças indígenas do Brasil, o cacique Raoni Metuktire morreu aos 94 anos nesta segunda (14). Ao longo da vida, ele se encontrou com nomes como Anitta, Leonardo DiCaprio, Luciano Huck e Angelina Jolie.\nEm agosto deste ano, DiCaprio conheceu Raoni no Mato Grosso: ele esteve em Peixoto de Azevedo, onde visitou o cacique e outros ativistas pela causa indígena.\nEm novembro de 2025, Raoni recebeu Shawn Mendes em Belém (PA), durante a COP30. Em outubro de 2025, ele também participou de uma recepção organizada pelo rei Charles III, em Londres, com a presença de Anitta.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/93/2026/12/14/1-1797278730229_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9d/2026/12/14/2-1797278730343_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/83/2026/12/14/3-1797278730045_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/14/4-1797278731110_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/14/5-1797278731356_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/14/6-1797278731581_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/14/7-1797278732388_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/94/2026/12/14/8-1797278732606_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b204c153f41633c1c8d6ae0",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/14/cacique-raoni-recebeu-angelina-jolie-dicaprio-e-sting-em-visitas-a-aldeia.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash",
+    "Notícias"
+   ],
+   "comentariosId": "21125883",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2049be34b6657b00d10588",
+   "tipo": "video",
+   "titulo": "Morre cacique Raoni, uma das maiores lideranças indígenas, aos 94 anos",
+   "publicado": "2026-12-14T19:55:42.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433147.jpg"
+   ],
+   "videoId": "17433147",
+   "duracao": "1:54",
+   "url": "https://www.uol.com.br/flash?c=6b2049be34b6657b00d10588",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21125866",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20437a17267a4e5d49a06d",
+   "tipo": "video",
+   "titulo": "Festival Saravá 2026 une lendas da MPB e a nova cena",
+   "publicado": "2026-12-14T19:28:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433143.jpg"
+   ],
+   "videoId": "17433143",
+   "duracao": "1:29",
+   "url": "https://www.uol.com.br/flash?c=6b20437a17267a4e5d49a06d",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21125821",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b203d4434b665c1d8d10565",
+   "tipo": "carousel",
+   "titulo": "Morre Cacique Raoni; veja a trajetória do líder indígena em imagens",
+   "publicado": "2026-12-14T19:02:28.000Z",
+   "legenda": "Morreu hoje, aos 94 anos, o cacique Raoni Metuktire, uma das lideranças indígenas brasileiras mais conhecidas dentro e fora do país.\nIndígena kayapó mebengôkre, ele nasceu no início da década de 1930, em uma aldeia do norte do Mato Grosso, e atuou em defesa da Amazônia e da demarcação de terras indígenas.\nRaoni foi recebido por presidentes da República e se encontrou com líderes da França, como Jacques Chirac e Emmanuel Macron. Em 2023, subiu a rampa do Planalto com Lula e lançou o livro 'Memórias do cacique'.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/14/1-1797275080690_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/24/2026/12/14/2-1797275077322_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/14/3-1797275077406_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8e/2026/12/14/4-1797275077631_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/97/2026/12/14/5-1797275078362_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fb/2026/12/14/6-1797275076474_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/23/2026/12/14/7-1797275076536_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/71/2026/12/14/8-1797275078435_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e1/2026/12/14/9-1797275079457_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/14/10-1797275079437_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/14/11-1797275491442_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e2/2026/12/14/12-1797275080518_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8f/2026/12/14/14-1797275214683_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7b/2026/12/14/13-1797275076566_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b203d4434b665c1d8d10565",
+   "materia": null,
+   "perfis": [
+    "Clima",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21125777",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b203d3e34b665c3b1d10563",
+   "tipo": "carousel",
+   "titulo": "Sem Milei, Lula chama ex-presidente argentina Cristina Kirchner para posse",
+   "publicado": "2026-12-14T19:02:22.000Z",
+   "legenda": "Sem Javier Milei, Lula convidou a ex-presidente argentina Cristina Kirchner pra sua posse, num gesto que mexe com a diplomacia entre Brasil e Argentina.\nTambém foram chamados os ex-presidentes Mauricio Macri, Alberto Fernández e Eduardo Duhalde. A lista não inclui nenhum representante do governo Milei.\nCom exceção de Macri, descrito como parte da direita argentina, os demais são peronistas. O convite a Macri é tratado como recado à direita, enquanto a Argentina vive clima pré-eleitoral.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/70/2026/12/14/capa-1797274948917_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/96/2026/12/14/1-1797274948978_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/95/2026/12/14/2-1797274948844_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b203d3e34b665c3b1d10563",
+   "materia": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/14/argentina-na-posse-lula-convidou-a-ex-presidente-cristina-kirchner.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21125758",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20399034b665353ed10550",
+   "tipo": "video",
+   "titulo": "A rua Oscar Freire está vendo seu luxo desaparecer",
+   "publicado": "2026-12-14T18:46:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433142.jpg"
+   ],
+   "videoId": "17433142",
+   "duracao": "1:32",
+   "url": "https://www.uol.com.br/flash?c=6b20399034b665353ed10550",
+   "materia": null,
+   "perfis": [
+    "UOL SP"
+   ],
+   "comentariosId": "21125755",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2038fb3f4163da668d6ab4",
+   "tipo": "carousel",
+   "titulo": "A união faz a força nos 10 anos do WME Awards",
+   "publicado": "2026-12-14T18:44:11.000Z",
+   "legenda": "A 10ª edição do WME Awards, premiação da música feminina, acontece na quarta (16), em SP, depois de enfrentar desafios na captação de recursos e ser salva por patrocínio extra de Pitty e Karinah.\nDaniela Mercury, Bielo, Karinah e Erika Hilton conduzem a noite no BTG Pactual Hall, em São Paulo. A edição comemorativa homenageia Alaíde Costa e Elizeth Cardoso, com interpretações de convidadas.\nSão 17 categorias, com votação que combina júri técnico e voto popular no site oficial. Ingressos custam R$ 120 (inteira) e R$ 60 (meia), mais taxa, pela Sympla; transmissão no YouTube (Billboard Brasil).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/78/2026/12/14/wme-awards-2026-toca-1-1797273670311_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f9/2026/12/14/wme-awards-2026-toca-2-1797273670536_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/92/2026/12/14/wme-awards-2026-toca-3-1797273670781_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6c/2026/12/14/wme-awards-2026-toca-4-1797273671557_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/93/2026/12/14/wme-awards-2026-toca-5-1797273671808_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/14/wme-awards-2026-toca-6-1797273672163_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2038fb3f4163da668d6ab4",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21125728",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2036de45802346e285f96c",
+   "tipo": "video",
+   "titulo": "'Não respeitem ninguém': veja preleção do Mamelodi contra Palmeiras",
+   "publicado": "2026-12-14T18:35:10.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433141.jpg"
+   ],
+   "videoId": "17433141",
+   "duracao": "1:40",
+   "url": "https://www.uol.com.br/flash?c=6b2036de45802346e285f96c",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20369e3f4163e2ef8d6aaa",
+   "tipo": "carousel",
+   "titulo": "Menina de seis anos morre após incêndio em casa na zona leste de São Paulo",
+   "publicado": "2026-12-14T18:34:07.000Z",
+   "legenda": "Uma menina de 6 anos morreu depois de um incêndio atingir uma casa na Vila Matilde, na zona leste de São Paulo, na madrugada desta segunda (14).\nSegundo o Corpo de Bombeiros, o fogo começou por volta de 1h30 na avenida Melchert. Seis viaturas foram enviadas, e as chamas foram extintas por volta das 3h.\nNove pessoas moravam na casa, incluindo a criança e a mãe. Segundo registro policial, a família saiu sem tempo de resgatar a menina; o corpo foi achado no rescaldo, embaixo de um armário.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/14/menina-de-seis-anos-morre-apos-incendio-em-casa-na-zona-leste-de-sao-paulo-1-1797273299074_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/14/menina-de-seis-anos-morre-apos-incendio-em-casa-na-zona-leste-de-sao-paulo-2-1797273225782_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f8/2026/12/14/uol-1797273300052_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20369e3f4163e2ef8d6aaa",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/incendio-morte-crianca-zona-leste-sao-paulo.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21125704",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b203543415fd360d0728768",
+   "tipo": "video",
+   "titulo": "Corinthians, para evitar dano maior, vai ter que ceder no caso André! Não tem mais proposta, diz presidente",
+   "publicado": "2026-12-14T18:28:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433139.jpg"
+   ],
+   "videoId": "17433139",
+   "duracao": "1:46",
+   "url": "https://www.uol.com.br/flash?c=6b203543415fd360d0728768",
+   "materia": null,
+   "perfis": [
+    "Esporte",
+    "Corinthians"
+   ],
+   "comentariosId": "21125691",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2034b034b665296ed10546",
+   "tipo": "carousel",
+   "titulo": "Suspeito de atirar em companheira é preso e polícia apreende armas no Acre",
+   "publicado": "2026-12-14T18:25:52.000Z",
+   "legenda": "A Polícia Civil do Acre prendeu um homem investigado por tentativa de feminicídio e apreendeu espingardas na zona rural de Tarauacá. A prisão é preventiva, segundo a corporação.\nDe acordo com a polícia, agentes fizeram buscas na casa do suspeito, que era acessível apenas por embarcação, e recolheram armas e outros materiais de interesse da investigação.\nA tentativa de feminicídio teria ocorrido em 6 de dezembro. Segundo a investigação, a vítima foi atingida na perna direita enquanto segurava a filha de 1 ano, e um familiar também foi baleado durante o socorro.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/77/2026/12/14/suspeito-de-atirar-em-companheira-e-preso-e-policia-apreende-armas-no-acre-1-1797272732278_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/88/2026/12/14/suspeito-de-atirar-em-companheira-e-preso-e-policia-apreende-armas-no-acre-2-1797272731236_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/21/2026/12/14/suspeito-de-atirar-em-companheira-e-preso-e-policia-apreende-armas-no-acre-3-1797272731237_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f7/2026/12/14/suspeito-de-atirar-em-companheira-e-preso-e-policia-apreende-armas-no-acre-4-1797272732581_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2034b034b665296ed10546",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/suspeito-de-atirar-em-companheira-e-preso-e-policia-apreende-armas-no-acre.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21125685",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2033d334b6657d97d10541",
+   "tipo": "carousel",
+   "titulo": "Morre cacique Raoni Metuktire, aos 94 anos",
+   "publicado": "2026-12-14T18:22:11.000Z",
+   "legenda": "Morreu o cacique Raoni Metuktire, liderança kaiapó e ativista, aos 94 anos, nesta segunda (14).\nEle passou a receber cuidados paliativos em setembro de 2026, depois de ser diagnosticado com um adenocarcinoma no aparelho digestório.\nSegundo o Instituto Raoni, o objetivo foi controlar a dor e outros sintomas, reduzir desconfortos e preservar a autonomia possível para o cacique.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8f/2026/12/14/morre-cacique-raoni-metuktire-aos-94-anos-1797272502419_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/6a/2026/12/14/morre-cacique-raoni-metuktire-aos-94-anos-1797272502483_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2033d334b6657d97d10541",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/morre-cacique-raoni-aos-94-anos.ghtm",
+   "perfis": [
+    "Política",
+    "Cotidiano",
+    "Famosos",
+    "Notícias"
+   ],
+   "comentariosId": "21126073",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b203343415fd33f1c728748",
+   "tipo": "carousel",
+   "titulo": "TOCA DISCOS:Lançamentos musicais da semana",
+   "publicado": "2026-12-14T18:19:47.000Z",
+   "legenda": "Chegou a lista de lançamentos da semana no TOCA DISCOS, com destaque pra 'Anjo Maü : Dekai', de Davi Sabbag: versão deluxe de 'Anjo Mau' com nova ordem de repertório e três inéditas.\nO disco traz produção do DJ Anjo e participações de Katy da Voz e As Abusadas em 'Vale da Sombra (II)', além de Potyguara Bardo em 'Essa Dança'. As referências passam por Goiânia e Natal, do brega ao jazz.\nTambém entram na seleção: Kaê Guajajara ('7 Anos (Acústico ao Vivo)'), Bruna Black ('Fulô Sessions'), Wado ('25'), Kayblack ('PRO Daily DELAS'), Buchecha ('Liberta, DJ Volume 2') e Papatinho ('Papatunes &amp; Friends Vol.1').",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/14/toca-discos-14122026-capa-1797271839678_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/14/toca-discos-14122026-capa-1797271839481_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/14/toca-discos-14122026-compartilhavel-1797271839502_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/14/toca-discos-14122026-compartilhavel-1797271840092_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/14/toca-discos-14122026-compartilhavel-1797271840202_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/14/toca-discos-14122026-compartilhavel-1797271840983_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/85/2026/12/14/toca-discos-14122026-compartilhavel-1797271841041_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/12/14/toca-discos-14122026-compartilhavel-1797271841121_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/67/2026/12/14/toca-discos-14122026-compartilhavel-1797271841905_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f4/2026/12/14/toca-discos-14122026-compartilhavel-1797271841977_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/14/toca-discos-14122026-compartilhavel-1797271842009_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/14/toca-discos-14122026-compartilhavel-1797271842578_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/14/toca-discos-14122026-prateleira-1797271842733_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/14/toca-discos-14122026-prateleira-1797271842857_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/86/2026/12/14/toca-discos-14122026-prateleira-1797271843015_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/20/2026/12/14/toca-discos-14122026-prateleira-1797271843431_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/76/2026/12/14/toca-discos-14122026-prateleira-1797271843515_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f5/2026/12/14/toca-discos-14122026-pre-1797271843799_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8d/2026/12/14/toca-discos-14122026-proximos-1797271843908_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b203343415fd33f1c728748",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21125689",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b202fd717267a83cd49a045",
+   "tipo": "video",
+   "titulo": "Alinne Rosa se irrita após confusão com trio de Kannário: ?Acho bom me respeitar?",
+   "publicado": "2026-12-14T18:05:11.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433137.jpg"
+   ],
+   "videoId": "17433137",
+   "duracao": "1:09",
+   "url": "https://www.uol.com.br/flash?c=6b202fd717267a83cd49a045",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Splash",
+    "Toca"
+   ],
+   "comentariosId": "21125651",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b202f6b34b665e55dd10521",
+   "tipo": "carousel",
+   "titulo": "Os jogadores brasileiros mais cobiçados no momento",
+   "publicado": "2026-12-14T18:03:23.000Z",
+   "legenda": "Quem são os jogadores brasileiros mais cobiçados do momento? A lista reúne nomes que viraram alvo de clubes europeus e já renderam propostas altas - algumas recusadas por Cruzeiro, Atlético-MG e Vasco.\nNo Cruzeiro, Jonathan Jesus teve ofertas do Zenit e da Real Sociedad; a do clube espanhol passou de R$ 80 milhões, mas o time diz que ele vale mais de R$ 123 milhões. Zé Lucas também é monitorado por Arsenal e Newcastle.\nPedro Morisco tem conversas avançadas com o Napoli, e o Coritiba pede cerca de R$ 63 milhões. Arthur Dias é disputado por Newcastle e Barcelona, segundo André Hernan, e Breno Bidon pode ser negociado em meio a salários atrasados no Corinthians.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/64/2026/12/14/capa-1797271213411_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/81/2026/12/14/jesus-1797271212318_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8a/2026/12/14/morisco-1797271212770_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f2/2026/12/14/vitao-1797271214446_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/da/2026/12/14/breno-sales-1797271214798_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/14/bontempo-1797271215516_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/db/2026/12/14/ze-lucas-1797271216375_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a1/2026/12/14/bidon-1797271216607_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/14/arthur-dias-1797271217310_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b202f6b34b665e55dd10521",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21125637",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b202d2834b6654d06d10518",
+   "tipo": "carousel",
+   "titulo": "Santos anuncia renovação com Cuca! Bruno Lima traz os bastidores.",
+   "publicado": "2026-12-14T17:53:44.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b202d2834b6654d06d10518",
+   "materia": null,
+   "perfis": [
+    "Esporte",
+    "Futebol",
+    "Santos"
+   ],
+   "comentariosId": "21125608",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b202bf0415fd3cce6728735",
+   "tipo": "video",
+   "titulo": "Lula faz agenda paralela no G20, e mostra a Trump que há quem queira conversar | Josias de Souza",
+   "publicado": "2026-12-14T17:48:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433133.jpg"
+   ],
+   "videoId": "17433133",
+   "duracao": "2:32",
+   "url": "https://www.uol.com.br/flash?c=6b202bf0415fd3cce6728735",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias",
+    "Mundo"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2029d913203f376c146bca",
+   "tipo": "video",
+   "titulo": "Após golaço, Vini Jr. tem carro cercado por torcedores do Real",
+   "publicado": "2026-12-14T17:39:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433132.jpg"
+   ],
+   "videoId": "17433132",
+   "duracao": "0:31",
+   "url": "https://www.uol.com.br/flash?c=6b2029d913203f376c146bca",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21125595",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20277713203f17f0146bc8",
+   "tipo": "video",
+   "titulo": "Toca Pesado: 3 bandas brasileiras que valem a sua atenção",
+   "publicado": "2026-12-14T17:29:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433134.jpg"
+   ],
+   "videoId": "17433134",
+   "duracao": "1:25",
+   "url": "https://www.uol.com.br/flash?c=6b20277713203f17f0146bc8",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21125605",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20262a34b665b4f2d1050a",
+   "tipo": "carousel",
+   "titulo": "Menino de 11 anos é morto com tiro no peito em Alagoas; amigos do pai são suspeitos",
+   "publicado": "2026-12-14T17:23:54.000Z",
+   "legenda": "Pedro Henrique Barbosa da Silva Santos, de 11 anos, morreu com um tiro no peito neste domingo (13), em Quebrangulo, no interior de Alagoas.\nO pai do menino trabalhava do lado de fora da casa quando o disparo aconteceu. A Polícia Civil apura o caso.\nSegundo a Polícia Civil, dois conhecidos do pai estavam com a criança, e um deles portava uma arma. Os dois fugiram de moto e ainda não foram encontrados.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d9/2026/12/14/menino-de-11-anos-e-morto-com-tiro-no-peito-em-alagoas-amigos-do-pai-sao-suspeitos-1797269034497_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ef/2026/12/14/menino-de-11-anos-e-morto-com-tiro-no-peito-em-alagoas-amigos-do-pai-sao-suspeitos-1797269034438_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20262a34b665b4f2d1050a",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/menino-de-11-anos-e-morto-com-tiro-no-peito-em-al-amigos-do-pai-sao-suspeitos.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21125533",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2025e1f9adc3c201318836",
+   "tipo": "video",
+   "titulo": "Ministros do STF atuaram como eixo de aproximação com o Congresso; isso é lobby, diz Mano Ferreira",
+   "publicado": "2026-12-14T17:22:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433127.jpg"
+   ],
+   "videoId": "17433127",
+   "duracao": "2:21",
+   "url": "https://www.uol.com.br/flash?c=6b2025e1f9adc3c201318836",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21125532",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20256a415fd38064728726",
+   "tipo": "video",
+   "titulo": "Família Bolsonaro: 'diminui liderança e direita pós-bolsonarismo se desenha para 2030', diz Borges",
+   "publicado": "2026-12-14T17:20:42.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433126.jpg"
+   ],
+   "videoId": "17433126",
+   "duracao": "2:01",
+   "url": "https://www.uol.com.br/flash?c=6b20256a415fd38064728726",
+   "materia": null,
+   "perfis": [
+    "Alexandre Borges",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2020983f416302228d6a7e",
+   "tipo": "carousel",
+   "titulo": "Técnico da Espanha pediu atenção especial para CR7 na Copa",
+   "publicado": "2026-12-14T17:00:08.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/80/2026/12/14/uol-esporte-1797267553217_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/70/2026/12/14/uol-esporte-1797267552597_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2020983f416302228d6a7e",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21125441",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20200434b6653dc2d10502",
+   "tipo": "video",
+   "titulo": "Lula pode barrar consenso do G20 nos EUA, com agenda antagônica a Trump | Mari Sanches",
+   "publicado": "2026-12-14T16:57:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433118.jpg"
+   ],
+   "videoId": "17433118",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20200434b6653dc2d10502",
+   "materia": null,
+   "perfis": [
+    "Mariana Sanches",
+    "Notícias",
+    "Política",
+    "Mundo"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b201a9017267a2cea49a023",
+   "tipo": "video",
+   "titulo": "Quadrilha com ao menos 14 homens invade condomínio e furta motos em SP",
+   "publicado": "2026-12-14T16:34:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433117.jpg"
+   ],
+   "videoId": "17433117",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b201a9017267a2cea49a023",
+   "materia": null,
+   "perfis": [
+    "Crimes",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21125378",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20180517267a373c49a020",
+   "tipo": "carousel",
+   "titulo": "Durigan descarta compra do BRB pela Caixa",
+   "publicado": "2026-12-14T16:23:33.000Z",
+   "legenda": "O ministro da Fazenda, Dario Durigan, descartou a federalização do BRB (Banco de Brasília) por meio da compra do banco pela Caixa Econômica Federal.\nDurigan disse à imprensa que os estudos sobre a operação foram concluídos e afirmou: \"O caminho não é a aquisição pela Caixa\".\nEle disse que vai se reunir hoje com a governadora do DF, Celina Leão (PP-DF), pra discutir outras saídas pro BRB. A federalização era a opção preferida de Celina.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/7f/2026/12/14/capa-1797265395235_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5d/2026/12/14/1-1797265395154_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5e/2026/12/14/2-1797265395321_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20180517267a373c49a020",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/14/durigan-descarta-compra-do-brb-pela-caixa.ghtm",
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21125352",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "a510e16c90525fcddd726cc14aae84620261214",
+   "tipo": "carousel",
+   "titulo": "Lá na Minha Terra: Resumo dos capítulos da novela (14/12 a 19/12)",
+   "publicado": "2026-12-14T16:19:54.000Z",
+   "legenda": "Semana agitada em 'Lá na Minha Terra' (14/12 a 19/12): Ismália diz a Josélia que jamais vai perdoar Cesário e descobre que Aluísio comprou parte da startup Mar do Sertão.\nPadre Otávio chega a Lavra Seca e Dalton furta seus pertences. Cosminha assume que Dalton é o novo padre da cidade, enquanto Ismália exige que Daniel volte pra acompanhar o trabalho da Mar do Sertão.\nCesário é condenado por falsidade ideológica e volta a assumir o nome de Severino. Na prisão, Severino encontra Ezequiel e desconfia de um crime em nome de Ismália; no sábado, Águeda conhece Alice.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f0/2026/12/14/novelas-semanal-la-na-minha-terra---14-12-a-19-12---1-1797264344398_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/97/2026/12/14/novelas-semanal-la-na-minha-terra---14-12-a-19-12---2-1797264346282_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f7/2026/12/14/novelas-semanal-la-na-minha-terra---14-12-a-19-12---3-1797264347782_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/12/2026/12/14/novelas-semanal-la-na-minha-terra---14-12-a-19-12---4-1797264349271_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=a510e16c90525fcddd726cc14aae84620261214",
+   "materia": "https://www.uol.com.br/splash/novelas/la-na-minha-terra-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21125341",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20170b17267a99d949a01c",
+   "tipo": "video",
+   "titulo": "Empresas já gastam mais com IA do que com folha de pagamento, diz Marcelo Braga, CEO da IBM Brasil",
+   "publicado": "2026-12-14T16:19:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433115.jpg"
+   ],
+   "videoId": "17433115",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20170b17267a99d949a01c",
+   "materia": null,
+   "perfis": [
+    "UOL Líderes",
+    "Economia"
+   ],
+   "comentariosId": "21125427",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2016e53f4163a3ae8d6a75",
+   "tipo": "video",
+   "titulo": "Trump estampa sua marca e slogan do copo de café à declaração conjunta do G20 nos EUA",
+   "publicado": "2026-12-14T16:18:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433116.jpg"
+   ],
+   "videoId": "17433116",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2016e53f4163a3ae8d6a75",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Mariana Sanches",
+    "Notícias"
+   ],
+   "comentariosId": "21125353",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2015cb34b6650b05d104f8",
+   "tipo": "video",
+   "titulo": "Os destaques da Itália campeã da Copa do Mundo sub-17",
+   "publicado": "2026-12-14T16:14:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433113.jpg"
+   ],
+   "videoId": "17433113",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2015cb34b6650b05d104f8",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21125331",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b200c6534b6652b3fd104f1",
+   "tipo": "video",
+   "titulo": "Fim da 6x1: Presidente da CUT diz que adiar escalar 5x2 em casos específicos é 'legítimo'",
+   "publicado": "2026-12-14T15:33:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433123.jpg"
+   ],
+   "videoId": "17433123",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b200c6534b6652b3fd104f1",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21125266",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b200c2c34b6659c0ed104ea",
+   "tipo": "carousel",
+   "titulo": "Roupa de tripulante é achada em buscas por sobreviventes de naufrágio no RS",
+   "publicado": "2026-12-14T15:33:00.000Z",
+   "legenda": "Uma roupa de tripulante foi encontrada nas buscas por sobreviventes do naufrágio do pesqueiro Alalunga 5 no Rio Grande do Sul.\nUm bote e uma roupa de pesca foram os últimos itens localizados. Antes, as equipes encontraram uma caixa, um colete salva-vidas e um tapete.\nQuinze pessoas seguem desaparecidas. A Marinha faz buscas com um navio e helicópteros; um dos 10 sobreviventes resgatados morreu em um hospital de Tramandaí.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/7e/2026/12/14/roupa-de-tripulante-e-achada-em-buscas-por-sobreviventes-de-naufragio-no-rs-1797262330215_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/57/2026/12/14/roupa-de-tripulante-e-achada-em-buscas-por-sobreviventes-de-naufragio-no-rs-1797262330258_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/12/14/roupa-de-tripulante-e-achada-em-buscas-por-sobreviventes-de-naufragio-no-rs-1797262330253_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/12/14/roupa-de-tripulante-e-achada-em-buscas-por-sobreviventes-de-naufragio-no-rs-1797262330569_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b200c2c34b6659c0ed104ea",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/naufragio-no-rs-buscas-att.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21125258",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b200bd33f4163d0c38d6a69",
+   "tipo": "video",
+   "titulo": "Lula chega à Cúpula do G20 para discursar em reunião com Trump e Xi Jinping, nos EUA",
+   "publicado": "2026-12-14T15:31:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433110.jpg"
+   ],
+   "videoId": "17433110",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b200bd33f4163d0c38d6a69",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21125255",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b200a883f4163d26a8d6a61",
+   "tipo": "video",
+   "titulo": "Mendonça pede vista e suspende sessão de veto a delegados da PF no STF; Fux critica Moraes em voto",
+   "publicado": "2026-12-14T15:26:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433109.jpg"
+   ],
+   "videoId": "17433109",
+   "duracao": "2:49",
+   "url": "https://www.uol.com.br/flash?c=6b200a883f4163d26a8d6a61",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21125236",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b200a3e415fd37b68728700",
+   "tipo": "carousel",
+   "titulo": "John Leguizamo jogou cachorrinhos reais de penhasco em cena de  'A Odisseia' e ficou apavorado",
+   "publicado": "2026-12-14T15:24:46.000Z",
+   "legenda": "John Leguizamo contou que ficou apavorado ao gravar uma cena de 'A Odisseia' em que precisava jogar filhotes de cachorro de um penhasco - e os animais eram de verdade.\n\"Eu falei para o Chris Nolan, 'Eu vou ser o personagem mais odiado da história, jogando esses filhotinhos do penhasco'. Eu não fiquei feliz com isso. Eram filhotes de verdade. Eles eram muito fofos. Mas tinha um dublê logo abaixo, com um cobertor\", disse o ator.\nMesmo com um dublê preparado pra segurar o animal, Leguizamo precisou repetir o ato três vezes e disse que a cena o preocupava desde o roteiro. Ele também relata queimaduras na caracterização e maquiagem com cola e lente fosca.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/14/john-leguizamo-jogou-cachorrinhos-reais-de-penhasco-em-cena-de-a-odisseia-e-ficou-apavorado-1797261939358_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/69/2026/12/14/john-leguizamo-jogou-cachorrinhos-reais-de-penhasco-em-cena-de-a-odisseia-e-ficou-apavorado-1797261938711_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/14/john-leguizamo-jogou-cachorrinhos-reais-de-penhasco-em-cena-de-a-odisseia-e-ficou-apavorado-1797261939443_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/19/2026/12/14/john-leguizamo-jogou-cachorrinhos-reais-de-penhasco-em-cena-de-a-odisseia-e-ficou-apavorado-1797261938566_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/98/2026/12/14/john-leguizamo-jogou-cachorrinhos-reais-de-penhasco-em-cena-de-a-odisseia-e-ficou-apavorado-1797261935844_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d4/2026/12/14/john-leguizamo-jogou-cachorrinhos-reais-de-penhasco-em-cena-de-a-odisseia-e-ficou-apavorado-1797261935139_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7b/2026/12/14/john-leguizamo-jogou-cachorrinhos-reais-de-penhasco-em-cena-de-a-odisseia-e-ficou-apavorado-1797261936007_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b200a3e415fd37b68728700",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21125245",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20096a13203fc814146bc3",
+   "tipo": "video",
+   "titulo": "Grupo fica preso em carro após rompimento de represa em MS",
+   "publicado": "2026-12-14T15:21:14.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433108.jpg"
+   ],
+   "videoId": "17433108",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20096a13203fc814146bc3",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano",
+    "Clima"
+   ],
+   "comentariosId": "21125295",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20077c3f41636d968d6a5c",
+   "tipo": "video",
+   "titulo": "Delegados da PF em gabinetes do STF é 'anomalia' e tem precedente grave, diz Josias de Souza",
+   "publicado": "2026-12-14T15:13:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433106.jpg"
+   ],
+   "videoId": "17433106",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20077c3f41636d968d6a5c",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "93df7cca3e743170fb0a1d4fdf1f1bf20261214",
+   "tipo": "carousel",
+   "titulo": "Quem Ama Cuida: Resumo dos capítulos da novela (14/12 a 19/12)",
+   "publicado": "2026-12-14T15:11:19.000Z",
+   "legenda": "Semana de revelações e tensão em 'Quem Ama Cuida': Pilar diz a Brigitte que Rodolfo era estéril e que a filha é fruto de uma infidelidade. Pedro conta a Adriana sobre a paternidade de Brigitte.\nUlisses recebe intimação pra depor sobre a morte de Arthur e pede ajuda a Fábia pra manter a versão anterior. Adriana faz uma revelação a Pedro, e Brigitte procura seu pai biológico.\nMirtes deixa bilhete dizendo que foi embora com Camilo, e o grupo encontra os dois na rodoviária. Adriana e Pedro recebem um presente ameaçador de Pilar, e Heitor acha documentos que provam que Ademir roubava Arthur.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d8/2026/12/14/novelas-semanal-quem-ama-cuida---14-12-a-19-12---1-1797260720986_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f2/2026/12/14/novelas-semanal-quem-ama-cuida---14-12-a-19-12---2-1797260724637_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f9/2026/12/14/novelas-semanal-quem-ama-cuida---14-12-a-19-12---3-1797260726097_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/58/2026/12/14/novelas-semanal-quem-ama-cuida---14-12-a-19-12---4-1797260728442_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=93df7cca3e743170fb0a1d4fdf1f1bf20261214",
+   "materia": "https://www.uol.com.br/splash/novelas/quem-ama-cuida-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21125210",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "65ad78dfb0cbff9e5e17ce979198fbe20261214",
+   "tipo": "carousel",
+   "titulo": "Por Você: Resumo dos capítulos da novela (14/12 a 19/12)",
+   "publicado": "2026-12-14T15:10:20.000Z",
+   "legenda": "Semana movimentada em 'Por Você': Junqueira ameaça Zé, Giovana conta o que ouviu de Gabriel e Ricardo, e Iracema entrega uma carta comprometedora pra Vanessa - que destrói o documento. Lucas anuncia que vai se afastar da escola.\nVanessa reúne amostras e encomenda um exame de DNA sigiloso. Zé tenta entender a relação entre Aroldo e Vanessa, enquanto Bela exige que ele retire a queixa contra Lucas. Junqueira pede que Zé aja contra Leandra pra atingir Gabriel.\nLucas barra a aproximação de Aroldo com Samuca, e Giovana tira a escuta da sala de Gabriel. No sábado, Vanessa recebe o resultado do DNA, Sílvia se revolta, e Toy e Maike vencem o Petisco de Ouro.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f6/2026/12/14/novelas-semanal-por-voce---14-12-a-19-12---1-1797260710661_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/38/2026/12/14/novelas-semanal-por-voce---14-12-a-19-12---2-1797260712531_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/83/2026/12/14/novelas-semanal-por-voce---14-12-a-19-12---3-1797260714954_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/cb/2026/12/14/novelas-semanal-por-voce---14-12-a-19-12---4-1797260717131_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=65ad78dfb0cbff9e5e17ce979198fbe20261214",
+   "materia": "https://www.uol.com.br/splash/novelas/por-voce-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21125203",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20052e17267a2185499ffc",
+   "tipo": "video",
+   "titulo": "Incêndio em prédio provoca coluna de fumaça na 25 de Março, em São Paulo",
+   "publicado": "2026-12-14T15:03:10.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433105.jpg"
+   ],
+   "videoId": "17433105",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20052e17267a2185499ffc",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21125215",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b200523415fd3384c7286f9",
+   "tipo": "video",
+   "titulo": "Moraes pode responder por crimes de corrupção passiva e tráfico de influência, diz jurista",
+   "publicado": "2026-12-14T15:02:59.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433104.jpg"
+   ],
+   "videoId": "17433104",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b200523415fd3384c7286f9",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21125202",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2004a317267a4a50499ff9",
+   "tipo": "carousel",
+   "titulo": "Marcas de Trump estampam de declaração final a copo de café do G20 nos EUA",
+   "publicado": "2026-12-14T15:00:51.000Z",
+   "legenda": "Na cúpula do G20 nos EUA, Donald Trump transformou o encontro em vitrine de slogans e marcas, que apareceram do copo de café ao texto debatido pra declaração conjunta.\nO evento acontece no Trump National Doral, na Flórida, com campo de golfe batizado de Trump Golf Academy e descontos nas diárias pra quem tem o Trump Card.\nSegundo o texto divulgado, cerca de 2/3 dos chefes de Estado e de governo convidados aceitaram se hospedar nas instalações de Trump. Lula ficou num hotel da rede Ritz.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/14/2026/12/14/capa-1797260437461_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e9/2026/12/14/1-1797260437360_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/65/2026/12/14/2-1797260437527_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/15/2026/12/14/3-1797260437992_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/66/2026/12/14/4-1797260438413_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2004a317267a4a50499ff9",
+   "materia": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/14/marcas-de-trump-estampam-de-declaracao-final-a-copo-de-cafe-do-g20-nos-eua.htm",
+   "perfis": [
+    "Mariana Sanches",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21125196",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2002bb415fd30cdf7286e0",
+   "tipo": "carousel",
+   "titulo": "Médico pede liberdade após mãe assumir que pode ter matado a própria nora",
+   "publicado": "2026-12-14T14:52:43.000Z",
+   "legenda": "Preso desde maio de 2025, o médico Luiz Antônio Garnica pediu liberdade ao STJ depois que a mãe, Elizabete Eugênia Arrabaça, admitiu que pode ter matado Larissa, esposa do filho, durante um “surto”.\nUma carta enviada à Justiça em 25 de novembro pela direção da Penitenciária Feminina de Tremembé, onde Elizabete está presa, entrou no centro do pedido e passou a ser citada pela defesa do médico.\nSegundo o MP, Garnica planejou o assassinato por não aceitar o divórcio, e a mãe envenenou Larissa com chumbinho. A defesa diz que a carta pode mudar o caso; o MP questiona o texto.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/14/medico-pede-liberdade-apos-mae-assumir-que-pode-ter-matado-a-propria-nora-1797259694761_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/61/2026/12/14/medico-pede-liberdade-apos-mae-assumir-que-pode-ter-matado-a-propria-nora-1797259623979_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/53/2026/12/14/medico-pede-liberdade-apos-mae-assumir-que-pode-ter-matado-a-propria-nora-1797259695449_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/77/2026/12/14/medico-pede-liberdade-apos-mae-assumir-que-pode-ter-matado-a-propria-nora-1797259624681_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2002bb415fd30cdf7286e0",
+   "materia": "https://noticias.uol.com.br/colunas/rogerio-gentile/2026/12/14/medico-pede-liberdade-apos-mae-assumir-que-pode-ter-matado-a-propria-nora.htm",
+   "perfis": [
+    "Crimes",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21126078",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b2002473f41637c5e8d6a46",
+   "tipo": "video",
+   "titulo": "CR7 perto do gol 1000, polêmica na Itália e golaço do Vini Jr: o que rolou no futebol internacional nesse fim de de semana",
+   "publicado": "2026-12-14T14:50:47.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433102.jpg"
+   ],
+   "videoId": "17433102",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2002473f41637c5e8d6a46",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21125156",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b20009834b6656ad7d104c0",
+   "tipo": "carousel",
+   "titulo": "Copa Feminina 2027: Pré-venda de ingressos individuais começa nesta segunda (14)",
+   "publicado": "2026-12-14T14:43:36.000Z",
+   "legenda": "A pré-venda de ingressos individuais da Copa Feminina 2027 começou nesta segunda (14), com a possibilidade de escolher partidas específicas, diferente da primeira fase de vendas.\nNesta etapa, a compra é exclusiva pra clientes com cartões Visa, nas modalidades débito e crédito. Ainda vão existir outras duas fases de comercialização pro público geral, sem datas anunciadas.\nA pré-venda abre às 10h (de Brasília) na plataforma oficial de ingressos da Fifa e vai até 21 de dezembro, às 6h. Os bilhetes partem de R$ 30 (categoria 3) e os 64 jogos estão disponíveis.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/50/2026/12/14/copa-feminina-2027-pre-venda-de-ingressos-individuais-comeca-nesta-segunda-14-tela-1-1797259398859_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/72/2026/12/14/copa-feminina-2027-pre-venda-de-ingressos-individuais-comeca-nesta-segunda-14-tela-2-1797259397592_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e5/2026/12/14/copa-feminina-2027-pre-venda-de-ingressos-individuais-comeca-nesta-segunda-14-tela-3-1797259397186_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/73/2026/12/14/copa-feminina-2027-pre-venda-de-ingressos-individuais-comeca-nesta-segunda-14-tela-4-1797259398267_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b20009834b6656ad7d104c0",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/copa-feminina-de-2027-pre-venda-de-ingressos-individuais-comeca-hoje.ghtm",
+   "perfis": [
+    "Seleção Brasileira",
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21125136",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1ffdd234b6650c68d104b0",
+   "tipo": "video",
+   "titulo": "Silêncio de Moraes sobre reunião com Vorcaro aumenta barulho; fundo do poço é só um estágio | Josias",
+   "publicado": "2026-12-14T14:31:46.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433099.jpg"
+   ],
+   "videoId": "17433099",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ffdd234b6650c68d104b0",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1ffa13415fd385b77286ce",
+   "tipo": "video",
+   "titulo": "Livinho expõe decepção no Dança dos Famosos: 'Torciam para eu sair'",
+   "publicado": "2026-12-14T14:15:47.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433111.jpg"
+   ],
+   "videoId": "17433111",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ffa13415fd385b77286ce",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21125250",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1ff95c17267a4096499fdb",
+   "tipo": "video",
+   "titulo": "Daniel Vorcaro combinou com Moraes encontro com Pacheco e Alcolumbre a 1 mês da prisão",
+   "publicado": "2026-12-14T14:12:44.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433094.jpg"
+   ],
+   "videoId": "17433094",
+   "duracao": "2:16",
+   "url": "https://www.uol.com.br/flash?c=6b1ff95c17267a4096499fdb",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21126076",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1ff80e34b66517e2d104aa",
+   "tipo": "carousel",
+   "titulo": "Mais que o do Mundial? Guerrero diz que gol e título no Alianza são os mais importantes da carreira",
+   "publicado": "2026-12-14T14:07:11.000Z",
+   "legenda": "Paolo Guerrero disse que o gol e o título pelo Alianza Lima são os mais importantes da carreira, acima até do que marcou no Mundial de 2012 pelo Corinthians.\nO atacante foi campeão peruano neste domingo (13): o Alianza Lima perdeu pro Universitario por 1 a 0, mas levou a melhor nos pênaltis. Guerrero teve participação decisiva nos dois jogos.\nNa ida, ele fez o gol da vitória fora de casa, por 1 a 0, já nos acréscimos. Na volta, converteu seu pênalti na decisão, que terminou 6 a 5. À L1Max, disse: \"Foi o gol mais importante, o título mais importante da minha carreira\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4f/2026/12/14/mais-que-o-do-mundial-guerrero-diz-que-gol-e-titulo-no-alianza-sao-os-mais-importantes-da-carreira-tela-1-1797257213955_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/14/mais-que-o-do-mundial-guerrero-diz-que-gol-e-titulo-no-alianza-sao-os-mais-importantes-da-carreira-tela-2-1797257212791_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/70/2026/12/14/mais-que-o-do-mundial-guerrero-diz-que-gol-e-titulo-no-alianza-sao-os-mais-importantes-da-carreira-tela-3-1797257213506_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e0/2026/12/14/mais-que-o-do-mundial-guerrero-diz-que-gol-e-titulo-no-alianza-sao-os-mais-importantes-da-carreira-tela-4-1797257217538_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ca/2026/12/14/mais-que-o-do-mundial-guerrero-diz-que-gol-e-titulo-no-alianza-sao-os-mais-importantes-da-carreira-tela-5-1797257217499_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ff80e34b66517e2d104aa",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/guerrero-gol-titulo-alianza-lima.ghtm",
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21125061",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1ff4fef9adc33ffa31882c",
+   "tipo": "video",
+   "titulo": "Incêndio atinge região da rua 25 de Março em SP; prédio tem risco de desabar",
+   "publicado": "2026-12-14T13:54:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433091.jpg"
+   ],
+   "videoId": "17433091",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ff4fef9adc33ffa31882c",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21125045",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1ff3d03f4163b5dc8d6a34",
+   "tipo": "carousel",
+   "titulo": "PM de São Paulo rejeita 2,1 milhões de munições após falhas em testes",
+   "publicado": "2026-12-14T13:49:04.000Z",
+   "legenda": "A Polícia Militar de São Paulo rejeitou 2,1 milhões de munições calibre .40 depois de identificar falhas em testes, incluindo 77 ocorrências registradas pela corporação.\nSegundo as informações divulgadas, em um dos casos uma munição se rompeu e danificou uma arma da PM. O lote foi fornecido pela empresa mexicana Aguila Ammunition.\nA fornecedora vai ter que devolver cerca de R$ 6,4 milhões aos cofres públicos. A PM abriu procedimento administrativo e deu cinco dias úteis pra empresa apresentar defesa.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/14/pm-de-sao-paulo-rejeita-2-1-milhoes-de-municoes-apos-falhas-em-testes-1797256123181_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0c/2026/12/14/pm-de-sao-paulo-rejeita-2-1-milhoes-de-municoes-apos-falhas-em-testes-1797256123026_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5f/2026/12/14/pm-de-sao-paulo-rejeita-2-1-milhoes-de-municoes-apos-falhas-em-testes-1797256123123_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ff3d03f4163b5dc8d6a34",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/pm-de-sp-rejeita-21-milhoes-de-municoes-apos-77-falhas-em-testes.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1ff30234b665ca4dd104a4",
+   "tipo": "carousel",
+   "titulo": "Fux diz que gabinete de Moraes 'se converteu em cartório e em delegacia'",
+   "publicado": "2026-12-14T13:45:38.000Z",
+   "legenda": "O ministro Luiz Fux, do STF, disse que o gabinete de Alexandre de Moraes “se converteu em cartório e em delegacia” ao criticar a condução do Inquérito das Fake News.\nAo votar contra uma proposta que restringe a atuação de policiais nos gabinetes da Corte, Fux afirmou: “O risco (...) se materializa quando o Gabinete recebe diretamente, fora do protocolo, o produto da atividade policial e passa a orientá-la”.\nA proposta foi apresentada por Gilmar Mendes e proíbe policiais e militares cedidos de atuar nos gabinetes dos ministros, exceto na segurança. A votação foi suspensa depois de André Mendonça pedir mais prazo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/14/fux-diz-que-gabinete-de-moraes-se-converteu-em-cartorio-e-em-delegacia-1797255974150_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5e/2026/12/14/fux-diz-que-gabinete-de-moraes-se-converteu-em-cartorio-e-em-delegacia-1797255938759_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6f/2026/12/14/fux-diz-que-gabinete-de-moraes-se-converteu-em-cartorio-e-em-delegacia-1797255940780_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0b/2026/12/14/fux-diz-que-gabinete-de-moraes-se-converteu-em-cartorio-e-em-delegacia-1797255938876_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/73/2026/12/14/fux-diz-que-gabinete-de-moraes-se-converteu-em-cartorio-e-em-delegacia-1797255940233_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1ff30234b665ca4dd104a4",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/fux-proposta-veto-delegados-gabinetes-ministros-stf.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21125023",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1fea64c8e228e3c4f73ce7",
+   "tipo": "video",
+   "titulo": "?Principal risco é o colapso da estrutura?, diz comandante dos Bombeiros sobre incêndio na 25 de Março",
+   "publicado": "2026-12-14T13:08:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433080.jpg"
+   ],
+   "videoId": "17433080",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1fea64c8e228e3c4f73ce7",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1fea394580230dc185f956",
+   "tipo": "carousel",
+   "titulo": "Climão em casa? Goleira do Palmeiras defende pênalti da namorada; veja",
+   "publicado": "2026-12-14T13:08:09.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/12/14/chamada-nota-1797253772072_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1fea394580230dc185f956",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/goleira-palmeiras-sao-paulo-paulistao-feminino-penalti-namorada.ghtm",
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21124942",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1fe9a13f4163f7218d6a1e",
+   "tipo": "carousel",
+   "titulo": "Palmeiras: 'Não foi um vexame, mas como fã de futebol fiquei muito frustrado', diz Juca",
+   "publicado": "2026-12-14T13:05:37.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1fe9a13f4163f7218d6a1e",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Palmeiras",
+    "Juca Kfouri",
+    "Esporte"
+   ],
+   "comentariosId": "21124964",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "a64db3edd5ab2daeb3136266e389f920261214",
+   "tipo": "carousel",
+   "titulo": "Grill, cafeteira, escorredor de louças e mais itens de cozinha com até 48% off",
+   "publicado": "2026-12-14T12:21:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/dd/2026/12/14/capa---ofertas-do-dia-amazon---14-12-2026-1797249979146_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d9/2026/12/14/ofertas---escorredor-de-louca-mak-inox---14-12-2026-1797249982935_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/12/2026/12/14/ofertas---grill-eletrico-mallory-asteria-compact---14-12-2026-1797249985733_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/79/2026/12/14/ofertas---3-coracoes-tres-cafeteira-espresso-e-multibebida-passione---14-12-2026-1797249988240_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e3/2026/12/14/ofertas---panela-de-pressao-eletrica-kian-ppe-102-capacidade-6---14-12-2026-1797249990876_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/68/2026/12/14/ofertas---batedeira-arno-planetaria-bake-easy-km13---14-12-2026-1797249993277_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=a64db3edd5ab2daeb3136266e389f920261214",
+   "materia": "https://www.amazon.com.br/Arno-Planet%C3%A1ria-Velocidades-Transmiss%C3%A3o-Anti-Respingos/dp/B0GPT3JXJL?th=1&linkCode=ll2&tag=uolflashofertas-20&linkId=cdb9715600f04af3f1563bbe73690563&ref_=as_li_ss_tl",
+   "perfis": [],
+   "comentariosId": "21124878",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1fd788415fd367ef72869f",
+   "tipo": "video",
+   "titulo": "Terremoto mata ao menos 61 pessoas e fere 100 na China; vídeo",
+   "publicado": "2026-12-14T11:48:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433079.jpg"
+   ],
+   "videoId": "17433079",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1fd788415fd367ef72869f",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21124819",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1fd053415fd35326728699",
+   "tipo": "carousel",
+   "titulo": "Quais mudanças o Palmeiras já planeja pra 2027 após temporada histórica?",
+   "publicado": "2026-12-14T11:17:39.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/06/2026/12/14/quais-mudancas-o-palmeiras-ja-planeja-pra-2027-apos-temporada-historica-tela-1-1797247040826_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5a/2026/12/14/quais-mudancas-o-palmeiras-ja-planeja-pra-2027-apos-temporada-historica-tela-2-1797247040397_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/05/2026/12/14/quais-mudancas-o-palmeiras-ja-planeja-pra-2027-apos-temporada-historica-tela-3-1797247040483_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1fd053415fd35326728699",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/mudancas-palmeiras-2027.ghtm",
+   "perfis": [
+    "Palmeiras",
+    "Mercado da Bola",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21124777",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1fce6a34b66516cbd10475",
+   "tipo": "carousel",
+   "titulo": "Instagram, WhatsApp e Facebook passam por instabilidade global",
+   "publicado": "2026-12-14T11:09:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/6c/2026/12/14/instagram-whatsapp-e-facebook-passam-por-instabilidade-global-1797246546827_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6b/2026/12/14/instagram-whatsapp-e-facebook-passam-por-instabilidade-global-1797246546652_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/47/2026/12/14/instagram-whatsapp-e-facebook-passam-por-instabilidade-global-1797246546766_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1fce6a34b66516cbd10475",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/14/instagram-whatsapp-e-facebook-passam-por-instabilidade-global.ghtm",
+   "perfis": [
+    "Mundo",
+    "Cotidiano",
+    "Tilt",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1fcdbc415fd31987728697",
+   "tipo": "carousel",
+   "titulo": "Vorcaro combinou com Moraes encontro com \"Rodrigo e Davi\" a 1 mês da prisão",
+   "publicado": "2026-12-14T11:06:36.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/6f/2026/12/14/vorcaro-combinou-com-moraes-encontro-com-rodrigo-e-davi-a-1-mes-da-prisao-1797246377181_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6a/2026/12/14/vorcaro-combinou-com-moraes-encontro-com-rodrigo-e-davi-a-1-mes-da-prisao-1797246377229_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1fcdbc415fd31987728697",
+   "materia": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/14/vorcaro-combinou-com-moraes-encontro-com-rodrigo-e-davi-a-1-mes-da-prisao.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21124767",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "7b2aa8e18e3ee17f2d0877a4be2be6720261214",
+   "tipo": "carousel",
+   "titulo": "Horóscopo Semanal (13/12 a 20/12): veja o que os astros reservam para você",
+   "publicado": "2026-12-14T11:01:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f8/2026/12/14/horoscopo-card-1-13122026-20122026-1797246062892_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/61/2026/12/14/horoscopo-card-2-13122026-20122026-1797246062802_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/1c/2026/12/14/horoscopo-card-3-13122026-20122026-1797246062794_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/13/2026/12/14/horoscopo-card-4-13122026-20122026-1797246062802_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/84/2026/12/14/horoscopo-card-5-13122026-20122026-1797246062535_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e0/2026/12/14/horoscopo-card-6-13122026-20122026-1797246063066_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/89/2026/12/14/horoscopo-card-7-13122026-20122026-1797246062774_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/95/2026/12/14/horoscopo-card-8-13122026-20122026-1797246062808_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/b4/2026/12/14/horoscopo-card-9-13122026-20122026-1797246062826_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/98/2026/12/14/horoscopo-card-10-13122026-20122026-1797246062824_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/96/2026/12/14/horoscopo-card-11-13122026-20122026-1797246062983_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/31/2026/12/14/horoscopo-card-12-13122026-20122026-1797246062907_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/60/2026/12/14/horoscopo-card-13-13122026-20122026-1797246063063_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/5a/2026/12/14/horoscopo-card-14-13122026-20122026-1797246062844_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=7b2aa8e18e3ee17f2d0877a4be2be6720261214",
+   "materia": "https://assine.uol.com.br/?utm_source=uol.com.br&utm_medium=card-flash&utm_campaign=carrossel-horoscopo-flash&utm_content=mais",
+   "perfis": [
+    "Horóscopo"
+   ],
+   "comentariosId": "21124760",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1fc7d317267a9c4c499fad",
+   "tipo": "carousel",
+   "titulo": "Abel fica no Qatar após eliminação e terá férias mais longas no Palmeiras",
+   "publicado": "2026-12-14T10:41:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d6/2026/12/14/abel-fica-no-qatar-apos-eliminacao-e-tera-ferias-mais-longas-no-palmeiras-tela-1-1797244862524_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/04/2026/12/14/abel-fica-no-qatar-apos-eliminacao-e-tera-ferias-mais-longas-no-palmeiras-tela-2-1797244861376_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/14/abel-fica-no-qatar-apos-eliminacao-e-tera-ferias-mais-longas-no-palmeiras-tela-3-1797244861882_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/69/2026/12/14/abel-fica-no-qatar-apos-eliminacao-e-tera-ferias-mais-longas-no-palmeiras-tela-4-1797244864230_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1fc7d317267a9c4c499fad",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/abel-ferias-palmeiras-qatar.ghtm",
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21124725",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
    "id": "6b1fb6a613203f0fdd146bbf",
    "tipo": "video",
    "titulo": "Incêndio atinge prédios na região da rua 25 de Março, em SP",
    "publicado": "2026-12-14T09:28:06.000Z",
    "legenda": "",
    "imagens": [
-    "https://thumb.mais.uol.com.br/17433077.jpg"
+    "https://thumb.mais.uol.com.br/17433078.jpg"
    ],
-   "videoId": "17433077",
+   "videoId": "17433078",
    "duracao": "1:34",
    "url": "https://www.uol.com.br/flash?c=6b1fb6a613203f0fdd146bbf",
    "materia": null,
    "perfis": [
-    "Cotidiano",
-    "Notícias"
+    "Notícias",
+    "Cotidiano"
    ],
    "comentariosId": "21124672",
    "coletado": "2026-12-14T09:58:09.424Z"
@@ -82,6 +2417,70 @@
    ],
    "comentariosId": "21124498",
    "coletado": "2026-12-14T09:58:09.424Z"
+  },
+  {
+   "id": "6b1fe58234b6657cacd1048e",
+   "tipo": "video",
+   "titulo": "Lula diz que ligou para Camilo e pediu retirada de mudança na escala 5x2 da PEC do ajuste fiscal",
+   "publicado": "2026-12-14T00:48:02.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433081.jpg"
+   ],
+   "videoId": "17433081",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1fe58234b6657cacd1048e",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21124926",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1fe304458023608585f954",
+   "tipo": "video",
+   "titulo": "Anitta usa nome de mestre de bateria em 'coleira' e é comparada com Virginia",
+   "publicado": "2026-12-14T00:37:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433082.jpg"
+   ],
+   "videoId": "17433082",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1fe304458023608585f954",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Carnaval 2026",
+    "Splash"
+   ],
+   "comentariosId": "21124939",
+   "coletado": "2026-12-15T07:32:56.242Z"
+  },
+  {
+   "id": "6b1fde68415fd37d387286a2",
+   "tipo": "carousel",
+   "titulo": "Ferrari anuncia saída de chefe Frederic Vasseur 'por motivos pessoais'",
+   "publicado": "2026-12-14T00:17:44.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/70/2026/12/14/ferrari-anuncia-saida-de-chefe-frederic-vasseur-por-motivos-pessoais-tela-1-1797250668779_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/14/ferrari-anuncia-saida-de-chefe-frederic-vasseur-por-motivos-pessoais-tela-2-1797250667703_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4a/2026/12/14/ferrari-anuncia-saida-de-chefe-frederic-vasseur-por-motivos-pessoais-tela-3-1797250666885_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/14/ferrari-anuncia-saida-de-chefe-frederic-vasseur-por-motivos-pessoais-tela-4-1797250666997_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b1fde68415fd37d387286a2",
+   "materia": "https://www.uol.com.br/esporte/colunas/pole-position/2026/12/14/ferrari-anuncia-saida-de-chefe-frederic-vasseur-por-motivos-pessoais.htm",
+   "perfis": [
+    "Fórmula 1",
+    "Esporte"
+   ],
+   "comentariosId": "21124877",
+   "coletado": "2026-12-15T07:32:56.242Z"
   },
   {
    "id": "6b1f306a3f4163398b8d69e5",
@@ -233,6 +2632,7 @@
    "url": "https://www.uol.com.br/flash?c=6b1f1756415fd39ecf72864d",
    "materia": null,
    "perfis": [
+    "Sadovski",
     "Filmes e Séries",
     "Splash"
    ],
