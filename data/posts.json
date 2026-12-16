@@ -1,6 +1,1162 @@
 {
  "posts": [
   {
+   "id": "6b230c4c17267a57d849a49b",
+   "tipo": "video",
+   "titulo": "Chuvas em SP: ruas da zona leste estão alagadas; rodízio é suspenso na capital",
+   "publicado": "2026-12-16T22:10:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433476.jpg"
+   ],
+   "videoId": "17433476",
+   "duracao": "1:25",
+   "url": "https://www.uol.com.br/flash?c=6b230c4c17267a57d849a49b",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b230b92415fd30315728c01",
+   "tipo": "carousel",
+   "titulo": "PL das big techs: Senado aprova regulação econômica sem moderação de conteúdo das redes sociais",
+   "publicado": "2026-12-16T22:07:14.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/09/02/leia-mais-canal-uol-1788386836004_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b230b92415fd30315728c01",
+   "materia": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/16/pl-das-big-techs-dezembro-2026.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21130025",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b230a77415fd35cb9728bfd",
+   "tipo": "video",
+   "titulo": "Defesa Civil explica alerta extremo com chuva em SP: \"É preventivo, uma situação de atenção\"",
+   "publicado": "2026-12-16T22:02:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433473.jpg"
+   ],
+   "videoId": "17433473",
+   "duracao": "1:55",
+   "url": "https://www.uol.com.br/flash?c=6b230a77415fd35cb9728bfd",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Clima"
+   ],
+   "comentariosId": "21130022",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b23091b3f4163d7028d6f5c",
+   "tipo": "video",
+   "titulo": "Vereadoras de Buenos Aires (PE) brigam durante sessão na Câmara Municipal; veja o vídeo",
+   "publicado": "2026-12-16T21:56:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433470.jpg"
+   ],
+   "videoId": "17433470",
+   "duracao": "0:32",
+   "url": "https://www.uol.com.br/flash?c=6b23091b3f4163d7028d6f5c",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21130018",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b23073213203f5dc3146c25",
+   "tipo": "video",
+   "titulo": "Chuva em SP causa alagamentos; Marginal Tietê é parcialmente interditada",
+   "publicado": "2026-12-16T21:48:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433471.jpg"
+   ],
+   "videoId": "17433471",
+   "duracao": "2:06",
+   "url": "https://www.uol.com.br/flash?c=6b23073213203f5dc3146c25",
+   "materia": null,
+   "perfis": [
+    "Clima",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21129993",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b23052b34b665b70cd109bd",
+   "tipo": "video",
+   "titulo": "Tarcísio 'forçou' Marcos Pereira a negar cargo de ministro no Lula 4 ao dar recado público | Bilenky",
+   "publicado": "2026-12-16T21:39:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433460.jpg"
+   ],
+   "videoId": "17433460",
+   "duracao": "2:51",
+   "url": "https://www.uol.com.br/flash?c=6b23052b34b665b70cd109bd",
+   "materia": null,
+   "perfis": [
+    "Thais Bilenky",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21129964",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "721bee4fb2eede17d74740d16e33a12420261216",
+   "tipo": "carousel",
+   "titulo": "Dólar valoriza 0,08% e vai a R$ 5,776; Bovespa sobe 0,70% e fecha com 163.610 pontos em 16/12/2026",
+   "publicado": "2026-12-16T21:31:01.000Z",
+   "legenda": "O dólar fechou em alta de 0,08% e foi a R$ 5,776 nesta terça (16/12), enquanto o Ibovespa subiu 0,70% e encerrou o dia aos 163.610 pontos.\nNo câmbio, o dólar turismo ficou estável (0,00%), cotado a R$ 5,996. Já o euro caiu 0,93% e terminou o dia a R$ 6,16.\nEntre as maiores altas do Ibovespa, Tenda (TEND3) subiu 11,93% e Usiminas (USIM5) avançou 6,59%. Nas quedas, Automob (AMOB3) recuou 4,99% e Braskem (BRKM5) caiu 2,98%.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/34/2026/12/16/cotacoes---capa-16-12-2026-1797456618325_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/4f/2026/12/16/cotacoes---dolar-comercial-e-turismo-16-12-2026-1797456621593_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/82/2026/12/16/cotacoes---ibovespa-16-12-2026-1797456623995_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/0b/2026/12/16/cotacoes---euro-16-12-2026-1797456627334_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/9e/2026/12/16/cotacoes---top-5-que-mais-subiram-na-bolsa-16-12-2026-1797456629332_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/51/2026/12/16/cotacoes---top-5-que-mais-cairam-na-bolsa-16-12-2026-1797456631465_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=721bee4fb2eede17d74740d16e33a12420261216",
+   "materia": "https://economia.uol.com.br/cotacoes/",
+   "perfis": [],
+   "comentariosId": "21129948",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b23020434b6654fe0d109b7",
+   "tipo": "video",
+   "titulo": "Linhas de fratura no STF atropelam Deltan Dallagnol, diz Charleaux",
+   "publicado": "2026-12-16T21:26:28.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433454.jpg"
+   ],
+   "videoId": "17433454",
+   "duracao": "2:48",
+   "url": "https://www.uol.com.br/flash?c=6b23020434b6654fe0d109b7",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21129941",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b23013534b665b1fad109ad",
+   "tipo": "video",
+   "titulo": "Deltan Dallagnol é escancaradamente inelegível e nem poderia ter sido candidato, diz jurista",
+   "publicado": "2026-12-16T21:23:02.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433447.jpg"
+   ],
+   "videoId": "17433447",
+   "duracao": "2:35",
+   "url": "https://www.uol.com.br/flash?c=6b23013534b665b1fad109ad",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21129933",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22ff4df9adc3363b3188a3",
+   "tipo": "video",
+   "titulo": "Atores de ?Quem Ama Cuida? se reúnem para assistir à novela e vivem momento descontraído",
+   "publicado": "2026-12-16T21:14:53.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433446.jpg"
+   ],
+   "videoId": "17433446",
+   "duracao": "1:11",
+   "url": "https://www.uol.com.br/flash?c=6b22ff4df9adc3363b3188a3",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": "21129931",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22fde6458023f31f85f9d9",
+   "tipo": "carousel",
+   "titulo": "Professor espancado após defender mulher no Rio recebe alta e muda de casa",
+   "publicado": "2026-12-16T21:08:54.000Z",
+   "legenda": "O professor André Luís de Oliveira, espancado no Centro do Rio de Janeiro depois de tentar defender uma mulher que estava sendo agredida, recebeu alta após ficar um mês internado.\nNa tarde desta quarta (16), ele deixou o hospital e vai seguir com os cuidados em uma nova casa, no Rio. André também vai mudar de residência por medo de retaliações do grupo que o agrediu.\nAmigos dizem que ele vai ficar no Rio pra continuar o tratamento, mas não vai voltar a morar no Centro. André teve traumatismo craniano, fraturas no rosto e em uma costela, além de perfuração no pulmão.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/14/2026/12/16/professor-espancado-apos-defender-mulher-no-rio-recebe-alta-e-muda-de-casa-1-1797455426186_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6e/2026/12/16/professor-espancado-apos-defender-mulher-no-rio-recebe-alta-e-muda-de-casa-2-1797455410063_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/13/2026/12/16/professor-espancado-apos-defender-mulher-no-rio-recebe-alta-e-muda-de-casa-3-1797455408731_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/94/2026/12/16/professor-espancado-apos-defender-mulher-no-rio-recebe-alta-e-muda-de-casa-4-1797455408962_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22fde6458023f31f85f9d9",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/16/professor-espancado-recebe-alta-rj.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21129907",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22fda417267ab0e949a46b",
+   "tipo": "carousel",
+   "titulo": "Virginia e Zé Felipe pedem à Justiça autorização para exibir os filhos nas redes",
+   "publicado": "2026-12-16T21:07:48.000Z",
+   "legenda": "Virginia Fonseca e Zé Felipe recorreram à Justiça pra pedir autorização e continuar mostrando os três filhos nas redes sociais.\nSegundo as defesas, o pedido de alvará já foi protocolado e aguarda decisão. As assessorias jurídicas dizem que a iniciativa foi tomada por precaução.\nAs defesas afirmam que não existem contratos publicitários em nome das crianças. O pedido acontece depois de a Meta notificar influenciadores sobre conteúdos com menores em perfis monetizados.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/43/2026/12/16/1-1797455246591_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/16/2-1797455247785_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/44/2026/12/16/3-1797455246770_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/14/2026/12/16/4-1797455249359_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/16/5-1797455248911_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22fda417267ab0e949a46b",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/16/virginia-e-ze-felipe-pedem-a-justica-permissao-para-exibir-filhos-na-web.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21129897",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22fba417267a713949a45f",
+   "tipo": "video",
+   "titulo": "Marginal Tietê é interditada e provoca caos no trânsito de SP em dia de chuvas intensas",
+   "publicado": "2026-12-16T20:59:16.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433434.jpg"
+   ],
+   "videoId": "17433434",
+   "duracao": "1:27",
+   "url": "https://www.uol.com.br/flash?c=6b22fba417267a713949a45f",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21129893",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22fba23f4163bfb08d6f19",
+   "tipo": "video",
+   "titulo": "Fux suspende liminar de Dino e manda Justiça Eleitoral diplomar Deltan",
+   "publicado": "2026-12-16T20:59:14.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433429.jpg"
+   ],
+   "videoId": "17433429",
+   "duracao": "1:34",
+   "url": "https://www.uol.com.br/flash?c=6b22fba23f4163bfb08d6f19",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21129881",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22f9f7415fd38d61728bc2",
+   "tipo": "carousel",
+   "titulo": "Emoção toma conta de 'Por Você' com formatura e homenagem para Lucas",
+   "publicado": "2026-12-16T20:52:07.000Z",
+   "legenda": "Em 'Por Você', a emoção toma conta com uma formatura levada pra feira livre da Vila Maravilha e uma homenagem surpresa ao diretor Lucas (Amaury Lorenzo).\nA turma do terceiro ano da Escola Maria Firmina dos Reis muda o local depois de descobrir que Lucas não poderia participar do evento na escola.\nO diretor está afastado enquanto responde a uma sindicância por confronto contra Aroldo (Humberto Morais), em meio ao clima de celebração da formatura.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/65/2026/12/16/1-1797454452470_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c3/2026/12/16/2-1797454380967_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/16/3-1797454452867_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/11/2026/12/16/4-1797454455661_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/66/2026/12/16/5-1797454453430_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/3a/2026/12/16/6-1797454454062_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22f9f7415fd38d61728bc2",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21129865",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22f9f4c8e228c776f73d48",
+   "tipo": "carousel",
+   "titulo": "BTS bate recorde de Beyoncé e anuncia shows do Japão",
+   "publicado": "2026-12-16T20:52:04.000Z",
+   "legenda": "BTS bate recorde de Beyoncé e anuncia mais shows no Japão, com números que colocam a turnê 'ARIRANG' no topo do ranking anual da Boxscore, da Billboard.\nA conta inclui US$ 586,3 milhões em 48 shows em menos de cinco meses. Com América do Sul e Kaohsiung, o total chega a US$ 777,4 milhões em 65 apresentações.\nNo Brasil, três noites no MorumBIS renderam US$ 42,2 milhões, e os 14 shows na América do Sul somaram US$ 169,5 milhões, com cerca de 850 mil pessoas.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c8/2026/12/16/bts-recorde-arirang-1-1797455143801_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/15/2026/12/16/bts-recorde-arirang-2-1797455364260_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/18/2026/12/16/bts-recorde-arirang-3-1797455365358_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/19/2026/12/16/bts-recorde-arirang-4-1797455367485_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/10/2026/12/16/bts-recorde-arirang-5-1797455127091_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/12/2026/12/16/bts-recorde-arirang-6-1797455367491_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/93/2026/12/16/bts-recorde-arirang-7-1797455367660_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/16/bts-recorde-arirang-8-1797455368450_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22f9f4c8e228c776f73d48",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21129912",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22f9cb34b6651c61d10986",
+   "tipo": "carousel",
+   "titulo": "Tarcísio ignora panes, mas admite eventual caducidade nas linhas 8 e 9",
+   "publicado": "2026-12-16T20:51:23.000Z",
+   "legenda": "Tarcísio de Freitas disse que pode decretar a caducidade do contrato das linhas 8-Diamante e 9-Esmeralda, depois de novas falhas nos ramais operados pela ViaMobilidade.\nO governador anunciou uma intervenção de 180 dias e afirmou que a empresa pode não voltar ao comando. Ele citou que o acordo, firmado na gestão João Doria, completa cinco anos sem melhorias concretas.\nDurante a intervenção, o governo vai avaliar se os investimentos previstos foram feitos e se houve redução na manutenção. A decisão sobre a caducidade, segundo ele, vai depender do diagnóstico.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/16/tarcisio-ignora-panes-mas-admite-eventual-caducidade-nas-linhas-8-e-9-1797454136512_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0f/2026/12/16/tarcisio-ignora-panes-mas-admite-eventual-caducidade-nas-linhas-8-e-9-1797454136566_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/16/tarcisio-ignora-panes-mas-admite-eventual-caducidade-nas-linhas-8-e-9-1797454136623_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/10/2026/12/16/tarcisio-ignora-panes-mas-admite-eventual-caducidade-nas-linhas-8-e-9-1797454137253_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/16/2026/12/16/tarcisio-ignora-panes-mas-admite-eventual-caducidade-nas-linhas-8-e-9-1797454137411_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22f9cb34b6651c61d10986",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/16/tarcisio-ignora-panes-mas-admite-eventual-caducidade-nas-linhas-8-e-9.ghtm",
+   "perfis": [
+    "Política",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22f66b17267a7f8649a453",
+   "tipo": "video",
+   "titulo": "Em despedida, secretário-geral da ONU cita Tancredo Neves e fala em 'paciência' para sucessor",
+   "publicado": "2026-12-16T20:36:59.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433423.jpg"
+   ],
+   "videoId": "17433423",
+   "duracao": "0:45",
+   "url": "https://www.uol.com.br/flash?c=6b22f66b17267a7f8649a453",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21129814",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22e9cc3f4163bc608d6ef3",
+   "tipo": "video",
+   "titulo": "Virginia alimenta e faz carinho em animais selvagens de zoológico em Dubai",
+   "publicado": "2026-12-16T19:43:08.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433411.jpg"
+   ],
+   "videoId": "17433411",
+   "duracao": "0:49",
+   "url": "https://www.uol.com.br/flash?c=6b22e9cc3f4163bc608d6ef3",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21129723",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "9374558eea4041b074ece0e0e81dbdb520261216",
+   "tipo": "carousel",
+   "titulo": "Clarice Lispector, Jorge Amado e mais: confira livros com até 62% off hoje",
+   "publicado": "2026-12-16T19:36:06.000Z",
+   "legenda": "Descontos em livros chegam a 62% hoje, com títulos de Clarice Lispector, Jorge Amado e outros autores na lista de ofertas.\n'A hora da estrela' aparece com 57% OFF (de R$ 44,90 por R$ 19,00) e 'Vidas Secas' com 50% OFF (de R$ 49,90 por R$ 24,93).\nTambém entram na seleção o box 'As obras revolucionárias de George Orwell' com 62% OFF (de R$ 74,90 por R$ 28,09) e 'Capitães da areia' com 51% OFF (de R$ 69,90 por R$ 33,89).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/54/2026/12/16/ofertas-livros-1797450418205_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/42/2026/12/16/ofertas---a-hora-da-estrela-edicao-comemorativa---16-12-2026-1797449318750_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/15/2026/12/16/ofertas---vidas-secas---16-12-2026-1797449321403_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/ad/2026/12/16/ofertas---as-obras-revolucionarias-de-george-orwell---16-12-2026-1797449323904_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/cc/2026/12/16/ofertas---capitaes-da-areia---16-12-2026-1797449327370_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/0e/2026/12/16/ofertas---a-biblioteca-da-meia-noite-1---16-12-2026-1797449330137_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/3a/2026/12/16/ofertas---as-cronicas-de-narnia---16-12-2026-1797449331737_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=9374558eea4041b074ece0e0e81dbdb520261216",
+   "materia": "https://www.amazon.com.br/As-Cr%C3%B4nicas-N%C3%A1rnia-Feiticeira-Guarda-roupa/dp/6555114746?&linkCode=ll2&tag=uolflash-20&linkId=c203b9bd35516c4388bcd732c4ec22c9&ref_=as_li_ss_tl",
+   "perfis": [
+    "Guia de Compras",
+    "Livros Mudam Vidas"
+   ],
+   "comentariosId": "21129696",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22e78217267ae1f749a435",
+   "tipo": "carousel",
+   "titulo": "Deputado eleito é flagrado ao jogar celular em quintal antes de ser preso na Bahia",
+   "publicado": "2026-12-16T19:33:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/09/02/leia-mais-canal-uol-1788386836004_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22e78217267ae1f749a435",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/15/deputado-eleito-joga-celular-no-quintal-antes-de-ser-preso-na-bahia.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22e4f413203f1bcc146c17",
+   "tipo": "video",
+   "titulo": "Dominguinho em alto-mar: João Gomes, Jota.pê e Mestrinho comandam festival em pleno oceano",
+   "publicado": "2026-12-16T19:22:28.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433418.jpg"
+   ],
+   "videoId": "17433418",
+   "duracao": "2:54",
+   "url": "https://www.uol.com.br/flash?c=6b22e4f413203f1bcc146c17",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21129809",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22e4b917267abe3949a42e",
+   "tipo": "carousel",
+   "titulo": "SP confirma segunda morte por mpox em 2026; estado registra 932 casos",
+   "publicado": "2026-12-16T19:21:29.000Z",
+   "legenda": "A Secretaria de Estado da Saúde de São Paulo confirmou nesta quarta (16) a segunda morte por mpox no estado em 2026. Até agora, São Paulo registra 932 casos da doença.\nO paciente era um homem de 41 anos, morador de Mogi Guaçu (SP), com doença autoimune preexistente. Ele foi internado em hospital particular no dia 5 e morreu no dia 12.\nAnálise laboratorial identificou o subclado Ib do vírus nas amostras dos dois pacientes que morreram. Dos 920 casos confirmados no estado, cerca de 58,7% são desse subclado.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/12/2026/12/16/sp-confirma-segunda-morte-por-mpox-em-2026-estado-registra-932-casos-1-1797448881650_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/86/2026/12/16/sp-confirma-segunda-morte-por-mpox-em-2026-estado-registra-932-casos-2-1797448882025_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/04/2026/12/16/sp-confirma-segunda-morte-por-mpox-em-2026-estado-registra-932-casos-3-1797448882033_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5e/2026/12/16/sp-confirma-segunda-morte-por-mpox-em-2026-estado-registra-932-casos-4-1797448883034_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/32/2026/12/16/sp-confirma-segunda-morte-por-mpox-em-2026-estado-registra-932-casos-5-1797448883701_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22e4b917267abe3949a42e",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/16/sp-confirma-segunda-morte-por-mpox-em-2026-estado-registra-932-casos.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21129678",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22e09317267a48d949a425",
+   "tipo": "video",
+   "titulo": "Oscar 2027: Brasil fica fora de Filme Internacional, mas avança em outras duas categorias",
+   "publicado": "2026-12-16T19:03:47.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433397.jpg"
+   ],
+   "videoId": "17433397",
+   "duracao": "2:29",
+   "url": "https://www.uol.com.br/flash?c=6b22e09317267a48d949a425",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21129643",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22dff3c8e22806b0f73d44",
+   "tipo": "video",
+   "titulo": "Hit internacional! Simplesmente Joe Jonas ao som de 'Resenha dos Amigos 2.0'",
+   "publicado": "2026-12-16T19:01:07.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433399.jpg"
+   ],
+   "videoId": "17433399",
+   "duracao": "0:16",
+   "url": "https://www.uol.com.br/flash?c=6b22dff3c8e22806b0f73d44",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash"
+   ],
+   "comentariosId": "21129715",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22df2a34b665fd58d10949",
+   "tipo": "video",
+   "titulo": "Figo não é fruta? Por que ele é 'proibido' para muitos veganos",
+   "publicado": "2026-12-16T18:57:46.000Z",
+   "legenda": "Figo não é fruta? Entenda por que ele entra na lista de alimentos “proibidos” pra muita gente vegana.",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433396.jpg"
+   ],
+   "videoId": "17433396",
+   "duracao": "1:27",
+   "url": "https://www.uol.com.br/flash?c=6b22df2a34b665fd58d10949",
+   "materia": null,
+   "perfis": [
+    "Comida"
+   ],
+   "comentariosId": "21129665",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22dab717267a4e1e49a40a",
+   "tipo": "carousel",
+   "titulo": "Primer iluminador da Jade Picon tem 46% off, por R$ 70: 'Brilho discreto'",
+   "publicado": "2026-12-16T18:38:47.000Z",
+   "legenda": "O primer iluminador Aura Beauty Jade Picon aparece com 46% off: de R$ 129,00 por R$ 69,93, com o cupom OFERTACOMDESCONTO30. Ao comprar pelo nosso link, ganhamos uma comissão.\nO produto soma nota 4,8, com mais de 1.400 avaliações, e marca 5.000 vendas. O fabricante diz que ele prepara a pele pra maquiagem e deixa um efeito iluminado, em frasco de 30 ml.\nEntre os comentários, há quem elogie a textura leve e o “brilho discreto”, dizendo que rende com poucas gotas. Por outro lado, alguns compradores dizem que não gostaram do efeito iluminador e citam glitter no rosto.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/16/capa-1797446513879_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b4/2026/12/16/reviews-1797446589623_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/02/2026/12/16/o-que-diz-o-fabricante-1797446625895_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/11/2026/12/16/pontos-positivos-1797446718095_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/84/2026/12/16/pontos-de-atencao-1797446754362_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/17/2026/12/16/avaliacao-1797446778067_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/12/16/avaliacao-1797447014967_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/16/curtiu-1797447058328_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22dab717267a4e1e49a40a",
+   "materia": "https://meli.la/236u9gs",
+   "perfis": [
+    "Beleza",
+    "Guia de Compras",
+    "Universa"
+   ],
+   "comentariosId": "21129640",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22da4417267a0e8649a406",
+   "tipo": "carousel",
+   "titulo": "Supercomputador projeta chances de título da Copa Feminina; veja",
+   "publicado": "2026-12-16T18:36:52.000Z",
+   "legenda": "Um supercomputador projetou as chances de título na Copa do Mundo Feminina da FIFA de 2027, com a Espanha na liderança do ranking e o Brasil aparecendo entre as seleções mais bem colocadas.\nSegundo a Opta, a Espanha tem 18,1% de probabilidade de levantar a taça, seguida por Estados Unidos (15,6%) e Inglaterra (10,2%).\nO Brasil aparece com 7,8% nas projeções, à frente de Japão (6,2%), França (5,8%) e Alemanha (5,3%), em uma lista que também inclui Suécia, Canadá e Holanda.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/0b/2026/12/16/supercomputador-projeta-chances-de-titulo-da-copa-feminina-confira-1797446196102_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/01/2026/12/16/supercomputador-projeta-chances-de-titulo-da-copa-feminina-confira-1797446194515_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22da4417267a0e8649a406",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22d8e8415fd3e644728b77",
+   "tipo": "carousel",
+   "titulo": "Horas após decisão de Dino, Fux suspende liminar e manda Justiça diplomar Deltan",
+   "publicado": "2026-12-16T18:31:05.000Z",
+   "legenda": "O ministro Luiz Fux suspendeu a liminar de Flávio Dino e mandou a Justiça Eleitoral diplomar Deltan Dallagnol (Novo) como senador eleito pelo Paraná.\nA decisão vale enquanto o registro de candidatura dele seguir autorizado. Dino tinha suspendido a diplomação por entender que ela podia contrariar decisões anteriores sobre inelegibilidade.\nFux disse que Dino extrapolou o objeto da ação e enviou o caso pra análise da 2ª Turma do STF. O TSE ainda vai julgar o registro em definitivo, e o diploma pode ser anulado.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/14/2026/12/16/horas-apos-decisao-de-dino-fux-suspende-liminar-e-manda-justica-diplomar-deltan-1797445843958_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0a/2026/12/16/horas-apos-decisao-de-dino-fux-suspende-liminar-e-manda-justica-diplomar-deltan-1797445843985_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0f/2026/12/16/horas-apos-decisao-de-dino-fux-suspende-liminar-e-manda-justica-diplomar-deltan-1797445843989_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/00/2026/12/16/horas-apos-decisao-de-dino-fux-suspende-liminar-e-manda-justica-diplomar-deltan-1797445844877_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/81/2026/12/16/horas-apos-decisao-de-dino-fux-suspende-liminar-e-manda-justica-diplomar-deltan-1797445845036_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5b/2026/12/16/horas-apos-decisao-de-dino-fux-suspende-liminar-e-manda-justica-diplomar-deltan-1797445845150_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22d8e8415fd3e644728b77",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/fux-suspende-liminar-de-dino-e-manda-justica-eleitoral-diplomar-deltan.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21129583",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22d6f234b6653b6dd1093a",
+   "tipo": "carousel",
+   "titulo": "Justiça manda soltar instrutor réu por morte de jovem em rope jump em SP",
+   "publicado": "2026-12-16T18:22:43.000Z",
+   "legenda": "A Justiça de São Paulo mandou soltar Maicon Fernandes Cintra, instrutor réu pela morte de Maria Eduarda Rodrigues de Freitas, 21, durante um salto de rope jump em Limeira (SP).\nA decisão diz que não há risco de fuga e cita que ele ficou no local do acidente, desceu pra ajudar a vítima e se apresentou à polícia. Também pesaram a ausência de antecedentes, residência fixa e ocupação.\nCintra vai cumprir medidas cautelares, como tornozeleira eletrônica, e está proibido de exercer atividades ligadas ao rope jump. Ele também vai ter que comparecer ao cartório; os demais suspeitos seguem presos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/0e/2026/12/16/justica-manda-soltar-instrutor-reu-por-morte-de-jovem-em-rope-jump-em-sp-1-1797445345279_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fe/2026/12/16/justica-manda-soltar-instrutor-reu-por-morte-de-jovem-em-rope-jump-em-sp-2-1797445345230_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ff/2026/12/16/justica-manda-soltar-instrutor-reu-por-morte-de-jovem-em-rope-jump-em-sp-3-1797445345307_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/09/2026/12/16/justica-manda-soltar-instrutor-reu-por-morte-de-jovem-em-rope-jump-em-sp-4-1797445345847_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5a/2026/12/16/justica-manda-soltar-instrutor-reu-por-morte-de-jovem-em-rope-jump-em-sp-5-1797445346299_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22d6f234b6653b6dd1093a",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/16/justica-manda-soltar-instrutor-reu-por-lancar-jovem-sem-corda-em-rope-jump.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21129565",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22d46b415fd3db5b728b63",
+   "tipo": "video",
+   "titulo": "CR7 marca dois e se aproxima do milésimo gol",
+   "publicado": "2026-12-16T18:11:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433380.jpg"
+   ],
+   "videoId": "17433380",
+   "duracao": "0:24",
+   "url": "https://www.uol.com.br/flash?c=6b22d46b415fd3db5b728b63",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21129556",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22ce7017267adebf49a3ec",
+   "tipo": "carousel",
+   "titulo": "Fifa anuncia novidades na divisão de vagas na Copa do Mundo de 2030; veja",
+   "publicado": "2026-12-16T17:46:24.000Z",
+   "legenda": "A Fifa anunciou novidades na divisão de vagas pra Copa do Mundo de 2030, com definição do número de vagas diretas por confederação e mudanças na repescagem mundial.\nPelas vagas diretas, ficam 16 pra Uefa, nove pra CAF, oito pra AFC, seis pra Conmebol, seis pra Concacaf e uma pra OFC. As vagas também incluem as destinadas aos seis países-sedes.\nA repescagem mundial vai ter oito seleções disputando as duas vagas finais. A América do Sul passa a ter duas seleções na repescagem, e a Fifa tirou uma vaga da Concacaf e acrescentou uma pra África e outra pra Uefa.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/57/2026/12/16/fifa-anuncia-novidades-na-divisao-de-vagas-na-copa-do-mundo-de-2030-veja-1797443165573_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/16/fifa-anuncia-novidades-na-divisao-de-vagas-na-copa-do-mundo-de-2030-veja-1797443165339_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/56/2026/12/16/fifa-anuncia-novidades-na-divisao-de-vagas-na-copa-do-mundo-de-2030-veja-1797443165082_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fb/2026/12/16/fifa-anuncia-novidades-na-divisao-de-vagas-na-copa-do-mundo-de-2030-veja-1797443164068_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/09/2026/12/16/fifa-anuncia-novidades-na-divisao-de-vagas-na-copa-do-mundo-de-2030-veja-1797443163849_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7e/2026/12/16/fifa-anuncia-novidades-na-divisao-de-vagas-na-copa-do-mundo-de-2030-veja-1797443164076_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22ce7017267adebf49a3ec",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21129491",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22ccc517267a424949a3e7",
+   "tipo": "carousel",
+   "titulo": "Cucurella abre o jogo sobre conversa com Messi na final da Copa",
+   "publicado": "2026-12-16T17:39:17.000Z",
+   "legenda": "Marc Cucurella contou como foi a conversa com Lionel Messi durante a final da Copa e disse que perguntou ao argentino por que os rebotes sempre caíam nele.\nSegundo o espanhol, Messi respondeu: \"Você não faria isso?\". Cucurella disse que devolveu em tom de brincadeira: \"Vamos ver... Eu sou muito ruim e você é muito bom\".\nCucurella também afirmou que ficou com medo no fim, porque sentiu que poderia ser expulso por causa de uma regra, \"sem terem feito nada\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/0a/2026/12/16/uol-esporte-1797444486664_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/16/uol-esporte-1797444486782_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22ccc517267a424949a3e7",
+   "materia": null,
+   "perfis": [
+    "Copa 26",
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21129538",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22cc9917267a1dd049a3e5",
+   "tipo": "video",
+   "titulo": "Presidente da CNI: 'Lula não foi muito feliz ao falar sobre empresários, mas falava a público entusiasmado'",
+   "publicado": "2026-12-16T17:38:33.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433376.jpg"
+   ],
+   "videoId": "17433376",
+   "duracao": "1:09",
+   "url": "https://www.uol.com.br/flash?c=6b22cc9917267a1dd049a3e5",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21129488",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22cbf73f41630d238d6eb0",
+   "tipo": "video",
+   "titulo": "CE: Motociclista perde controle, derruba mureta e é arremessado em barragem",
+   "publicado": "2026-12-16T17:35:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433375.jpg"
+   ],
+   "videoId": "17433375",
+   "duracao": "0:55",
+   "url": "https://www.uol.com.br/flash?c=6b22cbf73f41630d238d6eb0",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22cbb84580230b3485f9c2",
+   "tipo": "carousel",
+   "titulo": "Corinthians paga comissão técnica de VP, derruba transfer ban e evita queda",
+   "publicado": "2026-12-16T17:34:48.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22cbb84580230b3485f9c2",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Corinthians",
+    "Esporte"
+   ],
+   "comentariosId": "21129472",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22c64917267abda049a3dc",
+   "tipo": "video",
+   "titulo": "Escala 5x2 e reforma tributária: \"Custos serão repassados ao consumidor'', diz presidente da CNI",
+   "publicado": "2026-12-16T17:11:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433373.jpg"
+   ],
+   "videoId": "17433373",
+   "duracao": "2:30",
+   "url": "https://www.uol.com.br/flash?c=6b22c64917267abda049a3dc",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22c5d817267a6e7449a3d9",
+   "tipo": "video",
+   "titulo": "O banho neste lago na Índia apaga os pecados de uma vida inteira",
+   "publicado": "2026-12-16T17:09:44.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433372.jpg"
+   ],
+   "videoId": "17433372",
+   "duracao": "0:54",
+   "url": "https://www.uol.com.br/flash?c=6b22c5d817267a6e7449a3d9",
+   "materia": null,
+   "perfis": [
+    "Viagem"
+   ],
+   "comentariosId": "21129499",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22c41334b66574bdd1091e",
+   "tipo": "video",
+   "titulo": "Presidente da CNI sobre tarifas e relação do Brasil com os EUA: 'Sem diálogo, não há esperança'",
+   "publicado": "2026-12-16T17:02:11.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433371.jpg"
+   ],
+   "videoId": "17433371",
+   "duracao": "1:08",
+   "url": "https://www.uol.com.br/flash?c=6b22c41334b66574bdd1091e",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Política"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22c174415fd3cd6e728b53",
+   "tipo": "video",
+   "titulo": "Moro fala em perseguição após decisão de Dino sobre Dallagnol; Josias analisa",
+   "publicado": "2026-12-16T16:51:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433366.jpg"
+   ],
+   "videoId": "17433366",
+   "duracao": "2:56",
+   "url": "https://www.uol.com.br/flash?c=6b22c174415fd3cd6e728b53",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22be343f416394ff8d6ea4",
+   "tipo": "video",
+   "titulo": "5x2: presidente da CNI diz que lei será cumprida, mas fala em buscar Congresso para adequação",
+   "publicado": "2026-12-16T16:37:08.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433367.jpg"
+   ],
+   "videoId": "17433367",
+   "duracao": "1:04",
+   "url": "https://www.uol.com.br/flash?c=6b22be343f416394ff8d6ea4",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Economia"
+   ],
+   "comentariosId": "21129373",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22b75f17267a4ef949a3cd",
+   "tipo": "video",
+   "titulo": "\"Libertação pela consciência de classe\": Seun Kuti fala de seu novo disco e da turnê no Brasil com Mayra Andrade em 2027",
+   "publicado": "2026-12-16T16:07:59.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433362.jpg"
+   ],
+   "videoId": "17433362",
+   "duracao": "2:10",
+   "url": "https://www.uol.com.br/flash?c=6b22b75f17267a4ef949a3cd",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21129341",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22b741c8e22828d1f73d3f",
+   "tipo": "video",
+   "titulo": "Fortes chuvas deixam as ruas da cidade de São Paulo alagadas",
+   "publicado": "2026-12-16T16:07:29.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433363.jpg"
+   ],
+   "videoId": "17433363",
+   "duracao": "2:20",
+   "url": "https://www.uol.com.br/flash?c=6b22b741c8e22828d1f73d3f",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": "21129504",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22b6c23f416352468d6e97",
+   "tipo": "carousel",
+   "titulo": "Esquema de lavagem do PCC que levou Deolane à prisão segue ativo, diz PGR",
+   "publicado": "2026-12-16T16:05:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/0f/2026/12/16/esquema-de-lavagem-do-pcc-que-levou-deolane-a-prisao-segue-ativo-diz-pgr-1797437047700_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/01/2026/12/16/esquema-de-lavagem-do-pcc-que-levou-deolane-a-prisao-segue-ativo-diz-pgr-1797437047829_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/12/16/esquema-de-lavagem-do-pcc-que-levou-deolane-a-prisao-segue-ativo-diz-pgr-1797437047743_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f6/2026/12/16/esquema-de-lavagem-do-pcc-que-levou-deolane-a-prisao-segue-ativo-diz-pgr-1797437048535_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/02/2026/12/16/esquema-de-lavagem-do-pcc-que-levou-deolane-a-prisao-segue-ativo-diz-pgr-1797437048819_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22b6c23f416352468d6e97",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/16/pgr-diz-que-grupo-investigado-com-deolane-mantem-dinheiro-oculto.htm",
+   "perfis": [
+    "Crimes",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21129315",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22b654415fd32817728b38",
+   "tipo": "carousel",
+   "titulo": "Naruto Run acontece nesse domingo em São Paulo",
+   "publicado": "2026-12-16T16:03:32.000Z",
+   "legenda": "Quem disse que otaku não treina? A Naruto Run acontece neste domingo (20) em São Paulo, no Parque Vila-Lobos, com largada às 7h.\nO evento vai ter dois percursos: 5 km pra quem quer correr e 2 km pra quem prefere caminhar. Todos os participantes ganham medalha ao cruzar a linha de chegada.\nAs inscrições são pelo site da Ticket Sports e vão até sexta-feira (18). Também dá pra comprar kits exclusivos inspirados em Naruto, Kakashi, Sasuke e Sakura; o kit Ninja já está esgotado.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/16/naruto-run-acontece-nesse-domingo-em-sao-paulo-1797436998480_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0e/2026/12/16/naruto-run-acontece-nesse-domingo-em-sao-paulo-1797437002228_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/16/naruto-run-acontece-nesse-domingo-em-sao-paulo-1797436998496_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0d/2026/12/16/naruto-run-acontece-nesse-domingo-em-sao-paulo-1797437001429_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/16/naruto-run-acontece-nesse-domingo-em-sao-paulo-1797437001467_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/16/naruto-run-acontece-nesse-domingo-em-sao-paulo-1797436998591_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22b654415fd32817728b38",
+   "materia": null,
+   "perfis": [
+    "Anime",
+    "Splash"
+   ],
+   "comentariosId": "21129313",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22aed43f416386f38d6e8d",
+   "tipo": "video",
+   "titulo": "Lula não está disposto a manter uma relação com os EUA em que só o Brasil perde, afirma Janaína Figueiredo",
+   "publicado": "2026-12-16T15:31:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433360.jpg"
+   ],
+   "videoId": "17433360",
+   "duracao": "2:33",
+   "url": "https://www.uol.com.br/flash?c=6b22aed43f416386f38d6e8d",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias",
+    "Economia"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22a8213f4163d5548d6e7b",
+   "tipo": "video",
+   "titulo": "Fim da escala 6x1 precisa tirar as mulheres do tanque e os homens do sofá, diz Leonardo Sakamoto",
+   "publicado": "2026-12-16T15:02:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433358.jpg"
+   ],
+   "videoId": "17433358",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22a8213f4163d5548d6e7b",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21129203",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22a58917267a5fba49a3b2",
+   "tipo": "video",
+   "titulo": "Trump e Lula no G20 mostram que 'virada página' na relação Brasil e EUA ainda não veio | Sanches",
+   "publicado": "2026-12-16T14:51:53.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433357.jpg"
+   ],
+   "videoId": "17433357",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22a58917267a5fba49a3b2",
+   "materia": null,
+   "perfis": [
+    "Mariana Sanches",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21129177",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22a2373f416381fc8d6e5b",
+   "tipo": "video",
+   "titulo": "Flávio Dino põe freio à mão peluda de Kassio ao suspender Deltan | Sakamoto",
+   "publicado": "2026-12-16T14:37:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433349.jpg"
+   ],
+   "videoId": "17433349",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22a2373f416381fc8d6e5b",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22a0ac415fd33ce7728b0a",
+   "tipo": "carousel",
+   "titulo": "Escala 5x2 já está valendo: conheça as novas regras trabalhistas",
+   "publicado": "2026-12-16T14:31:08.000Z",
+   "legenda": "A escala 5x2 já está valendo, com novas regras trabalhistas que mudam folgas e jornada semanal. A medida também marca o fim da escala 6x1, segundo as informações divulgadas por entidades em atos de rua.\nAs regras começam a valer hoje (16): quem tinha só uma folga por semana passa a ter duas folgas remuneradas, e a jornada semanal cai de 44 para 42 horas, sem redução salarial.\nA mudança vale pra trabalhadores com carteira assinada, urbanos e rurais, incluindo empregados domésticos, e também pra quem já está empregado e trabalhadores avulsos. No comércio, uma folga deve ser no domingo ao menos uma vez a cada três semanas.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/77/2026/12/16/escala-5x2-ja-esta-valendo-conheca-as-novas-regras-trabalhistas-1797431446480_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/16/escala-5x2-ja-esta-valendo-conheca-as-novas-regras-trabalhistas-1797431446491_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1d/2026/12/16/escala-5x2-ja-esta-valendo-conheca-as-novas-regras-trabalhistas-1797431446436_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ff/2026/12/16/escala-5x2-ja-esta-valendo-conheca-as-novas-regras-trabalhistas-1797431447370_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a5/2026/12/16/escala-5x2-ja-esta-valendo-conheca-as-novas-regras-trabalhistas-1797431447407_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/00/2026/12/16/escala-5x2-ja-esta-valendo-conheca-as-novas-regras-trabalhistas-1797431447550_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22a0ac415fd33ce7728b0a",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/16/escala-5x2-veja-regras-para-salario-folgas-e-plantoes.ghtm",
+   "perfis": [
+    "Economia",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21129108",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22a054415fd37205728aff",
+   "tipo": "video",
+   "titulo": "O que acontece quando a galera da firma coloca a rivalidade em campo",
+   "publicado": "2026-12-16T14:29:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433351.jpg"
+   ],
+   "videoId": "17433351",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22a054415fd37205728aff",
+   "materia": null,
+   "perfis": [
+    "Vida",
+    "Esporte"
+   ],
+   "comentariosId": "21129130",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b229f8f13203f81c4146c12",
+   "tipo": "video",
+   "titulo": "Xi Jinping diz que Brasil e China devem ficar \"do lado certo da história\"",
+   "publicado": "2026-12-16T14:26:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433348.jpg"
+   ],
+   "videoId": "17433348",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b229f8f13203f81c4146c12",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21129127",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b229f6134b665905dd108df",
+   "tipo": "video",
+   "titulo": "El Calafate: cidade da Patagônia argentina cercada por geleiras ganha voo direto de SP",
+   "publicado": "2026-12-16T14:25:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433345.jpg"
+   ],
+   "videoId": "17433345",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b229f6134b665905dd108df",
+   "materia": null,
+   "perfis": [
+    "Viagem"
+   ],
+   "comentariosId": "21129084",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
    "id": "6b229d7f34b66547cdd108d8",
    "tipo": "video",
    "titulo": "Química entre Lula e Trump parece ter se dissolvido em 'ressentimento eleitoral', avalia Josias",
@@ -10,7 +1166,7 @@
     "https://thumb.mais.uol.com.br/17433343.jpg"
    ],
    "videoId": "17433343",
-   "duracao": null,
+   "duracao": "1:39",
    "url": "https://www.uol.com.br/flash?c=6b229d7f34b66547cdd108d8",
    "materia": null,
    "perfis": [
@@ -23,6 +1179,58 @@
    "coletado": "2026-12-16T14:22:34.443Z"
   },
   {
+   "id": "6b229c9c415fd3a319728af5",
+   "tipo": "carousel",
+   "titulo": "Por que demorou quase 44 horas para apagar fogo em prédio da 25 de Março?",
+   "publicado": "2026-12-16T14:13:48.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f9/2026/12/16/por-que-demorou-quase-44-horas-para-apagar-fogo-em-predio-da-25-de-marco-1797430536085_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/16/por-que-demorou-quase-44-horas-para-apagar-fogo-em-predio-da-25-de-marco-1797430536123_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fa/2026/12/16/por-que-demorou-quase-44-horas-para-apagar-fogo-em-predio-da-25-de-marco-1797430536184_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/12/16/por-que-demorou-quase-44-horas-para-apagar-fogo-em-predio-da-25-de-marco-1797430537036_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b229c9c415fd3a319728af5",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/16/fogo-em-predio-da-25-de-marco-e-extinto-apos-mais-de-40-horas-em-sp.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21129075",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22983e17267a1b1249a37f",
+   "tipo": "carousel",
+   "titulo": "Prometeu treinar em 2027? Veja 8 ofertas de roupas a partir de R$ 39",
+   "publicado": "2026-12-16T13:55:10.000Z",
+   "legenda": "Prometeu treinar em 2027? Tem look de treino em oferta, com oito peças a partir de R$ 39,99 hoje.\nEntre os destaques, o Top Fitness com Bojo Removível Oxer sai de R$ 69,99 por R$ 39,99 e vem em oito cores, nos tamanhos P, M, G e GG.\nTambém tem opções com cupom: o Short Oxer Duplo Laser Cut com Bermuda Interna fica por R$ 59,00 com o código TUDOPOR59, e itens como camiseta Under Armour e leggings entram com o cupom 15TREINO.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/16/look-de-treino-em-oferta-1797429790286_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/f7/2026/12/16/top-fitness-oxer-1797429924788_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/f8/2026/12/16/short-1797429978591_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/e8/2026/12/16/calcao-nike-1797430023737_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/e9/2026/12/16/camiseta-under-armour-1797430066095_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/16/legging-mormaii-1797430127361_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/16/calca-olympikus-1797430159483_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/1c/2026/12/16/bermuda-fila-1797430765185_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/fb/2026/12/16/jaqeuta-oxer-1797430809352_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22983e17267a1b1249a37f",
+   "materia": "https://www.awin1.com/cread.php?awinmid=17806&awinaffid=2366405&campaign=uolflash&clickref=uolflash&platform=dl&ued=https%3A%2F%2Fwww.centauro.com.br%2Fjaqueta-oxer-com-capuz-jogging-com-bolso-seguro-feminina-984861.html%3Fcor%3D02",
+   "perfis": [
+    "Guia de Compras",
+    "VivaBem",
+    "Fitness"
+   ],
+   "comentariosId": "21129573",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
    "id": "6b2293c7458023003885f9b3",
    "tipo": "video",
    "titulo": "G20: Trump minimiza acordo entre Brasil, Canadá e México: \"Não precisamos deles\"",
@@ -32,7 +1240,7 @@
     "https://thumb.mais.uol.com.br/17433341.jpg"
    ],
    "videoId": "17433341",
-   "duracao": null,
+   "duracao": "1:57",
    "url": "https://www.uol.com.br/flash?c=6b2293c7458023003885f9b3",
    "materia": null,
    "perfis": [
@@ -77,7 +1285,7 @@
     "https://thumb.mais.uol.com.br/17433330.jpg"
    ],
    "videoId": "17433330",
-   "duracao": null,
+   "duracao": "2:54",
    "url": "https://www.uol.com.br/flash?c=6b22776a3f4163e2908d6e05",
    "materia": null,
    "perfis": [
@@ -98,7 +1306,7 @@
     "https://thumb.mais.uol.com.br/17433329.jpg"
    ],
    "videoId": "17433329",
-   "duracao": null,
+   "duracao": "2:10",
    "url": "https://www.uol.com.br/flash?c=6b22766034b665a4a6d10888",
    "materia": null,
    "perfis": [
@@ -122,6 +1330,37 @@
    "perfis": [],
    "comentariosId": "21128735",
    "coletado": "2026-12-16T14:22:34.443Z"
+  },
+  {
+   "id": "6b226605f9adc30ba731887f",
+   "tipo": "carousel",
+   "titulo": "Lego, camiseta e mais: 10 produtos para entrar no clima de 'Doutor Destino'",
+   "publicado": "2026-12-16T10:20:53.000Z",
+   "legenda": "Pra entrar no clima de 'Doutor Destino', uma lista reúne 10 itens que vão de camiseta a colecionáveis inspirados no retorno da franquia dos Vingadores.\nEntre as opções, aparecem peças ligadas a 'Avengers: Doomsday', como camiseta unissex 100% algodão (de R$ 45 por R$ 42,75) e kit escolar com mochila, lancheira e estojo (de R$ 139,99 por R$ 132,99).\nA seleção também traz figura de ação do Thor (R$ 99,75), Funkos de Yelena Belova, Ciclope e Doutor Destino (a partir de R$ 142,99) e o Lego Busto do Doutor Destino, com 379 peças, por R$ 472,05.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/16/10-coisas-que-todo-fa-de-vingadores-vai-querer-na-estreia-de-doutor-destino-1797416532005_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/97/2026/12/16/camiseta-vingadores-doutor-destino-1797416529853_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f1/2026/12/16/camiseta-marvel-riachuelo-1797416531618_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/16/camiseta-infantil-renner-1797416533229_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d9/2026/12/16/camiseta-marvel-comics-riachuelo-1797416536385_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6a/2026/12/16/figura-de-acao-thor-1797416536484_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/16/kit-escolar-doutor-destino-1797416573778_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/10/2026/12/16/boneco-funko-pop-yelena-belova-1797416570948_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/40/2026/12/16/boneco-funko-pop-ciclope-1797416570323_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0f/2026/12/16/boneco-funko-pop-doutor-destino-1797416567089_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3f/2026/12/16/lego-busto-do-doutor-destino-1797416566268_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b226605f9adc30ba731887f",
+   "materia": "https://www.amazon.com.br/dp/B0G5QDVJYX?lv=shuf&crid=2M9SV3WXGBKE7&keywords=doutor+destino+lego&sprefix=doutor+destino+leg%2Caps%2C234&qid=1797328645&ascsubtag=srctok-03ed7bf3ca9c23ee&btn_type=ss&dib_tag=se&ufe=app_do%3Aamzn1.fos.4bddec23-2dcf-4403-8597-e1a02442043d&__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dib=eyJ2IjoiMSJ9.aVzNTC8ZFcMcHsYBLs0wIC6FDQCArPQkO2LsC1J849OmQ7hP43IMFG58ZmEbnzqkmy9e6QQBacnpgiOTDj07nir7Yz_J_mo5B3XSn_W8fImmBDdHC7wSAYh-k-_IfTEAiZBuf4j9SlTRnBKhlsCx521UVJIth6Etr-YqfWZG1iK-UFVt33EgupDVMcF4EGTCJuoLLbzABo8TvV_uJ7EAeckZ4NX_7v6ouNJNFWh4UCU.9WfHfyWskpOL7sVhezAt9Ieat3xeiSBQayRtydhtV4E&sr=8-5&btn_ref=srctok-03ed7bf3ca9c23ee&channelId=425&plpRedirect=mhFallback&linkCode=ll2&tag=uolflash-20&linkId=310b9ae734104c0d678945630145cb00&ref_=as_li_ss_tl",
+   "perfis": [
+    "Guia de Compras",
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21129093",
+   "coletado": "2026-12-16T22:16:17.098Z"
   },
   {
    "id": "6b21ed2e17267a339749a2cf",
@@ -241,7 +1480,7 @@
     "https://thumb.mais.uol.com.br/17433337.jpg"
    ],
    "videoId": "17433337",
-   "duracao": null,
+   "duracao": "2:49",
    "url": "https://www.uol.com.br/flash?c=6b228abef9adc3aeac318885",
    "materia": null,
    "perfis": [
@@ -329,6 +1568,47 @@
    "coletado": "2026-12-16T03:09:33.270Z"
   },
   {
+   "id": "6b22853434b6652261d108a7",
+   "tipo": "video",
+   "titulo": "'Quero falar': Lula interrompe encerramento de Trump e fica com a última palavra em reunião no G20",
+   "publicado": "2026-12-16T00:33:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433335.jpg"
+   ],
+   "videoId": "17433335",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22853434b6652261d108a7",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21128884",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b2284a3f9adc3ec0c318882",
+   "tipo": "video",
+   "titulo": "Linha 15-Prata do Metrô opera parcialmente após fechamento de cinco estações em SP",
+   "publicado": "2026-12-16T00:31:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433334.jpg"
+   ],
+   "videoId": "17433334",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2284a3f9adc3ec0c318882",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
    "id": "6b228400415fd33251728ad7",
    "tipo": "carousel",
    "titulo": "Corinthians: 'está no corredor da morte! Depende dos outros para se salvar', detona Casão",
@@ -390,6 +1670,30 @@
    ],
    "comentariosId": "21128850",
    "coletado": "2026-12-16T14:22:34.443Z"
+  },
+  {
+   "id": "6b227d5e3f416304728d6e0f",
+   "tipo": "carousel",
+   "titulo": "Fifa dá uma 'vaga extra' para América do Sul na Copa do Mundo",
+   "publicado": "2026-12-16T00:00:30.000Z",
+   "legenda": "A Fifa decidiu dar uma “vaga extra” pra América do Sul na Copa do Mundo, e o continente pode ter até oito seleções na competição.\nPelo novo cenário, em vez de sete classificados, a região pode chegar a oito. No último Mundial, foram seis vagas diretas nas eliminatórias e uma na repescagem, disputada pela Bolívia, que perdeu.\nSegundo a decisão do Conselho, Argentina, Paraguai e Uruguai, países sede do próximo Mundial, vão ter vagas garantidas. Além disso, a América do Sul vai ter mais duas vagas pra repescagem.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/6f/2026/12/16/fifa-da-uma-vaga-extra-para-america-do-sul-na-copa-do-mundo-tela-1-1797422420983_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/12/16/fifa-da-uma-vaga-extra-para-america-do-sul-na-copa-do-mundo-tela-2-1797422421448_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/16/fifa-da-uma-vaga-extra-para-america-do-sul-na-copa-do-mundo-tela-3-1797422420579_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b227d5e3f416304728d6e0f",
+   "materia": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/16/fifa-da-uma-vaga-extra-para-america-do-sul-na-copa-do-mundo.htm",
+   "perfis": [
+    "Seleção Brasileira",
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21128832",
+   "coletado": "2026-12-16T22:16:17.098Z"
   },
   {
    "id": "6b21d20e17267a036149a2b4",
@@ -789,6 +2093,31 @@
    "coletado": "2026-12-16T03:09:33.270Z"
   },
   {
+   "id": "6b21b27b4580234c7585f9a8",
+   "tipo": "carousel",
+   "titulo": "Seguro de carro elétrico fica mais barato: custo já está quase igual ao de carros convencionais",
+   "publicado": "2026-12-15T21:34:51.000Z",
+   "legenda": "O seguro de carro elétrico ficou mais barato e o custo já está quase igual ao de modelos convencionais, segundo dados do IPSA, índice da TEx, empresa da Serasa Experian.\nNa média, a diferença pro carro a gasolina nunca foi tão pequena: 0,1 ponto percentual. Em setembro, elétricos com até 2 anos custaram 3,8% do valor do carro, contra 3,7% nos a gasolina.\nNo exemplo de um carro de R$ 150 mil, o seguro médio do elétrico ficou em R$ 5.700, ante R$ 5.550 no a gasolina. A FenSeg diz que o conserto pesa: baterias e eletrônicos são caros e exigem mão de obra especializada.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/35/2026/12/15/seguro-de-carro-eletrico-fica-mais-barato-custo-ja-esta-quase-igual-ao-de-carros-convencionais-1797370908891_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d8/2026/12/15/seguro-de-carro-eletrico-fica-mais-barato-custo-ja-esta-quase-igual-ao-de-carros-convencionais-1797370963484_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/88/2026/12/15/seguro-de-carro-eletrico-fica-mais-barato-custo-ja-esta-quase-igual-ao-de-carros-convencionais-1797370978403_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/89/2026/12/15/seguro-de-carro-eletrico-fica-mais-barato-custo-ja-esta-quase-igual-ao-de-carros-convencionais-1797370995678_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d9/2026/12/15/seguro-de-carro-eletrico-fica-mais-barato-custo-ja-esta-quase-igual-ao-de-carros-convencionais-1797371011926_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/da/2026/12/15/seguro-de-carro-eletrico-fica-mais-barato-custo-ja-esta-quase-igual-ao-de-carros-convencionais-1797371030624_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/db/2026/12/15/seguro-de-carro-eletrico-fica-mais-barato-custo-ja-esta-quase-igual-ao-de-carros-convencionais-1797371044937_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b21b27b4580234c7585f9a8",
+   "materia": "https://www.uol.com.br/carros/noticias/redacao/2026/12/16/seguro-de-carro-eletrico-cai-e-ja-custa-praticamente-o-mesmo-de-carro-comum.ghtm",
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21128553",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
    "id": "ee8339edffd1511192bb6ccd8f68fb020261215",
    "tipo": "carousel",
    "titulo": "Dólar tem queda de 0,03% e vai a R$ 5,771; Bovespa cai 0,66% e fecha com 162.466 pontos em 15/12/2026",
@@ -903,7 +2232,7 @@
     "https://thumb.mais.uol.com.br/17433331.jpg"
    ],
    "videoId": "17433331",
-   "duracao": null,
+   "duracao": "2:42",
    "url": "https://www.uol.com.br/flash?c=6b21aeee17267a429549a25b",
    "materia": null,
    "perfis": [
@@ -1153,6 +2482,28 @@
    ],
    "comentariosId": "21127938",
    "coletado": "2026-12-16T03:09:33.270Z"
+  },
+  {
+   "id": "6b21a288c8e22873baf73d2b",
+   "tipo": "video",
+   "titulo": "De Roça Nova ao queernejo: 4 artistas do interior que mostram um outro lado do sertanejo",
+   "publicado": "2026-12-15T20:26:48.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433283.jpg"
+   ],
+   "videoId": "17433283",
+   "duracao": "2:35",
+   "url": "https://www.uol.com.br/flash?c=6b21a288c8e22873baf73d2b",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21128549",
+   "coletado": "2026-12-16T22:16:17.098Z"
   },
   {
    "id": "6b219e07415fd353d0728986",
@@ -1869,6 +3220,26 @@
    "coletado": "2026-12-16T03:09:33.270Z"
   },
   {
+   "id": "6b2163e817267a037a49a19f",
+   "tipo": "carousel",
+   "titulo": "O que você precisa saber antes de ver 'Duna: Parte Três'",
+   "publicado": "2026-12-15T15:59:36.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/16/2026/10/29/uol-30-anos-endcard-1793294924461_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2163e817267a037a49a19f",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/16/duna-parte-tres-troca-a-euforia-da-guerra-pela-solidao-do-trono.htm",
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21128552",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
    "id": "6b2162363f416364778d6c26",
    "tipo": "carousel",
    "titulo": "Paulo Vieira diz que perdeu quatro contratos publicitários após apoiar Lula: 'O dinheiro te apaga'.",
@@ -2496,6 +3867,32 @@
    "coletado": "2026-12-16T03:09:33.270Z"
   },
   {
+   "id": "6b21385617267a9ff249a154",
+   "tipo": "carousel",
+   "titulo": "Antônio Carlos Secchin: 'Literatura infantil precisa de táticas de sedução'",
+   "publicado": "2026-12-15T00:53:42.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/9c/2026/12/15/antonio-carlos-secchin-literatura-infantil-precisa-de-taticas-de-seducao-1797339182844_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9b/2026/12/15/antonio-carlos-secchin-literatura-infantil-precisa-de-taticas-de-seducao-1797339207769_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/15/antonio-carlos-secchin-literatura-infantil-precisa-de-taticas-de-seducao-1797339207885_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/15/antonio-carlos-secchin-literatura-infantil-precisa-de-taticas-de-seducao-1797339207984_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9d/2026/12/15/antonio-carlos-secchin-literatura-infantil-precisa-de-taticas-de-seducao-1797339208486_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/23/2026/12/15/antonio-carlos-secchin-literatura-infantil-precisa-de-taticas-de-seducao-1797339208520_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/04/2026/12/15/antonio-carlos-secchin-literatura-infantil-precisa-de-taticas-de-seducao-1797339208983_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b21385617267a9ff249a154",
+   "materia": null,
+   "perfis": [
+    "Livros Mudam Vidas",
+    "Vida"
+   ],
+   "comentariosId": "21128613",
+   "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
    "id": "6b21380117267a0c5349a150",
    "tipo": "carousel",
    "titulo": "Tarcísio pede paciência com resultados da privatização da Sabesp e diz que melhora vai demorar",
@@ -2713,7 +4110,7 @@
     "https://thumb.mais.uol.com.br/17433202.jpg"
    ],
    "videoId": "17433202",
-   "duracao": null,
+   "duracao": "0:31",
    "url": "https://www.uol.com.br/flash?c=6b212cb513203fb10c146bda",
    "materia": null,
    "perfis": [
@@ -3123,7 +4520,7 @@
     "https://thumb.mais.uol.com.br/17433170.jpg"
    ],
    "videoId": "17433170",
-   "duracao": null,
+   "duracao": "1:24",
    "url": "https://www.uol.com.br/flash?c=6b2068dc415fd319387287f7",
    "materia": null,
    "perfis": [
