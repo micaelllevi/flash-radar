@@ -1,6 +1,129 @@
 {
  "posts": [
   {
+   "id": "6b229d7f34b66547cdd108d8",
+   "tipo": "video",
+   "titulo": "Química entre Lula e Trump parece ter se dissolvido em 'ressentimento eleitoral', avalia Josias",
+   "publicado": "2026-12-16T14:17:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433343.jpg"
+   ],
+   "videoId": "17433343",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b229d7f34b66547cdd108d8",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-16T14:22:34.443Z"
+  },
+  {
+   "id": "6b2293c7458023003885f9b3",
+   "tipo": "video",
+   "titulo": "G20: Trump minimiza acordo entre Brasil, Canadá e México: \"Não precisamos deles\"",
+   "publicado": "2026-12-16T13:36:07.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433341.jpg"
+   ],
+   "videoId": "17433341",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2293c7458023003885f9b3",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Política",
+    "Mundo"
+   ],
+   "comentariosId": "21129001",
+   "coletado": "2026-12-16T14:22:34.443Z"
+  },
+  {
+   "id": "6b228f5d13203f3917146c09",
+   "tipo": "carousel",
+   "titulo": "Flávio Dino suspende diplomação do senador eleito Deltan Dallagnol",
+   "publicado": "2026-12-16T13:17:17.000Z",
+   "legenda": "O ministro do STF Flávio Dino suspendeu a diplomação do senador eleito Deltan Dallagnol (Novo-PR), que estava prevista pra amanhã no Congresso.\nA decisão envolve a controvérsia sobre a inelegibilidade do ex-procurador. Em 2022, o TSE reconheceu a inelegibilidade ao entender que ele deixou o cargo pra evitar punições em processos disciplinares.\nDino submeteu a decisão pra votação na Primeira Turma do STF. O caso vai ser julgado no plenário virtual a partir de amanhã, com prazo até sexta (18).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/16/flavio-dino-suspende-diplomacao-do-senador-eleito-deltan-dallagnol-1797427059061_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/70/2026/12/16/flavio-dino-suspende-diplomacao-do-senador-eleito-deltan-dallagnol-1797427060515_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/16/2026/12/16/flavio-dino-suspende-diplomacao-do-senador-eleito-deltan-dallagnol-1797427060345_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/46/2026/12/16/flavio-dino-suspende-diplomacao-do-senador-eleito-deltan-dallagnol-1797427059080_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f5/2026/12/16/flavio-dino-suspende-diplomacao-do-senador-eleito-deltan-dallagnol-1797427059112_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b228f5d13203f3917146c09",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/stf-dino-diplomacao-delta-dallagnol.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21128966",
+   "coletado": "2026-12-16T14:22:34.443Z"
+  },
+  {
+   "id": "6b22776a3f4163e2908d6e05",
+   "tipo": "video",
+   "titulo": "Mulher mostra queimaduras após passar 3 horas em máquina de bronzeamento no RJ",
+   "publicado": "2026-12-16T11:35:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433330.jpg"
+   ],
+   "videoId": "17433330",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22776a3f4163e2908d6e05",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano",
+    "Saúde"
+   ],
+   "comentariosId": "21128785",
+   "coletado": "2026-12-16T14:22:34.443Z"
+  },
+  {
+   "id": "6b22766034b665a4a6d10888",
+   "tipo": "video",
+   "titulo": "Lula diz que não viu Trump passar e nega tê-lo ignorado: 'Não vi, estava analisando meu discurso'",
+   "publicado": "2026-12-16T11:30:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433329.jpg"
+   ],
+   "videoId": "17433329",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22766034b665a4a6d10888",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21128775",
+   "coletado": "2026-12-16T14:22:34.443Z"
+  },
+  {
+   "id": "19f4243ba3f9ff9fc033dd2cabaefb8c20261216",
+   "tipo": "image",
+   "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 16/12/2026",
+   "publicado": "2026-12-16T11:00:33.000Z",
+   "legenda": "Agenda do futebol nesta quarta (16/12): PSG x Mamelodi Sundowns abre a lista de destaques do dia, pela Copa Intercontinental 2026, às 13h.\nA transmissão indicada é na Globo, CazéTV, ge, TV Sportv e ESPN. Mais tarde, às 17h, tem Liverpool x AFC Bournemouth pela Copa da Liga Inglesa 2027.\nPra esse jogo, a transmissão indicada é na ESPN e no Disney+. Confira os horários e onde assistir às principais partidas do dia.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=19f4243ba3f9ff9fc033dd2cabaefb8c20261216",
+   "materia": "https://www.uol.com.br/esporte/futebol/central-de-jogos/",
+   "perfis": [],
+   "comentariosId": "21128735",
+   "coletado": "2026-12-16T14:22:34.443Z"
+  },
+  {
    "id": "6b21ed2e17267a339749a2cf",
    "tipo": "video",
    "titulo": "Aluno novo ? ! Gato Cebola participa de aula de adestramento canino",
@@ -109,6 +232,26 @@
    "coletado": "2026-12-16T03:09:33.270Z"
   },
   {
+   "id": "6b228abef9adc3aeac318885",
+   "tipo": "video",
+   "titulo": "Toffoli defende atuação do STF e rebate críticas: 'Aqui se trabalha muito pelo povo'",
+   "publicado": "2026-12-16T00:57:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433337.jpg"
+   ],
+   "videoId": "17433337",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b228abef9adc3aeac318885",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21128934",
+   "coletado": "2026-12-16T14:22:34.443Z"
+  },
+  {
    "id": "6b21e10e3f416306408d6d76",
    "tipo": "video",
    "titulo": "Pai confunde beijo na testa com cabeçada durante casamento da filha e diverte a web",
@@ -186,6 +329,27 @@
    "coletado": "2026-12-16T03:09:33.270Z"
   },
   {
+   "id": "6b228400415fd33251728ad7",
+   "tipo": "carousel",
+   "titulo": "Corinthians: 'está no corredor da morte! Depende dos outros para se salvar', detona Casão",
+   "publicado": "2026-12-16T00:28:48.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b228400415fd33251728ad7",
+   "materia": null,
+   "perfis": [
+    "UOL News Esporte",
+    "Casagrande",
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21128937",
+   "coletado": "2026-12-16T14:22:34.443Z"
+  },
+  {
    "id": "6b21d7bef9adc36811318879",
    "tipo": "video",
    "titulo": "Fala de deputada sobre futebol feminino é tentativa desesperada de pertencimento | Milly Lacombe",
@@ -206,6 +370,26 @@
    ],
    "comentariosId": "21128383",
    "coletado": "2026-12-16T03:09:33.270Z"
+  },
+  {
+   "id": "6b227f9417267a8d4749a362",
+   "tipo": "carousel",
+   "titulo": "Fim da escala 6x1: Lula comemora jornada 5x2 e faz apelo a empresários: 'O povo tem que descansar'",
+   "publicado": "2026-12-16T00:09:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/09/02/leia-mais-canal-uol-1788386836004_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b227f9417267a8d4749a362",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/lula-6x1.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21128850",
+   "coletado": "2026-12-16T14:22:34.443Z"
   },
   {
    "id": "6b21d20e17267a036149a2b4",
@@ -555,7 +739,7 @@
     "https://thumb.mais.uol.com.br/17433299.jpg"
    ],
    "videoId": "17433299",
-   "duracao": null,
+   "duracao": "1:07",
    "url": "https://www.uol.com.br/flash?c=6b21b6c717267a431f49a27f",
    "materia": null,
    "perfis": [
@@ -574,7 +758,7 @@
     "https://thumb.mais.uol.com.br/17433298.jpg"
    ],
    "videoId": "17433298",
-   "duracao": null,
+   "duracao": "2:54",
    "url": "https://www.uol.com.br/flash?c=6b21b40117267a72b649a277",
    "materia": null,
    "perfis": [
@@ -594,7 +778,7 @@
     "https://thumb.mais.uol.com.br/17433297.jpg"
    ],
    "videoId": "17433297",
-   "duracao": null,
+   "duracao": "0:38",
    "url": "https://www.uol.com.br/flash?c=6b21b339415fd31ebf7289e7",
    "materia": null,
    "perfis": [
@@ -636,7 +820,7 @@
     "https://thumb.mais.uol.com.br/17433294.jpg"
    ],
    "videoId": "17433294",
-   "duracao": null,
+   "duracao": "0:24",
    "url": "https://www.uol.com.br/flash?c=6b21b063415fd38fca7289e1",
    "materia": null,
    "perfis": [
@@ -679,7 +863,7 @@
     "https://thumb.mais.uol.com.br/17433289.jpg"
    ],
    "videoId": "17433289",
-   "duracao": null,
+   "duracao": "1:10",
    "url": "https://www.uol.com.br/flash?c=6b21b00117267a64dc49a267",
    "materia": null,
    "perfis": [
@@ -699,7 +883,7 @@
     "https://thumb.mais.uol.com.br/17433290.jpg"
    ],
    "videoId": "17433290",
-   "duracao": null,
+   "duracao": "1:20",
    "url": "https://www.uol.com.br/flash?c=6b21b00134b66565cad10798",
    "materia": null,
    "perfis": [
@@ -708,6 +892,26 @@
    ],
    "comentariosId": "21128065",
    "coletado": "2026-12-16T03:09:33.270Z"
+  },
+  {
+   "id": "6b21aeee17267a429549a25b",
+   "tipo": "video",
+   "titulo": "Copa dos museus: Masp, Mis e Cinemateca se enfrentam em torneio de futebol",
+   "publicado": "2026-12-15T21:19:42.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433331.jpg"
+   ],
+   "videoId": "17433331",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b21aeee17267a429549a25b",
+   "materia": null,
+   "perfis": [
+    "Vida",
+    "Esporte"
+   ],
+   "comentariosId": "21128854",
+   "coletado": "2026-12-16T14:22:34.443Z"
   },
   {
    "id": "6b21ae4e17267a666f49a259",
@@ -745,7 +949,7 @@
     "https://thumb.mais.uol.com.br/17433288.jpg"
    ],
    "videoId": "17433288",
-   "duracao": null,
+   "duracao": "2:28",
    "url": "https://www.uol.com.br/flash?c=6b21adc517267ab0f749a255",
    "materia": null,
    "perfis": [
@@ -818,7 +1022,7 @@
     "https://thumb.mais.uol.com.br/17433281.jpg"
    ],
    "videoId": "17433281",
-   "duracao": null,
+   "duracao": "2:47",
    "url": "https://www.uol.com.br/flash?c=6b21aac2415fd3ae1b7289b9",
    "materia": null,
    "perfis": [
@@ -838,7 +1042,7 @@
     "https://thumb.mais.uol.com.br/17433279.jpg"
    ],
    "videoId": "17433279",
-   "duracao": null,
+   "duracao": "1:07",
    "url": "https://www.uol.com.br/flash?c=6b21aa6c3f41633ee68d6cf6",
    "materia": null,
    "perfis": [
@@ -859,7 +1063,7 @@
     "https://thumb.mais.uol.com.br/17433278.jpg"
    ],
    "videoId": "17433278",
-   "duracao": null,
+   "duracao": "0:48",
    "url": "https://www.uol.com.br/flash?c=6b21a76b17267a699e49a245",
    "materia": null,
    "perfis": [
@@ -915,7 +1119,7 @@
     "https://thumb.mais.uol.com.br/17433277.jpg"
    ],
    "videoId": "17433277",
-   "duracao": null,
+   "duracao": "1:02",
    "url": "https://www.uol.com.br/flash?c=6b21a66b3f41637b428d6ceb",
    "materia": null,
    "perfis": [
@@ -983,7 +1187,7 @@
     "https://thumb.mais.uol.com.br/17433273.jpg"
    ],
    "videoId": "17433273",
-   "duracao": null,
+   "duracao": "0:43",
    "url": "https://www.uol.com.br/flash?c=6b219d7217267a6b4449a233",
    "materia": null,
    "perfis": [
@@ -1024,7 +1228,7 @@
     "https://thumb.mais.uol.com.br/17433272.jpg"
    ],
    "videoId": "17433272",
-   "duracao": null,
+   "duracao": "1:29",
    "url": "https://www.uol.com.br/flash?c=6b2196be17267a714749a21e",
    "materia": null,
    "perfis": [
@@ -1068,7 +1272,7 @@
     "https://thumb.mais.uol.com.br/17433269.jpg"
    ],
    "videoId": "17433269",
-   "duracao": null,
+   "duracao": "3:04",
    "url": "https://www.uol.com.br/flash?c=6b2193e0c8e2282821f73d28",
    "materia": null,
    "perfis": [
@@ -1089,7 +1293,7 @@
     "https://thumb.mais.uol.com.br/17433268.jpg"
    ],
    "videoId": "17433268",
-   "duracao": null,
+   "duracao": "1:13",
    "url": "https://www.uol.com.br/flash?c=6b21933a3f4163308f8d6cc2",
    "materia": null,
    "perfis": [
@@ -1154,7 +1358,7 @@
     "https://thumb.mais.uol.com.br/17433256.jpg"
    ],
    "videoId": "17433256",
-   "duracao": null,
+   "duracao": "2:02",
    "url": "https://www.uol.com.br/flash?c=6b2187be17267ab72249a206",
    "materia": null,
    "perfis": [
@@ -1202,7 +1406,7 @@
     "https://thumb.mais.uol.com.br/17433253.jpg"
    ],
    "videoId": "17433253",
-   "duracao": null,
+   "duracao": "0:35",
    "url": "https://www.uol.com.br/flash?c=6b21828f3f416347058d6c93",
    "materia": null,
    "perfis": [
@@ -1245,7 +1449,7 @@
     "https://thumb.mais.uol.com.br/17433249.jpg"
    ],
    "videoId": "17433249",
-   "duracao": null,
+   "duracao": "2:59",
    "url": "https://www.uol.com.br/flash?c=6b217ed613203fecc8146be6",
    "materia": null,
    "perfis": [
@@ -1265,7 +1469,7 @@
     "https://thumb.mais.uol.com.br/17433246.jpg"
    ],
    "videoId": "17433246",
-   "duracao": null,
+   "duracao": "0:54",
    "url": "https://www.uol.com.br/flash?c=6b217cde34b66531a7d10709",
    "materia": null,
    "perfis": [
@@ -1303,7 +1507,7 @@
     "https://thumb.mais.uol.com.br/17433252.jpg"
    ],
    "videoId": "17433252",
-   "duracao": null,
+   "duracao": "0:26",
    "url": "https://www.uol.com.br/flash?c=6b21791834b6651ca2d106f7",
    "materia": null,
    "perfis": [
@@ -1324,7 +1528,7 @@
     "https://thumb.mais.uol.com.br/17433245.jpg"
    ],
    "videoId": "17433245",
-   "duracao": null,
+   "duracao": "2:53",
    "url": "https://www.uol.com.br/flash?c=6b2178fa3f4163243f8d6c69",
    "materia": null,
    "perfis": [
@@ -1369,7 +1573,7 @@
     "https://thumb.mais.uol.com.br/17433243.jpg"
    ],
    "videoId": "17433243",
-   "duracao": null,
+   "duracao": "2:45",
    "url": "https://www.uol.com.br/flash?c=6b2176fd17267a33cf49a1d7",
    "materia": null,
    "perfis": [
@@ -1412,7 +1616,7 @@
     "https://thumb.mais.uol.com.br/17433241.jpg"
    ],
    "videoId": "17433241",
-   "duracao": null,
+   "duracao": "0:58",
    "url": "https://www.uol.com.br/flash?c=6b2175893f4163c34f8d6c5e",
    "materia": null,
    "perfis": [
@@ -1433,7 +1637,7 @@
     "https://thumb.mais.uol.com.br/17433240.jpg"
    ],
    "videoId": "17433240",
-   "duracao": null,
+   "duracao": "2:05",
    "url": "https://www.uol.com.br/flash?c=6b217489415fd31a53728911",
    "materia": null,
    "perfis": [
@@ -1475,7 +1679,7 @@
     "https://thumb.mais.uol.com.br/17433239.jpg"
    ],
    "videoId": "17433239",
-   "duracao": null,
+   "duracao": "1:36",
    "url": "https://www.uol.com.br/flash?c=6b21739d17267a643249a1cd",
    "materia": null,
    "perfis": [
@@ -1520,7 +1724,7 @@
     "https://thumb.mais.uol.com.br/17433238.jpg"
    ],
    "videoId": "17433238",
-   "duracao": null,
+   "duracao": "2:46",
    "url": "https://www.uol.com.br/flash?c=6b216f40415fd373c2728907",
    "materia": null,
    "perfis": [
@@ -1567,7 +1771,7 @@
     "https://thumb.mais.uol.com.br/17433237.jpg"
    ],
    "videoId": "17433237",
-   "duracao": null,
+   "duracao": "1:45",
    "url": "https://www.uol.com.br/flash?c=6b216a8434b665cf58d106bb",
    "materia": null,
    "perfis": [
@@ -1587,7 +1791,7 @@
     "https://thumb.mais.uol.com.br/17433236.jpg"
    ],
    "videoId": "17433236",
-   "duracao": null,
+   "duracao": "2:50",
    "url": "https://www.uol.com.br/flash?c=6b2168a017267a056049a1b6",
    "materia": null,
    "perfis": [
@@ -1629,7 +1833,7 @@
     "https://thumb.mais.uol.com.br/17433233.jpg"
    ],
    "videoId": "17433233",
-   "duracao": null,
+   "duracao": "1:26",
    "url": "https://www.uol.com.br/flash?c=6b216746415fd3770a7288fd",
    "materia": null,
    "perfis": [
@@ -1716,7 +1920,7 @@
     "https://thumb.mais.uol.com.br/17433225.jpg"
    ],
    "videoId": "17433225",
-   "duracao": null,
+   "duracao": "2:52",
    "url": "https://www.uol.com.br/flash?c=6b215f133f416303ae8d6c16",
    "materia": null,
    "perfis": [
@@ -1926,7 +2130,7 @@
     "https://thumb.mais.uol.com.br/17433222.jpg"
    ],
    "videoId": "17433222",
-   "duracao": null,
+   "duracao": "2:57",
    "url": "https://www.uol.com.br/flash?c=6b21510b3f416386398d6be2",
    "materia": null,
    "perfis": [
@@ -1977,7 +2181,7 @@
     "https://thumb.mais.uol.com.br/17433220.jpg"
    ],
    "videoId": "17433220",
-   "duracao": null,
+   "duracao": "0:26",
    "url": "https://www.uol.com.br/flash?c=6b214fa13f41633f798d6bdc",
    "materia": null,
    "perfis": [
@@ -1998,7 +2202,7 @@
     "https://thumb.mais.uol.com.br/17433219.jpg"
    ],
    "videoId": "17433219",
-   "duracao": null,
+   "duracao": "2:49",
    "url": "https://www.uol.com.br/flash?c=6b214ed234b6650132d1068c",
    "materia": null,
    "perfis": [
@@ -2041,7 +2245,7 @@
     "https://thumb.mais.uol.com.br/17433213.jpg"
    ],
    "videoId": "17433213",
-   "duracao": null,
+   "duracao": "1:52",
    "url": "https://www.uol.com.br/flash?c=6b213dde34b665dee7d10677",
    "materia": null,
    "perfis": [
@@ -2061,7 +2265,7 @@
     "https://thumb.mais.uol.com.br/17433212.jpg"
    ],
    "videoId": "17433212",
-   "duracao": null,
+   "duracao": "1:00",
    "url": "https://www.uol.com.br/flash?c=6b213dac415fd394257288b0",
    "materia": null,
    "perfis": [
@@ -2123,7 +2327,7 @@
     "https://thumb.mais.uol.com.br/17433200.jpg"
    ],
    "videoId": "17433200",
-   "duracao": null,
+   "duracao": "0:22",
    "url": "https://www.uol.com.br/flash?c=6b2124ea415fd371c8728884",
    "materia": null,
    "perfis": [
@@ -2340,7 +2544,7 @@
     "https://thumb.mais.uol.com.br/17433205.jpg"
    ],
    "videoId": "17433205",
-   "duracao": null,
+   "duracao": "1:46",
    "url": "https://www.uol.com.br/flash?c=6b2136fcc8e2281cd5f73d07",
    "materia": null,
    "perfis": [
@@ -2426,7 +2630,7 @@
     "https://thumb.mais.uol.com.br/17433217.jpg"
    ],
    "videoId": "17433217",
-   "duracao": null,
+   "duracao": "0:48",
    "url": "https://www.uol.com.br/flash?c=6b2134ff17267a0c2449a143",
    "materia": null,
    "perfis": [
@@ -2447,7 +2651,7 @@
     "https://thumb.mais.uol.com.br/17433204.jpg"
    ],
    "videoId": "17433204",
-   "duracao": null,
+   "duracao": "1:07",
    "url": "https://www.uol.com.br/flash?c=6b2134b9f9adc34e26318850",
    "materia": null,
    "perfis": [
@@ -2467,7 +2671,7 @@
     "https://thumb.mais.uol.com.br/17433201.jpg"
    ],
    "videoId": "17433201",
-   "duracao": null,
+   "duracao": "0:46",
    "url": "https://www.uol.com.br/flash?c=6b2130de17267a6f6349a134",
    "materia": null,
    "perfis": [
