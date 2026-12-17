@@ -1,11 +1,424 @@
 {
  "posts": [
   {
+   "id": "6b23fbd617267afc3e49a628",
+   "tipo": "video",
+   "titulo": "Festa do Republicanos expõe incômodo do partido com Tarcísio: 'Só olha para o umbigo'",
+   "publicado": "2026-12-17T15:12:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433642.jpg"
+   ],
+   "videoId": "17433642",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23fbd617267afc3e49a628",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21131170",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23f9e33f4163314b8d70cb",
+   "tipo": "carousel",
+   "titulo": "'Vingadores: Doutor Destino' é ruim como cinema, mas diverte na marra",
+   "publicado": "2026-12-17T15:04:03.000Z",
+   "legenda": "'Vingadores: Doutor Destino' é ruim como cinema, mas diverte na marra, na avaliação do colunista Roberto Sadovski, em uma crítica que aponta o filme como “faxina” do multiverso da Marvel.\nO texto diz que a história vira um “e se agora acontecesse isso?”, tentando remendar um problema corporativo criado pelo próprio estúdio. A trama envolve incursões entre Vingadores, X-Men e Quarteto Fantástico.\nSegundo a crítica, o elenco segura a onda na nostalgia, mas o Doutor Destino decepciona mesmo com Downey Jr. O texto ainda compara o resultado a um “parque de diversões” e cita 'Duna: Parte Três' como opção.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/72/2026/12/17/vingadores-doutor-destino-e-ruim-como-cinema-mas-diverte-na-marra-1797519874681_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/04/2026/12/17/vingadores-doutor-destino-e-ruim-como-cinema-mas-diverte-na-marra-1797519874809_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5a/2026/12/17/vingadores-doutor-destino-e-ruim-como-cinema-mas-diverte-na-marra-1797519874732_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2026/12/17/vingadores-doutor-destino-e-ruim-como-cinema-mas-diverte-na-marra-1797519875474_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c3/2026/12/17/vingadores-doutor-destino-e-ruim-como-cinema-mas-diverte-na-marra-1797519875694_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4a/2026/12/17/vingadores-doutor-destino-e-ruim-como-cinema-mas-diverte-na-marra-1797519875798_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/53/2026/12/17/vingadores-doutor-destino-e-ruim-como-cinema-mas-diverte-na-marra-1797519876404_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/17/vingadores-doutor-destino-e-ruim-como-cinema-mas-diverte-na-marra-1797519876725_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23f9e33f4163314b8d70cb",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Notícias"
+   ],
+   "comentariosId": "21131149",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23f7ae415fd330fe728d6c",
+   "tipo": "carousel",
+   "titulo": "Corte interamericana condena Brasil por falhas no caso de 64 bebês mortos",
+   "publicado": "2026-12-17T14:54:38.000Z",
+   "legenda": "A Corte IDH condenou o Brasil por violações de direitos humanos ligadas a falhas em processos judiciais e administrativos que investigaram a morte de 64 recém-nascidos na Clipel, em Cabo Frio (RJ).\nA decisão diz que o processo criminal contra médicos e o diretor da clínica não garantiu recurso efetivo nem respeitou garantias judiciais. Também aponta falhas na acusação e estereótipos de gênero que responsabilizaram mães.\nO caso envolve mortes entre março de 1996 e abril de 1997. A sentença cita taxa de mortalidade de 24,4% na UTI neonatal após 24h de internação e determina reparações, como tratamento às vítimas e indenizações.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/17/capa-1797519259766_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/71/2026/12/17/1-1797519259845_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/70/2026/12/17/2-1797519259697_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2026/12/17/3-1797519260547_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23f7ae415fd330fe728d6c",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/16/corte-idh-responsabiliza-brasil-por-falhas-no-caso-de-64-bebes-mortos.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21131103",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23f7a534b66512edd10b3d",
+   "tipo": "video",
+   "titulo": "Preso confessa esquartejamento de colega e ameaça matar juiz e promotor em MG",
+   "publicado": "2026-12-17T14:54:29.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/null.jpg"
+   ],
+   "videoId": "null",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23f7a534b66512edd10b3d",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Crimes",
+    "Cotidiano"
+   ],
+   "comentariosId": "21131111",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23f721415fd3e7bd728d68",
+   "tipo": "carousel",
+   "titulo": "Por que SP vive esburacada mesmo com investimentos bilionários em asfalto",
+   "publicado": "2026-12-17T14:52:17.000Z",
+   "legenda": "Mesmo com investimentos bilionários em asfalto, São Paulo segue convivendo com ruas esburacadas. Em 2026, a operação tapa-buracos passou de 200 mil reparos e custou quase R$ 1 bi à Prefeitura.\nFiscalizações do TCM-SP apontam serviços abaixo do padrão contratado, como menor espessura, falhas na massa asfáltica e baixa compactação. Num programa de R$ 3,4 bilhões, cada centímetro a menos pode gerar prejuízo de R$ 200 milhões.\nO tribunal também cita reparos superficiais e um modelo de contrato que remunera pela quantidade de massa aplicada, não pela durabilidade. Buracos ainda viram prejuízo: acionamentos por danos em rodas, pneus e suspensão cresceram 55,56% em São Paulo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/9c/2026/12/17/por-que-sp-tem-vias-esburacadas-1797519126080_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6b/2026/12/17/por-que-sp-tem-vias-esburacadas-1797519126179_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/17/por-que-sp-tem-vias-esburacadas-1797519126176_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/02/2026/12/17/por-que-sp-tem-vias-esburacadas-1797519127178_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/51/2026/12/17/por-que-sp-tem-vias-esburacadas-1797519127304_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/17/por-que-sp-tem-vias-esburacadas-1797519127405_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/52/2026/12/17/por-que-sp-tem-vias-esburacadas-1797519128380_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2026/12/17/paula-gama-1797519128494_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23f721415fd3e7bd728d68",
+   "materia": "https://www.uol.com.br/carros/colunas/paula-gama/2026/12/17/por-que-sp-vive-esburacada-mesmo-com-investimentos-bilionarios-em-asfalto.htm",
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21131102",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23f62d3f4163680e8d70bc",
+   "tipo": "video",
+   "titulo": "Josias: Ricardo Nunes fala de piscinões, da época do Maluf; há tantas soluções mundo a fora",
+   "publicado": "2026-12-17T14:48:13.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433634.jpg"
+   ],
+   "videoId": "17433634",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23f62d3f4163680e8d70bc",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias",
+    "Clima",
+    "Ciência"
+   ],
+   "comentariosId": "21131095",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23f3ca17267a488049a5f0",
+   "tipo": "carousel",
+   "titulo": "Intervenção nas linhas 8 e 9 em SP, prometida por Tarcísio, é publicada",
+   "publicado": "2026-12-17T14:38:02.000Z",
+   "legenda": "A intervenção nas linhas 8 e 9 em SP, prometida por Tarcísio de Freitas, foi publicada e já tem efeito imediato.\nA decisão saiu no Diário Oficial e ocorre em meio ao aumento das falhas nas linhas, concedidas à empresa em 2021, durante a gestão João Doria.\nA intervenção tem prazo de 180 dias: a equipe executiva da ViaMobilidade vai ser afastada, e o presidente da CPTM, Michel Sotelo Cerqueira, assume como interventor. A ViaMobilidade disse que “reconhece os transtornos causados”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4f/2026/12/17/intervencao-nas-linhas-8-e-9-em-sp-prometida-por-tarcisio-e-publicada-1797518753603_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/01/2026/12/17/intervencao-nas-linhas-8-e-9-em-sp-prometida-por-tarcisio-e-publicada-1797518753662_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/50/2026/12/17/intervencao-nas-linhas-8-e-9-em-sp-prometida-por-tarcisio-e-publicada-1797518753719_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/12/17/intervencao-nas-linhas-8-e-9-em-sp-prometida-por-tarcisio-e-publicada-1797518754437_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23f3ca17267a488049a5f0",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/intervencao-nas-linhas-8-e-9-em-sp-prometida-por-tarcisio-e-publicada.ghtm",
+   "perfis": [
+    "Política",
+    "UOL SP",
+    "Notícias"
+   ],
+   "comentariosId": "21131083",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23edfa34b66593d3d10b22",
+   "tipo": "video",
+   "titulo": "Queria saber se o prefeito de SP, Ricardo Nunes, mora em Nárnia, diz Leonardo Sakamoto",
+   "publicado": "2026-12-17T14:13:14.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433615.jpg"
+   ],
+   "videoId": "17433615",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23edfa34b66593d3d10b22",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21131011",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23ec2713203f5e04146c2d",
+   "tipo": "video",
+   "titulo": "Estação Tamanduateí fica superlotada após falha na Linha 2-Verde do Metrô em SP",
+   "publicado": "2026-12-17T14:05:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433612.jpg"
+   ],
+   "videoId": "17433612",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23ec2713203f5e04146c2d",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23ec08f9adc370d13188bc",
+   "tipo": "video",
+   "titulo": "La Peña - A Praça é Nossa: Carlos Alberto não se aposentou, foi aposentado",
+   "publicado": "2026-12-17T14:04:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433614.jpg"
+   ],
+   "videoId": "17433614",
+   "duracao": "2:57",
+   "url": "https://www.uol.com.br/flash?c=6b23ec08f9adc370d13188bc",
+   "materia": null,
+   "perfis": [
+    "Helio de la Peña"
+   ],
+   "comentariosId": "21131008",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23e5d534b665a52ad10b12",
+   "tipo": "carousel",
+   "titulo": "Governo anuncia Elias Rosa para ministro da Defesa no 4º mandato de Lula",
+   "publicado": "2026-12-17T13:38:29.000Z",
+   "legenda": "O governo anunciou Márcio Elias Rosa como futuro ministro da Defesa no 4º mandato de Lula. O presidente confirmou nesta quinta-feira (17) que ele vai assumir a pasta a partir de 2027.\nAliado do vice Geraldo Alckmin (PSB), Elias Rosa comanda hoje o Ministério do Desenvolvimento e vai substituir José Múcio, nome de confiança de Lula que já tinha dito que deixaria o cargo.\nCom carreira no Ministério Público, ele foi procurador-geral de Justiça e secretário de Justiça de Alckmin em São Paulo. Na Defesa, vai poder indicar nomes pro comando da Marinha, Exército e Aeronáutica.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/46/2026/12/17/capa-1797514679818_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/17/1-1797514679880_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f6/2026/12/17/2-1797514679717_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23e5d534b665a52ad10b12",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-oficializa-elias-rosa-como-novo-ministro-da-defesa-no-quarto-mandato.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23e11734b6652004d10b0e",
+   "tipo": "carousel",
+   "titulo": "Rodízio é mantido em São Paulo um dia após caos causado pela chuva",
+   "publicado": "2026-12-17T13:18:15.000Z",
+   "legenda": "O rodízio de veículos está mantido em São Paulo, um dia depois do caos no trânsito causado pela chuva na cidade.\nNo centro expandido, carros com placas de final 7 e 8 não podem circular das 7h às 10h e, à tarde, das 17h às 20h. Na véspera, a medida chegou a ser suspensa por causa de alagamentos.\nSegundo dados da prefeitura, não há registro de pontos de alagamento ativos. São Miguel é a única área apontada como em iminência de transbordamento. Ontem, a cidade passou de mil km de congestionamento e o Tietê transbordou, bloqueando parte da Marginal.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/46/2026/12/17/capa-1797513502145_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f5/2026/12/17/1-1797513483184_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/44/2026/12/17/2-1797513484173_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/42/2026/12/17/3-1797513502081_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23e11734b6652004d10b0e",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/rodizio-sao-paulo-cet.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21130887",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23e08b17267a083c49a5cd",
+   "tipo": "video",
+   "titulo": "Cheio de Graxa: as alegrias e perrengues de ter um Renault Kwid",
+   "publicado": "2026-12-17T13:15:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433599.jpg"
+   ],
+   "videoId": "17433599",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23e08b17267a083c49a5cd",
+   "materia": null,
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21130922",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23dd2117267a21de49a5c8",
+   "tipo": "video",
+   "titulo": "Senador do PL critica Lei Rouanet e chama incentivos à cultura de 'mamatório' no Senado",
+   "publicado": "2026-12-17T13:01:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433594.jpg"
+   ],
+   "videoId": "17433594",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23dd2117267a21de49a5c8",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21130937",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23dce234b6655968d10b02",
+   "tipo": "video",
+   "titulo": "Estação Vila Prudente registra superlotação após problema no Metrô de SP",
+   "publicado": "2026-12-17T13:00:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433591.jpg"
+   ],
+   "videoId": "17433591",
+   "duracao": "0:32",
+   "url": "https://www.uol.com.br/flash?c=6b23dce234b6655968d10b02",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": "21130850",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23c72b415fd33822728d12",
+   "tipo": "video",
+   "titulo": "Vídeo: moradores improvisam bote para resgatar pessoas durante enchente em SP",
+   "publicado": "2026-12-17T11:27:39.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433572.jpg"
+   ],
+   "videoId": "17433572",
+   "duracao": "0:52",
+   "url": "https://www.uol.com.br/flash?c=6b23c72b415fd33822728d12",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano",
+    "Clima"
+   ],
+   "comentariosId": "21130650",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23c65f34b6650985d10aea",
+   "tipo": "carousel",
+   "titulo": "Briga em festa do PL provoca acidente, e deputada vai parar no hospital",
+   "publicado": "2026-12-17T11:24:15.000Z",
+   "legenda": "Uma briga durante uma festa do PL, em Brasília, terminou com a deputada Bia Kicis no hospital, depois de um acidente no meio da confusão.\nO episódio envolveu o deputado Gustavo Gayer e o senador Wilder de Morais, que discutiam no evento.\nDurante a discussão, Gayer jogou uma taça de vinho contra Wilder. Ao tentar desviar do copo, Bia se desequilibrou e caiu.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/5e/2026/12/17/briga-em-festa-do-pl-provoca-acidente-e-deputada-vai-parar-no-hospital-1797506628250_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/12/17/briga-em-festa-do-pl-provoca-acidente-e-deputada-vai-parar-no-hospital-1797506628280_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23c65f34b6650985d10aea",
+   "materia": "https://noticias.uol.com.br/colunas/leticia-casado/2026/12/17/briga-festa-pl-gayer-wilder-bia.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23c610415fd39ab1728d09",
+   "tipo": "carousel",
+   "titulo": "PIB da Argentina recua 1,6% e confirma recessão técnica no governo Milei",
+   "publicado": "2026-12-17T11:22:56.000Z",
+   "legenda": "O PIB da Argentina recuou 1,6% no terceiro trimestre, na comparação anual, e confirmou uma recessão técnica durante o governo Javier Milei.\nSegundo as informações divulgadas, a economia entrou em recessão técnica depois de o PIB cair pelo segundo trimestre consecutivo, com queda puxada por investimentos e exportações.\nO resultado aumenta as incertezas sobre a economia do governo Milei às vésperas das eleições de 2027. Apesar da recessão, a inflação desacelerou pra 1,5% em novembro, e o FMI projeta crescimento de 1% em 2026.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/12/17/pib-da-argentina-recua-1-6-e-confirma-recessao-tecnica-no-governo-milei-1797506557186_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3f/2026/12/17/pib-da-argentina-recua-1-6-e-confirma-recessao-tecnica-no-governo-milei-1797506557247_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/17/pib-da-argentina-recua-1-6-e-confirma-recessao-tecnica-no-governo-milei-1797506557214_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23c610415fd39ab1728d09",
+   "materia": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/16/argentina-confirma-recessao-tecnica-com-queda-de-exportacoes-e-investimentos-no-3-tri.htm",
+   "perfis": [
+    "Mundo",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b238fdf17267ae91c49a565",
+   "tipo": "video",
+   "titulo": "Brasil vive ambiente próximo da estagflação, avalia Kupfer",
+   "publicado": "2026-12-17T07:31:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433566.jpg"
+   ],
+   "videoId": "17433566",
+   "duracao": "2:25",
+   "url": "https://www.uol.com.br/flash?c=6b238fdf17267ae91c49a565",
+   "materia": null,
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21130979",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
    "id": "6b2369fc3f416383698d6ff5",
    "tipo": "carousel",
    "titulo": "Bank Artit e o fim de Fool in Love: Aos 36 anos, o ator fez seu primeiro BL e virou fenômeno",
-   "publicado": null,
-   "legenda": "",
+   "publicado": "2026-12-17T04:50:04.000Z",
+   "legenda": "Bank Artit vive um novo momento na carreira com o fim de 'Fool in Love': aos 36 anos, o ator fez seu primeiro BL e virou fenômeno.\nA série terminou no domingo (13) como a produção tailandesa mais vista do iQIYI em 2026 no mundo todo. Em Bangkok, a exibição do último episódio com o elenco vendeu 5 mil ingressos.\nCom 20 episódios, a história é baseada no romance chinês de Shui Qiancheng e vem com alerta: é um dark romance, “cheio de gatilhos”. Na trama, Bank Artit é Ing e Copter Nuntapong interpreta Yok.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/12/17/bank-artir-e-fool-in-love-1-1797482896431_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/34/2026/12/17/bank-artir-e-fool-in-love-2-1797482896476_v2_1080x1350.png",
@@ -34,8 +447,8 @@
    "id": "6b2345013f416367968d6fd9",
    "tipo": "carousel",
    "titulo": "Marina Ruy Barbosa nega rumores de envolvimento com Janones: 'Romance nenhum'",
-   "publicado": null,
-   "legenda": "",
+   "publicado": "2026-12-17T02:12:17.000Z",
+   "legenda": "Marina Ruy Barbosa negou rumores de um possível envolvimento com o deputado federal André Janones (Rede-MG) e disse que não existe “romance nenhum”.\n“Não tem romance nenhum na minha vida. O que Janones quis dizer é que não nos conhecíamos pessoalmente e, por isso, nem ele tem propriedade para falar sobre mim, nem eu sobre ele”, afirmou a atriz.\nJanones também comentou o assunto e disse: “É lamentável que, ainda hoje, um homem não possa defender uma mulher, admirar sua trajetória ou se solidarizar com ela sem que esses gestos sejam imediatamente associados a algum interesse amoroso”.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/3b/2026/12/17/marina-ruy-barbosa-e-janones-1797475181868_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/86/2026/12/17/marina-ruy-barbosa-1797475171185_v2_1080x1350.png",
@@ -56,32 +469,11 @@
    "coletado": "2026-12-17T08:51:00.788Z"
   },
   {
-   "id": "6b233ede415fd3b54c728c6b",
-   "tipo": "video",
-   "titulo": "Samuel Lino, do Flamengo, é eleito o melhor jogador de 2026 no Pesquisão UOL",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17433549.jpg"
-   ],
-   "videoId": "17433549",
-   "duracao": "2:07",
-   "url": "https://www.uol.com.br/flash?c=6b233ede415fd3b54c728c6b",
-   "materia": null,
-   "perfis": [
-    "Flamengo",
-    "Futebol",
-    "Esporte"
-   ],
-   "comentariosId": "21130416",
-   "coletado": "2026-12-17T08:51:00.788Z"
-  },
-  {
    "id": "6b23407c415fd3329d728c75",
    "tipo": "carousel",
    "titulo": "Empresas deixam organização da apresentação de Shakira em SC; show pode ser cancelado",
    "publicado": "2026-12-17T01:53:00.000Z",
-   "legenda": "",
+   "legenda": "O show de Shakira previsto pro Réveillon em Balneário Camboriú (SC) entrou em crise depois que as empresas DMDL e KALOR anunciaram que estão deixando a produção do evento.\nAs duas alegam que a parceira LEG não cumpriu aportes financeiros e citam falta de transparência em orçamentos e contratações. Elas dizem que não vão fazer novos investimentos nem assumir outros compromissos.\nA Prefeitura informou que abriu um procedimento pra apurar responsabilidades e avaliar sanções contra a DMDL, que tinha autorização pra usar a faixa de areia. O município estuda multa de quase R$ 1,9 milhão e reter cerca de R$ 6,3 milhões dos fogos.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/17/1-1797472377786_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/33/2026/12/17/2-1797472377823_v2_1080x1350.png",
@@ -103,6 +495,27 @@
    ],
    "comentariosId": "21130325",
    "coletado": "2026-12-17T02:33:49.640Z"
+  },
+  {
+   "id": "6b233ede415fd3b54c728c6b",
+   "tipo": "video",
+   "titulo": "Samuel Lino, do Flamengo, é eleito o melhor jogador de 2026 no Pesquisão UOL",
+   "publicado": "2026-12-17T01:46:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433549.jpg"
+   ],
+   "videoId": "17433549",
+   "duracao": "2:07",
+   "url": "https://www.uol.com.br/flash?c=6b233ede415fd3b54c728c6b",
+   "materia": null,
+   "perfis": [
+    "Flamengo",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21130416",
+   "coletado": "2026-12-17T08:51:00.788Z"
   },
   {
    "id": "6b233df634b6653cecd10a57",
@@ -223,6 +636,26 @@
    "coletado": "2026-12-17T02:33:49.640Z"
   },
   {
+   "id": "6b23db95415fd37a47728d29",
+   "tipo": "carousel",
+   "titulo": "Flamengo: 'Suspensão de Jorginho não muda em nada a temporada da equipe', diz Julio Gomes",
+   "publicado": "2026-12-17T00:54:45.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23db95415fd37a47728d29",
+   "materia": null,
+   "perfis": [
+    "UOL News Esporte",
+    "Futebol",
+    "Flamengo",
+    "Notícias"
+   ],
+   "comentariosId": "21130844",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
    "id": "6b2332cc34b6651990d10a43",
    "tipo": "carousel",
    "titulo": "El Niño: Governo inaugura centro meteorológico e prevê 220 estações em 2027",
@@ -245,6 +678,26 @@
    "coletado": "2026-12-17T02:33:49.640Z"
   },
   {
+   "id": "6b23d94a3f4163fac98d7082",
+   "tipo": "video",
+   "titulo": "Deputado do PL ironiza fala de deputada sobre bancada cristã e sugere 'bancada dos brancos'",
+   "publicado": "2026-12-17T00:44:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433586.jpg"
+   ],
+   "videoId": "17433586",
+   "duracao": "2:49",
+   "url": "https://www.uol.com.br/flash?c=6b23d94a3f4163fac98d7082",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21130822",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
    "id": "6b232d8a415fd3102e728c47",
    "tipo": "carousel",
    "titulo": "Chuva em SP fecha marginal Tietê, suspende rodízio e afeta transportes; veja vídeos",
@@ -261,6 +714,69 @@
    ],
    "comentariosId": "21130247",
    "coletado": "2026-12-17T02:33:49.640Z"
+  },
+  {
+   "id": "6b23d593415fd30ac5728d21",
+   "tipo": "video",
+   "titulo": "Vereadores batem boca por uso de gravata em dia de caos pela chuva em São Paulo; vídeo",
+   "publicado": "2026-12-17T00:29:07.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433585.jpg"
+   ],
+   "videoId": "17433585",
+   "duracao": "1:33",
+   "url": "https://www.uol.com.br/flash?c=6b23d593415fd30ac5728d21",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": "21130808",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23d51617267ab7f049a5ba",
+   "tipo": "video",
+   "titulo": "Vídeo: Marginal Tietê vira 'mar' de água suja após rio transbordar durante chuva intensa em SP",
+   "publicado": "2026-12-17T00:27:02.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433574.jpg"
+   ],
+   "videoId": "17433574",
+   "duracao": "1:10",
+   "url": "https://www.uol.com.br/flash?c=6b23d51617267ab7f049a5ba",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano",
+    "Clima"
+   ],
+   "comentariosId": "21130797",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b23d344c8e22813ebf73d50",
+   "tipo": "carousel",
+   "titulo": "Festa do Republicanos expõe mal-estar com Tarcísio: 'Só olha para o umbigo'",
+   "publicado": "2026-12-17T00:19:16.000Z",
+   "legenda": "Tarcísio de Freitas (Republicanos) foi alvo de críticas na confraternização de fim de ano do partido, em Brasília, e o episódio expôs mal-estar interno com o governador de São Paulo.\nSegundo a colunista Marcela Mattos, a ausência de Tarcísio no evento virou motivo de ataques, com ele sendo chamado de “egoísta” e acusado de “só olhar pro próprio umbigo”.\nAs críticas vieram depois de o governador se posicionar contra a entrada do Republicanos no governo Lula, o que aumentou a tensão entre alas da legenda sobre o rumo político do partido.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/17/festa-do-republicanos-expoe-mal-estar-com-tarcisio-so-olha-para-o-umbigo-1797510106781_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9b/2026/12/17/festa-do-republicanos-expoe-mal-estar-com-tarcisio-so-olha-para-o-umbigo-1797518181328_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b23d344c8e22813ebf73d50",
+   "materia": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/17/festa-do-republicanos-expoe-mal-estar-com-tarcisio-so-olha-para-o-umbigo.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21131059",
+   "coletado": "2026-12-17T15:29:11.982Z"
   },
   {
    "id": "6b23262917267a27fb49a4ce",
@@ -349,7 +865,7 @@
    "tipo": "carousel",
    "titulo": "A pedido de Fachin, Nunes Marques pauta caso Dallagnol para quinta no TSE",
    "publicado": "2026-12-16T23:09:35.000Z",
-   "legenda": "",
+   "legenda": "O presidente do TSE, Kassio Nunes Marques, marcou pra quinta (17) o julgamento sobre a validade do registro de candidatura do senador eleito Deltan Dallagnol, a pedido de Edson Fachin.\nSegundo o card, Fachin defendeu que a análise sobre elegibilidade e inelegibilidade seja concluída pelo colegiado do TSE, com decisão tomada em plenário.\nA controvérsia ganhou força nesta quarta (16), com decisões opostas no STF sobre a diplomação: Flávio Dino suspendeu até o TSE julgar, mas Luiz Fux derrubou a medida.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/7a/2026/12/16/a-pedido-de-fachin-nunes-marques-pauta-caso-dallagnol-para-quinta-no-tse-1797462742380_v2_1080x1350.jpg",
     "https://conteudo.imguol.com.br/c/flash/geral/79/2026/12/16/a-pedido-de-fachin-nunes-marques-pauta-caso-dallagnol-para-quinta-no-tse-1797462688186_v2_1080x1350.jpg",
@@ -525,6 +1041,23 @@
    "coletado": "2026-12-17T02:33:49.640Z"
   },
   {
+   "id": "6b230f103f416354418d6f6d",
+   "tipo": "video",
+   "titulo": "Se o cara chega com flores, puxa a cadeira e ainda beija bem, não dá medo de ser golpe?",
+   "publicado": "2026-12-16T22:22:08.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433487.jpg"
+   ],
+   "videoId": "17433487",
+   "duracao": "1:29",
+   "url": "https://www.uol.com.br/flash?c=6b230f103f416354418d6f6d",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21131128",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
    "id": "6b230dfe17267a55fd49a4a4",
    "tipo": "video",
    "titulo": "Chuva intensa deixa ruas e avenidas alagadas na zona norte de SP",
@@ -665,6 +1198,29 @@
    "coletado": "2026-12-16T22:16:17.098Z"
   },
   {
+   "id": "6b2306f817267a28d349a489",
+   "tipo": "carousel",
+   "titulo": "Protagonistas de ?Diários de uma Apotecária? são capa da revista CanCam no Japão",
+   "publicado": "2026-12-16T21:47:36.000Z",
+   "legenda": "Maomao e Jinshi, protagonistas de 'Diários de uma Apotecária', são destaque na capa da revista de moda japonesa CanCam, em uma edição especial no Japão.\nA ilustração comemora a chegada do filme 'Diários de uma Apotecária: O Tesouro da Falecida Dama' aos cinemas japoneses, com arte feita pra edição de fevereiro de 2027.\nA edição especial vem com um calendário perpétuo de 31 páginas com cenas dos dois e uma matéria sobre o sucesso da obra. A revista chega às bancas no Japão em 23 de dezembro.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/16/protagonistas-de-diarios-de-uma-apotecaria-sao-capa-da-revista-cancam-no-japao-1797457649762_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/16/protagonistas-de-diarios-de-uma-apotecaria-sao-capa-da-revista-cancam-no-japao-1797457649367_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d6/2026/12/16/protagonistas-de-diarios-de-uma-apotecaria-sao-capa-da-revista-cancam-no-japao-1797457651098_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9b/2026/12/16/protagonistas-de-diarios-de-uma-apotecaria-sao-capa-da-revista-cancam-no-japao-1797457652295_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/71/2026/12/16/protagonistas-de-diarios-de-uma-apotecaria-sao-capa-da-revista-cancam-no-japao-1797457649779_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2306f817267a28d349a489",
+   "materia": null,
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
    "id": "6b23052b34b665b70cd109bd",
    "tipo": "video",
    "titulo": "Tarcísio 'forçou' Marcos Pereira a negar cargo de ministro no Lula 4 ao dar recado público | Bilenky",
@@ -684,6 +1240,27 @@
    ],
    "comentariosId": "21129964",
    "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b230444c8e22804a3f73d4b",
+   "tipo": "video",
+   "titulo": "Raio-X do rolê: Tali Sessions leva música negra pro conforto de uma sala de estar em SP",
+   "publicado": "2026-12-16T21:36:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433455.jpg"
+   ],
+   "videoId": "17433455",
+   "duracao": "2:59",
+   "url": "https://www.uol.com.br/flash?c=6b230444c8e22804a3f73d4b",
+   "materia": null,
+   "perfis": [
+    "UOL SP",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21130409",
+   "coletado": "2026-12-17T15:29:11.982Z"
   },
   {
    "id": "721bee4fb2eede17d74740d16e33a12420261216",
@@ -767,6 +1344,46 @@
    ],
    "comentariosId": "21129931",
    "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22ff1517267a508a49a474",
+   "tipo": "video",
+   "titulo": "Persuasão ou manipulação?",
+   "publicado": "2026-12-16T21:13:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433445.jpg"
+   ],
+   "videoId": "17433445",
+   "duracao": "1:54",
+   "url": "https://www.uol.com.br/flash?c=6b22ff1517267a508a49a474",
+   "materia": null,
+   "perfis": [
+    "Pollyana Felix"
+   ],
+   "comentariosId": "21130398",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b22fe9013203f793c146c1e",
+   "tipo": "video",
+   "titulo": "Primeira adversária do Brasil na Copa, Nova Zelândia nunca passou da fase de grupos",
+   "publicado": "2026-12-16T21:11:44.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433438.jpg"
+   ],
+   "videoId": "17433438",
+   "duracao": "2:08",
+   "url": "https://www.uol.com.br/flash?c=6b22fe9013203f793c146c1e",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21130417",
+   "coletado": "2026-12-17T15:29:11.982Z"
   },
   {
    "id": "6b22fde6458023f31f85f9d9",
@@ -936,6 +1553,45 @@
    "coletado": "2026-12-16T22:16:17.098Z"
   },
   {
+   "id": "6b22f912415fd36dec728bbe",
+   "tipo": "video",
+   "titulo": "O Polêmico final de 'Gintama'",
+   "publicado": "2026-12-16T20:48:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433428.jpg"
+   ],
+   "videoId": "17433428",
+   "duracao": "2:05",
+   "url": "https://www.uol.com.br/flash?c=6b22f912415fd36dec728bbe",
+   "materia": null,
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21130419",
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
+   "id": "6b22f8b734b6657448d10980",
+   "tipo": "video",
+   "titulo": "E se Nathan Fielder, de 'Tudo Pode Ser Visto', dirigisse o documentário de Suzane?",
+   "publicado": "2026-12-16T20:46:47.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433425.jpg"
+   ],
+   "videoId": "17433425",
+   "duracao": "2:58",
+   "url": "https://www.uol.com.br/flash?c=6b22f8b734b6657448d10980",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-17T15:29:11.982Z"
+  },
+  {
    "id": "6b22f66b17267a7f8649a453",
    "tipo": "video",
    "titulo": "Em despedida, secretário-geral da ONU cita Tancredo Neves e fala em 'paciência' para sucessor",
@@ -954,6 +1610,25 @@
    ],
    "comentariosId": "21129814",
    "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22efe013203f7c6c146c1a",
+   "tipo": "video",
+   "titulo": "Tente dizer quem você é sem mencionar nada sobre trabalho. Difícil, né?",
+   "publicado": "2026-12-16T20:09:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433421.jpg"
+   ],
+   "videoId": "17433421",
+   "duracao": "1:44",
+   "url": "https://www.uol.com.br/flash?c=6b22efe013203f7c6c146c1a",
+   "materia": null,
+   "perfis": [
+    "Vida"
+   ],
+   "comentariosId": "21130400",
+   "coletado": "2026-12-17T15:29:11.982Z"
   },
   {
    "id": "6b22e9cc3f4163bc608d6ef3",
@@ -1082,6 +1757,7 @@
    "url": "https://www.uol.com.br/flash?c=6b22e09317267a48d949a425",
    "materia": null,
    "perfis": [
+    "Flavia Guerra",
     "Filmes e Séries",
     "Splash"
    ],
@@ -1631,6 +2307,36 @@
    ],
    "comentariosId": null,
    "coletado": "2026-12-16T22:16:17.098Z"
+  },
+  {
+   "id": "6b22a0c0c8e228024bf73d3b",
+   "tipo": "carousel",
+   "titulo": "Os 10 principais carros lançados no Brasil em 2026",
+   "publicado": "2026-12-16T14:31:28.000Z",
+   "legenda": "O Brasil teve um ano aquecido na indústria automotiva, com cerca de 100 lançamentos e oito marcas estreando no país. Uma seleção reúne dez modelos que se destacaram entre os principais de 2026.\nEntre os destaques, o GWM Haval H6 Flex disparou depois de ganhar sistema flex em junho, e o BYD Atto 2 DM-i cresceu com o novo conjunto híbrido plug-in flex e o embalo da fábrica de Camaçari (BA).\nTambém entram na lista o Geely EX2 nacional, feito na fábrica da Renault em São José dos Pinhais (PR), e o MG4 Urban, montado em Horizonte (CE). No alto luxo, o BMW iX3 liderou autonomia no Inmetro, com 570 km.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431816874_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431831506_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/20/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431865736_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431879960_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/21/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431907675_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4c/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431919247_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431930644_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/04/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431942081_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/05/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431953179_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/01/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431970266_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a6/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431981004_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/16/os-10-principais-carros-lancados-no-brasil-em-2026-1797431993482_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22a0c0c8e228024bf73d3b",
+   "materia": null,
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21130399",
+   "coletado": "2026-12-17T15:29:11.982Z"
   },
   {
    "id": "6b22a0ac415fd33ce7728b0a",
