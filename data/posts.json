@@ -1,11 +1,522 @@
 {
  "posts": [
   {
+   "id": "6b246b3a3f4163d9298d723d",
+   "tipo": "video",
+   "titulo": "Chuva em SP: Cemaden emite alerta de deslizamento para pelo menos 14 cidades",
+   "publicado": "2026-12-17T23:07:38.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433788.jpg"
+   ],
+   "videoId": "17433788",
+   "duracao": "2:02",
+   "url": "https://www.uol.com.br/flash?c=6b246b3a3f4163d9298d723d",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21132188",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b246a5217267a933349a7b4",
+   "tipo": "video",
+   "titulo": "Deltan Dallagnol tem diplomação suspensa e diz para ministro do TSE 'respeitar os votos do Paraná'",
+   "publicado": "2026-12-17T23:03:46.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433787.jpg"
+   ],
+   "videoId": "17433787",
+   "duracao": "1:21",
+   "url": "https://www.uol.com.br/flash?c=6b246a5217267a933349a7b4",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21132180",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b2467fb34b6656ffcd10cda",
+   "tipo": "video",
+   "titulo": "'Militares definem tripé de expectativas para novo ministro da Defesa', diz Charleaux",
+   "publicado": "2026-12-17T22:53:47.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433786.jpg"
+   ],
+   "videoId": "17433786",
+   "duracao": "2:31",
+   "url": "https://www.uol.com.br/flash?c=6b2467fb34b6656ffcd10cda",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21132166",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b2467b3415fd31406728ed6",
+   "tipo": "video",
+   "titulo": "Supremo está se perdendo num autocanibalismo apocalíptico, diz Charleaux",
+   "publicado": "2026-12-17T22:52:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433785.jpg"
+   ],
+   "videoId": "17433785",
+   "duracao": "2:48",
+   "url": "https://www.uol.com.br/flash?c=6b2467b3415fd31406728ed6",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21132165",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b24668a415fd3540c728ed1",
+   "tipo": "carousel",
+   "titulo": "TSE suspende diplomação de Dallagnol, e Dino dá 24h para explicações",
+   "publicado": "2026-12-17T22:47:38.000Z",
+   "legenda": "O TSE suspendeu a diplomação de Deltan Dallagnol como senador, depois de ele ter sido diplomado pelo TRE na manhã desta quinta (17).\nA decisão foi do ministro Floriano de Azevedo Marques. No STF, Flávio Dino deu 24h pro TRE-PR explicar por que Dallagnol foi diplomado mesmo após ser considerado inelegível pela 3ª vez.\nA disputa começou em 2023, quando o TSE cassou por unanimidade o mandato de Dallagnol e entendeu que ele tentou driblar a Lei da Ficha Limpa. Em 2026, o TRE-PR autorizou novo registro ao Senado.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/12/17/tse-suspende-diplomacao-de-dallagnol-e-dino-da-24-h-para-explicacoes-1797547643755_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8b/2026/12/17/tse-suspende-diplomacao-de-dallagnol-e-dino-da-24-h-para-explicacoes-1797547643482_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/81/2026/12/17/tse-suspende-diplomacao-de-dallagnol-e-dino-da-24-h-para-explicacoes-1797547643487_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/17/tse-suspende-diplomacao-de-dallagnol-e-dino-da-24-h-para-explicacoes-1797547644481_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/17/tse-suspende-diplomacao-de-dallagnol-e-dino-da-24-h-para-explicacoes-1797547644680_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b24668a415fd3540c728ed1",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/dino-da-24-horas-para-tre-explicar-diplomacao-de-deltan.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21132147",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b2465c134b6652b98d10ccf",
+   "tipo": "video",
+   "titulo": "Tatá explica por que Brigitte não é mais stalker em novela e cita feminicídio: 'Não é o momento'",
+   "publicado": "2026-12-17T22:44:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433783.jpg"
+   ],
+   "videoId": "17433783",
+   "duracao": "0:59",
+   "url": "https://www.uol.com.br/flash?c=6b2465c134b6652b98d10ccf",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": "21132140",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b2461bf13203f57cc146c44",
+   "tipo": "carousel",
+   "titulo": "Homem arrastado por correnteza em Cajamar (SP) consegue se salvar sozinho",
+   "publicado": "2026-12-17T22:27:11.000Z",
+   "legenda": "Um homem arrastado pela correnteza em Cajamar (SP) conseguiu se salvar sozinho, depois de cair no Ribeirão dos Cristais, na Estrada do Limoeiro, no bairro Gato Preto.\nInicialmente, equipes do Corpo de Bombeiros e da Defesa Civil municipal foram mobilizadas pra fazer buscas por Luan Machado de Souza na região, depois do registro de que ele tinha sido levado pela força da água.\nSegundo familiares, apesar da correnteza, Luan conseguiu sair do córrego sem ajuda. A Defesa Civil informou pontos de alagamento em Jordanésia e Polvilho, com vias parcialmente obstruídas.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/17/homem-arrastado-por-correnteza-em-cajamar-sp-consegue-se-salvar-sozinho-1-1797546548263_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/05/2026/12/17/homem-arrastado-por-correnteza-em-cajamar-sp-consegue-se-salvar-sozinho-2-1797546486531_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/99/2026/12/17/homem-arrastado-por-correnteza-em-cajamar-sp-consegue-se-salvar-sozinho-3-1797546486957_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2461bf13203f57cc146c44",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/homem-arrastado-por-correnteza-em-cajamar-sp-consegue-se-salvar.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21132114",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b24616534b665b491d10cb8",
+   "tipo": "video",
+   "titulo": "Kassio e Mendonça infernizam vida do STF e do país com caso Deltan, diz Kotscho",
+   "publicado": "2026-12-17T22:25:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433780.jpg"
+   ],
+   "videoId": "17433780",
+   "duracao": "2:53",
+   "url": "https://www.uol.com.br/flash?c=6b24616534b665b491d10cb8",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21132113",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b245b8c3f416395468d7208",
+   "tipo": "video",
+   "titulo": "Maraisa ganha despedida de solteira surpresa de Maiara com Naiara Azevedo e amigas",
+   "publicado": "2026-12-17T22:00:44.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433773.jpg"
+   ],
+   "videoId": "17433773",
+   "duracao": "1:41",
+   "url": "https://www.uol.com.br/flash?c=6b245b8c3f416395468d7208",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21132068",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b2454e13f41634db28d71f5",
+   "tipo": "video",
+   "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar",
+   "publicado": "2026-12-17T21:32:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433769.jpg"
+   ],
+   "videoId": "17433769",
+   "duracao": "1:11",
+   "url": "https://www.uol.com.br/flash?c=6b2454e13f41634db28d71f5",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21131992",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "59cdb41bf12ed18b7b501595aa319320261217",
+   "tipo": "carousel",
+   "titulo": "Dólar tem queda de 1,72% e vai a R$ 5,677; Bovespa sobe 0,87% e fecha com 165.026 pontos em 17/12/2026",
+   "publicado": "2026-12-17T21:30:53.000Z",
+   "legenda": "O dólar comercial caiu 1,72% e fechou a R$ 5,677 nesta quarta (17/12), enquanto o Ibovespa subiu 0,87% e terminou o dia aos 165.026 pontos.\nNo câmbio, o dólar turismo recuou 1,19% e foi a R$ 5,925. Já o euro teve queda de 1,14% e fechou cotado a R$ 6,09.\nEntre as maiores altas do dia no Ibovespa, Braskem (BRKM5) subiu 7,98% e Direc Eng ON (DIRR3) avançou 6,44%. Na ponta negativa, BHIA3 caiu 5,88% e VIVA3 recuou 3,60%.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/5a/2026/12/17/cotacoes---capa-17-12-2026-1797543010576_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/56/2026/12/17/cotacoes---dolar-comercial-e-turismo-17-12-2026-1797543013754_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/44/2026/12/17/cotacoes---ibovespa-17-12-2026-1797543015962_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e3/2026/12/17/cotacoes---euro-17-12-2026-1797543019008_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e9/2026/12/17/cotacoes---top-5-que-mais-subiram-na-bolsa-17-12-2026-1797543021563_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/c1/2026/12/17/cotacoes---top-5-que-mais-cairam-na-bolsa-17-12-2026-1797543024852_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=59cdb41bf12ed18b7b501595aa319320261217",
+   "materia": "https://economia.uol.com.br/cotacoes/",
+   "perfis": [],
+   "comentariosId": "21131975",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b2450c0415fd335f0728e97",
+   "tipo": "video",
+   "titulo": "Exclusivo: Após 20 anos longe dos palcos, Marcus Menna retoma carreira ao som  do clássico 'Carla'",
+   "publicado": "2026-12-17T21:14:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433767.jpg"
+   ],
+   "videoId": "17433767",
+   "duracao": "0:34",
+   "url": "https://www.uol.com.br/flash?c=6b2450c0415fd335f0728e97",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash",
+    "Toca"
+   ],
+   "comentariosId": "21131949",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b24501534b6659109d10c91",
+   "tipo": "carousel",
+   "titulo": "RJ: Mulher que deixou influencer por 3 h em câmara de bronzeamento é presa",
+   "publicado": "2026-12-17T21:11:49.000Z",
+   "legenda": "A dona de uma clínica de bronzeamento artificial em Rio das Ostras, no litoral norte do RJ, foi presa em flagrante nesta quinta (17), suspeita de furto de energia elétrica.\nO local é investigado depois que a influenciadora digital Vanessa Pereira dos Santos sofreu queimaduras em várias partes do corpo durante um procedimento estético.\nTécnicos da concessionária acharam uma ligação irregular que abastecia a clínica, e a Polícia Civil diz que a apuração sobre as queimaduras continua. Câmaras com radiação UV pra estética são proibidas no Brasil desde 2009, por determinação da Anvisa.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a6/2026/12/17/rj-mulher-que-deixou-influencer-por-3-h-em-camara-de-bronzeamento-e-presa-1-1797541912192_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/95/2026/12/17/rj-mulher-que-deixou-influencer-por-3-h-em-camara-de-bronzeamento-e-presa-2-1797541912254_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3e/2026/12/17/rj-mulher-que-deixou-influencer-por-3-h-em-camara-de-bronzeamento-e-presa-3-1797541912374_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7a/2026/12/17/rj-mulher-que-deixou-influencer-por-3-h-em-camara-de-bronzeamento-e-presa-4-1797541912828_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b24501534b6659109d10c91",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/mulher-que-deixou-influencer-por-3h-em-camera-de-bronzeamento-e-presa-no-rj.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21131936",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b244f2a17267a4f4749a761",
+   "tipo": "carousel",
+   "titulo": "Quanto tempo os atacantes brasileiros demoram para marcar na temporada? Veja comparativo",
+   "publicado": "2026-12-17T21:07:54.000Z",
+   "legenda": "Gabriel Jesus tem média de 1 gol a cada 63 minutos na temporada, e o comparativo mostra quanto tempo outros atacantes brasileiros levam pra balançar as redes.\nEntre os nomes listados, Raphinha aparece com 1 gol a cada 55 minutos, enquanto Vinícius Júnior tem 1 a cada 337. João Pedro marca a cada 108 minutos, e Igor Thiago, a cada 227.\nO levantamento também traz Rayan (1 a cada 263 minutos) e Martinelli (1 a cada 113), além de Estêvão (1 a cada 209) e Pedro (1 a cada 137). Matheus Cunha tem 1 a cada 200, e Endrick, 1 a cada 171.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/78/2026/12/17/uol-esporte-1797537119046_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/17/uol-esporte-1797537047482_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/6f/2026/12/17/uol-esporte-1797537047634_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/17/uol-esporte-1797537047936_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/70/2026/12/17/uol-esporte-1797537051501_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/17/uol-esporte-1797537051472_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b244f2a17267a4f4749a761",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21131961",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b244ef417267a094449a75f",
+   "tipo": "video",
+   "titulo": "Gilmar reage a Fux, diz que ele faz afirmações falsas e 'desvarios'",
+   "publicado": "2026-12-17T21:07:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433766.jpg"
+   ],
+   "videoId": "17433766",
+   "duracao": "2:55",
+   "url": "https://www.uol.com.br/flash?c=6b244ef417267a094449a75f",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Política",
+    "Daniela Lima"
+   ],
+   "comentariosId": "21131927",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b244b1e34b6652c39d10c86",
+   "tipo": "video",
+   "titulo": "Filhotes de capivara são resgatados à deriva após serem levados por correnteza na Argentina",
+   "publicado": "2026-12-17T20:50:38.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433764.jpg"
+   ],
+   "videoId": "17433764",
+   "duracao": "0:48",
+   "url": "https://www.uol.com.br/flash?c=6b244b1e34b6652c39d10c86",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21131888",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b24496c415fd35e8a728e84",
+   "tipo": "video",
+   "titulo": "Deltan tenta reforçar narrativa enquanto Mendonça age no modo 'se não ganho, eu leso' | Charleaux",
+   "publicado": "2026-12-17T20:43:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433761.jpg"
+   ],
+   "videoId": "17433761",
+   "duracao": "2:58",
+   "url": "https://www.uol.com.br/flash?c=6b24496c415fd35e8a728e84",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21131868",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b2447853f416307d38d71c7",
+   "tipo": "video",
+   "titulo": "WME Awards chega aos 10 anos reforçando a importância do protagonismo feminino na música",
+   "publicado": "2026-12-17T20:35:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433759.jpg"
+   ],
+   "videoId": "17433759",
+   "duracao": "2:39",
+   "url": "https://www.uol.com.br/flash?c=6b2447853f416307d38d71c7",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21131864",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b244566415fd34dd5728e77",
+   "tipo": "video",
+   "titulo": "Nível das águas do rio Tietê sobe novamente após chuvas fortes em Salto (SP)",
+   "publicado": "2026-12-17T20:26:14.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433758.jpg"
+   ],
+   "videoId": "17433758",
+   "duracao": "0:34",
+   "url": "https://www.uol.com.br/flash?c=6b244566415fd34dd5728e77",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21131839",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b24442dc8e22859a3f73d67",
+   "tipo": "video",
+   "titulo": "Deltan está sendo instrumento útil e enviesado para disputa brutal dentro do STF, diz Daniela Lima",
+   "publicado": "2026-12-17T20:21:01.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433756.jpg"
+   ],
+   "videoId": "17433756",
+   "duracao": "2:47",
+   "url": "https://www.uol.com.br/flash?c=6b24442dc8e22859a3f73d67",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21131830",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b2442b9415fd359fb728e63",
+   "tipo": "carousel",
+   "titulo": "Mulher morre após passar mal e cair nos trilhos da linha 9-Esmeralda em SP",
+   "publicado": "2026-12-17T20:14:49.000Z",
+   "legenda": "Uma mulher morreu depois de passar mal e cair nos trilhos da Linha 9-Esmeralda, em São Paulo.\nSegundo a ViaMobilidade, a passageira, de 54 anos, passou mal na plataforma da estação Pinheiros, no sentido Varginha, e caiu na via em seguida. O trem que se aproximava foi parado antes de atingi-la.\nAgentes da concessionária tentaram fazer os primeiros socorros, e o Samu foi acionado. A equipe constatou a morte.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/17/mulher-morre-apos-passar-mal-e-cair-nos-trilhos-da-linha-9-esmeralda-em-sp-1797538424705_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/81/2026/12/17/mulher-morre-apos-passar-mal-e-cair-nos-trilhos-da-linha-9-esmeralda-em-sp-1797538424729_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/17/mulher-morre-apos-passar-mal-e-cair-nos-trilhos-da-linha-9-esmeralda-em-sp-1797538424767_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2442b9415fd359fb728e63",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/mulher-morre-apos-passar-mal-e-cair-nos-trilhos-da-linha-9-esmeralda-em-sp.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21132121",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b243fac34b6657431d10c50",
+   "tipo": "video",
+   "titulo": "Carro é atingido em cheio por trem na Tailândia; mulher fica em estado grave",
+   "publicado": "2026-12-17T20:01:48.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433749.jpg"
+   ],
+   "videoId": "17433749",
+   "duracao": "0:34",
+   "url": "https://www.uol.com.br/flash?c=6b243fac34b6657431d10c50",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21131797",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b243d4f17267a26d649a728",
+   "tipo": "carousel",
+   "titulo": "Congresso derruba veto de Trump sobre divulgação dos arquivos de Epstein",
+   "publicado": "2026-12-17T19:51:43.000Z",
+   "legenda": "O Congresso dos EUA derrubou o veto de Donald Trump a um projeto de lei que obriga o governo a divulgar mais arquivos sobre o criminoso sexual Jeffrey Epstein.\nTrump tinha barrado o texto minutos antes de ele entrar em vigor. Ele disse que a lei seria contrária à Constituição e que abrir os casos poderia prejudicar vítimas e testemunhas.\nNa Câmara, foram 415 votos a favor e cinco contra; no Senado, 98 a favor e um contrário. Trump prometeu “vetar de novo e de novo” se o projeto for reapresentado.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/71/2026/12/17/capa-1797537083910_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/85/2026/12/17/1-1797537084012_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c7/2026/12/17/2-1797537084060_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9d/2026/12/17/3-1797537085389_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f2/2026/12/17/4-1797537085584_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b243d4f17267a26d649a728",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/17/caso-epstein-camara-tem-ampla-maioria-para-reverter-veto-de-trump-a-lei.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21131770",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b243d2e3f4163f84b8d71a2",
+   "tipo": "carousel",
+   "titulo": "Quando vai parar a chuva em São Paulo? Veja previsão nos próximos dias",
+   "publicado": "2026-12-17T19:51:10.000Z",
+   "legenda": "A chuva deve continuar em São Paulo nos próximos dias, depois de provocar alagamentos, quedas de árvores e transtornos no trânsito.\nA previsão indica pancadas principalmente durante as tardes e noites, com possíveis temporais e novos pontos de alagamento na capital.\nSegundo a Defesa Civil de SP, a instabilidade deve persistir até o Natal, com chuva diária nos próximos sete dias e temperaturas que podem chegar a 32°C.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/86/2026/12/17/quando-vai-parar-a-chuva-em-sao-paulo-veja-previsao-nos-proximos-dias-1-1797537119708_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/87/2026/12/17/quando-vai-parar-a-chuva-em-sao-paulo-veja-previsao-nos-proximos-dias-2-1797537237921_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/72/2026/12/17/quando-vai-parar-a-chuva-em-sao-paulo-veja-previsao-nos-proximos-dias-3-1797537119582_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/33/2026/12/17/quando-vai-parar-a-chuva-em-sao-paulo-veja-previsao-nos-proximos-dias-4-1797537120128_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b243d2e3f4163f84b8d71a2",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/quando-vai-parar-a-chuva-em-sao-paulo-veja-previsao-nos-proximos-dias.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21131777",
+   "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
    "id": "6b243bf117267a543349a71a",
    "tipo": "carousel",
    "titulo": "Esposa de Jorginho depõe em julgamento e explica doping acidental do volante",
    "publicado": "2026-12-17T19:45:53.000Z",
-   "legenda": "A mulher de Jorginho, Catherine Harding, depôs no tribunal da Conmebol pra explicar o que a defesa chama de doping acidental do volante.\nA defesa argumentou que ele tomou um remédio dela, usado no tratamento de acne. No exame, a substância encontrada foi a canrenona, um diurético proibido pelo código mundial anti-doping.\nTrês julgadores da Conmebol consideraram que não houve culpa significativa e aplicaram, por unanimidade, uma pena de quatro meses. Jorginho fica suspenso até o meio de abril e não pode treinar no Flamengo até o meio de março.",
+   "legenda": "A mulher de Jorginho, Catherine Harding, depôs no tribunal da Conmebol pra explicar o que a defesa chama de doping acidental do volante.\nA argumentação é que ele tomou um remédio dela, usado no tratamento de acne. No exame, a substância encontrada foi a canrenona, um diurético proibido pelo código mundial antidoping.\nOs três julgadores da Conmebol disseram que não houve culpa significativa e aplicaram, por unanimidade, uma pena de quatro meses. Jorginho fica suspenso até o meio de abril e não pode treinar no Flamengo até o meio de março.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/17/uol-esporte-1797536691120_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/71/2026/12/17/uol-esporte-1797536691000_v2_1080x1350.png",
@@ -55,7 +566,7 @@
    "tipo": "carousel",
    "titulo": "Manchas de óleo surgem em praias de 3 estados do Nordeste; Ibama investiga",
    "publicado": "2026-12-17T19:37:45.000Z",
-   "legenda": "Manchas de óleo surgiram em praias de três estados do Nordeste, e o Ibama investiga a origem do material encontrado no litoral.\nO órgão confirmou registros na Paraíba, em Pernambuco e no Rio Grande do Norte. No RN, a ocorrência foi na praia do Forte, em Natal.\nEm Pernambuco, as praias de Carne de Vaca e Pontas de Pedra, em Goiana, foram afetadas. Em Pitimbu (PB), a prefeitura montou uma força-tarefa pra limpar as praias.",
+   "legenda": "Manchas de óleo apareceram em praias de três estados do Nordeste, e o Ibama abriu investigação pra apurar a origem e a extensão da poluição no litoral.\nO órgão confirmou registros na Paraíba, em Pernambuco e no Rio Grande do Norte. No RN, a ocorrência foi na praia do Forte, em Natal.\nEm Pernambuco, as praias de Carne de Vaca e Pontas de Pedra, em Goiana, foram afetadas. Em Pitimbu (PB), a prefeitura montou uma força-tarefa pra limpar as praias.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/2e/2026/12/17/manchas-de-oleo-surgem-em-praias-de-3-estados-do-nordeste-ibama-investiga-1797536222631_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/79/2026/12/17/manchas-de-oleo-surgem-em-praias-de-3-estados-do-nordeste-ibama-investiga-1797536222673_v2_1080x1350.png"
@@ -68,7 +579,7 @@
     "Cotidiano",
     "Notícias"
    ],
-   "comentariosId": null,
+   "comentariosId": "21132124",
    "coletado": "2026-12-17T19:55:32.307Z"
   },
   {
@@ -243,7 +754,7 @@
    "tipo": "carousel",
    "titulo": "Uerj apura mensagens racistas e capacitistas em grupo de alunos de direito",
    "publicado": "2026-12-17T18:30:26.000Z",
-   "legenda": "A Uerj abriu um procedimento pra apurar mensagens racistas e capacitistas trocadas em um grupo de WhatsApp de alunos da Faculdade de Direito.\nAs conversas associaram um aluno negro à criminalidade e trouxeram referências pejorativas a pessoas com deficiência. O caso também foi encaminhado ao Ministério Público do Rio de Janeiro.\nEm nota, a universidade disse que a Ouvidoria foi acionada e que a direção da faculdade instaurou um procedimento análogo ao de uma sindicância. O CALC afirma que apoia o estudante e preservou a identidade dele.",
+   "legenda": "A Uerj abriu um procedimento pra apurar mensagens racistas e capacitistas trocadas em um grupo de WhatsApp de alunos da Faculdade de Direito.\nAs conversas associaram um estudante negro à criminalidade e trouxeram referências pejorativas a pessoas com deficiência, incluindo o uso da expressão \"o mais esquizo\".\nO caso foi encaminhado ao Ministério Público do Rio de Janeiro. Em nota, a universidade disse que a Ouvidoria foi acionada e que a direção da faculdade instaurou um procedimento análogo ao de sindicância.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/17/capa-1797532204686_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/1d/2026/12/17/1-1797532204726_v2_1080x1350.png",
