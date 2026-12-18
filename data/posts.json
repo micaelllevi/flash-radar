@@ -1,6 +1,346 @@
 {
  "posts": [
   {
+   "id": "6b254bc534b665ce70d10df2",
+   "tipo": "carousel",
+   "titulo": "James Blake, Alabama Shakes, Caroline Polachek: C6 Fest anuncia line-up da 5ª edição",
+   "publicado": "2026-12-18T15:05:41.000Z",
+   "legenda": "C6 Fest anuncia o line-up da 5ª edição, com nomes como James Blake, Alabama Shakes e Caroline Polachek, em shows de 20 a 23 de maio, em SP.\nNo C6 Jazz, no Auditório AXA Ibirapuera, a programação de quinta (20) e sexta (21) inclui Brad Mehldau Trio, Mary Halvorson, Ben Wendel BaRCoDe, Jalen Ngonda e Ndabo Zulu & Umgidi Ensemble.\nNo sábado (22) e domingo (23), a Arena Heineken, a Tenda MetLife e a Pacubra recebem atrações como Basement Jaxx, Big Thief, Justice (DJ Set), Beth Gibbons, Emicida (com Marcos Valle, Jota.pê e Puro Suco), Céu e Vince Staples.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/bf/2026/12/18/james-blake-alabama-shakes-justice-c6-fest-anuncia-line-up-da-5-edicao-1797606322186_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b7/2026/12/18/james-blake-alabama-shakes-justice-c6-fest-anuncia-line-up-da-5-edicao-1797606322112_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/14/2026/12/18/james-blake-alabama-shakes-justice-c6-fest-anuncia-line-up-da-5-edicao-1797606322258_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/da/2026/12/18/james-blake-alabama-shakes-justice-c6-fest-anuncia-line-up-da-5-edicao-1797606322891_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/31/2026/12/18/james-blake-alabama-shakes-justice-c6-fest-anuncia-line-up-da-5-edicao-1797606323107_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/18/james-blake-alabama-shakes-justice-c6-fest-anuncia-line-up-da-5-edicao-1797606323129_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b254bc534b665ce70d10df2",
+   "materia": "https://www.uol.com.br/toca/noticias/2026/12/18/james-blake-alabama-shakes-justice-c6-fest-anuncia-line-up-da-5-edicao.ghtm",
+   "perfis": [
+    "Shows e Festivais",
+    "Música",
+    "Toca",
+    "Notícias",
+    "Splash"
+   ],
+   "comentariosId": "21133141",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b254b543f4163a48e8d731d",
+   "tipo": "video",
+   "titulo": "Alemão é preso em Guarulhos (SP) com 949 ninhos de formigas avaliados em quase R$ 900 mil",
+   "publicado": "2026-12-18T15:03:48.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433836.jpg"
+   ],
+   "videoId": "17433836",
+   "duracao": "0:42",
+   "url": "https://www.uol.com.br/flash?c=6b254b543f4163a48e8d731d",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Crimes",
+    "Cotidiano"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b25476034b665681bd10de9",
+   "tipo": "video",
+   "titulo": "Escala 5x2 dá novo fôlego a mulheres da periferia com múltiplas jornadas de trabalho | A Hora",
+   "publicado": "2026-12-18T14:46:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433834.jpg"
+   ],
+   "videoId": "17433834",
+   "duracao": "2:56",
+   "url": "https://www.uol.com.br/flash?c=6b25476034b665681bd10de9",
+   "materia": null,
+   "perfis": [
+    "A Hora",
+    "Política",
+    "Notícias",
+    "Thais Bilenky"
+   ],
+   "comentariosId": "21133136",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b2544c317267a5ef349a885",
+   "tipo": "video",
+   "titulo": "Edson Fachin virou ancião ingênuo e, de sábio da tribo, foi rebaixado a bobo da Corte, diz Josias",
+   "publicado": "2026-12-18T14:35:47.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433833.jpg"
+   ],
+   "videoId": "17433833",
+   "duracao": "2:09",
+   "url": "https://www.uol.com.br/flash?c=6b2544c317267a5ef349a885",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133061",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b25427434b66505f1d10dd8",
+   "tipo": "video",
+   "titulo": "Lula negocia com presidentes de partidos para fortalecer coalizão no quarto mandato | Thais Bilenky",
+   "publicado": "2026-12-18T14:25:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433830.jpg"
+   ],
+   "videoId": "17433830",
+   "duracao": "2:56",
+   "url": "https://www.uol.com.br/flash?c=6b25427434b66505f1d10dd8",
+   "materia": null,
+   "perfis": [
+    "A Hora",
+    "Thais Bilenky",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133057",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b253fb417267a612049a87b",
+   "tipo": "video",
+   "titulo": "Neymar provoca em evento: 'Fúria é campeã mundial, e o Palmeiras não'",
+   "publicado": "2026-12-18T14:14:12.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433828.jpg"
+   ],
+   "videoId": "17433828",
+   "duracao": "0:13",
+   "url": "https://www.uol.com.br/flash?c=6b253fb417267a612049a87b",
+   "materia": null,
+   "perfis": [
+    "Neymar",
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21133017",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b253bee3f416303498d72fc",
+   "tipo": "video",
+   "titulo": "Asfalto cede e cratera se abre após fortes chuvas na Zona Norte de SP",
+   "publicado": "2026-12-18T13:58:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433820.jpg"
+   ],
+   "videoId": "17433820",
+   "duracao": "1:44",
+   "url": "https://www.uol.com.br/flash?c=6b253bee3f416303498d72fc",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b253aca34b66500a2d10db9",
+   "tipo": "carousel",
+   "titulo": "Não é só Endrick: relembre jogadores que pediram para deixar o Real Madrid",
+   "publicado": "2026-12-18T13:53:14.000Z",
+   "legenda": "Não foi só o Endrick: outros nomes também já pediram pra deixar o Real Madrid, em diferentes momentos, por falta de espaço, minutos ou por quererem mudar de clube.\nRobinho disse: \"Ficar no Real Madrid não é meu objetivo para a próxima temporada. Meu objetivo neste momento é sair do Real Madrid e ir para o Chelsea.\" Higuaín afirmou: \"O clube já sabe que quero sair, quero estar onde sou realmente desejado.\"\nEm entrevista ao jornal Marca, Javier Saviola classificou sua situação como \"intolerável\" em 2013, sem perspectiva de ter minutos consistentes sob o comando de Juande Ramos. Kaká resumiu: \"As coisas estão difíceis aqui, há menos espaço e é hora de ter mais consistência\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a6/2026/12/18/1-1797601889478_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/18/2-1797601890289_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a5/2026/12/18/3-1797601888683_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a6/2026/12/18/4-1797601889781_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/18/5-1797601890882_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0d/2026/12/18/6-1797601891285_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ca/2026/12/18/7-1797601891418_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b253aca34b66500a2d10db9",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21132956",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b2539ee415fd33ed5728f8c",
+   "tipo": "video",
+   "titulo": "RH DA MODA | Dá para ter estilo no trabalho sem investir em peças caras?",
+   "publicado": "2026-12-18T13:49:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433822.jpg"
+   ],
+   "videoId": "17433822",
+   "duracao": "2:56",
+   "url": "https://www.uol.com.br/flash?c=6b2539ee415fd33ed5728f8c",
+   "materia": null,
+   "perfis": [
+    "Universa"
+   ],
+   "comentariosId": "21132968",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b2533b7415fd302d0728f82",
+   "tipo": "video",
+   "titulo": "Centenas de motoqueiros fazem 'rolê' de madrugada e assustam moradores do Rio",
+   "publicado": "2026-12-18T13:23:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433818.jpg"
+   ],
+   "videoId": "17433818",
+   "duracao": "1:16",
+   "url": "https://www.uol.com.br/flash?c=6b2533b7415fd302d0728f82",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21132898",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b2531f43f41635a588d72e6",
+   "tipo": "carousel",
+   "titulo": "Magnus x Corinthians tem briga generalizada em final do Paulista de Futsal; veja",
+   "publicado": "2026-12-18T13:15:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/18/chamda-nota-1797599641453_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2531f43f41635a588d72e6",
+   "materia": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/18/magnus-corinthians-confusao-final-paulista-futsal.ghtm",
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21132878",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b2530cc3f416351708d72db",
+   "tipo": "video",
+   "titulo": "Nikolas diz por que deixou de seguir Bolsonaros: 'Caminho não faz sentido'",
+   "publicado": "2026-12-18T13:10:36.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433816.jpg"
+   ],
+   "videoId": "17433816",
+   "duracao": "1:50",
+   "url": "https://www.uol.com.br/flash?c=6b2530cc3f416351708d72db",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21132877",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b251df134b66531e0d10d69",
+   "tipo": "video",
+   "titulo": "Desabamento de casa mata policial e seus dois filhos na zona leste de SP",
+   "publicado": "2026-12-18T11:50:09.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433804.jpg"
+   ],
+   "videoId": "17433804",
+   "duracao": "0:49",
+   "url": "https://www.uol.com.br/flash?c=6b251df134b66531e0d10d69",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": "21132745",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b251bb445802342cb85fa0b",
+   "tipo": "carousel",
+   "titulo": "Milei faz alusão a Lula e critica 'populismo': 'Precisamos remover do continente'",
+   "publicado": "2026-12-18T11:40:36.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/66/2026/12/18/milei-faz-alusao-a-lula-e-critica-populismo-precisamos-remover-do-continente-1797594111399_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b251bb445802342cb85fa0b",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/17/milei-critica-lula-sem-citar-nome-em-discurso-a-empresarios.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21132725",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "abdc94f75ef9a6c4adca50b639f38e20261218",
+   "tipo": "image",
+   "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 18/12/2026",
+   "publicado": "2026-12-18T11:00:30.000Z",
+   "legenda": "O melhor jogo desta sexta (18/12) é Bayern de Munique x Werder Bremen, pelo Campeonato Alemão, às 16h30.\nA partida tem transmissão em GOAT, CazéTV, Xsports, Sportv e OneFootball.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=abdc94f75ef9a6c4adca50b639f38e20261218",
+   "materia": "https://www.uol.com.br/esporte/futebol/central-de-jogos/",
+   "perfis": [],
+   "comentariosId": "21132677",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b2511ad3f4163f6008d7299",
+   "tipo": "carousel",
+   "titulo": "Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro, é preso no DF",
+   "publicado": "2026-12-18T10:57:49.000Z",
+   "legenda": "Leonardo Valverde, apontado pela PF como intermediário entre Ibaneis Rocha e Daniel Vorcaro, foi preso preventivamente na noite de 17, em Brasília (DF).\nA PF suspeita que o empresário operava repasses de dinheiro vivo ao político. O caso é investigado na 12ª fase da Operação Compliance Zero.\nA operação apura corrupção, lavagem de dinheiro e crimes financeiros ligados ao Banco Master. A defesa de Valverde chama a prisão de \"desproporcional\", e Ibaneis nega ter recebido valores.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/18/leonardo-valverde-apontado-como-elo-entre-ibaneis-e-vorcaro-e-preso-no-df-1797591442641_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/63/2026/12/18/leonardo-valverde-apontado-como-elo-entre-ibaneis-e-vorcaro-e-preso-no-df-1797591442625_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/18/leonardo-valverde-apontado-como-elo-entre-ibaneis-e-vorcaro-e-preso-no-df-1797591442680_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2511ad3f4163f6008d7299",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-preso.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21132670",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
    "id": "db6ae2ac73309116264ecbd89895297f20261214",
    "tipo": "carousel",
    "titulo": "Resumo dos capítulos de hoje (18/12) das novelas",
@@ -22,6 +362,25 @@
    "coletado": "2026-12-18T08:47:04.111Z"
   },
   {
+   "id": "6b24b20917267a2b4d49a7ec",
+   "tipo": "video",
+   "titulo": "Minha avó tem doença terminal e não sabe: conto ou preservo o Natal?",
+   "publicado": "2026-12-18T04:09:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433801.jpg"
+   ],
+   "videoId": "17433801",
+   "duracao": "2:42",
+   "url": "https://www.uol.com.br/flash?c=6b24b20917267a2b4d49a7ec",
+   "materia": null,
+   "perfis": [
+    "Vida"
+   ],
+   "comentariosId": "21132751",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
    "id": "6b249818415fd3d141728f1a",
    "tipo": "video",
    "titulo": "\"Quero sair\": Endrick assume que quer deixar o Real Madrid",
@@ -37,7 +396,6 @@
    "perfis": [
     "Futebol",
     "Futebol internacional",
-    "Mercado da Bola",
     "Esporte"
    ],
    "comentariosId": "21132386",
@@ -108,7 +466,7 @@
    "tipo": "carousel",
    "titulo": "Justiça manda SP desligar enfeites de Natal da Paulista por risco de choque",
    "publicado": "2026-12-18T01:08:14.000Z",
-   "legenda": "A Justiça de São Paulo determinou que a Prefeitura desligue enfeites de Natal na avenida Paulista e no centro, por risco de choque elétrico em instalações expostas à chuva.\nA decisão manda desligar imediatamente o que ainda estiver funcionando e apresentar perigo. A ordem vale pra trechos da Paulista e pontos do centro histórico.\nSe descumprir, a gestão Ricardo Nunes pode pagar multa diária de R$ 50 mil, com total que pode chegar a R$ 1 milhão. Os enfeites só voltam com laudo técnico.",
+   "legenda": "A Justiça de São Paulo determinou que a Prefeitura desligue enfeites de Natal na avenida Paulista e no centro, por estarem expostos à chuva e com risco de choque elétrico.\nA decisão manda desligar imediatamente as instalações que ainda funcionam e tenham risco, além de isolar estruturas perigosas e fiscalizar as demais, com prioridade pra Paulista.\nSe descumprir, a gestão Ricardo Nunes pode pagar multa diária de R$ 50 mil, com total que pode chegar a R$ 1 milhão. Os enfeites só voltam após laudo técnico.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/18/justica-manda-sp-desligar-enfeites-de-natal-por-risco-de-choque-1-1797556067449_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/18/justica-manda-sp-desligar-enfeites-de-natal-por-risco-de-choque-2-1797556067754_v2_1080x1350.png",
@@ -123,8 +481,29 @@
     "Cotidiano",
     "Notícias"
    ],
-   "comentariosId": null,
+   "comentariosId": "21132698",
    "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b252e0f17267a013649a841",
+   "tipo": "video",
+   "titulo": "Cheia do Rio Tietê deixa grande quantidade de lixo em antiga usina de Salto (SP)",
+   "publicado": "2026-12-18T00:58:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433807.jpg"
+   ],
+   "videoId": "17433807",
+   "duracao": "0:31",
+   "url": "https://www.uol.com.br/flash?c=6b252e0f17267a013649a841",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Clima",
+    "Cotidiano"
+   ],
+   "comentariosId": "21132873",
+   "coletado": "2026-12-18T15:25:55.105Z"
   },
   {
    "id": "6b2484f0f9adc30a043188d5",
@@ -206,6 +585,76 @@
    "perfis": [],
    "comentariosId": "21132312",
    "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b25271e34b665e51bd10d77",
+   "tipo": "carousel",
+   "titulo": "'Confortável e prática': cadeira de trabalho com apoio de lombar custa R$ 103",
+   "publicado": "2026-12-18T00:29:18.000Z",
+   "legenda": "Uma cadeira de escritório ergonômica e giratória Begônia aparece com 65% de desconto: de R$ 299,90 por R$ 102,99, com aviso de que compras pelo link geram comissão.\nO fabricante diz que ela é indicada pra trabalho, estudo e home office, com encosto em tela mesh, apoio pra lombar, rodas com giro de 360° e braços fixos em polipropileno.\nTambém informa regulagem de altura a gás (assento de 40 a 50 cm do chão) e suporte de até 120 kg. Entre compradores, há elogios à maciez e à montagem, mas alguns apontam fragilidade.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/18/capa-cadeira-ergonomica-1797598648656_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/18/o-que-diz-o-fabricante-1797599072856_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/18/pontos-positivos-1797599509602_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/20/2026/12/18/pontos-de-atencao-1797599538585_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/21/2026/12/18/avaliacao-1797599569445_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c7/2026/12/18/avaliacao-1797599593742_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b2/2026/12/18/curtiu-1797599635892_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25271e34b665e51bd10d77",
+   "materia": "https://meli.la/2gGC7DU ",
+   "perfis": [
+    "Guia de Compras"
+   ],
+   "comentariosId": "21132875",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b25249a415fd3f448728f5d",
+   "tipo": "carousel",
+   "titulo": "Fachin cobra fim da guerra de liminares: entenda o impasse sobre Deltan",
+   "publicado": "2026-12-18T00:18:34.000Z",
+   "legenda": "O presidente do STF, Edson Fachin, pediu o fim da “guerra de liminares” entre ministros e cobrou que STF e TSE decidam de forma colegiada e urgente a situação de Deltan Dallagnol.\nEm manifesto divulgado nesta manhã (18), Fachin apelou por “prudência, contenção e disposição para a construção de soluções colegiadas”, citando a preservação das instituições.\nO caso envolve decisões do TSE, do TRE-PR e de ministros como Floriano de Azevedo Marques, Kassio Nunes Marques, Flávio Dino, Luiz Fux e André Mendonça, e pode levar a nova eleição pro Senado no Paraná.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/18/fachin-cobra-fim-da-guerra-de-liminares-entenda-o-impasse-sobre-deltan-1797596373636_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9a/2026/12/18/fachin-cobra-fim-da-guerra-de-liminares-entenda-o-impasse-sobre-deltan-1797596368590_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1b/2026/12/18/fachin-cobra-fim-da-guerra-de-liminares-entenda-o-impasse-sobre-deltan-1797596369095_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/18/fachin-cobra-fim-da-guerra-de-liminares-entenda-o-impasse-sobre-deltan-1797596371495_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/18/fachin-cobra-fim-da-guerra-de-liminares-entenda-o-impasse-sobre-deltan-1797596369747_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/02/2026/12/18/fachin-cobra-fim-da-guerra-de-liminares-entenda-o-impasse-sobre-deltan-1797596369970_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25249a415fd3f448728f5d",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/fachin-manifestacao.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21132776",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
+   "id": "6b25248817267abfac49a82e",
+   "tipo": "carousel",
+   "titulo": "Cruzeiro: 'se consolida como a terceira força do futebol brasileiro', dispara Arnaldo",
+   "publicado": "2026-12-18T00:18:16.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25248817267abfac49a82e",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Flamengo",
+    "Esporte"
+   ],
+   "comentariosId": "21132781",
+   "coletado": "2026-12-18T15:25:55.105Z"
   },
   {
    "id": "6b2478c134b6659766d10cf9",
@@ -716,6 +1165,26 @@
    "coletado": "2026-12-17T23:24:39.727Z"
   },
   {
+   "id": "6b24462c34b66513c1d10c68",
+   "tipo": "video",
+   "titulo": "'No dia em que eu puder interpretar uma grávida, todo mundo pode tudo', diz Gabriela Loran",
+   "publicado": "2026-12-17T20:29:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433762.jpg"
+   ],
+   "videoId": "17433762",
+   "duracao": "2:23",
+   "url": "https://www.uol.com.br/flash?c=6b24462c34b66513c1d10c68",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Famosos"
+   ],
+   "comentariosId": "21132848",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
    "id": "6b244566415fd34dd5728e77",
    "tipo": "video",
    "titulo": "Nível das águas do rio Tietê sobe novamente após chuvas fortes em Salto (SP)",
@@ -777,6 +1246,26 @@
    ],
    "comentariosId": "21132121",
    "coletado": "2026-12-17T23:24:39.727Z"
+  },
+  {
+   "id": "6b24410717267acdef49a736",
+   "tipo": "video",
+   "titulo": "Vai chover? IA gratuita vira 'guru do agro' para 105 mil produtores",
+   "publicado": "2026-12-17T20:07:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433754.jpg"
+   ],
+   "videoId": "17433754",
+   "duracao": "2:53",
+   "url": "https://www.uol.com.br/flash?c=6b24410717267acdef49a736",
+   "materia": null,
+   "perfis": [
+    "Tilt",
+    "Ciência"
+   ],
+   "comentariosId": "21132468",
+   "coletado": "2026-12-18T15:25:55.105Z"
   },
   {
    "id": "6b243fac34b6657431d10c50",
@@ -1005,7 +1494,7 @@
     "https://thumb.mais.uol.com.br/17433724.jpg"
    ],
    "videoId": "17433724",
-   "duracao": null,
+   "duracao": "0:34",
    "url": "https://www.uol.com.br/flash?c=6b2431f017267a6fc349a6df",
    "materia": null,
    "perfis": [
@@ -3391,6 +3880,26 @@
    "coletado": "2026-12-16T22:16:17.098Z"
   },
   {
+   "id": "6b22d4b1415fd31d6f728b65",
+   "tipo": "carousel",
+   "titulo": "Campeãs de lentidão: veja 10 rodovias de SP com mais trânsito em 2026",
+   "publicado": "2026-12-16T18:13:05.000Z",
+   "legenda": "Um ranking aponta as 10 rodovias de São Paulo com mais trânsito em 2026, medido pelo total de horas de congestionamento. A Raposo Tavares (SP-270) lidera, com 25.864h49min.\nNa sequência aparecem Washington Luís (SP-310), Anhanguera (SP-330) e o Rodoanel Mário Covas (SP-021). Também entram na lista Padre Manoel da Nóbrega/Rio-Santos, Anchieta e Dom Pedro I.\nSegundo Artesp e Waze, o levantamento cruza dados em tempo real e calcula “horas acumuladas de atraso”, comparando a velocidade real com a de fluxo livre e somando o tempo perdido pelos motoristas ao longo do ano.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/0c/2026/12/16/rodovias-de-sp-1797444916780_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/80/2026/12/16/rodovias-com-mais-transito-1797444916678_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b22d4b1415fd31d6f728b65",
+   "materia": null,
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21132465",
+   "coletado": "2026-12-18T15:25:55.105Z"
+  },
+  {
    "id": "6b22d46b415fd3db5b728b63",
    "tipo": "video",
    "titulo": "CR7 marca dois e se aproxima do milésimo gol",
@@ -5603,6 +6112,30 @@
    ],
    "comentariosId": "21127565",
    "coletado": "2026-12-16T03:09:33.270Z"
+  },
+  {
+   "id": "6b217afc34b6655f30d10702",
+   "tipo": "carousel",
+   "titulo": "Assistentes de IA falam português. Mas sabem conversar com brasileiros?",
+   "publicado": "2026-12-15T17:38:04.000Z",
+   "legenda": "Assistentes de IA podem falar português com fluência e, ainda assim, não captar as expectativas de quem conversa do outro lado, aponta uma pesquisa da PUC-Rio sobre chatbots automotivos.\nNo experimento, 60 motoristas brasileiros e 38 falantes nativos de inglês avaliaram os assistentes de formas diferentes: brasileiros acharam mais agradável e deram mais confiança (5,3 de 1 a 7), contra 4,6 entre anglófonos.\nO estudo também indica contraste no estilo de resposta: brasileiros mostraram mais abertura a explicações detalhadas, enquanto participantes de inglês relataram frustração com textos longos. A conclusão é que não basta traduzir: é preciso testar e ajustar tom e extensão.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/15/tilt-chatbot-1-1797356283006_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c6/2026/12/15/tilt-chatbot-2-1797356282191_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1b/2026/12/15/tilt-chatbot-3-1797356282530_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3c/2026/12/15/tilt-chatbot-4-1797356283072_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/67/2026/12/15/tilt-chatbot-5-1797356283490_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b217afc34b6655f30d10702",
+   "materia": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/12/assistentes-de-ia-falam-portugues-mas-sabem-conversar-com-brasileiros.ghtm",
+   "perfis": [
+    "Ciência",
+    "Tilt"
+   ],
+   "comentariosId": "21132462",
+   "coletado": "2026-12-18T15:25:55.105Z"
   },
   {
    "id": "6b21791834b6651ca2d106f7",
