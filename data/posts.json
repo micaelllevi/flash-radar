@@ -1,6 +1,27 @@
 {
  "posts": [
   {
+   "id": "db6ae2ac73309116264ecbd89895297f20261214",
+   "tipo": "carousel",
+   "titulo": "Resumo dos capítulos de hoje (18/12) das novelas",
+   "publicado": "2026-12-18T08:30:00.000Z",
+   "legenda": "Hoje (18/12) em 'Lá na Minha Terra': Severino encontra Ezequiel na prisão e desconfia que ele assumiu um crime em nome de Ismália. Elias e Lourdes temem com os resultados da Mar do Sertão, e Ismália chega a Lavra Seca com a família.\nEm 'Por Você': Vanessa oferece ajudar Lia a voltar pra sua cidade, e Vitor a confronta. Vanessa também confronta Giovana sobre Junqueira. Aroldo intercepta Lucas na rua, o diretor o enfrenta e os alunos se formam na feira livre.\nJá em 'Quem Ama Cuida': Pedro decide reportar o presente enviado por Pilar à delegada. Adriana expulsa Pilar da joalheria e aconselha Lyris a se afastar de Ulisses. Bruna aceita viajar com Heitor pro campo.",
+   "imagens": [
+    "https://imguol.com/c/splash/5d/2026/12/17/la-na-minha-terra-resumo-dos-capitulos-de-hoje-1812-1797523764643_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/58/2026/12/14/novelas-diario-sexta-18-de-dezembro---por-voce---14-12-a-19-12---1-1797260756187_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/85/2026/12/14/novelas-diario-sexta-18-de-dezembro---quem-ama-cuida---14-12-a-19-12---1-1797260757873_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=db6ae2ac73309116264ecbd89895297f20261214",
+   "materia": "https://www.uol.com.br/splash/novelas/quem-ama-cuida-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21131283",
+   "coletado": "2026-12-18T08:47:04.111Z"
+  },
+  {
    "id": "6b249818415fd3d141728f1a",
    "tipo": "video",
    "titulo": "\"Quero sair\": Endrick assume que quer deixar o Real Madrid",
