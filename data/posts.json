@@ -1,6 +1,1022 @@
 {
  "posts": [
   {
+   "id": "6b25c0c9ea1019277d8d2b49",
+   "tipo": "video",
+   "titulo": "Audo Faleiro era sucessor natural de Celso Amorim no Itamaraty, analisa Dani Lima",
+   "publicado": "2026-12-18T23:24:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434032.jpg"
+   ],
+   "videoId": "17434032",
+   "duracao": "1:30",
+   "url": "https://www.uol.com.br/flash?c=6b25c0c9ea1019277d8d2b49",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21134049",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25c0c35925357d52b8112f",
+   "tipo": "video",
+   "titulo": "Trump diz que 'algo muito dramático e positivo' acontecerá em Cuba em breve",
+   "publicado": "2026-12-18T23:24:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434030.jpg"
+   ],
+   "videoId": "17434030",
+   "duracao": "1:34",
+   "url": "https://www.uol.com.br/flash?c=6b25c0c35925357d52b8112f",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21134046",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25bf80592535d63db81122",
+   "tipo": "video",
+   "titulo": "Lula cutuca Trump sobre IA: 'Quero que fale português e faça o L'",
+   "publicado": "2026-12-18T23:19:28.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434028.jpg"
+   ],
+   "videoId": "17434028",
+   "duracao": "1:28",
+   "url": "https://www.uol.com.br/flash?c=6b25bf80592535d63db81122",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21134039",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25bdda5925350542b81117",
+   "tipo": "video",
+   "titulo": "Multidão comparece a funeral de chef chinês assassinado em Nova York",
+   "publicado": "2026-12-18T23:12:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434027.jpg"
+   ],
+   "videoId": "17434027",
+   "duracao": "1:12",
+   "url": "https://www.uol.com.br/flash?c=6b25bdda5925350542b81117",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21134029",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25bc7bd80fed6a8e14817b",
+   "tipo": "carousel",
+   "titulo": "Katy Perry ensaia no RJ para show particular no sábado",
+   "publicado": "2026-12-18T23:06:35.000Z",
+   "legenda": "Katy Perry ensaiou nesta sexta (18) na Marina da Glória, no Rio de Janeiro (RJ), pra um show particular marcado pro sábado (19).\nSorridente, a cantora acenou para fotógrafos ao chegar ao local do ensaio.\nA apresentação vai ser um show acústico particular promovido pela Corona.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/18/1-1797635184335_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/18/2-1797635184311_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/18/4-1797635324554_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/18/3-1797635184418_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25bc7bd80fed6a8e14817b",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash",
+    "Toca"
+   ],
+   "comentariosId": "21134019",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25bb8f32eaba959565fece",
+   "tipo": "video",
+   "titulo": "'Audo Faleiro tem a confiança de Lula, o ?chanceler? de fato', diz Sakamoto",
+   "publicado": "2026-12-18T23:02:39.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434029.jpg"
+   ],
+   "videoId": "17434029",
+   "duracao": "2:59",
+   "url": "https://www.uol.com.br/flash?c=6b25bb8f32eaba959565fece",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21134044",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25b9405925351eecb810fd",
+   "tipo": "video",
+   "titulo": "Finalmente! Nando Reis encontra Zé Vaqueiro e faz trend do hit 'Flash'",
+   "publicado": "2026-12-18T22:52:48.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434024.jpg"
+   ],
+   "videoId": "17434024",
+   "duracao": "0:27",
+   "url": "https://www.uol.com.br/flash?c=6b25b9405925351eecb810fd",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash",
+    "Toca"
+   ],
+   "comentariosId": "21133998",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25b823592535c72cb810e9",
+   "tipo": "video",
+   "titulo": "Filho de Deolane desabafa após incêndio em cela: 'Vão esperar amanhecer morta?'",
+   "publicado": "2026-12-18T22:48:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434023.jpg"
+   ],
+   "videoId": "17434023",
+   "duracao": "1:00",
+   "url": "https://www.uol.com.br/flash?c=6b25b823592535c72cb810e9",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Splash",
+    "Notícias"
+   ],
+   "comentariosId": "21133995",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25b7abea1019278c8d2afe",
+   "tipo": "carousel",
+   "titulo": "Luigi Mangione é condenado a 35 anos por morte de CEO de plano de saúde",
+   "publicado": "2026-12-18T22:46:03.000Z",
+   "legenda": "Luigi Mangione foi condenado a 35 anos de prisão pela morte de Brian Thompson, executivo do setor de seguros de saúde, em um processo federal.\nA sentença foi anunciada em um tribunal federal de Manhattan, em Nova York, depois de uma audiência com familiares da vítima e representantes da acusação e da defesa.\nA promotoria pediu prisão perpétua, enquanto a defesa defendeu pena máxima de 25 anos e citou dores crônicas e saúde mental. Mangione disse manter críticas ao setor, mas que sua atitude “não pode ser justificada”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/2a/2026/12/18/luigi-mangione-e-condenado-a-35-anos-por-morte-de-ceo-de-plano-de-saude-1-1797633942060_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/18/luigi-mangione-e-condenado-a-35-anos-por-morte-de-ceo-de-plano-de-saude-2-1797633941851_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/13/2026/12/18/luigi-mangione-e-condenado-a-35-anos-por-morte-de-ceo-de-plano-de-saude-3-1797633941978_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/44/2026/12/18/luigi-mangione-e-condenado-a-35-anos-por-morte-de-ceo-de-plano-de-saude-4-1797633943078_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2b/2026/12/18/luigi-mangione-e-condenado-a-35-anos-por-morte-de-ceo-de-plano-de-saude-5-1797633943193_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25b7abea1019278c8d2afe",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/18/mangione-sentenca-condenacao.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21133988",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25b60b59253540aeb810b8",
+   "tipo": "video",
+   "titulo": "Decisão de Moraes a favor de Bolsonaro é ruim para a PF, diz Leonardo Sakamoto",
+   "publicado": "2026-12-18T22:39:07.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434021.jpg"
+   ],
+   "videoId": "17434021",
+   "duracao": "1:29",
+   "url": "https://www.uol.com.br/flash?c=6b25b60b59253540aeb810b8",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133975",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25b1e1ea10196bc78d2ad2",
+   "tipo": "video",
+   "titulo": "Luana Piovani ironiza rumores sobre Marina e Janones: 'Alguém bota uma coleira nele'",
+   "publicado": "2026-12-18T22:21:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434015.jpg"
+   ],
+   "videoId": "17434015",
+   "duracao": "0:46",
+   "url": "https://www.uol.com.br/flash?c=6b25b1e1ea10196bc78d2ad2",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21133947",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25b1c7d80fed3877148115",
+   "tipo": "video",
+   "titulo": "Lula escolhe Audo Faleiro para comandar o Itamaraty; Charleaux: 'Está em sincronia com o presidente'",
+   "publicado": "2026-12-18T22:20:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434014.jpg"
+   ],
+   "videoId": "17434014",
+   "duracao": "2:16",
+   "url": "https://www.uol.com.br/flash?c=6b25b1c7d80fed3877148115",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133943",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25ae0b592535057bb81051",
+   "tipo": "video",
+   "titulo": "Quem estiver esperando milagre do Ministério da Segurança Pública vai se decepcionar, diz Daniela Lima",
+   "publicado": "2026-12-18T22:04:59.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434009.jpg"
+   ],
+   "videoId": "17434009",
+   "duracao": "1:26",
+   "url": "https://www.uol.com.br/flash?c=6b25ae0b592535057bb81051",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133928",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25ab241fe07d32050fc89b",
+   "tipo": "carousel",
+   "titulo": "Cela onde Deolane estava presa pega fogo; incêndio começou em ventilador",
+   "publicado": "2026-12-18T21:52:36.000Z",
+   "legenda": "A cela onde Deolane Bezerra está presa, na Penitenciária de Tupi Paulista (SP), pegou fogo na noite de quinta-feira (17). Segundo a Secretaria da Administração Penitenciária, ninguém ficou ferido.\nDe acordo com a SAP, o incêndio começou em um ventilador ligado dentro da cela vazia, e policiais penais apagaram as chamas com extintores da unidade.\nAinda segundo a SAP, detentas foram atendidas e não tiveram ferimentos. Deolane relatou mal-estar, foi levada ao pronto-socorro do município, medicada e liberada na mesma noite.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/18/cela-onde-deolane-estava-presa-pega-fogo-incendio-comecou-em-ventilador-1-1797630919316_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/34/2026/12/18/cela-onde-deolane-estava-presa-pega-fogo-incendio-comecou-em-ventilador-2-1797630919682_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/05/2026/12/18/cela-onde-deolane-estava-presa-pega-fogo-incendio-comecou-em-ventilador-3-1797630919282_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25ab241fe07d32050fc89b",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/18/cela-onde-deolane-estava-presa-pega-fogo-incendio-comecou-em-ventilador.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21133919",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25a8dd50a76b9e092e4a7b",
+   "tipo": "video",
+   "titulo": "Minimizar 8/1 é linha da qual não se pode passar, diz Thais Bilenky",
+   "publicado": "2026-12-18T21:42:53.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434006.jpg"
+   ],
+   "videoId": "17434006",
+   "duracao": "1:59",
+   "url": "https://www.uol.com.br/flash?c=6b25a8dd50a76b9e092e4a7b",
+   "materia": null,
+   "perfis": [
+    "Thais Bilenky",
+    "Política",
+    "Notícias",
+    "Crimes"
+   ],
+   "comentariosId": "21133891",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "73339382d0855ca099555a98f321c63d20261218",
+   "tipo": "carousel",
+   "titulo": "Dólar tem queda de 0,32% e vai a R$ 5,659; Bovespa sobe 0,02% e fecha com 165.061 pontos em 18/12/2026",
+   "publicado": "2026-12-18T21:31:02.000Z",
+   "legenda": "O dólar comercial fechou em queda de 0,32%, cotado a R$ 5,659, enquanto o dólar turismo recuou 0,81% e terminou o dia a R$ 5,877.\nNa bolsa, o Ibovespa subiu 0,02% e encerrou aos 165.061 pontos. Entre as maiores altas do dia, ASAI3 avançou 6,14% e NATU3 ganhou 4,19%.\nDo lado das quedas, TEND3 caiu 7,39% e MRVE3 recuou 6,84%. Já o euro fechou em baixa de 0,71%, a R$ 6,046.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/4e/2026/12/18/cotacoes---capa-18-12-2026-1797629413622_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/5f/2026/12/18/cotacoes---dolar-comercial-e-turismo-18-12-2026-1797629417163_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/6d/2026/12/18/cotacoes---ibovespa-18-12-2026-1797629420361_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f1/2026/12/18/cotacoes---euro-18-12-2026-1797629423676_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/06/2026/12/18/cotacoes---top-5-que-mais-subiram-na-bolsa-18-12-2026-1797629427129_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/3f/2026/12/18/cotacoes---top-5-que-mais-cairam-na-bolsa-18-12-2026-1797629430611_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=73339382d0855ca099555a98f321c63d20261218",
+   "materia": "https://economia.uol.com.br/cotacoes/",
+   "perfis": [],
+   "comentariosId": "21133846",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25a2cdd80fed42ff1480aa",
+   "tipo": "video",
+   "titulo": "Dani Lima: 'Débora do Batom' ganha presente que tem Jair Bolsonaro como endereço certo",
+   "publicado": "2026-12-18T21:17:01.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434001.jpg"
+   ],
+   "videoId": "17434001",
+   "duracao": "1:53",
+   "url": "https://www.uol.com.br/flash?c=6b25a2cdd80fed42ff1480aa",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133815",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25a01850a76bb3f82e4a2f",
+   "tipo": "video",
+   "titulo": "Débora, beneficiada pela Dosimetria, não foi presa pelo batom, diz Sakamoto",
+   "publicado": "2026-12-18T21:05:28.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433999.jpg"
+   ],
+   "videoId": "17433999",
+   "duracao": "2:55",
+   "url": "https://www.uol.com.br/flash?c=6b25a01850a76bb3f82e4a2f",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias",
+    "Crimes"
+   ],
+   "comentariosId": "21133787",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b259c8059253508b9b80fbc",
+   "tipo": "carousel",
+   "titulo": "MP do Ceará cobra explicações após suspensão de ingressos de show de Shakira",
+   "publicado": "2026-12-18T20:50:08.000Z",
+   "legenda": "O MP do Ceará cobrou explicações depois da suspensão da venda de ingressos do show de Shakira em Fortaleza. A apresentação está marcada pra 9 de janeiro, na Arena Castelão.\nAs organizadoras Arte Produções, Fever e Multi Entretenimento foram notificadas e têm prazo de 24 horas pra responder por que as vendas foram interrompidas e qual é a situação atual do evento.\nA apuração também cita reclamações de consumidores sobre pedidos de cancelamento e reembolso integral negados, inclusive de taxas. O Decon pediu esclarecimentos com base no artigo 49 do CDC.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f6/2026/12/18/1-1797627012758_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/60/2026/12/18/2-1797627015581_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/18/3-1797627016879_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/10/2026/12/18/5-1797627014595_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7f/2026/12/18/6-1797627017279_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b259c8059253508b9b80fbc",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Shows e Festivais",
+    "Splash",
+    "Toca",
+    "Notícias"
+   ],
+   "comentariosId": "21133931",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b259590ea10191cda8d2995",
+   "tipo": "carousel",
+   "titulo": "Chegada de Ismália a Lavra Seca ameaça segredo de Rosenda em 'Lá na Minha Terra'",
+   "publicado": "2026-12-18T20:20:32.000Z",
+   "legenda": "A chegada de Ismália a Lavra Seca mexe com a família Madeira e ameaça o segredo de Rosenda em 'Lá na Minha Terra'.\nIsmália (Camila Morgado) tenta aproximar Alice (Giulia Benite) dos irmãos por parte de pai, mas a tensão cresce quando Rosenda barra a aproximação.\nNuma visita à casa dos Madeira, Ismália percebe que os filhos de Rosenda não sabem da segunda família de Severino, e Damaso (Miguel Rômulo) puxa o assunto pro pai durante a conversa.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/18/1-1797625806921_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/18/2-1797625806653_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/fe/2026/12/18/3-1797625807094_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ef/2026/12/18/4-1797625808784_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/18/5-1797625808685_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/5b/2026/12/18/6-1797625808722_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/5c/2026/12/18/7-1797625816299_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b259590ea10191cda8d2995",
+   "materia": null,
+   "perfis": [
+    "Novelas",
+    "Splash"
+   ],
+   "comentariosId": "21133718",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b2594dd50a76b673a2e49c3",
+   "tipo": "video",
+   "titulo": "Com dosimetria, a Justiça abriu o guichê da impunidade; agora vai fazer a fila andar, diz Charleaux",
+   "publicado": "2026-12-18T20:17:33.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433978.jpg"
+   ],
+   "videoId": "17433978",
+   "duracao": "2:56",
+   "url": "https://www.uol.com.br/flash?c=6b2594dd50a76b673a2e49c3",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21133708",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b2592bed80fed3de2147ff5",
+   "tipo": "video",
+   "titulo": "Em noite iluminada do goleiro, Al Sadd bate o Al Ain e leva a Super Shield",
+   "publicado": "2026-12-18T20:08:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433970.jpg"
+   ],
+   "videoId": "17433970",
+   "duracao": "0:42",
+   "url": "https://www.uol.com.br/flash?c=6b2592bed80fed3de2147ff5",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21133692",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b258fe7d80fed04a4147fd8",
+   "tipo": "video",
+   "titulo": "Diretor comenta IA no jornalismo: 'UOL jamais vai usar a imagem de alguém e mudar o contexto'",
+   "publicado": "2026-12-18T19:56:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433969.jpg"
+   ],
+   "videoId": "17433969",
+   "duracao": "2:55",
+   "url": "https://www.uol.com.br/flash?c=6b258fe7d80fed04a4147fd8",
+   "materia": null,
+   "perfis": [
+    "Murilo Garavello",
+    "Esporte",
+    "Notícias"
+   ],
+   "comentariosId": "21133675",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b258db4d80feddbee147fa2",
+   "tipo": "carousel",
+   "titulo": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
+   "publicado": "2026-12-18T19:47:01.000Z",
+   "legenda": "O ministro Alexandre de Moraes, do STF, determinou o arquivamento do inquérito que apurava suspeita de interferência indevida do ex-presidente Jair Bolsonaro na Polícia Federal.\nA decisão acolhe um pedido de arquivamento da PGR (Procuradoria-Geral da República), que avaliou não haver elementos novos pra justificar o prosseguimento isolado do caso.\nSegundo a PGR, os episódios citados no inquérito já foram “satisfatoriamente valorados, em contexto mais abrangente” em outras investigações que tramitam no STF.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/53/2026/12/18/capa-1797623209474_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/18/1-1797623209000_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/12/18/2-1797623209331_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f5/2026/12/18/3-1797623209025_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b258db4d80feddbee147fa2",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/moraes-arquiva-inquerito-sobre-bolsonaro-na-policia-federal.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133643",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25803aea10192fd98d288c",
+   "tipo": "video",
+   "titulo": "Milei ataca Lula, seu rival favorito, na semana em que a Argentina entra em recessão, diz Janaína Figueiredo",
+   "publicado": "2026-12-18T18:49:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433972.jpg"
+   ],
+   "videoId": "17433972",
+   "duracao": "2:58",
+   "url": "https://www.uol.com.br/flash?c=6b25803aea10192fd98d288c",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133546",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25800150a76bddb02e489c",
+   "tipo": "video",
+   "titulo": "'Meu filho não pode perder mais nada': Mila fala sobre maternidade após morte de Lito",
+   "publicado": "2026-12-18T18:48:33.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433947.jpg"
+   ],
+   "videoId": "17433947",
+   "duracao": "1:54",
+   "url": "https://www.uol.com.br/flash?c=6b25800150a76bddb02e489c",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21133561",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b2578c834b6651547d10e66",
+   "tipo": "carousel",
+   "titulo": "Anitta fez de 'Equilibrivm' declaração de brasilidade; veja melhores álbuns de 2026",
+   "publicado": "2026-12-18T18:17:44.000Z",
+   "legenda": "Anitta lidera a lista de melhores discos nacionais do ano com 'Equilibrivm', descrito como “um mosaico sonoro de fé e festa” e “uma importante declaração de brasilidade”, nas palavras de Tiago Dias.\nNa 2ª posição, o encontro de Criolo, Amaro Freitas e Dino D'Santiago aparece como um projeto de união: “Num mundo cheio de barreiras e fronteiras, com tanta gente erguendo muro, três artistas resolveram dividir o mesmo barco”, diz Fabrício Nobre.\nO ranking também destaca Bia Soull com 'Pornografia Auditiva'. Ariel Fagundes escreve: “Se, nos últimos anos, uma porta se abriu para a verbalização da sexualidade das mulheres no rap nacional, Bia Soull chega para arrombar o que ainda sobrou de caretice no gênero”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/04/2026/12/18/melhores-discos-nacionais-do-ano-1-1797618179123_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/18/melhores-discos-nacionais-do-ano-2-1797618179013_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/18/melhores-discos-nacionais-do-ano-3-1797618179177_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/96/2026/12/18/melhores-discos-nacionais-do-ano-4-1797618179316_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/12/18/melhores-discos-nacionais-do-ano-5-1797618179634_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2026/12/18/melhores-discos-nacionais-do-ano-6-1797618179889_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d6/2026/12/18/melhores-discos-nacionais-do-ano-7-1797618180144_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e0/2026/12/18/melhores-discos-nacionais-do-ano-8-1797618180239_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/18/melhores-discos-nacionais-do-ano-9-1797618180400_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e1/2026/12/18/melhores-discos-nacionais-do-ano-10-1797618180883_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/de/2026/12/18/melhores-discos-nacionais-do-ano-11-1797618180989_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/18/melhores-discos-nacionais-do-ano-12-1797618181218_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/05/2026/12/18/melhores-discos-nacionais-do-ano-13-1797618181841_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2578c834b6651547d10e66",
+   "materia": "https://www.uol.com.br/toca/os-melhores-da-musica-em-2026/",
+   "perfis": [
+    "Música",
+    "Shows e Festivais",
+    "Toca",
+    "Splash"
+   ],
+   "comentariosId": "21133517",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b2577d3415fd35bca729050",
+   "tipo": "carousel",
+   "titulo": "'Precisa fazer autocrítica': colunistas opinam se Endrick fez certo em pedir para sair do Real",
+   "publicado": "2026-12-18T18:13:39.000Z",
+   "legenda": "Endrick diz que quer sair do Real Madrid, e colunistas debatem se a decisão faz sentido e qual seria o melhor caminho pra ele ter mais minutos em campo.\nArnaldo Ribeiro questiona se sair é “a solução mais cômoda” e diz que competir com Mbappé e Vinícius por espaço é “a mais difícil”. Milly Lacombe avalia que ele “está certíssimo” e precisa jogar pra não perder confiança.\nPVC lembra que, pra sair sem depender do Real, só pagando multa, e vê o diálogo como saída. Já Eduardo Tironi e Danilo Lavieri cobram autocrítica, e Casagrande alerta que pedir publicamente pode romper o ambiente.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/32/2026/12/18/arnaldo-1797617470002_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/00/2026/12/18/milly-1797617470398_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/33/2026/12/18/pvc-1797617470475_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/01/2026/12/18/julio-1797617472729_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d9/2026/12/18/tironi-1797617473333_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/92/2026/12/18/casagrande-1797617473487_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e1/2026/12/18/arantes-1797617475467_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/56/2026/12/18/lavieri-1797617476134_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d1/2026/12/18/rafael-reis-1797617476544_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/18/pedro-lopes-1797617478545_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2577d3415fd35bca729050",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25749734b665c830d10e52",
+   "tipo": "video",
+   "titulo": "Saída de Endrick para o Milan esbarra em postura dura do Real Madrid",
+   "publicado": "2026-12-18T17:59:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433912.jpg"
+   ],
+   "videoId": "17433912",
+   "duracao": "1:21",
+   "url": "https://www.uol.com.br/flash?c=6b25749734b665c830d10e52",
+   "materia": null,
+   "perfis": [
+    "PVC",
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25711334b6657dddd10e46",
+   "tipo": "carousel",
+   "titulo": "Vai pegar estrada no fim de ano? Veja melhores horários e o que dá multa",
+   "publicado": "2026-12-18T17:44:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d8/2026/12/18/cuidados-no-transito-para-o-feriado-1797615999583_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/18/cuidados-no-transito-para-o-feriado-1797615999926_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/52/2026/12/18/cuidados-no-transito-para-o-feriado-1797615999826_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d9/2026/12/18/cuidados-no-transito-para-o-feriado-1797615998071_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d0/2026/12/18/cuidados-no-transito-para-o-feriado-1797615998281_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8e/2026/12/18/cuidados-no-transito-para-o-feriado-1797615997441_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d4/2026/12/18/cuidados-no-transito-para-o-feriado-1797615998209_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/51/2026/12/18/cuidados-no-transito-para-o-feriado-1797615995984_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8d/2026/12/18/cuidados-no-transito-para-o-feriado-1797615996079_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d8/2026/12/18/cuidados-no-transito-para-o-feriado-1797615997130_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fb/2026/12/18/cuidados-no-transito-para-o-feriado-1797615995484_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/18/cuidados-no-transito-para-o-feriado-1797616000395_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2d/2026/12/18/cuidados-no-transito-para-o-feriado-1797616000921_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25711334b6657dddd10e46",
+   "materia": "https://www.uol.com.br/carros/noticias/redacao/2026/12/18/vai-pegar-estrada-no-fim-de-ano-veja-melhores-horarios-e-o-que-da-multa.htm",
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21133439",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25701c17267acd1249a8f0",
+   "tipo": "video",
+   "titulo": "Governo Lula fixa salário mínimo de R$1.743 a partir de janeiro de 2027",
+   "publicado": "2026-12-18T17:40:44.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433907.jpg"
+   ],
+   "videoId": "17433907",
+   "duracao": "2:55",
+   "url": "https://www.uol.com.br/flash?c=6b25701c17267acd1249a8f0",
+   "materia": null,
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21133416",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b256da417267a60ba49a8e5",
+   "tipo": "carousel",
+   "titulo": "Corinthians: 'clube e André vão dividir igualmente 10 milhões de euros do Napoli', diz Joanna",
+   "publicado": "2026-12-18T17:30:12.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b256da417267a60ba49a8e5",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte",
+    "Corinthians"
+   ],
+   "comentariosId": "21133401",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b256a5a3f41632dea8d7372",
+   "tipo": "video",
+   "titulo": "Congresso se autoconverteu em um centauro: cabeça na austeridade e os pés na gastança | Josias",
+   "publicado": "2026-12-18T17:16:10.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433884.jpg"
+   ],
+   "videoId": "17433884",
+   "duracao": "2:22",
+   "url": "https://www.uol.com.br/flash?c=6b256a5a3f41632dea8d7372",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25670734b6652525d10e2c",
+   "tipo": "video",
+   "titulo": "Dino viola princípio de soberania do voto popular ao suspender diplomação de Deltan | Maierovitch",
+   "publicado": "2026-12-18T17:01:59.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433861.jpg"
+   ],
+   "videoId": "17433861",
+   "duracao": "2:30",
+   "url": "https://www.uol.com.br/flash?c=6b25670734b6652525d10e2c",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b2566e2415fd39555729004",
+   "tipo": "carousel",
+   "titulo": "Fizeram as pazes? Mourinho posta foto abraçando Endrick no Real Madrid",
+   "publicado": "2026-12-18T17:01:22.000Z",
+   "legenda": "José Mourinho publicou uma foto abraçando Endrick durante o almoço de Natal do Real Madrid, em um registro que chamou atenção nas redes.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/87/2026/12/18/uol-esporte-1797613217827_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/18/uol-esporte-1797613217864_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2566e2415fd39555729004",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21133351",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25668017267a68b449a8c6",
+   "tipo": "carousel",
+   "titulo": "Paraná pode ter nova eleição para o Senado se candidatura de Deltan for invalidada?",
+   "publicado": "2026-12-18T16:59:44.000Z",
+   "legenda": "O Paraná pode ter nova eleição pro Senado se o TSE invalidar a candidatura de Deltan Dallagnol (Novo), com anulação dos votos e convocação de novo pleito, segundo o que está em discussão no tribunal.\nEm meio a uma “guerra de liminares”, o TSE formou maioria para barrar Deltan, mas um pedido de vista de André Mendonça interrompeu o julgamento. O TRE-PR manteve a diplomação no caso.\nO relator no TSE, Floriano de Azevedo Marques, suspendeu o diploma citando “fortes motivos” pra inviabilidade da candidatura, e Luiz Fux reverteu a ordem. Edson Fachin pediu o fim das liminares.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/bb/2026/12/18/capa-1797613171324_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/18/4-1797613172379_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c7/2026/12/18/5-1797613172382_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3f/2026/12/18/1-1797613172681_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/18/2-1797613171393_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c8/2026/12/18/3-1797613169979_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25668017267a68b449a8c6",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/fachin-manifestacao.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133361",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b2565c53f41633a658d7354",
+   "tipo": "carousel",
+   "titulo": "Inteligência artificial nas sentenças pede lugar na reforma do Judiciário",
+   "publicado": "2026-12-18T16:56:37.000Z",
+   "legenda": "O uso de inteligência artificial no Judiciário já é realidade e entrou no debate sobre a reforma do sistema, com dúvidas sobre responsabilidade, transparência e como a tecnologia deve aparecer nas decisões.\nPesquisa do CNJ aponta que 84% dos magistrados já usaram IA no trabalho. No STF, a ferramenta ajuda a organizar processos e produzir minutas com revisão humana, mas 62,1% dizem não informar o uso nos documentos.\nEm 2025, uma turma do TJDFT anulou ao menos 30 sentenças com apoio de IA por possíveis erros, e o TCU achou afirmações sem amparo em minutas. Lilian Cintra de Melo diz: \"A responsabilidade por julgar continua indelegável\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/18/tilt-helton-1-1797613015793_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/18/tilt-helton-2-1797612996826_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c6/2026/12/18/tilt-helton-3-1797612996890_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/86/2026/12/18/tilt-helton-4-1797612997276_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/18/tilt-helton-5-1797612997670_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2565c53f41633a658d7354",
+   "materia": null,
+   "perfis": [
+    "Ciência",
+    "Tilt"
+   ],
+   "comentariosId": "21133333",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b2565893f416343a48d7352",
+   "tipo": "video",
+   "titulo": "Tereza Cristina enquadra Carlos Bolsonaro e pede fim a ataques nas redes",
+   "publicado": "2026-12-18T16:55:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433860.jpg"
+   ],
+   "videoId": "17433860",
+   "duracao": "2:41",
+   "url": "https://www.uol.com.br/flash?c=6b2565893f416343a48d7352",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133346",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25630f34b6656b81d10e1b",
+   "tipo": "video",
+   "titulo": "Lula defende Trabuco a catadores: 'Agora é o metalúrgico e o banqueiro'",
+   "publicado": "2026-12-18T16:45:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433855.jpg"
+   ],
+   "videoId": "17433855",
+   "duracao": "1:17",
+   "url": "https://www.uol.com.br/flash?c=6b25630f34b6656b81d10e1b",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Economia"
+   ],
+   "comentariosId": "21133306",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b255e0634b665beded10e11",
+   "tipo": "video",
+   "titulo": "Quem mandou? Virginia ganha buquê gigante de admirador em Dubai",
+   "publicado": "2026-12-18T16:23:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433846.jpg"
+   ],
+   "videoId": "17433846",
+   "duracao": "0:56",
+   "url": "https://www.uol.com.br/flash?c=6b255e0634b665beded10e11",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Famosos"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25599a3f416311748d7344",
+   "tipo": "video",
+   "titulo": "STF precisa ser salvo de si mesmo, para a defesa da democracia do Brasil', avalia Mano Ferreira",
+   "publicado": "2026-12-18T16:04:42.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433844.jpg"
+   ],
+   "videoId": "17433844",
+   "duracao": "2:09",
+   "url": "https://www.uol.com.br/flash?c=6b25599a3f416311748d7344",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25586917267a4a8b49a8b3",
+   "tipo": "video",
+   "titulo": "Fachin não é conciliador, é negligente e omisso; precisamos de um presidente atuante, diz Alexandre Borges",
+   "publicado": "2026-12-18T15:59:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433843.jpg"
+   ],
+   "videoId": "17433843",
+   "duracao": "2:19",
+   "url": "https://www.uol.com.br/flash?c=6b25586917267a4a8b49a8b3",
+   "materia": null,
+   "perfis": [
+    "Alexandre Borges",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133233",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25548734b665e0d9d10e04",
+   "tipo": "video",
+   "titulo": "Caso Deltan: 'tira Gilmar Mendes do eixo; descobriu a falta que faz o respeito às regras' | Josias",
+   "publicado": "2026-12-18T15:43:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433842.jpg"
+   ],
+   "videoId": "17433842",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25548734b665e0d9d10e04",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133202",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25513134b6650a56d10dff",
+   "tipo": "video",
+   "titulo": "Que resenha! Lateral do Real Ávila tieta jogadores do Real Madrid após partida",
+   "publicado": "2026-12-18T15:28:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433839.jpg"
+   ],
+   "videoId": "17433839",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25513134b6650a56d10dff",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21133187",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b25504e3f4163408f8d7332",
+   "tipo": "video",
+   "titulo": "Caminhão tomba e pega fogo após colisão na Rodovia Presidente Dutra em Nova Iguaçu (RJ)",
+   "publicado": "2026-12-18T15:25:02.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433838.jpg"
+   ],
+   "videoId": "17433838",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25504e3f4163408f8d7332",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21133168",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
+   "id": "6b254fa5415fd3c808728fc5",
+   "tipo": "video",
+   "titulo": "Decisão de Fux não existe no mundo jurídico, diz jurista sobre caso Dallagnol",
+   "publicado": "2026-12-18T15:22:14.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433837.jpg"
+   ],
+   "videoId": "17433837",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b254fa5415fd3c808728fc5",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21133165",
+   "coletado": "2026-12-18T23:32:25.151Z"
+  },
+  {
    "id": "6b254bc534b665ce70d10df2",
    "tipo": "carousel",
    "titulo": "James Blake, Alabama Shakes, Caroline Polachek: C6 Fest anuncia line-up da 5ª edição",
