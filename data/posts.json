@@ -1,6 +1,319 @@
 {
  "posts": [
   {
+   "id": "6b249818415fd3d141728f1a",
+   "tipo": "video",
+   "titulo": "\"Quero sair\": Endrick assume que quer deixar o Real Madrid",
+   "publicado": "2026-12-18T02:19:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433799.jpg"
+   ],
+   "videoId": "17433799",
+   "duracao": "0:23",
+   "url": "https://www.uol.com.br/flash?c=6b249818415fd3d141728f1a",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Mercado da Bola",
+    "Esporte"
+   ],
+   "comentariosId": "21132386",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b248cbf3f41635d168d7260",
+   "tipo": "video",
+   "titulo": "Paulistanos fumaram narguilé e comeram bolo em dia de Marginal Tietê travada por chuva",
+   "publicado": "2026-12-18T01:30:39.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433798.jpg"
+   ],
+   "videoId": "17433798",
+   "duracao": "1:05",
+   "url": "https://www.uol.com.br/flash?c=6b248cbf3f41635d168d7260",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21132365",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b2488e517267a7af849a7d1",
+   "tipo": "video",
+   "titulo": "Ivete corre por seu circuito de Carnaval e surpreende fãs nas ruas de Salvador",
+   "publicado": "2026-12-18T01:14:13.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433797.jpg"
+   ],
+   "videoId": "17433797",
+   "duracao": "1:34",
+   "url": "https://www.uol.com.br/flash?c=6b2488e517267a7af849a7d1",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21132354",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b2488bf415fd324a2728f0e",
+   "tipo": "video",
+   "titulo": "Congresso derruba vetos de Lula e confirma aumento a servidores do Judiciário, Senado, MP e TCU",
+   "publicado": "2026-12-18T01:13:36.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433796.jpg"
+   ],
+   "videoId": "17433796",
+   "duracao": "2:59",
+   "url": "https://www.uol.com.br/flash?c=6b2488bf415fd324a2728f0e",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21132353",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b24877e415fd39260728f08",
+   "tipo": "carousel",
+   "titulo": "Justiça manda SP desligar enfeites de Natal da Paulista por risco de choque",
+   "publicado": "2026-12-18T01:08:14.000Z",
+   "legenda": "A Justiça de São Paulo determinou que a Prefeitura desligue enfeites de Natal na avenida Paulista e no centro, por risco de choque elétrico em instalações expostas à chuva.\nA decisão manda desligar imediatamente o que ainda estiver funcionando e apresentar perigo. A ordem vale pra trechos da Paulista e pontos do centro histórico.\nSe descumprir, a gestão Ricardo Nunes pode pagar multa diária de R$ 50 mil, com total que pode chegar a R$ 1 milhão. Os enfeites só voltam com laudo técnico.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/18/justica-manda-sp-desligar-enfeites-de-natal-por-risco-de-choque-1-1797556067449_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/18/justica-manda-sp-desligar-enfeites-de-natal-por-risco-de-choque-2-1797556067754_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/18/justica-manda-sp-desligar-enfeites-de-natal-por-risco-de-choque-3-1797556067769_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5d/2026/12/18/justica-manda-sp-desligar-enfeites-de-natal-por-risco-de-choque-4-1797556068194_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b24877e415fd39260728f08",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/justica-manda-prefeitura-sp-desligar-enfeites-natal-risco-choque.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b2484f0f9adc30a043188d5",
+   "tipo": "carousel",
+   "titulo": "PF apreende mais de 330 kg de drogas e prende 3 pessoas em dois dias em Guarulhos",
+   "publicado": "2026-12-18T00:57:20.000Z",
+   "legenda": "A Polícia Federal apreendeu mais de 330 kg de drogas e prendeu três pessoas no Aeroporto de Guarulhos, na Grande São Paulo, entre 15 e 17 de dezembro de 2026.\nUma mulher angolana foi presa ao tentar embarcar pro Catar com 10 kg de cocaína, escondidos em 26 embalagens de toalhas. Um cidadão congolês que a acompanhava também foi preso.\nNo terminal de cargas, a PF apreendeu 162 kg de cocaína em remessa declarada como autopeças e que iria inicialmente pro Aeroporto de Confins (MG). Outras apreensões acharam 102 kg de haxixe e 58 kg de cocaína.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8f/2026/12/18/pf-apreende-mais-de-330-kg-de-drogas-e-prende-3-em-guarulhos-1-1797555568388_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/10/2026/12/18/pf-apreende-mais-de-330-kg-de-drogas-e-prende-3-em-guarulhos-2-1797555611131_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/18/pf-apreende-mais-de-330-kg-de-drogas-e-prende-3-em-guarulhos-3-1797555547375_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a1/2026/12/18/pf-apreende-mais-de-330-kg-de-drogas-e-prende-3-em-guarulhos-4-1797555545870_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2484f0f9adc30a043188d5",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/pf-apreende-mais-de-330-kg-de-drogas-e-prende-tres-em-guarulhos.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21132345",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b24831c415fd3412e728f03",
+   "tipo": "video",
+   "titulo": "Renata Lo Prete solta a voz em confraternização no karaokê",
+   "publicado": "2026-12-18T00:49:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433795.jpg"
+   ],
+   "videoId": "17433795",
+   "duracao": "0:40",
+   "url": "https://www.uol.com.br/flash?c=6b24831c415fd3412e728f03",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21132330",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "49c7cec4f5c6a142f1dd8b0ac8e5ce20261217",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7189 - 17/12/2026",
+   "publicado": "2026-12-18T00:36:51.000Z",
+   "legenda": "A Quina teve um ganhador no concurso 7189 (17/12), com prêmio de R$ 19.021.325,49.\nOs números sorteados foram: 21, 33, 38, 64 e 75.\nNa premiação, 112 apostas fizeram quatro acertos (R$ 5.717,50), 5.695 fizeram três (R$ 107,08) e 133.543 fizeram dois (R$ 4,56). A arrecadação total foi de R$ 14.632.113,00.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/24/2026/12/17/saiu-vencedor---sorteio-7189---17-12-2026-1797554175239_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/ed/2026/12/17/numeros-sorteados---sorteio-7189---17-12-2026-1797554178976_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/54/2026/12/17/faixa-de-ganhadores---sorteio-7189---17-12-2026-1797554181213_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=49c7cec4f5c6a142f1dd8b0ac8e5ce20261217",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21132313",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "2a77ac893aa06fa9c112342a228d9c8820261217",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3857 - 17/12/2026",
+   "publicado": "2026-12-18T00:35:55.000Z",
+   "legenda": "Lotofácil: o concurso 3857 (17/12) teve três ganhadores, com prêmio de R$ 469.366,09.\nOs números sorteados foram: 01, 02, 04, 05, 06, 08, 09, 12, 14, 15, 17, 18, 19, 22 e 25.\nNa premiação, 14 acertos teve 323 ganhadores (R$ 1.305,82) e 13 acertos teve 9.342 (R$ 35,00). A arrecadação total foi de R$ 19.947.147,50.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/0e/2026/12/17/saiu-vencedor---sorteio-3857---17-12-2026-1797554116603_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/b5/2026/12/17/numeros-sorteados---sorteio-3857---17-12-2026-1797554121152_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/09/2026/12/17/faixa-de-ganhadores---sorteio-3857---17-12-2026-1797554123890_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=2a77ac893aa06fa9c112342a228d9c8820261217",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21132312",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b2478c134b6659766d10cf9",
+   "tipo": "video",
+   "titulo": "Petróleo no Amapá: exploração avança na Margem Equatorial em meio a contestações ambientais",
+   "publicado": "2026-12-18T00:05:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433794.jpg"
+   ],
+   "videoId": "17433794",
+   "duracao": "2:44",
+   "url": "https://www.uol.com.br/flash?c=6b2478c134b6659766d10cf9",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21132273",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b2474f934b66526d3d10cf3",
+   "tipo": "video",
+   "titulo": "Segurança digital no Brasil: quem protege o consumidor na economia digitalizada? | Joildo Santos",
+   "publicado": "2026-12-17T23:49:13.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433793.jpg"
+   ],
+   "videoId": "17433793",
+   "duracao": "1:34",
+   "url": "https://www.uol.com.br/flash?c=6b2474f934b66526d3d10cf3",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Economia"
+   ],
+   "comentariosId": "21132256",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b2471533f4163b7ae8d7249",
+   "tipo": "carousel",
+   "titulo": "Empresa de Khloé Kardashian vai pagar R$ 51,8 milhões a ex-funcionária com câncer",
+   "publicado": "2026-12-17T23:33:39.000Z",
+   "legenda": "A Good American, marca de roupas cofundada por Khloé Kardashian, foi condenada a pagar US$ 9 milhões (cerca de R$ 51,8 milhões) a Brooke Sassa, ex-funcionária que processou a empresa.\nSassa disse que foi diagnosticada com linfoma não-Hodgkin e pediu pra trabalhar de casa durante o tratamento, por estar com a imunidade comprometida. Segundo ela, os superiores reagiram mal e a demitiram cerca de um mês depois.\nA ex-funcionária afirmou que a empresa alegou corte de pessoal, mas que ninguém mais do departamento foi dispensado. O júri fixou US$ 5 milhões por danos compensatórios e US$ 4 milhões por danos punitivos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/17/1-1797550441547_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/17/2-1797550441484_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/12/17/3-1797550441543_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5a/2026/12/17/4-1797550442237_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/17/5-1797550442431_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2471533f4163b7ae8d7249",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/16/empresa-de-khloe-kardashian-pagara-us-9-milhoes-a-ex-funcionaria.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21132226",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b24710d34b6659486d10ce8",
+   "tipo": "video",
+   "titulo": "Alckmin planeja levar escritórios antifacção a outros estados na Segurança Pública",
+   "publicado": "2026-12-17T23:32:29.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433791.jpg"
+   ],
+   "videoId": "17433791",
+   "duracao": "2:58",
+   "url": "https://www.uol.com.br/flash?c=6b24710d34b6659486d10ce8",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21132225",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b2470d934b6656756d10ce2",
+   "tipo": "video",
+   "titulo": "Lula dá espaço para Alckmin produzir a própria marca na Segurança Pública, diz Daniela Lima",
+   "publicado": "2026-12-17T23:31:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433790.jpg"
+   ],
+   "videoId": "17433790",
+   "duracao": "2:59",
+   "url": "https://www.uol.com.br/flash?c=6b2470d934b6656756d10ce2",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21132214",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
+   "id": "6b246fb5415fd3a43b728eef",
+   "tipo": "video",
+   "titulo": "Chuva severa nos EUA alaga regiões de aeroportos e afeta voos na Flórida",
+   "publicado": "2026-12-17T23:26:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433789.jpg"
+   ],
+   "videoId": "17433789",
+   "duracao": "1:10",
+   "url": "https://www.uol.com.br/flash?c=6b246fb5415fd3a43b728eef",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21132220",
+   "coletado": "2026-12-18T02:36:47.924Z"
+  },
+  {
    "id": "6b246b3a3f4163d9298d723d",
    "tipo": "video",
    "titulo": "Chuva em SP: Cemaden emite alerta de deslizamento para pelo menos 14 cidades",
