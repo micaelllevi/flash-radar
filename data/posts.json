@@ -1,6 +1,174 @@
 {
  "posts": [
   {
+   "id": "6b25e6dec1f038807bee352c",
+   "tipo": "video",
+   "titulo": "Ex-cunhada de Richarlison diz ter recebido investidas do jogador: 'Respeito nenhum'; ele nega",
+   "publicado": "2026-12-19T02:07:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434041.jpg"
+   ],
+   "videoId": "17434041",
+   "duracao": "2:33",
+   "url": "https://www.uol.com.br/flash?c=6b25e6dec1f038807bee352c",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash",
+    "Esporte"
+   ],
+   "comentariosId": "21134200",
+   "coletado": "2026-12-19T02:37:05.381Z"
+  },
+  {
+   "id": "6b25e1f28cc37494d8970d0c",
+   "tipo": "video",
+   "titulo": "Lula critica R$ 68 bi em emendas do Congresso:  'Um assalto'",
+   "publicado": "2026-12-19T01:46:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434040.jpg"
+   ],
+   "videoId": "17434040",
+   "duracao": "1:20",
+   "url": "https://www.uol.com.br/flash?c=6b25e1f28cc37494d8970d0c",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Economia"
+   ],
+   "comentariosId": "21134191",
+   "coletado": "2026-12-19T02:37:05.381Z"
+  },
+  {
+   "id": "6b25e144f126229722f1ba8b",
+   "tipo": "video",
+   "titulo": "Com presença de Lula, PT oficializa filiação de Boulos e Erika Hilton",
+   "publicado": "2026-12-19T01:43:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434039.jpg"
+   ],
+   "videoId": "17434039",
+   "duracao": "0:37",
+   "url": "https://www.uol.com.br/flash?c=6b25e144f126229722f1ba8b",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21134189",
+   "coletado": "2026-12-19T02:37:05.381Z"
+  },
+  {
+   "id": "6b25dde28cc374d158970cf9",
+   "tipo": "video",
+   "titulo": "Ataque a Cuba? Ilha se prepara para possível invasão dos EUA",
+   "publicado": "2026-12-19T01:29:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434037.jpg"
+   ],
+   "videoId": "17434037",
+   "duracao": "0:58",
+   "url": "https://www.uol.com.br/flash?c=6b25dde28cc374d158970cf9",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21134177",
+   "coletado": "2026-12-19T02:37:05.381Z"
+  },
+  {
+   "id": "2ec02ba8689d2eeb72573ed57db7bd20261218",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7190 - 18/12/2026",
+   "publicado": "2026-12-19T01:06:56.000Z",
+   "legenda": "A Quina acumulou no concurso 7190, sorteado em 18/12. A estimativa do próximo prêmio é de R$ 1.200.000,00, com sorteio marcado pra 19/12/2026.\nOs números sorteados foram: 24, 38, 60, 65 e 67. Não houve ganhadores na faixa de cinco acertos.\nNa premiação, 21 apostas fizeram quatro acertos e levaram R$ 11.782,01. A arrecadação total do concurso foi de R$ 5.653.554,00.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/87/2026/12/18/acumulou---sorteio-7190---18-12-2026-1797642380140_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/15/2026/12/18/numeros-sorteados---sorteio-7190---18-12-2026-1797642383398_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/86/2026/12/18/faixa-de-ganhadores---sorteio-7190---18-12-2026-1797642386566_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=2ec02ba8689d2eeb72573ed57db7bd20261218",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21134170",
+   "coletado": "2026-12-19T02:37:05.381Z"
+  },
+  {
+   "id": "178a9dd2877c2c9b522b77f354ab42d20261218",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3858 - 18/12/2026",
+   "publicado": "2026-12-19T01:06:01.000Z",
+   "legenda": "Lotofácil: o concurso 3858 (18/12) teve 2 ganhadores na faixa principal, com prêmio de R$ 826.178,56.\nOs números sorteados foram: 02, 05, 06, 09, 11, 12, 13, 16, 17, 18, 21, 22, 23, 24 e 25.\nNa premiação, 14 acertos teve 212 ganhadores (R$ 2.334,64) e 13 acertos teve 7.174 (R$ 35,00). A arrecadação total foi de R$ 21.320.481,00.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/73/2026/12/18/saiu-vencedor---sorteio-3858---18-12-2026-1797642316018_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f5/2026/12/18/numeros-sorteados---sorteio-3858---18-12-2026-1797642322375_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/46/2026/12/18/faixa-de-ganhadores---sorteio-3858---18-12-2026-1797642326845_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=178a9dd2877c2c9b522b77f354ab42d20261218",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21134169",
+   "coletado": "2026-12-19T02:37:05.381Z"
+  },
+  {
+   "id": "6b25c5db50a76ba9762e4b54",
+   "tipo": "video",
+   "titulo": "'Previsível, contínuo e estável: é o que Lula espera do corpo militar que está nomeando agora' diz Charleaux",
+   "publicado": "2026-12-18T23:46:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434033.jpg"
+   ],
+   "videoId": "17434033",
+   "duracao": "2:30",
+   "url": "https://www.uol.com.br/flash?c=6b25c5db50a76ba9762e4b54",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21134075",
+   "coletado": "2026-12-19T02:37:05.381Z"
+  },
+  {
+   "id": "6b25c409d80fed080c148198",
+   "tipo": "carousel",
+   "titulo": "Jorge e Mateus cancelam show na Virada Salvador 2027, diz prefeitura",
+   "publicado": "2026-12-18T23:38:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1c/2026/12/18/1-1797637119144_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/79/2026/12/18/2-1797637119192_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4c/2026/12/18/3-1797637119217_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/36/2026/12/18/4-1797637120138_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9a/2026/12/18/5-1797637120200_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b25c409d80fed080c148198",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/18/jorge-e-mateus-cancelam-show-no-virada-salvador-2027-diz-prefeitura.ghtm",
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Shows e Festivais",
+    "Splash",
+    "Toca",
+    "Notícias"
+   ],
+   "comentariosId": "21134058",
+   "coletado": "2026-12-19T02:37:05.381Z"
+  },
+  {
    "id": "6b25c0c9ea1019277d8d2b49",
    "tipo": "video",
    "titulo": "Audo Faleiro era sucessor natural de Celso Amorim no Itamaraty, analisa Dani Lima",
@@ -175,7 +343,7 @@
    "tipo": "carousel",
    "titulo": "Luigi Mangione é condenado a 35 anos por morte de CEO de plano de saúde",
    "publicado": "2026-12-18T22:46:03.000Z",
-   "legenda": "Luigi Mangione foi condenado a 35 anos de prisão pela morte de Brian Thompson, executivo do setor de seguros de saúde, em um processo federal.\nA sentença foi anunciada em um tribunal federal de Manhattan, em Nova York, depois de uma audiência com familiares da vítima e representantes da acusação e da defesa.\nA promotoria pediu prisão perpétua, enquanto a defesa defendeu pena máxima de 25 anos e citou dores crônicas e saúde mental. Mangione disse manter críticas ao setor, mas que sua atitude “não pode ser justificada”.",
+   "legenda": "Luigi Mangione foi condenado a 425 meses de prisão, pouco mais de 35 anos, no processo federal pela morte de Brian Thompson, executivo do setor de seguros de saúde.\nA sentença foi anunciada em um tribunal federal de Manhattan, em Nova York, depois de uma audiência com familiares da vítima e representantes da acusação e da defesa.\nA promotoria pediu prisão perpétua, enquanto os advogados defenderam pena máxima de 25 anos. Mangione falou à juíza sobre saúde, críticas ao setor e disse que a atitude “não pode ser justificada”.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/2a/2026/12/18/luigi-mangione-e-condenado-a-35-anos-por-morte-de-ceo-de-plano-de-saude-1-1797633942060_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/18/luigi-mangione-e-condenado-a-35-anos-por-morte-de-ceo-de-plano-de-saude-2-1797633941851_v2_1080x1350.png",
@@ -390,7 +558,7 @@
    "tipo": "carousel",
    "titulo": "MP do Ceará cobra explicações após suspensão de ingressos de show de Shakira",
    "publicado": "2026-12-18T20:50:08.000Z",
-   "legenda": "O MP do Ceará cobrou explicações depois da suspensão da venda de ingressos do show de Shakira em Fortaleza. A apresentação está marcada pra 9 de janeiro, na Arena Castelão.\nAs organizadoras Arte Produções, Fever e Multi Entretenimento foram notificadas e têm prazo de 24 horas pra responder por que as vendas foram interrompidas e qual é a situação atual do evento.\nA apuração também cita reclamações de consumidores sobre pedidos de cancelamento e reembolso integral negados, inclusive de taxas. O Decon pediu esclarecimentos com base no artigo 49 do CDC.",
+   "legenda": "O MP do Ceará cobrou explicações depois da suspensão da venda de ingressos do show de Shakira em Fortaleza, marcado pra 9 de janeiro, na Arena Castelão.\nSegundo o MPCE, as organizadoras Arte Produções, Fever e Multi Entretenimento foram notificadas e têm 24 horas pra responder por que as vendas foram interrompidas e qual é a situação atual do evento.\nA apuração também cita reclamações de consumidores sobre pedidos de cancelamento e reembolso integral negados pela plataforma, inclusive das taxas. O Decon pediu esclarecimentos com base no artigo 49 do CDC.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/f6/2026/12/18/1-1797627012758_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/60/2026/12/18/2-1797627015581_v2_1080x1350.png",
@@ -506,7 +674,7 @@
    "tipo": "carousel",
    "titulo": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
    "publicado": "2026-12-18T19:47:01.000Z",
-   "legenda": "O ministro Alexandre de Moraes, do STF, determinou o arquivamento do inquérito que apurava suspeita de interferência indevida do ex-presidente Jair Bolsonaro na Polícia Federal.\nA decisão acolhe um pedido de arquivamento da PGR (Procuradoria-Geral da República), que avaliou não haver elementos novos pra justificar o prosseguimento isolado do caso.\nSegundo a PGR, os episódios citados no inquérito já foram “satisfatoriamente valorados, em contexto mais abrangente” em outras investigações que tramitam no STF.",
+   "legenda": "O ministro Alexandre de Moraes, do STF, determinou o arquivamento do inquérito que apurava suspeita de interferência indevida do ex-presidente Jair Bolsonaro na Polícia Federal.\nA decisão acolheu um pedido de arquivamento da PGR (Procuradoria-Geral da República), segundo as informações do processo.\nA PGR diz que os episódios já foram “satisfatoriamente valorados, em contexto mais abrangente” em outras investigações no STF, sem elementos novos pra manter este inquérito isolado. O caso foi aberto em 2020, após acusação do então ministro Sergio Moro.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/53/2026/12/18/capa-1797623209474_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/18/1-1797623209000_v2_1080x1350.png",
@@ -569,7 +737,7 @@
    "tipo": "carousel",
    "titulo": "Anitta fez de 'Equilibrivm' declaração de brasilidade; veja melhores álbuns de 2026",
    "publicado": "2026-12-18T18:17:44.000Z",
-   "legenda": "Anitta lidera a lista de melhores discos nacionais do ano com 'Equilibrivm', descrito como “um mosaico sonoro de fé e festa” e “uma importante declaração de brasilidade”, nas palavras de Tiago Dias.\nNa 2ª posição, o encontro de Criolo, Amaro Freitas e Dino D'Santiago aparece como um projeto de união: “Num mundo cheio de barreiras e fronteiras, com tanta gente erguendo muro, três artistas resolveram dividir o mesmo barco”, diz Fabrício Nobre.\nO ranking também destaca Bia Soull com 'Pornografia Auditiva'. Ariel Fagundes escreve: “Se, nos últimos anos, uma porta se abriu para a verbalização da sexualidade das mulheres no rap nacional, Bia Soull chega para arrombar o que ainda sobrou de caretice no gênero”.",
+   "legenda": "Anitta lidera a lista de melhores discos nacionais do ano com 'Equilibrivm', apontado como uma “importante declaração de brasilidade”, nas palavras de Tiago Dias, editor do Toca.\nNa 2ª posição, o álbum 'Criolo, Amaro e Dino' reúne Criolo, Amaro Freitas e Dino D'Santiago. Fabrício Nobre, editor-chefe do Toca, resume: “Num mundo cheio de barreiras e fronteiras, com tanta gente erguendo muro, três artistas resolveram dividir o mesmo barco”.\nO ranking também traz Bia Soull com 'Pornografia Auditiva' (3º), além de Juliana Linhares, BUHR, Vandal, Emicida e Os Garotin no top 10, e nomes como Fresno, Nação Zumbi e Black Pantera na sequência.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/04/2026/12/18/melhores-discos-nacionais-do-ano-1-1797618179123_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/18/melhores-discos-nacionais-do-ano-2-1797618179013_v2_1080x1350.png",
@@ -647,7 +815,7 @@
     "Futebol",
     "Esporte"
    ],
-   "comentariosId": null,
+   "comentariosId": "21134120",
    "coletado": "2026-12-18T23:32:25.151Z"
   },
   {
@@ -944,7 +1112,7 @@
     "https://thumb.mais.uol.com.br/17433842.jpg"
    ],
    "videoId": "17433842",
-   "duracao": null,
+   "duracao": "2:53",
    "url": "https://www.uol.com.br/flash?c=6b25548734b665e0d9d10e04",
    "materia": null,
    "perfis": [
@@ -965,7 +1133,7 @@
     "https://thumb.mais.uol.com.br/17433839.jpg"
    ],
    "videoId": "17433839",
-   "duracao": null,
+   "duracao": "0:25",
    "url": "https://www.uol.com.br/flash?c=6b25513134b6650a56d10dff",
    "materia": null,
    "perfis": [
@@ -986,7 +1154,7 @@
     "https://thumb.mais.uol.com.br/17433838.jpg"
    ],
    "videoId": "17433838",
-   "duracao": null,
+   "duracao": "0:31",
    "url": "https://www.uol.com.br/flash?c=6b25504e3f4163408f8d7332",
    "materia": null,
    "perfis": [
@@ -1006,7 +1174,7 @@
     "https://thumb.mais.uol.com.br/17433837.jpg"
    ],
    "videoId": "17433837",
-   "duracao": null,
+   "duracao": "1:54",
    "url": "https://www.uol.com.br/flash?c=6b254fa5415fd3c808728fc5",
    "materia": null,
    "perfis": [
@@ -2676,6 +2844,28 @@
    ],
    "comentariosId": null,
    "coletado": "2026-12-17T19:55:32.307Z"
+  },
+  {
+   "id": "6b24234f3f4163c3f38d713b",
+   "tipo": "video",
+   "titulo": "Não cometa esses erros na hora de preparar o seu peru de Natal",
+   "publicado": "2026-12-17T18:00:47.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17433709.jpg"
+   ],
+   "videoId": "17433709",
+   "duracao": "1:21",
+   "url": "https://www.uol.com.br/flash?c=6b24234f3f4163c3f38d713b",
+   "materia": null,
+   "perfis": [
+    "Alimentação",
+    "Bem-estar",
+    "Saúde",
+    "VivaBem"
+   ],
+   "comentariosId": "21133038",
+   "coletado": "2026-12-19T02:37:05.381Z"
   },
   {
    "id": "6b2421d5415fd35557728dbd",
