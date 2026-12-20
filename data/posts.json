@@ -1,6 +1,145 @@
 {
  "posts": [
   {
+   "id": "6b282283f126225055f1bc80",
+   "tipo": "video",
+   "titulo": "Lula sobre fim da 6x1: 'Lamento que empresários tenham tentado atrapalhar'",
+   "publicado": "2026-12-20T18:46:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434100.jpg"
+   ],
+   "videoId": "17434100",
+   "duracao": "1:12",
+   "url": "https://www.uol.com.br/flash?c=6b282283f126225055f1bc80",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21136042",
+   "coletado": "2026-12-20T19:46:49.362Z"
+  },
+  {
+   "id": "6b281c1d8cc37434ea970eed",
+   "tipo": "carousel",
+   "titulo": "Petrobras deve ajudar a frear desaceleração da economia em 2027",
+   "publicado": "2026-12-20T18:19:09.000Z",
+   "legenda": "A Petrobras prevê que seus investimentos vão ajudar a frear a desaceleração da economia brasileira em 2027, ano em que a expectativa é de crescimento baixo.\nA estatal estima investir US$ 122 bilhões entre 2027 e 2031, com a maior parte do dinheiro concentrada nos dois primeiros anos. Só em 2027, o plano é de US$ 29,5 bilhões, segundo o Ineep.\nO Banco Central projeta alta de 0,7% do PIB em 2027 e avanço de 0,5% nos investimentos. Cerca de 70% dos recursos da Petrobras vão pra exploração e produção, e o plano pode afetar dividendos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f4/2026/12/20/petrobras-deve-ajudar-a-frear-desaceleracao-da-economia-em-2027-1797790743908_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/6e/2026/12/20/petrobras-deve-ajudar-a-frear-desaceleracao-da-economia-em-2027-1797790744494_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/7f/2026/12/20/petrobras-deve-ajudar-a-frear-desaceleracao-da-economia-em-2027-1797790740701_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/12/20/petrobras-deve-ajudar-a-frear-desaceleracao-da-economia-em-2027-1797790741544_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/20/petrobras-deve-ajudar-a-frear-desaceleracao-da-economia-em-2027-1797790741545_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/20/petrobras-deve-ajudar-a-frear-desaceleracao-da-economia-em-2027-1797790743064_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b281c1d8cc37434ea970eed",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21136010",
+   "coletado": "2026-12-20T19:46:49.362Z"
+  },
+  {
+   "id": "6b280e545c2321386bf20f1a",
+   "tipo": "video",
+   "titulo": "POV: Você viu a Katy Perry retocar a maquiagem em show intimista no Rio",
+   "publicado": "2026-12-20T17:20:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434099.jpg"
+   ],
+   "videoId": "17434099",
+   "duracao": "0:42",
+   "url": "https://www.uol.com.br/flash?c=6b280e545c2321386bf20f1a",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Famosos",
+    "Música"
+   ],
+   "comentariosId": "21135974",
+   "coletado": "2026-12-20T19:46:49.362Z"
+  },
+  {
+   "id": "6b28031b862a1d08f4a1bbfa",
+   "tipo": "carousel",
+   "titulo": "Após 2 anos de litígio, Justiça manda derrubar muro de 570 m em praia de PE",
+   "publicado": "2026-12-20T16:32:27.000Z",
+   "legenda": "Depois de 2 anos de litígio, a Justiça determinou a derrubada de um muro de 570 m que dificultava o acesso à praia de Pontal de Maracaípe, em Ipojuca (PE).\nA sentença da 35ª Vara Federal de Pernambuco obriga o proprietário a retirar a estrutura em até 15 dias, após idas e vindas no processo.\nO muro foi erguido com troncos de coqueiro, sacos de ráfia e manta. Se houver descumprimento, Ibama e CPRH podem executar a demolição da estrutura, citada como invasão de área pública e com danos ambientais.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/67/2026/12/20/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-1-1797784337065_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9c/2026/12/20/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-2-1797784340087_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9b/2026/12/20/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-3-1797784338089_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b28031b862a1d08f4a1bbfa",
+   "materia": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/20/apos-2-anos-de-litigio-justica-manda-derrubar-muro-de-570-m-em-praia-de-pe.htm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21135898",
+   "coletado": "2026-12-20T19:46:49.362Z"
+  },
+  {
+   "id": "6b27faadc1f03872baee36cc",
+   "tipo": "carousel",
+   "titulo": "Protestos em Tel Aviv contra governo de Israel deixam detidos e policiais feridos",
+   "publicado": "2026-12-20T15:56:29.000Z",
+   "legenda": "Protestos em Tel Aviv contra o governo de Israel terminaram com detidos e policiais feridos, em meio a uma noite de atos e tensão nas ruas da cidade.\nAs manifestações reuniram grupos com bandeiras e cartazes em hebraico, além de mensagens ligadas a partidos e lideranças políticas como Likud, Yair Lapid, Gadi Eisenkot e Avigdor Liberman.\nTambém houve registros de incêndios e fumaça durante os confrontos, com a atuação de forças de segurança e cenas de tumulto em diferentes pontos da cidade.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/98/2026/12/20/protestos-em-tel-aviv-contra-governo-de-israel-deixam-detidos-e-policiais-feridos-1797782024175_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/66/2026/12/20/protestos-em-tel-aviv-contra-governo-de-israel-deixam-detidos-e-policiais-feridos-1797782025311_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/20/protestos-em-tel-aviv-contra-governo-de-israel-deixam-detidos-e-policiais-feridos-1797782025456_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7b/2026/12/20/protestos-em-tel-aviv-contra-governo-de-israel-deixam-detidos-e-policiais-feridos-1797782025628_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/20/protestos-em-tel-aviv-contra-governo-de-israel-deixam-detidos-e-policiais-feridos-1797782026705_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/20/protestos-em-tel-aviv-contra-governo-de-israel-deixam-detidos-e-policiais-feridos-1797782026920_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/67/2026/12/20/protestos-em-tel-aviv-contra-governo-de-israel-deixam-detidos-e-policiais-feridos-1797782027316_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/20/protestos-em-tel-aviv-contra-governo-de-israel-deixam-detidos-e-policiais-feridos-1797782028218_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/68/2026/12/20/protestos-em-tel-aviv-contra-governo-de-israel-deixam-detidos-e-policiais-feridos-1797782028294_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b27faadc1f03872baee36cc",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/20/protestos-contra-governo-de-israel-deixam-detidos-e-policiais-feridos.ghtm",
+   "perfis": [
+    "Notícias",
+    "Mundo",
+    "Política",
+    "Cotidiano"
+   ],
+   "comentariosId": "21135865",
+   "coletado": "2026-12-20T19:46:49.362Z"
+  },
+  {
+   "id": "6b27f8a68cc3743927970ec0",
+   "tipo": "video",
+   "titulo": "Muro desaba e idosa de 76 anos escapa por pouco de ser atingida",
+   "publicado": "2026-12-20T15:47:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434093.jpg"
+   ],
+   "videoId": "17434093",
+   "duracao": "0:38",
+   "url": "https://www.uol.com.br/flash?c=6b27f8a68cc3743927970ec0",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21135858",
+   "coletado": "2026-12-20T19:46:49.362Z"
+  },
+  {
    "id": "6b27dfa1c1f038b163ee36a6",
    "tipo": "carousel",
    "titulo": "Pai e filho de MG morrem afogados em praia no litoral de SP",
@@ -108,7 +247,7 @@
    "tipo": "carousel",
    "titulo": "'Vingadores: Doutor Destino' faz MF DOOM ganhar 'vida' 6 anos após morte",
    "publicado": "2026-12-19T21:00:14.000Z",
-   "legenda": "'Vingadores: Doutor Destino' reacende a curiosidade do grande público por MF DOOM (1971-2020), rapper que construiu uma persona inspirada no vilão Doutor Destino, da Marvel.\nNascido na Inglaterra e criado em Nova York, ele formou o KMD com o irmão DJ Subroc. Depois da morte do irmão, a gravadora dispensou o disco 'Black Bastards', em 1994.\nSegundo a Billboard, 'All Caps' cresceu 432% e 'Operation: Doomsday' 305% em streams. O filme também traz referências como a faixa nos créditos finais e uma camiseta com a capa do álbum.",
+   "legenda": "O filme 'Vingadores: Doutor Destino' reacende a atenção sobre MF DOOM (1971-2020), rapper que construiu uma persona inspirada no Doutor Destino e virou referência no hip hop.\nNascido na Inglaterra e criado em Nova York, ele formou o KMD com o irmão DJ Subroc. Depois da morte do irmão, a gravadora dispensou o disco 'Black Bastards', em 1994.\nMF DOOM lançou 'Operation: Doomsday' em 1999 e, em 2004, gravou 'Madvillainy' com Madlib. Segundo a Billboard, 'All Caps' cresceu 432% e 'Operation: Doomsday' 305% em streams.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/19/vingadores-doutor-destino-faz-mf-doom-ganhar-vida-6-anos-apos-sua-morte-1797714002048_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/63/2026/12/19/vingadores-doutor-destino-faz-mf-doom-ganhar-vida-6-anos-apos-sua-morte-1797714002097_v2_1080x1350.png",
