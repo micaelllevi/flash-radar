@@ -1,6 +1,56 @@
 {
  "posts": [
   {
+   "id": "6b2839f7c1f0386b8fee3730",
+   "tipo": "carousel",
+   "titulo": "Exclusivo: Bia Arantes será vilã em 'Ventre Aberto', terror sobre o fim da escravidão",
+   "publicado": "2026-12-20T20:26:31.000Z",
+   "legenda": "Exclusivo: Bia Arantes vai ser vilã em 'Ventre Aberto', terror nacional ambientado na época da escravidão. No longa, ela vive Maria, uma das antagonistas, e contracena com Jeniffer Nascimento, a protagonista Naá.\nSobre a personagem, Bia diz: \"Ela se enxerga como alguém que protege uma ordem, um lugar social e os próprios privilégios. E é justamente isso que me interessa investigar\".\nCursando Psicologia, a atriz afirma que entender esses mecanismos não é \"passar pano\": \"É tentar mostrar como a escravidão deformava relações, consciências e a própria noção de humanidade\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/12/20/uol-1797798446959_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/91/2026/12/20/uol-1797798447012_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/87/2026/12/20/uol-1797798447014_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/92/2026/12/20/uol-1797798448013_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/88/2026/12/20/uol-1797798448456_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/95/2026/12/20/uol-1797798448466_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fb/2026/12/20/uol-1797798449227_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2839f7c1f0386b8fee3730",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/20/bia-arantes-sera-vila-em-ventre-aberto-terror-sobre-o-fim-da-escravidao.htm",
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21136146",
+   "coletado": "2026-12-20T22:54:08.024Z"
+  },
+  {
+   "id": "6b2830e1c1f03830a8ee3719",
+   "tipo": "carousel",
+   "titulo": "Não é fácil ser brilhante, mas Lionel Richie faz parecer que é",
+   "publicado": "2026-12-20T19:47:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8e/2026/12/20/nao-e-facil-ser-brilhante-mas-lionel-richie-faz-parecer-que-e-1797796068325_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/84/2026/12/20/nao-e-facil-ser-brilhante-mas-lionel-richie-faz-parecer-que-e-1797796068493_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2830e1c1f03830a8ee3719",
+   "materia": "https://www.uol.com.br/toca/noticias/2026/12/20/nao-e-facil-ser-brilhante-mas-lionel-richie-faz-parecer-que-e.ghtm?lrii",
+   "perfis": [
+    "Shows e Festivais",
+    "Música",
+    "Toca",
+    "Notícias",
+    "Splash"
+   ],
+   "comentariosId": "21136086",
+   "coletado": "2026-12-20T22:54:08.024Z"
+  },
+  {
    "id": "6b282283f126225055f1bc80",
    "tipo": "video",
    "titulo": "Lula sobre fim da 6x1: 'Lamento que empresários tenham tentado atrapalhar'",
