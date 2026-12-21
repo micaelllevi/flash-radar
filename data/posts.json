@@ -1,6 +1,613 @@
 {
  "posts": [
   {
+   "id": "6b292b7b68e32653b4b1136c",
+   "tipo": "carousel",
+   "titulo": "Sem propostas, Corinthians tem até 4 de janeiro para vender Yuri ou vai perder atacante de graça",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/21/sem-propostas-corinthians-tem-ate-4-de-janeiro-para-vender-yuri-ou-vai-perder-atacante-de-graca-1797860199940_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/12/21/sem-propostas-corinthians-tem-ate-4-de-janeiro-para-vender-yuri-ou-vai-perder-atacante-de-graca-1797860199952_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8e/2026/12/21/sem-propostas-corinthians-tem-ate-4-de-janeiro-para-vender-yuri-ou-vai-perder-atacante-de-graca-1797860199945_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b292b7b68e32653b4b1136c",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Corinthians",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b292822596a8aace55fee86",
+   "tipo": "carousel",
+   "titulo": "Citi e Moelis vão assessorar venda da Raízen Combustíveis, de até R$ 50 bi",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/21/capa-1797859338184_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/21/1-1797859339991_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0b/2026/12/21/2-1797859337893_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b292822596a8aace55fee86",
+   "materia": "https://economia.uol.com.br/colunas/monica-scaramuzzo/2026/12/21/citi-e-moelis-vao-assessorar-venda-de-r-50-bi-da-raizen-combustiveis.htm",
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21136725",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b29258cefaa26147f6478a2",
+   "tipo": "carousel",
+   "titulo": "Corinthians transformar acordo com Yuri Alberto em algo positivo é uma obra de arte, diz Mauro Cezar",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b29258cefaa26147f6478a2",
+   "materia": null,
+   "perfis": [
+    "Mauro Cezar Pereira",
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21136711",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b292473e4a8025d101c8a86",
+   "tipo": "carousel",
+   "titulo": "Cratera se abre na Marginal Tietê e interdita três faixas em SP",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/21/capa-1797858392230_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/21/1-1797858392113_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/21/2-1797858392114_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b292473e4a8025d101c8a86",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/21/cratera-na-marginal-tiete.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6a9257f84d273e1789669b3d30337a9520261221",
+   "tipo": "image",
+   "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 21/12/2026",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6a9257f84d273e1789669b3d30337a9520261221",
+   "materia": "https://www.uol.com.br/esporte/futebol/central-de-jogos/",
+   "perfis": [],
+   "comentariosId": "21136511",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b29021b8cc37469b1970fc3",
+   "tipo": "video",
+   "titulo": "Xuxa se emociona com Sasha no palco e faz declaração ao neto",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434149.jpg"
+   ],
+   "videoId": "17434149",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b29021b8cc37469b1970fc3",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash"
+   ],
+   "comentariosId": "21136504",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b2894e5c1f038455dee37a7",
+   "tipo": "video",
+   "titulo": "Foi aqui que pediram, sim! Katy Perry fez show secreto no RJ; veja como foi",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434147.jpg"
+   ],
+   "videoId": "17434147",
+   "duracao": "1:49",
+   "url": "https://www.uol.com.br/flash?c=6b2894e5c1f038455dee37a7",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash"
+   ],
+   "comentariosId": "21136463",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b287b1c8cc374c941970f71",
+   "tipo": "video",
+   "titulo": "Devo passar o Natal com minha irmã mesmo sabendo que ela me faz mal?",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434146.jpg"
+   ],
+   "videoId": "17434146",
+   "duracao": "2:47",
+   "url": "https://www.uol.com.br/flash?c=6b287b1c8cc374c941970f71",
+   "materia": null,
+   "perfis": [
+    "Vida"
+   ],
+   "comentariosId": "21136600",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b2922cf68e326352cb11338",
+   "tipo": "carousel",
+   "titulo": "Veja quem pode mudar de time no exterior em janeiro",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857981503_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857981255_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0a/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857978820_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a9/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857978819_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857979731_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857980101_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857980166_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7b/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857978562_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2922cf68e326352cb11338",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21136689",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b295ffd8bd0b27bef41e714",
+   "tipo": "video",
+   "titulo": "Trump deseja tomar Cuba de assalto, diz Josias de Souza",
+   "publicado": "2026-12-21T17:21:01.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434253.jpg"
+   ],
+   "videoId": "17434253",
+   "duracao": "1:31",
+   "url": "https://www.uol.com.br/flash?c=6b295ffd8bd0b27bef41e714",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b295e3ce938e435dd7740e2",
+   "tipo": "video",
+   "titulo": "STF precisa 'lavar roupa suja' à luz do dia, não em sessão virtual, afirma Mano Ferreira",
+   "publicado": "2026-12-21T17:13:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434252.jpg"
+   ],
+   "videoId": "17434252",
+   "duracao": "2:13",
+   "url": "https://www.uol.com.br/flash?c=6b295e3ce938e435dd7740e2",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21137087",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b295b9c481f47964c15aef6",
+   "tipo": "video",
+   "titulo": "Número de praias sujas cresce no Brasil, puxado por São Paulo, Bahia e Rio de Janeiro",
+   "publicado": "2026-12-21T17:02:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434249.jpg"
+   ],
+   "videoId": "17434249",
+   "duracao": "1:00",
+   "url": "https://www.uol.com.br/flash?c=6b295b9c481f47964c15aef6",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21137074",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b295913481f4760e115aee4",
+   "tipo": "video",
+   "titulo": "Polêmica com Vini Jr. marca pós-jogo de Deportivo La Coruña x Real Madrid",
+   "publicado": "2026-12-21T16:51:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434245.jpg"
+   ],
+   "videoId": "17434245",
+   "duracao": "1:39",
+   "url": "https://www.uol.com.br/flash?c=6b295913481f4760e115aee4",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21137066",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b2951b5e938e41e0777408f",
+   "tipo": "carousel",
+   "titulo": "Venda de ingressos da Copa Feminina 2027 é retomada; saiba como comprar",
+   "publicado": "2026-12-21T16:20:05.000Z",
+   "legenda": "A venda de ingressos da Copa do Mundo Feminina 2027 foi retomada e entra na terceira etapa, agora com comercialização destinada ao público geral.\nNesta fase, dá pra comprar bilhetes para todas as partidas do Mundial, incluindo a final. As entradas vão ser vendidas exclusivamente online, em Fifa.com/tickets.\nAs vendas reabrem às 10h (horário de Brasília) e seguem até 23 de março de 2027, no mesmo horário. As compras vão ser organizadas por ordem de chegada na plataforma.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/db/2026/12/21/venda-de-ingressos-da-copa-feminina-2027-e-retomada-saiba-como-comprar-1797870000050_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/da/2026/12/21/venda-de-ingressos-da-copa-feminina-2027-e-retomada-saiba-como-comprar-1797869999371_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2951b5e938e41e0777408f",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Seleção Brasileira",
+    "Esporte"
+   ],
+   "comentariosId": "21137008",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b29502f8bd0b27c4841e6ac",
+   "tipo": "video",
+   "titulo": "Após temporal no MS, cidades ficam completamente inundadas",
+   "publicado": "2026-12-21T16:13:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434228.jpg"
+   ],
+   "videoId": "17434228",
+   "duracao": "2:52",
+   "url": "https://www.uol.com.br/flash?c=6b29502f8bd0b27c4841e6ac",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21137007",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "47bed5136bcbea82daaaea7a937d3c20261221",
+   "tipo": "carousel",
+   "titulo": "Resumo dos capítulos de hoje (21/12) das novelas",
+   "publicado": "2026-12-21T15:53:50.000Z",
+   "legenda": "Segunda (21/12) chega com reviravoltas em três novelas: em 'Lá na Minha Terra', Ismália deduz que Águeda é filha de Brícia, e Dalton se confessa ao padre Otávio pedindo ajuda.\nEm 'Por Você', Leandra e Toy são perseguidos, mas conseguem escapar. Gabriel deduz que Junqueira está por trás do atentado contra Leandra, e Aroldo encontra exames de DNA na bolsa de Vanessa.\nJá em 'Quem Ama Cuida', Heitor avisa Pedro que o dossiê de Arthur se refere a Ademir, denuncia o suspeito pra delegada Marcela e Pedro fala com Adriana sobre Ademir ter matado Arthur.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d6/2026/12/21/novelas-diario-segunda-21-de-dezembro---la-na-minha-terra---21-12-a-26-12---1-1797865449031_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/59/2026/12/21/novelas-diario-segunda-21-de-dezembro---por-voce---21-12-a-26-12---1-1797865451550_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f1/2026/12/21/novelas-diario-segunda-21-de-dezembro---quem-ama-cuida---21-12-a-26-12---1-1797865454016_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=47bed5136bcbea82daaaea7a937d3c20261221",
+   "materia": "https://www.uol.com.br/splash/novelas/quem-ama-cuida-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21136962",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "8646f361b4485c9373b81a70c3df7bdf20261221",
+   "tipo": "carousel",
+   "titulo": "Quem Ama Cuida: Resumo dos capítulos da novela (21/12 a 26/12)",
+   "publicado": "2026-12-21T15:53:08.000Z",
+   "legenda": "Semana tensa em 'Quem Ama Cuida' (21/12 a 26/12): Heitor liga o dossiê de Arthur a Ademir e leva a denúncia até a delegada Marcela, enquanto Pedro pressiona o pai sobre o assassinato.\nMarcela convoca Ademir com urgência e ele recebe ordem de condução coercitiva. Brigitte pega o resultado do teste de DNA, e Ademir admite um esquema financeiro, mas nega ligação com a morte de Arthur.\nNo Natal, Tom foge da prisão e assusta Pedro e Adriana. Diná humilha Pilar, Bruna aceita morar com Heitor, e Ademir descobre o guarda-volume do aeroporto vazio - antes de Tom se encontrar com Pilar.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/18/2026/12/21/novelas-semanal-quem-ama-cuida---21-12-a-26-12---1-1797865438446_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/bd/2026/12/21/novelas-semanal-quem-ama-cuida---21-12-a-26-12---2-1797865440847_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/07/2026/12/21/novelas-semanal-quem-ama-cuida---21-12-a-26-12---3-1797865443104_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/3b/2026/12/21/novelas-semanal-quem-ama-cuida---21-12-a-26-12---4-1797865445416_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=8646f361b4485c9373b81a70c3df7bdf20261221",
+   "materia": "https://www.uol.com.br/splash/novelas/quem-ama-cuida-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21136957",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "e57d54b492252612a31ec422f1ba297620261221",
+   "tipo": "carousel",
+   "titulo": "Por Você: Resumo dos capítulos da novela (21/12 a 26/12)",
+   "publicado": "2026-12-21T15:53:00.000Z",
+   "legenda": "Semana de fortes emoções em 'Por Você' (21/12 a 26/12): perseguição, atentado, exames de DNA e segredos que começam a vir à tona.\nJunqueira pressiona Gabriel a desistir da presidência, enquanto Aroldo descobre que Vanessa e Bela são irmãs. Leandra confessa a Peixe que está amando Toy, e Francisco consegue uma doação pra Ala Assistencial.\nToy passa mal e Leandra recomenda acompanhamento médico. Pérola questiona Vanessa e Aroldo, e Francisco descobre que um doador vivo pode antecipar o transplante de rim do pai.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f8/2026/12/21/novelas-semanal-por-voce---21-12-a-26-12---1-1797865426497_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/1c/2026/12/21/novelas-semanal-por-voce---21-12-a-26-12---2-1797865429590_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/27/2026/12/21/novelas-semanal-por-voce---21-12-a-26-12---3-1797865432169_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/38/2026/12/21/novelas-semanal-por-voce---21-12-a-26-12---4-1797865434412_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=e57d54b492252612a31ec422f1ba297620261221",
+   "materia": "https://www.uol.com.br/splash/novelas/por-voce-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21136956",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "219aa974e11da6f8114d6d3e93c4d9bf20261221",
+   "tipo": "carousel",
+   "titulo": "Lá na Minha Terra: Resumo dos capítulos da novela (21/12 a 26/12)",
+   "publicado": "2026-12-21T15:52:52.000Z",
+   "legenda": "Lá na Minha Terra: a semana vai de 21/12 a 26/12 com deduções sobre a origem de Águeda, acusações contra Dalton e novas suspeitas envolvendo Ismália e Severino.\nLina confronta Rosenda, Lourdes decide sair da casa de Almerindo e Raimundo diz que quer deixar a fazenda. No meio disso, Gofredo pede Jacinta em casamento e Biró se irrita.\nLourdes pressiona Almerindo a escolher entre ela e Raimundo, Celestina ameaça Anamara e tenta extorquir Ismália. E Lina encontra notícias sobre bigamia, ligando Cesário a Severino.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/32/2026/12/21/novelas-semanal-la-na-minha-terra---21-12-a-26-12---1-1797865416438_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/14/2026/12/21/novelas-semanal-la-na-minha-terra---21-12-a-26-12---2-1797865418966_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/ff/2026/12/21/novelas-semanal-la-na-minha-terra---21-12-a-26-12---3-1797865420372_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/0d/2026/12/21/novelas-semanal-la-na-minha-terra---21-12-a-26-12---4-1797865422788_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=219aa974e11da6f8114d6d3e93c4d9bf20261221",
+   "materia": "https://www.uol.com.br/splash/novelas/la-na-minha-terra-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21136955",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b29476576405f86dff4a12f",
+   "tipo": "video",
+   "titulo": "Militares dos EUA pensarão duas vezes antes de invadir Cuba, diz professor",
+   "publicado": "2026-12-21T15:36:05.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434207.jpg"
+   ],
+   "videoId": "17434207",
+   "duracao": "2:42",
+   "url": "https://www.uol.com.br/flash?c=6b29476576405f86dff4a12f",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b294127888ede7294d2f97a",
+   "tipo": "video",
+   "titulo": "Elas são imbatíveis! O Japão pode ser uma ameaça futura ao Brasil na Copa?",
+   "publicado": "2026-12-21T15:09:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434197.jpg"
+   ],
+   "videoId": "17434197",
+   "duracao": "2:14",
+   "url": "https://www.uol.com.br/flash?c=6b294127888ede7294d2f97a",
+   "materia": null,
+   "perfis": [
+    "Seleção Brasileira",
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21136892",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b293ffde938e462c5773fca",
+   "tipo": "video",
+   "titulo": "Baleia-cachalote encalha e morre em praia de Itanhaém, no litoral de São Paulo",
+   "publicado": "2026-12-21T15:04:29.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434196.jpg"
+   ],
+   "videoId": "17434196",
+   "duracao": "1:45",
+   "url": "https://www.uol.com.br/flash?c=6b293ffde938e462c5773fca",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21136891",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b293d56e938e492be773fad",
+   "tipo": "carousel",
+   "titulo": "Já sabe quais animes vai querer assistir em janeiro?",
+   "publicado": "2026-12-21T14:53:10.000Z",
+   "legenda": "Janeiro chega com uma leva de animes já com exibição confirmada, entre novidades e novas temporadas em plataformas como Crunchyroll, Netflix e Prime Video.\nNa lista aparecem títulos como \"Spirit Circle\" (27 de dezembro), \"Magical Buffs\" e \"Iruma-kun: IruMafia Edition\" (4 de janeiro), além de \"MARRIAGETOXIN\" (5 de janeiro) e \"Bride of the Barrier Master\" e \"SSS-Class Revival Hunter\" (6 de janeiro).\nTambém entram no calendário \"Magic Knight Rayearth\" (parte 2, 6 de janeiro), \"Historié\" e \"O cara que estou a fim não é um cara?!\" (8 de janeiro), \"MASHLE: MAGIA E MÚSCULOS\" (temporada 3, 9 de janeiro) e \"Spice and Wolf\" (temporada 2, 13 de janeiro).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c8/2026/12/21/ja-sabe-quais-animes-vai-querer-assistir-em-janeiro-1797864776333_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/21/ja-sabe-quais-animes-vai-querer-assistir-em-janeiro-1797864773873_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c4/2026/12/21/ja-sabe-quais-animes-vai-querer-assistir-em-janeiro-1797864773886_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c3/2026/12/21/ja-sabe-quais-animes-vai-querer-assistir-em-janeiro-1797864773880_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/21/ja-sabe-quais-animes-vai-querer-assistir-em-janeiro-1797864774939_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/89/2026/12/21/ja-sabe-quais-animes-vai-querer-assistir-em-janeiro-1797864775224_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/15/2026/12/21/ja-sabe-quais-animes-vai-querer-assistir-em-janeiro-1797864775230_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/21/ja-sabe-quais-animes-vai-querer-assistir-em-janeiro-1797864776194_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/21/ja-sabe-quais-animes-vai-querer-assistir-em-janeiro-1797864776204_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b293d56e938e492be773fad",
+   "materia": null,
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21136869",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b29365d184e9d5591b4e05d",
+   "tipo": "carousel",
+   "titulo": "PVC: Ancelotti não vai deixar a seleção agora, nem por vontade própria nem por decisão da CBF",
+   "publicado": "2026-12-21T14:23:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/21/ancelotti-pela-selecao-1797863222593_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b29365d184e9d5591b4e05d",
+   "materia": "https://www.uol.com.br/esporte/colunas/pvc/2026/12/21/ancelotti-nao-vai-sair-da-selecao-agora-nem-por-sua-vontade-nem-da-cbf.htm",
+   "perfis": [
+    "PVC",
+    "Seleção Brasileira",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21136820",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b293331532e40114507df98",
+   "tipo": "carousel",
+   "titulo": "Soberania na nuvem buscada pelo Brasil não ameaça a Amazon, diz diretor",
+   "publicado": "2026-12-21T14:09:53.000Z",
+   "legenda": "A busca do governo por soberania tecnológica, com a criação da Nuvem Brasileira, não é vista como ameaça pela Amazon Web Services, diz Paulo Cunha, diretor-geral da AWS para setor público no Brasil.\nEle afirma que o tema “não nos agride” e chama de “diálogo”, citando que a empresa já se adaptou a exigências semelhantes na União Europeia e vê “flexibilidade” pra debater no Brasil.\nCunha aponta entraves financeiros pra competir com big techs, diz que R$ 300 milhões “mal pagam” um data center e alerta que ataques cibernéticos vão levar o poder público a responder por vazamentos e discutir “fair share”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b4/2026/12/21/tilt-helton-1-1797862181696_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/12/21/tilt-helton-2-1797862181602_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c5/2026/12/21/tilt-helton-3-1797862181617_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/10/2026/12/21/tilt-helton-4-1797862182061_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c6/2026/12/21/tilt-helton-5-1797862182023_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/97/2026/12/21/tilt-helton-6-1797862182609_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b293331532e40114507df98",
+   "materia": "https://www.uol.com.br/tilt/colunas/helton-simoes-gomes/2026/12/21/soberania-na-nuvem-buscada-pelo-brasil-nao-ameaca-a-amazon-diz-diretor.htm",
+   "perfis": [
+    "Ciência",
+    "Tilt"
+   ],
+   "comentariosId": "21136795",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b292c66532e4016cf07df71",
+   "tipo": "image",
+   "titulo": "Morre o ator Lance Henriksen, o androide de 'Alien', aos 86 anos",
+   "publicado": "2026-12-21T13:40:54.000Z",
+   "legenda": "Morreu o ator Lance Henriksen, conhecido por interpretar o androide de 'Alien', aos 86 anos.\nO artista foi tema de homenagens nas redes e teve o nome associado ao cinema de ficção científica por causa do papel na franquia.\nA informação foi divulgada pelo Filmes &amp; Séries.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b292c66532e4016cf07df71",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21136774",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b292bcf888edeae23d2f970",
+   "tipo": "carousel",
+   "titulo": "Esporte, música e lazer: veja o que vai rolar no UOL no Verão",
+   "publicado": "2026-12-21T13:38:23.000Z",
+   "legenda": "Entre 18 de dezembro e 25 de janeiro, o UOL no Verão vai agitar a praia de Maresias, em São Sebastião (SP), com uma estrutura pra curtir o dia à beira-mar.\nA programação inclui aulas de ioga e meditação guiada das 8h30 às 9h30, surfe das 9h às 11h e treino funcional com alongamento a partir das 11h.\nTambém tem beach tennis das 16h às 18h e show ao vivo com Duda Giangiulio aos sábados e domingos, das 17h às 19h, além de quadra de areia grátis das 8h30 às 15h.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/7e/2026/12/21/esporte-musica-e-lazer-veja-o-que-vai-rolar-no-uol-no-verao-1797860459770_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/8f/2026/12/21/esporte-musica-e-lazer-veja-o-que-vai-rolar-no-uol-no-verao-1797860459630_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/0c/2026/12/21/esporte-musica-e-lazer-veja-o-que-vai-rolar-no-uol-no-verao-1797860459283_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/21/esporte-musica-e-lazer-veja-o-que-vai-rolar-no-uol-no-verao-1797860458955_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b2/2026/12/21/esporte-musica-e-lazer-veja-o-que-vai-rolar-no-uol-no-verao-1797860458796_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/a5/2026/12/21/esporte-musica-e-lazer-veja-o-que-vai-rolar-no-uol-no-verao-1797860460835_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/b2/2026/12/21/esporte-musica-e-lazer-veja-o-que-vai-rolar-no-uol-no-verao-1797860461683_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/21/esporte-musica-e-lazer-veja-o-que-vai-rolar-no-uol-no-verao-1797860458132_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b292bcf888edeae23d2f970",
+   "materia": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/17/uol-no-verao-comeca-amanha-confira-a-programacao-e-horarios.ghtm",
+   "perfis": [
+    "VivaBem",
+    "Bem-estar",
+    "Saúde",
+    "Viagem"
+   ],
+   "comentariosId": "21136762",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b2922c7e4a80201941c8a6d",
+   "tipo": "carousel",
+   "titulo": "Carro que conduzia prefeita de Aracaju é alvo de tiro; ela não se feriu",
+   "publicado": "2026-12-21T00:59:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/21/capa-1797857922352_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a8/2026/12/21/1-1797857922261_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2922c7e4a80201941c8a6d",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/carro-que-conduzia-prefeita-de-aracaju-e-alvo-de-tiros-ela-nao-se-feriu.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
    "id": "6b28770bc1f03815a2ee3781",
    "tipo": "video",
    "titulo": "Nave de Xuxa ?empaca? e show é interrompido no Maracanã",
@@ -20,6 +627,46 @@
    ],
    "comentariosId": "21136253",
    "coletado": "2026-12-21T01:51:12.371Z"
+  },
+  {
+   "id": "6b291e93596a8ad0375fee55",
+   "tipo": "carousel",
+   "titulo": "Jogadores se jogam no chão e rastejam para escapar de enxame de abelhas; veja",
+   "publicado": "2026-12-21T00:41:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/21/jogadores-se-jogam-no-chao-e-rastejam-para-escapar-de-enxame-de-abelhas-veja-1797857186429_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b291e93596a8ad0375fee55",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21136678",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b29192e184e9d96c3b4e054",
+   "tipo": "video",
+   "titulo": "Shawn Mendes apresenta os pais a Ivete Sangalo em show de Xuxa",
+   "publicado": "2026-12-21T00:18:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434159.jpg"
+   ],
+   "videoId": "17434159",
+   "duracao": "0:17",
+   "url": "https://www.uol.com.br/flash?c=6b29192e184e9d96c3b4e054",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Notícias"
+   ],
+   "comentariosId": "21136631",
+   "coletado": "2026-12-21T17:54:37.440Z"
   },
   {
    "id": "6b286b6ac1f0380319ee375b",
@@ -314,6 +961,27 @@
    ],
    "comentariosId": "21135722",
    "coletado": "2026-12-20T15:53:37.791Z"
+  },
+  {
+   "id": "6b27c581f126226203f1bc14",
+   "tipo": "video",
+   "titulo": "RJ registra ventos de 112 km/h e mais de 200 ocorrências ligadas às chuvas",
+   "publicado": "2026-12-20T00:09:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/null.jpg"
+   ],
+   "videoId": "null",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b27c581f126226203f1bc14",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Clima",
+    "Cotidiano"
+   ],
+   "comentariosId": "21135690",
+   "coletado": "2026-12-21T17:54:37.440Z"
   },
   {
    "id": "6b26f986f126220af3f1bbe2",
