@@ -1,6 +1,73 @@
 {
  "posts": [
   {
+   "id": "6b28770bc1f03815a2ee3781",
+   "tipo": "video",
+   "titulo": "Nave de Xuxa ?empaca? e show é interrompido no Maracanã",
+   "publicado": "2026-12-21T00:47:07.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434134.jpg"
+   ],
+   "videoId": "17434134",
+   "duracao": "0:37",
+   "url": "https://www.uol.com.br/flash?c=6b28770bc1f03815a2ee3781",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash",
+    "Notícias"
+   ],
+   "comentariosId": "21136253",
+   "coletado": "2026-12-21T01:51:12.371Z"
+  },
+  {
+   "id": "6b286b6ac1f0380319ee375b",
+   "tipo": "carousel",
+   "titulo": "Corinthians anuncia acordo para saída de Yuri Alberto e encerra disputa judicial",
+   "publicado": "2026-12-20T23:57:30.000Z",
+   "legenda": "O Corinthians anunciou um acordo para a saída de Yuri Alberto e disse que a negociação encerra uma disputa judicial envolvendo o atacante.\nSegundo o clube, Yuri Alberto vai ficar vinculado ao Corinthians até 4 de janeiro de 2027, e o acerto evitou um prejuízo de R$ 164 milhões.\nO Timão ainda pode receber 50% do valor de uma eventual transferência se conseguir vendê-lo até 4 de janeiro. Em nota, Yuri se despediu e disse: \"Jamais, em tempo algum, eu sairia daqui pela porta dos fundos\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8d/2026/12/20/corinthians-anuncia-saida-de-yuri-alberto-1797811090028_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/12/20/corinthians-anuncia-saida-de-yuri-alberto-1797811089963_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/95/2026/12/20/corinthians-anuncia-saida-de-yuri-alberto-1797811090015_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9a/2026/12/20/corinthians-anuncia-saida-de-yuri-alberto-1797811099288_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b286b6ac1f0380319ee375b",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21136243",
+   "coletado": "2026-12-21T01:51:12.371Z"
+  },
+  {
+   "id": "6b2869c5862a1df096a1bc6b",
+   "tipo": "carousel",
+   "titulo": "Palmeiras bate Ferroviária de virada e conquista o quinto título paulista feminino",
+   "publicado": "2026-12-20T23:50:29.000Z",
+   "legenda": "O Palmeiras venceu a Ferroviária de virada por 3 a 1, em Araraquara (SP), e conquistou o quinto título do Paulistão Feminino.\nO placar teve gols de Nat Vendito, Brena, Gláucia e Lorena Benítez, e garantiu o penta na edição de 2026.\nCom a conquista, o clube chega a cinco taças estaduais no feminino: 2001, 2022, 2024, 2025 e 2026.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/20/palmeiras-conquista-pentacampeonato-do-paulistao-f-1797810795204_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/76/2026/12/20/palmeiras-conquista-pentacampeonato-do-paulistao-f-1797810802087_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2869c5862a1df096a1bc6b",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21136242",
+   "coletado": "2026-12-21T01:51:12.371Z"
+  },
+  {
    "id": "6b2839f7c1f0386b8fee3730",
    "tipo": "carousel",
    "titulo": "Exclusivo: Bia Arantes será vilã em 'Ventre Aberto', terror sobre o fim da escravidão",
@@ -75,7 +142,7 @@
    "tipo": "carousel",
    "titulo": "Petrobras deve ajudar a frear desaceleração da economia em 2027",
    "publicado": "2026-12-20T18:19:09.000Z",
-   "legenda": "A Petrobras prevê que seus investimentos vão ajudar a frear a desaceleração da economia brasileira em 2027, ano em que a expectativa é de crescimento baixo.\nA estatal estima investir US$ 122 bilhões entre 2027 e 2031, com a maior parte do dinheiro concentrada nos dois primeiros anos. Só em 2027, o plano é de US$ 29,5 bilhões, segundo o Ineep.\nO Banco Central projeta alta de 0,7% do PIB em 2027 e avanço de 0,5% nos investimentos. Cerca de 70% dos recursos da Petrobras vão pra exploração e produção, e o plano pode afetar dividendos.",
+   "legenda": "A Petrobras pode ajudar a frear a desaceleração da economia brasileira em 2027, com um plano de investimentos que ganha peso num cenário de crescimento mais fraco.\nA estatal prevê investir US$ 122 bilhões entre 2027 e 2031, com a maior parte do dinheiro concentrada nos dois primeiros anos. Só em 2027, a previsão é de US$ 29,5 bilhões, segundo o Ineep.\nO Banco Central projeta alta de 0,7% do PIB em 2027 e avanço de 0,5% nos investimentos públicos e privados. O plano da Petrobras também depende do preço do petróleo e da cotação do dólar.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/f4/2026/12/20/petrobras-deve-ajudar-a-frear-desaceleracao-da-economia-em-2027-1797790743908_v2_1080x1350.jpg",
     "https://conteudo.imguol.com.br/c/flash/geral/6e/2026/12/20/petrobras-deve-ajudar-a-frear-desaceleracao-da-economia-em-2027-1797790744494_v2_1080x1350.jpg",
@@ -144,7 +211,7 @@
    "tipo": "carousel",
    "titulo": "Protestos em Tel Aviv contra governo de Israel deixam detidos e policiais feridos",
    "publicado": "2026-12-20T15:56:29.000Z",
-   "legenda": "Protestos em Tel Aviv contra o governo de Israel terminaram com detidos e policiais feridos, em meio a uma noite de atos e tensão nas ruas da cidade.\nAs manifestações reuniram grupos com bandeiras e cartazes em hebraico, além de mensagens ligadas a partidos e lideranças políticas como Likud, Yair Lapid, Gadi Eisenkot e Avigdor Liberman.\nTambém houve registros de incêndios e fumaça durante os confrontos, com a atuação de forças de segurança e cenas de tumulto em diferentes pontos da cidade.",
+   "legenda": "Protestos em Tel Aviv contra o governo de Israel terminaram com detidos e policiais feridos, em mais uma noite de tensão nas ruas da cidade.\nAs manifestações reuniram grupos com bandeiras e cartazes em hebraico, além de mensagens ligadas ao Likud e a palavras de ordem como “Make Israel Great Again”.\nOs atos também tiveram registros de fogo e fumaça em vias urbanas, com presença de forças de segurança e momentos de confronto em meio à multidão.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/98/2026/12/20/protestos-em-tel-aviv-contra-governo-de-israel-deixam-detidos-e-policiais-feridos-1797782024175_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/66/2026/12/20/protestos-em-tel-aviv-contra-governo-de-israel-deixam-detidos-e-policiais-feridos-1797782025311_v2_1080x1350.png",
@@ -194,7 +261,7 @@
    "tipo": "carousel",
    "titulo": "Pai e filho de MG morrem afogados em praia no litoral de SP",
    "publicado": "2026-12-20T14:01:05.000Z",
-   "legenda": "Pai e filho de Minas Gerais morreram afogados em uma praia no litoral de São Paulo, segundo informações divulgadas neste sábado (20).\nO afogamento aconteceu por volta das 15h40 de sexta (19), na Praia da Enseada, no Guarujá. Quatro homens da mesma família, de Camanducaia (MG), se envolveram na ocorrência.\nO pai, de 62 anos, foi reanimado na areia, mas morreu no hospital. O filho, de 40, foi encontrado depois em parada cardiorrespiratória e morreu na UPA da Enseada; os outros dois familiares foram liberados.",
+   "legenda": "Pai e filho de Minas Gerais morreram afogados em uma praia no litoral de São Paulo, em uma ocorrência registrada na Praia da Enseada, no Guarujá.\nO afogamento aconteceu por volta das 15h40 de ontem (19). Quatro homens da mesma família, de Camanducaia (MG), se envolveram na ocorrência.\nO pai, de 62 anos, foi reanimado na areia, mas morreu no hospital. O filho, de 40, foi encontrado depois em parada cardiorrespiratória e morreu na UPA da Enseada; os outros dois familiares foram liberados ainda na praia.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/6f/2026/12/20/pai-e-filho-de-mg-morrem-afogados-em-praia-no-litoral-de-sp-1797773891251_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/20/pai-e-filho-de-mg-morrem-afogados-em-praia-no-litoral-de-sp-1797773890329_v2_1080x1350.png",
