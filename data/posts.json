@@ -1,195 +1,771 @@
 {
  "posts": [
   {
-   "id": "6b292b7b68e32653b4b1136c",
+   "id": "6b29b31cd77a2f8368fcab2a",
    "tipo": "carousel",
-   "titulo": "Sem propostas, Corinthians tem até 4 de janeiro para vender Yuri ou vai perder atacante de graça",
-   "publicado": null,
-   "legenda": "",
+   "titulo": "Carro cai de viaduto em rodovia, mata motorista e fere 3 da mesma família",
+   "publicado": "2026-12-21T23:15:40.000Z",
+   "legenda": "Um carro caiu de um viaduto na rodovia Carvalho Pinto (SP-070), em Guararema, na Grande São Paulo, e o motorista morreu. Outras três pessoas da mesma família ficaram gravemente feridas.\nO veículo, um Toyota Corolla, seguia no sentido interior quando o motorista perdeu o controle, atravessou o canteiro central e capotou às margens da rodovia.\nOs três ocupantes foram socorridos em estado grave por equipes de resgate. A Polícia Civil vai investigar as circunstâncias do acidente, e a identidade da vítima fatal não tinha sido divulgada.",
    "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/21/sem-propostas-corinthians-tem-ate-4-de-janeiro-para-vender-yuri-ou-vai-perder-atacante-de-graca-1797860199940_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/12/21/sem-propostas-corinthians-tem-ate-4-de-janeiro-para-vender-yuri-ou-vai-perder-atacante-de-graca-1797860199952_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/8e/2026/12/21/sem-propostas-corinthians-tem-ate-4-de-janeiro-para-vender-yuri-ou-vai-perder-atacante-de-graca-1797860199945_v2_1080x1350.png"
+    "https://conteudo.imguol.com.br/c/flash/geral/02/2026/12/21/1-1797894886245_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e9/2026/12/21/2-1797894886349_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/06/2026/12/21/3-1797894886344_v2_1080x1350.png"
    ],
    "videoId": null,
    "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b292b7b68e32653b4b1136c",
-   "materia": null,
-   "perfis": [
-    "Futebol",
-    "Corinthians",
-    "Esporte"
-   ],
-   "comentariosId": null,
-   "coletado": "2026-12-21T17:54:37.440Z"
-  },
-  {
-   "id": "6b292822596a8aace55fee86",
-   "tipo": "carousel",
-   "titulo": "Citi e Moelis vão assessorar venda da Raízen Combustíveis, de até R$ 50 bi",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/21/capa-1797859338184_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/21/1-1797859339991_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/0b/2026/12/21/2-1797859337893_v2_1080x1350.png"
-   ],
-   "videoId": null,
-   "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b292822596a8aace55fee86",
-   "materia": "https://economia.uol.com.br/colunas/monica-scaramuzzo/2026/12/21/citi-e-moelis-vao-assessorar-venda-de-r-50-bi-da-raizen-combustiveis.htm",
-   "perfis": [
-    "Economia",
-    "Notícias"
-   ],
-   "comentariosId": "21136725",
-   "coletado": "2026-12-21T17:54:37.440Z"
-  },
-  {
-   "id": "6b29258cefaa26147f6478a2",
-   "tipo": "carousel",
-   "titulo": "Corinthians transformar acordo com Yuri Alberto em algo positivo é uma obra de arte, diz Mauro Cezar",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [],
-   "videoId": null,
-   "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b29258cefaa26147f6478a2",
-   "materia": null,
-   "perfis": [
-    "Mauro Cezar Pereira",
-    "Corinthians",
-    "Futebol",
-    "Esporte"
-   ],
-   "comentariosId": "21136711",
-   "coletado": "2026-12-21T17:54:37.440Z"
-  },
-  {
-   "id": "6b292473e4a8025d101c8a86",
-   "tipo": "carousel",
-   "titulo": "Cratera se abre na Marginal Tietê e interdita três faixas em SP",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/21/capa-1797858392230_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/21/1-1797858392113_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/21/2-1797858392114_v2_1080x1350.png"
-   ],
-   "videoId": null,
-   "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b292473e4a8025d101c8a86",
-   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/21/cratera-na-marginal-tiete.ghtm",
+   "url": "https://www.uol.com.br/flash?c=6b29b31cd77a2f8368fcab2a",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/21/acidente-transito-morto-feridos-guararema.ghtm",
    "perfis": [
     "Cotidiano",
     "Notícias"
    ],
-   "comentariosId": null,
-   "coletado": "2026-12-21T17:54:37.440Z"
+   "comentariosId": "21137669",
+   "coletado": "2026-12-22T00:03:55.131Z"
   },
   {
-   "id": "6a9257f84d273e1789669b3d30337a9520261221",
+   "id": "6b29ae24d77a2fb62afcab1c",
+   "tipo": "carousel",
+   "titulo": "Casal fica ferido após carro ser alvejado no Rio de Janeiro",
+   "publicado": "2026-12-21T22:54:28.000Z",
+   "legenda": "Um casal ficou ferido depois de ter o carro alvejado na manhã desta segunda (21), na Estrada do Cafundá, no bairro do Tanque, na zona sudoeste do Rio de Janeiro.\nSegundo a PM, criminosos que estavam em outro veículo atiraram contra o automóvel. Policiais do 18º BPM encontraram o carro com várias marcas de tiros e as vítimas feridas.\nAs duas pessoas foram levadas ao Hospital Municipal Lourenço Jorge e estavam estáveis. A Polícia Civil investiga, busca imagens de câmeras e tenta identificar os responsáveis.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/21/1-1797893657957_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/21/2-1797893714084_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/01/2026/12/21/3-1797893658257_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b29ae24d77a2fb62afcab1c",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/21/casal-baleado-zona-sudoeste-rio.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21137640",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b29abbdb7ec9fb00e622507",
    "tipo": "image",
-   "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 21/12/2026",
-   "publicado": null,
-   "legenda": "",
+   "titulo": "Morre Richard Portnow, ator da 'Família Soprano', aos 79 anos nos EUA",
+   "publicado": "2026-12-21T22:44:14.000Z",
+   "legenda": "Morreu Richard Portnow, ator da série 'Família Soprano', aos 79 anos, nos EUA.\nO nome do artista foi associado ao trabalho na televisão e ao universo de produções de cinema e TV.\nA informação foi divulgada em um card de obituário que cita a idade e o local da morte.",
    "imagens": [],
    "videoId": null,
    "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6a9257f84d273e1789669b3d30337a9520261221",
-   "materia": "https://www.uol.com.br/esporte/futebol/central-de-jogos/",
-   "perfis": [],
-   "comentariosId": "21136511",
-   "coletado": "2026-12-21T17:54:37.440Z"
-  },
-  {
-   "id": "6b29021b8cc37469b1970fc3",
-   "tipo": "video",
-   "titulo": "Xuxa se emociona com Sasha no palco e faz declaração ao neto",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17434149.jpg"
-   ],
-   "videoId": "17434149",
-   "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b29021b8cc37469b1970fc3",
-   "materia": null,
+   "url": "https://www.uol.com.br/flash?c=6b29abbdb7ec9fb00e622507",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/21/ator-de-familia-soprano-morre-aos-79-anos-em-casa-nos-eua.ghtm",
    "perfis": [
     "Famosos",
-    "Música",
-    "Splash"
+    "Splash",
+    "Notícias"
    ],
-   "comentariosId": "21136504",
-   "coletado": "2026-12-21T17:54:37.440Z"
+   "comentariosId": null,
+   "coletado": "2026-12-22T00:03:55.131Z"
   },
   {
-   "id": "6b2894e5c1f038455dee37a7",
-   "tipo": "video",
-   "titulo": "Foi aqui que pediram, sim! Katy Perry fez show secreto no RJ; veja como foi",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17434147.jpg"
-   ],
-   "videoId": "17434147",
-   "duracao": "1:49",
-   "url": "https://www.uol.com.br/flash?c=6b2894e5c1f038455dee37a7",
-   "materia": null,
-   "perfis": [
-    "Famosos",
-    "Música",
-    "Splash"
-   ],
-   "comentariosId": "21136463",
-   "coletado": "2026-12-21T17:54:37.440Z"
-  },
-  {
-   "id": "6b287b1c8cc374c941970f71",
-   "tipo": "video",
-   "titulo": "Devo passar o Natal com minha irmã mesmo sabendo que ela me faz mal?",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17434146.jpg"
-   ],
-   "videoId": "17434146",
-   "duracao": "2:47",
-   "url": "https://www.uol.com.br/flash?c=6b287b1c8cc374c941970f71",
-   "materia": null,
-   "perfis": [
-    "Vida"
-   ],
-   "comentariosId": "21136600",
-   "coletado": "2026-12-21T17:54:37.440Z"
-  },
-  {
-   "id": "6b2922cf68e326352cb11338",
+   "id": "6b29a8b1da046b5fa4e63cd9",
    "tipo": "carousel",
-   "titulo": "Veja quem pode mudar de time no exterior em janeiro",
-   "publicado": null,
-   "legenda": "",
+   "titulo": "Santos atrasa segunda parcela do 13º salário de funcionários e jogadores",
+   "publicado": "2026-12-21T22:31:13.000Z",
+   "legenda": "O Santos atrasou o pagamento da segunda parcela do 13º salário de funcionários e também o valor integral devido aos atletas, que estava previsto pra domingo (20).\nO problema já tinha se repetido na primeira parcela, quitada em 2 de dezembro, dois dias depois do prazo de 30 de novembro, com um plano emergencial do clube.\nNo caso do elenco, o acordo era receber as duas parcelas juntas apenas no dia 20, mas o pagamento não foi feito na data combinada.",
    "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857981503_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857981255_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/0a/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857978820_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/a9/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857978819_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857979731_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857980101_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857980166_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/7b/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857978562_v2_1080x1350.png"
+    "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/12/21/uol-esporte-1797892079318_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ff/2026/12/21/uol-esporte-1797892079408_v2_1080x1350.jpg"
    ],
    "videoId": null,
    "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b2922cf68e326352cb11338",
+   "url": "https://www.uol.com.br/flash?c=6b29a8b1da046b5fa4e63cd9",
+   "materia": null,
+   "perfis": [
+    "Santos",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21137627",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b29a6e3b7ec9fe7206224ec",
+   "tipo": "carousel",
+   "titulo": "Piauí recebe aval para trocar dívidas por empréstimo de US$ 540 milhões",
+   "publicado": "2026-12-21T22:23:31.000Z",
+   "legenda": "O Piauí recebeu aval do Senado pra trocar dívidas por um empréstimo de US$ 540 milhões com o Banco Interamericano de Desenvolvimento (BID), com foco em reestruturar débitos do estado.\nSegundo o texto aprovado, a operação vai substituir dois contratos de financiamento com o Banco do Brasil, terá garantia da União e não vai exigir contrapartida financeira do governo estadual.\nO empréstimo prevê pagamento em 20 anos, com carência de 2 anos e amortizações a cada 6 meses. A liberação integral do valor é prevista pra 2027, e a autorização segue pra promulgação.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f7/2026/12/21/1-1797891776208_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b7/2026/12/21/2-1797891776261_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/21/3-1797891776266_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/21/4-1797891777205_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b29a6e3b7ec9fe7206224ec",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/piaui-recebe-aval-para-trocar-dividas-por-emprestimo-de-us-540-milhoes.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21137611",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b29a6c5efaa2690d46478da",
+   "tipo": "carousel",
+   "titulo": "McDonald's testa parcelamento em até 3 vezes para gastos a partir de R$ 85",
+   "publicado": "2026-12-21T22:23:01.000Z",
+   "legenda": "O McDonald's testa o parcelamento em até três vezes pra compras a partir de R$ 85, em um projeto-piloto com a nova forma de pagamento.\nA empresa diz que a opção é sem juros e voltada a compras de maior valor. A iniciativa está em fase de testes em restaurantes selecionados.\nO McDonald's não informou quais unidades vão oferecer o parcelamento e afirma que a decisão faz parte do compromisso de testar soluções pra aprimorar a experiência dos clientes.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/02/2026/12/21/mequi-parcelamento-1-1797892176190_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e6/2026/12/21/mequi-parcelamento-2-1797892330124_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/00/2026/12/21/mequi-parcelamento-3-1797892177093_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b29a6c5efaa2690d46478da",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/21/nova-forma-de-pagamento-mcdonalds-testa-parcelamento-em-3x-e-viraliza.ghtm",
+   "perfis": [
+    "Economia"
+   ],
+   "comentariosId": "21137624",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b29a68ab7ec9fecf26224e7",
+   "tipo": "video",
+   "titulo": "Repórter roubada durante ao vivo no Rio detalhe episódio: \"Levou até o tripé\"",
+   "publicado": "2026-12-21T22:22:02.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434342.jpg"
+   ],
+   "videoId": "17434342",
+   "duracao": "1:31",
+   "url": "https://www.uol.com.br/flash?c=6b29a68ab7ec9fecf26224e7",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21137615",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b29a038b7ec9fe6966224b6",
+   "tipo": "video",
+   "titulo": "'Decisão de Gilmar de proibir derrubada de decisões ajuda, mas não resolve problema no STF', analisa Sakamoto",
+   "publicado": "2026-12-21T21:55:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434333.jpg"
+   ],
+   "videoId": "17434333",
+   "duracao": "2:52",
+   "url": "https://www.uol.com.br/flash?c=6b29a038b7ec9fe6966224b6",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21137566",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b299ae6da046ba9bbe63c7d",
+   "tipo": "carousel",
+   "titulo": "De Cabo Verde a Salvador: 5 destinos que mais intrigaram brasileiros em 2026",
+   "publicado": "2026-12-21T21:32:22.000Z",
+   "legenda": "Um levantamento do Google mostra os cinco destinos que mais despertaram a curiosidade de viajantes brasileiros em 2026, com opções que vão da África ao Caribe e ao Norte da Europa.\nNo topo, Cabo Verde teve salto de 5.000% nas buscas. A Noruega cresceu 200%, com interesse ligado à Copa do Mundo e a atrações como aurora boreal e hotéis de gelo no Círculo Polar Ártico.\nCuraçao subiu 130% nas pesquisas, citando sol o ano inteiro e mergulho com tartarugas. O Paraguai dobrou nas buscas, e Salvador (BA) foi o único destino nacional no top 5.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/fa/2026/12/21/de-cabo-verde-a-salvador-5-destinos-que-mais-intrigaram-brasileiros-em-2026-1797888913843_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fd/2026/12/21/de-cabo-verde-a-salvador-5-destinos-que-mais-intrigaram-brasileiros-em-2026-1797888911058_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f5/2026/12/21/de-cabo-verde-a-salvador-5-destinos-que-mais-intrigaram-brasileiros-em-2026-1797888911825_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4c/2026/12/21/de-cabo-verde-a-salvador-5-destinos-que-mais-intrigaram-brasileiros-em-2026-1797888911246_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/21/de-cabo-verde-a-salvador-5-destinos-que-mais-intrigaram-brasileiros-em-2026-1797888912920_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f6/2026/12/21/de-cabo-verde-a-salvador-5-destinos-que-mais-intrigaram-brasileiros-em-2026-1797888912852_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4d/2026/12/21/de-cabo-verde-a-salvador-5-destinos-que-mais-intrigaram-brasileiros-em-2026-1797888912757_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b299ae6da046ba9bbe63c7d",
+   "materia": "https://www.uol.com.br/nossa/noticias/redacao/2026/12/18/de-cabo-verde-a-bonito-10-destinos-que-mais-intrigaram-brasileiros-em-2026.ghtm",
+   "perfis": [
+    "Viagem"
+   ],
+   "comentariosId": "21137537",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "b050802ca231e3aa27169fa0d6b6314420261221",
+   "tipo": "carousel",
+   "titulo": "Dólar tem queda de 0,05% e vai a R$ 5,656; Bovespa sobe 1,41% e fecha com 167.388 pontos em 21/12/2026",
+   "publicado": "2026-12-21T21:30:55.000Z",
+   "legenda": "O dólar fechou em leve queda de 0,05% e foi a R$ 5,656 nesta segunda (21/12), enquanto o Ibovespa subiu 1,41% e encerrou o dia aos 167.388 pontos.\nNo câmbio, o dólar turismo teve alta de 0,04% e terminou cotado a R$ 5,879. Já o euro avançou 0,10% e fechou em R$ 6,052.\nEntre as maiores altas do dia no Ibovespa, CSN (CSNA3) subiu 10,47% e PetroRecôncavo (RECV3) avançou 6,99%. Nas quedas, Grupo Casas Bahia (BHIA3) recuou 6,35% e Assaí (ASAI3) caiu 5,73%.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/f5/2026/12/21/cotacoes---capa-21-12-2026-1797888612796_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/8e/2026/12/21/cotacoes---dolar-comercial-e-turismo-21-12-2026-1797888614915_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/59/2026/12/21/cotacoes---ibovespa-21-12-2026-1797888616926_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/59/2026/12/21/cotacoes---euro-21-12-2026-1797888619943_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/aa/2026/12/21/cotacoes---top-5-que-mais-subiram-na-bolsa-21-12-2026-1797888623329_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/76/2026/12/21/cotacoes---top-5-que-mais-cairam-na-bolsa-21-12-2026-1797888625378_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=b050802ca231e3aa27169fa0d6b6314420261221",
+   "materia": "https://economia.uol.com.br/cotacoes/",
+   "perfis": [],
+   "comentariosId": "21137525",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b2998ddd77a2f4121fcaaa1",
+   "tipo": "carousel",
+   "titulo": "Corinthians volta a atrasar direitos de imagem e acumula cinco meses de dívida com elenco",
+   "publicado": "2026-12-21T21:23:41.000Z",
+   "legenda": "O Corinthians voltou a atrasar o pagamento de direitos de imagem e acumula cinco meses de dívida com o elenco.\nO clube deve cerca de R$ 50 milhões em direitos de imagem e também tem pendências com salários, a segunda parcela do 13º e premiações de Brasileirão e Libertadores.\nAo todo, a dívida com o elenco supera R$ 90 milhões. A diretoria espera quitar até o fim do ano com receitas de patrocínios e possível antecipação de R$ 65 milhões da liga, mas não há data definida.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/21/corinthians-volta-a-atrasar-direitos-de-imagem-do-elenco-1797888309346_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f4/2026/12/21/corinthians-volta-a-atrasar-direitos-de-imagem-do-elenco-1797888309370_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/21/corinthians-volta-a-atrasar-direitos-de-imagem-do-elenco-1797888309398_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2998ddd77a2f4121fcaaa1",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21137512",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b299820d77a2f016ffcaa97",
+   "tipo": "carousel",
+   "titulo": "Imigrante mexicano morre sob custódia do ICE; mortes passam de 30 no ano",
+   "publicado": "2026-12-21T21:20:32.000Z",
+   "legenda": "Um imigrante mexicano de 37 anos morreu sob custódia do ICE, serviço de imigração dos EUA, quatro dias depois de ser detido. Ricardo Rojas-Morales morreu em um hospital no Tennessee, na sexta (18).\nEle estava preso no condado de Knox e aguardava deportação. Segundo o ICE, Rojas-Morales foi hospitalizado depois de apresentar sintomas de convulsão.\nA causa preliminar da morte foi uma hemorragia cerebral associada à hipertensão. Segundo a National Immigration Project, ao menos 32 imigrantes morreram sob custódia do ICE ou até 30 dias após serem liberados em 2026.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f7/2026/12/21/1-1797888082522_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/21/2-1797888082679_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/21/3-1797888082893_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/21/4-1797888083988_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b299820d77a2f016ffcaa97",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/21/mexicano-morre-sob-custodia-e-ice-passa-de-30-mortes-em-2026.ghtm",
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21137503",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b2992d7da046b37a3e63c3f",
+   "tipo": "carousel",
+   "titulo": "Posse de Lula tem 26 chefes de Estado e de governo com presença confirmada",
+   "publicado": "2026-12-21T20:57:59.000Z",
+   "legenda": "A posse de Lula tem 26 chefes de Estado e de governo com presença confirmada, segundo as informações divulgadas até agora.\nO evento vai ser realizado em Brasília em 5 de janeiro. Ao todo, são cinco chefes de governo e 21 chefes de Estado com presença confirmada.\nRepresentantes de Angola, Bolívia, Cabo Verde, Chile, Equador, Moçambique, Panamá, Paraguai, Uruguai e Portugal estão confirmados. A lista oficial ainda não foi divulgada.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/21/posse-de-lula-tem-26-chefes-de-estado-e-de-governo-com-presenca-confirmada-1-1797886655814_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/21/posse-de-lula-tem-26-chefes-de-estado-e-de-governo-com-presenca-confirmada-2-1797886655927_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f2/2026/12/21/posse-de-lula-tem-26-chefes-de-estado-e-de-governo-com-presenca-confirmada-3-1797886655896_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2992d7da046b37a3e63c3f",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/posse-lula-26-chefes-de-estado-e-de-governo-estao-confirmados-na-cerimonia.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b299064b7ec9fe261622435",
+   "tipo": "video",
+   "titulo": "Falhas de goleiros marcam rodada do futebol internacional; veja",
+   "publicado": "2026-12-21T20:47:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434304.jpg"
+   ],
+   "videoId": "17434304",
+   "duracao": "1:17",
+   "url": "https://www.uol.com.br/flash?c=6b299064b7ec9fe261622435",
    "materia": null,
    "perfis": [
     "Futebol",
     "Futebol internacional",
     "Esporte"
    ],
-   "comentariosId": "21136689",
-   "coletado": "2026-12-21T17:54:37.440Z"
+   "comentariosId": "21137453",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b298e92bc53ed6e9bd6dc5a",
+   "tipo": "carousel",
+   "titulo": "Se os críticos do UOL não gostaram é porque é bom",
+   "publicado": "2026-12-21T20:39:46.000Z",
+   "legenda": "A crítica não ficou muito impressionada com o novo 'Vingadores: Doutor Destino', mas a maioria da comunidade disse que amou o filme - e a enquete no WhatsApp mostrou 59% no “amei”.\nNos comentários, quem curtiu também apontou ressalvas, como ritmo corrido e pouco desenvolvimento do Dr. Doom. Teve gente chamando de “FILMAÇO” e destacando a atuação de Robert Downey Jr.\nEntre as avaliações medianas, apareceram críticas ao roteiro “confuso” e “desconexo”, além de comparações com 'Ultimato'. As notas variaram de 4 a 9/10, com elogios às cenas e à energia dos quadrinhos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4a/2026/12/21/se-os-criticos-do-uol-nao-gostaram-e-porque-e-bom-1797886355361_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f1/2026/12/21/se-os-criticos-do-uol-nao-gostaram-e-porque-e-bom-1797886358321_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/21/se-os-criticos-do-uol-nao-gostaram-e-porque-e-bom-1797886357042_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/f0/2026/12/21/se-os-criticos-do-uol-nao-gostaram-e-porque-e-bom-1797886178865_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/f0/2026/12/21/se-os-criticos-do-uol-nao-gostaram-e-porque-e-bom-1797886356203_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/12/21/se-os-criticos-do-uol-nao-gostaram-e-porque-e-bom-1797886363463_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b298e92bc53ed6e9bd6dc5a",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21137462",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b298c78b7ec9fa59b62242c",
+   "tipo": "image",
+   "titulo": "Serapião, Feitoza e Portinari: Mendonça autoriza abertura de inquérito contra Hugo Motta no caso Master",
+   "publicado": "2026-12-21T20:30:48.000Z",
+   "legenda": "Mendonça autoriza a abertura de um inquérito contra Hugo Motta no caso Master.\nA decisão leva o caso pra investigação formal, no âmbito da apuração relacionada ao episódio.\nAté aqui, não foram informados detalhes sobre os próximos passos do inquérito nem sobre a posição de Hugo Motta no caso.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b298c78b7ec9fa59b62242c",
+   "materia": "https://noticias.uol.com.br/colunas/fabio-serapiao/2026/12/21/mendonca-autoriza-investigacao-contra-hugo-motta-sobre-relacao-com-vorcaro.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21137604",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b2989dbaf10666b3788de97",
+   "tipo": "carousel",
+   "titulo": "Após aprovar R$ 57 bi em emendas, Câmara flexibiliza regras de distribuição",
+   "publicado": "2026-12-21T20:19:39.000Z",
+   "legenda": "A Câmara dos Deputados aprovou uma mudança nas regras de distribuição de emendas parlamentares, quatro dias depois de votar o Orçamento de 2027, que prevê R$ 57,4 bilhões nesses recursos.\nO projeto permite dividir uma emenda de bancada estadual entre vários municípios por meio dos fundos municipais de assistência social. Hoje, essa exceção só vale pros fundos municipais de saúde.\nA proposta, da deputada Flávia Morais (MDB-GO), passou por 385 votos a 6, com uma abstenção. O Orçamento também prevê R$ 11,3 bilhões em programas do Executivo e segue pro Senado.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/21/1-1797884353103_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/21/2-1797884353226_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ef/2026/12/21/3-1797884353027_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f6/2026/12/21/4-1797884353869_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2989dbaf10666b3788de97",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/apos-aprovar-r-574-bilhoes-em-emendas-camara-pode-mudar-regras.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b298869da046b6f5de63bf6",
+   "tipo": "carousel",
+   "titulo": "Lula convida vice-presidente argentina para posse em meio a crise com Milei",
+   "publicado": "2026-12-21T20:13:29.000Z",
+   "legenda": "O governo Lula decidiu convidar a vice-presidente da Argentina, Victoria Villarruel, pra posse do presidente Lula, em meio à crise diplomática com Javier Milei.\nA decisão é vista como relevante num momento em que a relação entre os países vive uma situação crítica e inédita, com os dois sem embaixadores em Brasília e Buenos Aires.\nA avaliação é que o governo Lula 4 quer uma relação com a Argentina que vá além de Milei e que a convivência com o presidente argentino ficou impossível diante de ataques permanentes a Lula.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/21/lula-convida-vice-presidente-argentina-para-posse-em-meio-a-crise-com-milei-1-1797883978517_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/da/2026/12/21/lula-convida-vice-presidente-argentina-para-posse-em-meio-a-crise-com-milei-2-1797883978475_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e9/2026/12/21/lula-convida-vice-presidente-argentina-para-posse-em-meio-a-crise-com-milei-3-1797883978422_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/12/21/lula-convida-vice-presidente-argentina-para-posse-em-meio-a-crise-com-milei-4-1797883979392_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b298869da046b6f5de63bf6",
+   "materia": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/21/lula-convida-vice-presidente-argentina-para-posse-em-meio-a-crise-com-milei.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21137409",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b298389af1066ea2b88de5c",
+   "tipo": "image",
+   "titulo": "Zico lamenta Jogo das Estrelas fora do Maracanã em 2026 e cita show da Xuxa",
+   "publicado": "2026-12-21T19:52:41.000Z",
+   "legenda": "Zico lamentou não realizar o Jogo das Estrelas no Maracanã em 2026 e citou um show de Xuxa ao comentar a decisão.\n\"Estou [chateado], claro. Fiz 334 gols lá, a Xuxa fez algum gol? E teve show da Xuxa lá\", disse o ex-jogador.\nO amistoso é um evento tradicional ligado ao nome de Zico e, desta vez, não vai acontecer no estádio onde ele diz ter marcado 334 gols.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b298389af1066ea2b88de5c",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21137362",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b2981ad45fc30f57b2428fd",
+   "tipo": "carousel",
+   "titulo": "Fachin arquiva pedido de prisão de Eduardo Bolsonaro após condenação",
+   "publicado": "2026-12-21T19:44:45.000Z",
+   "legenda": "O ministro Edson Fachin, do STF, arquivou um pedido de prisão preventiva de Eduardo Bolsonaro (PL). O ex-deputado já tinha sido condenado pelos mesmos fatos.\nO pedido foi apresentado em 2025 pelo deputado Alencar Santana (PT-SP), que acusou Eduardo de pressionar o STF no processo da trama golpista, com tarifaço e ameaças às eleições de 2026.\nFachin concordou com o procurador-geral da República, Paulo Gonet, que pediu o encerramento do caso. Em junho, o STF condenou Eduardo a 4 anos e 2 meses por coação.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/12/21/1-1797882314806_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e6/2026/12/21/2-1797882314883_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/21/3-1797882314877_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/21/4-1797882315798_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2981ad45fc30f57b2428fd",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/fachin-arquiva-pedido-de-prisao-de-eduardo-apos-condenacao.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21137359",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b297b13bc53ed2a8ad6dc54",
+   "tipo": "carousel",
+   "titulo": "Toffoli adia início da reforma tributária para março; demais ministros ainda vão votar",
+   "publicado": "2026-12-21T19:16:35.000Z",
+   "legenda": "O ministro Dias Toffoli, do STF, homologou um acordo que adia de janeiro para 1º de março de 2027 o início da cobrança de novos tributos da reforma tributária.\nA decisão tem efeito imediato, mas ainda vai ser submetida aos demais ministros. A sessão virtual está marcada pra começar às 18h desta segunda (21) e terminar no mesmo horário de terça (22).\nO adiamento vale pra CBS, novas alíquotas do IBS e Imposto Seletivo. Até março, PIS, Cofins, IPI e IOF-Seguros continuam sendo cobrados normalmente.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d0/2026/12/21/1-1797880974629_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/21/2-1797880663837_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/db/2026/12/21/3-1797880973960_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cf/2026/12/21/4-1797880973598_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d8/2026/12/21/5-1797880663933_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b297b13bc53ed2a8ad6dc54",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21137315",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b297ae40caaabd1489eebc9",
+   "tipo": "video",
+   "titulo": "Por que o Japão não pode ter uma imperatriz?",
+   "publicado": "2026-12-21T19:15:48.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434266.jpg"
+   ],
+   "videoId": "17434266",
+   "duracao": "2:56",
+   "url": "https://www.uol.com.br/flash?c=6b297ae40caaabd1489eebc9",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21137306",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b297a38e938e479ff77418c",
+   "tipo": "carousel",
+   "titulo": "Juliette mostra detalhes de lua de mel nas Maldivas",
+   "publicado": "2026-12-21T19:12:56.000Z",
+   "legenda": "Juliette compartilhou registros da lua de mel com Kaique Cerveny nas Maldivas, em uma postagem feita nesta segunda-feira (21) no Instagram.\nA influenciadora publicou fotos do casal, das paisagens e do mar. Em um dos cliques, ela destacou a aliança.\nJuliette e Kaique se casaram em outubro de 2026. O casamento teve duas cerimônias, realizadas no Recife e na Paraíba.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/21/juliette-e-caique-1797880957829_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/21/juliette-1797880961261_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/12/21/caique-cerveny-1797880964036_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/21/juliette-e-caique-1797880967287_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/da/2026/12/21/uol-1797880970120_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b297a38e938e479ff77418c",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21137316",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b297885e938e4b9c077413f",
+   "tipo": "carousel",
+   "titulo": "Racionais MC's, Chainsmokers, Julia Mestre: veja mais lançamentos de discos antes do Natal",
+   "publicado": "2026-12-21T19:05:41.000Z",
+   "legenda": "Uma lista de lançamentos de discos antes do Natal reúne novidades de Racionais MC's, The Chainsmokers e Julia Mestre, além de outros nomes que chegaram às plataformas nos últimos dias.\nEntre os destaques, Racionais MC's lança o EP 'TERRADENINGUEM.COM' (Boogie Naipe), descrito como o terceiro EP do grupo e o primeiro trabalho 12 anos depois de 'Cores & Valores'.\nA seleção também inclui 'ILÈ ÒKUN' (DOCARMO), 'ao vivo 824studio' (Julia Mestre), 'Original' (Teto), 'Trilogia Suja de Copacabana - 20 Anos Depois' (Zander) e 'Direto de 1999' (Edi Rock), além de RAYE e X Ambassadors.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879930914_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879930803_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c7/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879930897_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c8/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879931937_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879932014_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879932137_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879932803_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3d/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879932894_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879933019_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9b/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879933789_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879933889_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9c/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879934011_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d4/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879934632_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/de/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879934745_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/21/racionais-mcs-chainsmokers-julia-mestre-veja-mais-lancamentos-de-discos-antes-do-natal-1797879934785_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b297885e938e4b9c077413f",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Toca",
+    "Notícias",
+    "Splash"
+   ],
+   "comentariosId": "21137294",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b2978570caaab65aa9eeb84",
+   "tipo": "video",
+   "titulo": "Piscinas públicas de luxo",
+   "publicado": "2026-12-21T19:04:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434264.jpg"
+   ],
+   "videoId": "17434264",
+   "duracao": "0:45",
+   "url": "https://www.uol.com.br/flash?c=6b2978570caaab65aa9eeb84",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21137290",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b2977d5888ede07afd2f983",
+   "tipo": "carousel",
+   "titulo": "Relembre casamentos de famosos que marcaram 2026",
+   "publicado": "2026-12-21T19:02:45.000Z",
+   "legenda": "O ano do amor: relembre casamentos de famosos que marcaram 2026, com cerimônias e celebrações que movimentaram o mundo das celebridades.\nEntre os destaques, Dua Lipa e Callum Turner (31/05/26), Taylor Swift e Travis Kelce (03/07/26, sem fotos divulgadas), Zendaya e Tom Holland (04/08/26, sem fotos divulgadas) e Simu Liu e Allison Hsu (10/03/26).\nNo Brasil, também entraram pra lista Juliette e Kaique Cerveny (29/10/26), Gabriel Medina e Isabella Arantes (30/07/26), Ana Hickmann e Edu Guedes (12/09/26), Felipe Neto e Juliane Carvalho (22/10/26) e Lauana Prado e Tati Dias (28/06/26).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/21/capa-1797879963607_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/21/2-1797879966309_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/21/3-1797879969025_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/21/4-1797879972395_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d4/2026/12/21/5-1797879975384_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d5/2026/12/21/6-1797879981389_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3e/2026/12/21/7-1797879982284_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d5/2026/12/21/8-1797879987486_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/21/9-1797879992325_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e5/2026/12/21/10-1797879996296_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ca/2026/12/21/11-1797880002064_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/21/12-1797880005703_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a1/2026/12/21/13-1797880009773_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d6/2026/12/21/14-1797880014165_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/21/15-1797880020170_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/21/16-1797880026955_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e0/2026/12/21/17-1797880030754_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2977d5888ede07afd2f983",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21137295",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b29752defaa26772f6478c5",
+   "tipo": "video",
+   "titulo": "Pescadores sofrem com as consequências do El Niño",
+   "publicado": "2026-12-21T18:51:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434262.jpg"
+   ],
+   "videoId": "17434262",
+   "duracao": "1:50",
+   "url": "https://www.uol.com.br/flash?c=6b29752defaa26772f6478c5",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21137254",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b296ef1481f473d2e15af56",
+   "tipo": "carousel",
+   "titulo": "Liverpool provoca Flamengo com paródia ao relembrar título mundial",
+   "publicado": "2026-12-21T18:24:49.000Z",
+   "legenda": "O Liverpool provocou o Flamengo com uma paródia nas redes sociais ao relembrar um título mundial, em publicação da conta oficial do clube no Instagram.\nA postagem destaca Roberto Firmino e traz a frase “EM DEZEMBRO DE 19”, em referência ao mês e ao ano citados na arte compartilhada.\nO tema repercutiu entre torcedores e voltou a colocar o Mundial de Clubes no centro da rivalidade e das lembranças daquele período.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/21/liverpool-provoca-flamengo-com-parodia-ao-relembrar-titulo-mundial-1797877474220_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9a/2026/12/21/liverpool-provoca-flamengo-com-parodia-ao-relembrar-titulo-mundial-1797877474203_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b296ef1481f473d2e15af56",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Flamengo",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b296c5d0caaabb74f9eeb61",
+   "tipo": "carousel",
+   "titulo": "Thais Carla revela ter perdido 131 kg e rejeita críticas sobre seu corpo",
+   "publicado": "2026-12-21T18:13:49.000Z",
+   "legenda": "Thaís Carla disse que perdeu 131 kg e rebateu críticas sobre seu corpo, defendendo a autonomia pra decidir sobre as próprias escolhas.\nEm entrevista à 'Marie Claire', ela afirmou que o emagrecimento não apaga sua trajetória no movimento de aceitação do corpo, apesar de parte do público ver a perda de peso como “traição”.\nA dançarina, de 35 anos, disse: \"Uma mulher gorda tem direito a dançar, usar a roupa que quiser e receber um atendimento de saúde digno, com ou sem desejo de emagrecer\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/98/2026/12/21/thais-carla-revela-ter-perdido-131-kg-e-rejeita-criticas-sobre-seu-corpo-1-1797876810303_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/21/thais-carla-revela-ter-perdido-131-kg-e-rejeita-criticas-sobre-seu-corpo-2-1797876810388_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cf/2026/12/21/thais-carla-revela-ter-perdido-131-kg-e-rejeita-criticas-sobre-seu-corpo-3-1797877071550_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/99/2026/12/21/thais-carla-revela-ter-perdido-131-kg-e-rejeita-criticas-sobre-seu-corpo-4-1797876811295_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cc/2026/12/21/thais-carla-revela-ter-perdido-131-kg-e-rejeita-criticas-sobre-seu-corpo-5-1797876811568_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b296c5d0caaabb74f9eeb61",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/21/thais-carla-perdeu-131-kg-e-rejeita-criticas-sobre-seu-corpo.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21137199",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b296c5a3e3e8a53b5ff1362",
+   "tipo": "carousel",
+   "titulo": "'Corinthians não tem certeza se Zenit aceitará acordo com Yuri', diz Samir Carvalho",
+   "publicado": "2026-12-21T18:13:46.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b296c5a3e3e8a53b5ff1362",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Corinthians",
+    "Esporte"
+   ],
+   "comentariosId": "21137186",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b2969953e3e8a260eff1354",
+   "tipo": "image",
+   "titulo": "Corinthians encaminha venda recorde de Duda Sampaio para o Kansas City",
+   "publicado": "2026-12-21T18:01:57.000Z",
+   "legenda": "O Corinthians encaminha uma venda recorde e negocia a transferência de Duda Sampaio pro Kansas City Current.\nA movimentação entra no radar do mercado da bola no futebol feminino e pode marcar uma das principais saídas do clube nesta janela.\nAté o momento, não foram divulgados valores nem detalhes do acordo entre as partes.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2969953e3e8a260eff1354",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21137171",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b2965e2bc53edb928d6dc43",
+   "tipo": "carousel",
+   "titulo": "Estudante defende título de Miss Bumbum: 'Tem celulite e foi eleito o mais bonito'",
+   "publicado": "2026-12-21T17:46:10.000Z",
+   "legenda": "Mel Breia, estudante da UFRJ e vencedora do Miss Bumbum 2026, disse que não vai retocar fotos pra esconder celulite depois de receber críticas nas redes sociais.\nEm entrevista à Quem, ela afirmou: \"Escolhi aquelas fotos porque gostei de como apareci. Em nenhum momento olhei para elas e pensei que precisava apagar alguma coisa antes de postar\".\nA frase \"tem celulite e foi eleito o mais bonito\" também aparece no material sobre o caso, em meio ao debate sobre corpo real e autoestima.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/21/estudante-defende-titulo-de-miss-bumbum-tem-celulite-e-foi-eleito-o-mais-bonito-1797875444112_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/21/estudante-defende-titulo-de-miss-bumbum-tem-celulite-e-foi-eleito-o-mais-bonito-1797875585352_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e0/2026/12/21/estudante-defende-titulo-de-miss-bumbum-tem-celulite-e-foi-eleito-o-mais-bonito-1797875444687_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/21/estudante-defende-titulo-de-miss-bumbum-tem-celulite-e-foi-eleito-o-mais-bonito-1797875445458_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2965e2bc53edb928d6dc43",
+   "materia": null,
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21137161",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b296529481f478a7515af13",
+   "tipo": "carousel",
+   "titulo": "Veja o que abre e fecha durante o feriado de Natal",
+   "publicado": "2026-12-21T17:43:05.000Z",
+   "legenda": "O feriado de Natal muda o funcionamento de bancos, serviços públicos, Bolsa e entregas. Veja o que abre e fecha e se programe pra evitar imprevistos no dia 25.\nAgências bancárias fecham no dia 25, e contas com vencimento nessa data podem ser pagas em 28 de dezembro sem juros. As agências do INSS e repartições públicas também não funcionam.\nNa B3, em São Paulo, as negociações ficam suspensas no dia 25 e voltam ao normal no dia 28. Correios fecham e não fazem entregas no dia 25; lotéricas e comércio variam por decisão de cada loja.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c7/2026/12/21/capa-1797875510801_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/95/2026/12/21/1-1797875510857_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c8/2026/12/21/2-1797875510922_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/21/3-1797875511785_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3a/2026/12/21/4-1797875512028_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e2/2026/12/21/5-1797875512152_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/da/2026/12/21/6-1797875512718_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/21/7-1797875513106_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b296529481f478a7515af13",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/21/abre-e-fecha-natal.htm",
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21137150",
+   "coletado": "2026-12-22T00:03:55.131Z"
+  },
+  {
+   "id": "6b29634b481f4767c615af0d",
+   "tipo": "image",
+   "titulo": "Grêmio tem interesse na contratação de Luiz Araújo, do Flamengo",
+   "publicado": "2026-12-21T17:35:07.000Z",
+   "legenda": "O Grêmio tem interesse na contratação de Luiz Araújo, do Flamengo, e o nome do atacante entra no radar do mercado da bola.\nO tema ganhou força com a sinalização de negociação envolvendo o jogador, em meio às movimentações de clubes por reforços.\nAté aqui, a informação é de interesse do Grêmio e envolve Luiz Araújo, que atualmente está no Flamengo.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b29634b481f4767c615af0d",
+   "materia": null,
+   "perfis": [
+    "Flamengo",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21137158",
+   "coletado": "2026-12-22T00:03:55.131Z"
   },
   {
    "id": "6b295ffd8bd0b27bef41e714",
@@ -314,6 +890,26 @@
    ],
    "comentariosId": "21137007",
    "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b294e118bd0b2948841e680",
+   "tipo": "video",
+   "titulo": "O que esperar da última temporada de 'Emily in Paris'",
+   "publicado": "2026-12-21T16:04:33.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434222.jpg"
+   ],
+   "videoId": "17434222",
+   "duracao": "1:56",
+   "url": "https://www.uol.com.br/flash?c=6b294e118bd0b2948841e680",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21137516",
+   "coletado": "2026-12-22T00:03:55.131Z"
   },
   {
    "id": "47bed5136bcbea82daaaea7a937d3c20261221",
@@ -584,6 +1180,197 @@
     "Viagem"
    ],
    "comentariosId": "21136762",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b292b7b68e32653b4b1136c",
+   "tipo": "carousel",
+   "titulo": "Sem propostas, Corinthians tem até 4 de janeiro para vender Yuri ou vai perder atacante de graça",
+   "publicado": "2026-12-21T13:36:59.000Z",
+   "legenda": "Sem propostas concretas, o Corinthians tem até 4 de janeiro de 2027 pra vender Yuri Alberto - ou o atacante vai ficar livre no mercado e sair de graça.\nO clube diz que chegou a um acordo pra antecipar o fim do contrato, que agora vai até essa data. Se negociar o jogador até lá, o Corinthians tem direito a 50% do valor da transferência.\nSe não houver venda, Yuri pode sair sem compensação financeira. O acerto também encerra a disputa judicial entre as partes e, segundo o Corinthians, evita um prejuízo de R$ 164 milhões.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/21/sem-propostas-corinthians-tem-ate-4-de-janeiro-para-vender-yuri-ou-vai-perder-atacante-de-graca-1797860199940_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/12/21/sem-propostas-corinthians-tem-ate-4-de-janeiro-para-vender-yuri-ou-vai-perder-atacante-de-graca-1797860199952_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8e/2026/12/21/sem-propostas-corinthians-tem-ate-4-de-janeiro-para-vender-yuri-ou-vai-perder-atacante-de-graca-1797860199945_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b292b7b68e32653b4b1136c",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Corinthians",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b292822596a8aace55fee86",
+   "tipo": "carousel",
+   "titulo": "Citi e Moelis vão assessorar venda da Raízen Combustíveis, de até R$ 50 bi",
+   "publicado": "2026-12-21T13:22:42.000Z",
+   "legenda": "Citi e Moelis vão assessorar a venda da Raízen Combustíveis, num negócio estimado entre R$ 40 bilhões e R$ 50 bilhões, incluindo dívidas.\nA operação deve ser a maior de fusão e aquisição de 2027 e, segundo apuração do UOL, tende a atrair principalmente investidores estrangeiros.\nTrafigura, Mercuria, Glencore, Mubadala, Sunoco, além de BTG, FS Bio e Inpasa estão entre os potenciais interessados, segundo fontes. Uma fonte diz que as negociações já começaram.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/21/capa-1797859338184_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/21/1-1797859339991_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0b/2026/12/21/2-1797859337893_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b292822596a8aace55fee86",
+   "materia": "https://economia.uol.com.br/colunas/monica-scaramuzzo/2026/12/21/citi-e-moelis-vao-assessorar-venda-de-r-50-bi-da-raizen-combustiveis.htm",
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21136725",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b29258cefaa26147f6478a2",
+   "tipo": "carousel",
+   "titulo": "Corinthians transformar acordo com Yuri Alberto em algo positivo é uma obra de arte, diz Mauro Cezar",
+   "publicado": "2026-12-21T13:11:40.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b29258cefaa26147f6478a2",
+   "materia": null,
+   "perfis": [
+    "Mauro Cezar Pereira",
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21136711",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b292473e4a8025d101c8a86",
+   "tipo": "carousel",
+   "titulo": "Cratera se abre na Marginal Tietê e interdita três faixas em SP",
+   "publicado": "2026-12-21T13:06:59.000Z",
+   "legenda": "Uma cratera se abriu na Marginal Tietê e levou à interdição de três faixas em São Paulo, afetando o trânsito em uma das principais vias expressas da cidade.\nSegundo a TV Globo, o buraco surgiu neste sábado na pista local, no sentido Rodovia Castelo Branco, na avenida Otaviano Alves de Lima, na altura do número 2.758.\nA Subprefeitura está no local pra obras de recuperação. A CET orientou motoristas a evitar a região; a cidade registrou 255 km de lentidão pela manhã, dentro da média.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/21/capa-1797858392230_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/21/1-1797858392113_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/21/2-1797858392114_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b292473e4a8025d101c8a86",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/21/cratera-na-marginal-tiete.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6a9257f84d273e1789669b3d30337a9520261221",
+   "tipo": "image",
+   "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 21/12/2026",
+   "publicado": "2026-12-21T11:00:32.000Z",
+   "legenda": "O melhor jogo desta segunda (21/12) no Campeonato Inglês é Chelsea x Aston Villa, às 17h.\nA partida tem transmissão da ESPN e do Disney+.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6a9257f84d273e1789669b3d30337a9520261221",
+   "materia": "https://www.uol.com.br/esporte/futebol/central-de-jogos/",
+   "perfis": [],
+   "comentariosId": "21136511",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b29021b8cc37469b1970fc3",
+   "tipo": "video",
+   "titulo": "Xuxa se emociona com Sasha no palco e faz declaração ao neto",
+   "publicado": "2026-12-21T10:40:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434149.jpg"
+   ],
+   "videoId": "17434149",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b29021b8cc37469b1970fc3",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash"
+   ],
+   "comentariosId": "21136504",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b2894e5c1f038455dee37a7",
+   "tipo": "video",
+   "titulo": "Foi aqui que pediram, sim! Katy Perry fez show secreto no RJ; veja como foi",
+   "publicado": "2026-12-21T02:54:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434147.jpg"
+   ],
+   "videoId": "17434147",
+   "duracao": "1:49",
+   "url": "https://www.uol.com.br/flash?c=6b2894e5c1f038455dee37a7",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Música",
+    "Splash"
+   ],
+   "comentariosId": "21136463",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b287b1c8cc374c941970f71",
+   "tipo": "video",
+   "titulo": "Devo passar o Natal com minha irmã mesmo sabendo que ela me faz mal?",
+   "publicado": "2026-12-21T01:04:28.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434146.jpg"
+   ],
+   "videoId": "17434146",
+   "duracao": "2:47",
+   "url": "https://www.uol.com.br/flash?c=6b287b1c8cc374c941970f71",
+   "materia": null,
+   "perfis": [
+    "Vida"
+   ],
+   "comentariosId": "21136600",
+   "coletado": "2026-12-21T17:54:37.440Z"
+  },
+  {
+   "id": "6b2922cf68e326352cb11338",
+   "tipo": "carousel",
+   "titulo": "Veja quem pode mudar de time no exterior em janeiro",
+   "publicado": "2026-12-21T00:59:59.000Z",
+   "legenda": "A janela de janeiro no futebol europeu pode ter mudanças importantes, com nomes que já aparecem como possíveis alvos e negociações em andamento no exterior.\nEndrick, do Real Madrid, quer sair por falta de oportunidades. O Milan prepara uma proposta de compra, mas o clube espanhol resiste à negociação.\nLewandowski, do Chicago Fire, se ofereceu pra voltar ao Bayern; Schlotterbeck está na mira do Manchester United. Osimhen, Nusa, Tresoldi e Jacobo Ramón também entram no radar.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857981503_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857981255_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0a/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857978820_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a9/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857978819_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857979731_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857980101_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857980166_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7b/2026/12/21/veja-quem-pode-mudar-de-time-no-exterior-em-janeiro-1797857978562_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2922cf68e326352cb11338",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21136689",
    "coletado": "2026-12-21T17:54:37.440Z"
   },
   {
