@@ -1,6 +1,568 @@
 {
  "posts": [
   {
+   "id": "6b2ad89b29697d2d585bc297",
+   "tipo": "carousel",
+   "titulo": "Mais de 5.000 civis buscam abrigo em bases da ONU após ataques no Congo",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/22/1-1797970055954_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6b/2026/12/22/2-1797970056017_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d4/2026/12/22/3-1797970056097_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/22/4-1797970056965_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ad89b29697d2d585bc297",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/mais-de-5000-civis-buscam-abrigo-em-bases-da-onu-apos-ataques-no-congo.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21138869",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2ad12fe52ae11064a6548a",
+   "tipo": "carousel",
+   "titulo": "Paulistão 2027: datas, horários e onde assistir aos jogos",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/22/uol-esporte-1797968308004_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/22/uol-esporte-1797968380209_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/22/uol-esporte-1797968308022_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/68/2026/12/22/uol-esporte-1797968315324_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/d6/2026/12/22/uol-esporte-1797968315372_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/9c/2026/12/22/uol-esporte-1797968315893_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/56/2026/12/22/uol-esporte-1797968315974_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/9d/2026/12/22/uol-esporte-1797968316489_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/57/2026/12/22/uol-esporte-1797968316611_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ad12fe52ae11064a6548a",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2ace9347c0a24259417bc4",
+   "tipo": "carousel",
+   "titulo": "El Niño terá pico em janeiro e efeitos até março, prevê órgão internacional",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/9b/2026/12/22/el-nino-tera-pico-em-janeiro-e-efeitos-ate-marco-preve-orgao-internacional-1-1797967549891_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2026/12/22/uol-1797967551241_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d5/2026/12/22/el-nino-tera-pico-em-janeiro-e-efeitos-ate-marco-preve-orgao-internacional-3-1797967552684_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/22/el-nino-tera-pico-em-janeiro-e-efeitos-ate-marco-preve-orgao-internacional-4-1797967553830_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ace9347c0a24259417bc4",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21138804",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2acab029697d01c45bc23d",
+   "tipo": "image",
+   "titulo": "Madeiro: Wagner e Jerônimo criticam Haddad por fala de sumiço do NE em 2028: 'Ciúme'",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2acab029697d01c45bc23d",
+   "materia": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/22/wagner-e-jeronimo-atacam-haddad-por-fala-de-sumico-do-ne-em-2018-ciume.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21138809",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2ac1b129697d5dec5bc214",
+   "tipo": "image",
+   "titulo": "Presidente eleito do Corinthians critica postura de Yuri Alberto em saída do clube",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ac1b129697d5dec5bc214",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21138703",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2ac1a829697d62555bc211",
+   "tipo": "carousel",
+   "titulo": "Calor intenso leva Rio ao nível 4, e Defesa Civil envia alerta",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/22/1-1797964204142_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/50/2026/12/22/2-1797964204013_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/22/4-1797964204216_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/13/2026/12/22/5-1797964204932_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ac1a829697d62555bc211",
+   "materia": null,
+   "perfis": [
+    "Clima",
+    "Notícias"
+   ],
+   "comentariosId": "21138704",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2abd6b556c6dd4e971b5f4",
+   "tipo": "carousel",
+   "titulo": "'Nova diretoria do Corinthians  pode romper contrato com Memphis pensando no lado financeiro', diz Lázaro",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2abd6b556c6dd4e971b5f4",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Corinthians",
+    "Esporte"
+   ],
+   "comentariosId": "21138674",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2abaea3d1a97cea0ae839f",
+   "tipo": "video",
+   "titulo": "Incêndio atinge bueiro na rua 25 de Março, em SP",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434681.jpg"
+   ],
+   "videoId": "17434681",
+   "duracao": "0:38",
+   "url": "https://www.uol.com.br/flash?c=6b2abaea3d1a97cea0ae839f",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21138658",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2ab6c1b1decbf747f94446",
+   "tipo": "carousel",
+   "titulo": "30 colunas que marcaram os 30 anos do UOL",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/60/2026/12/22/30-colunas-que-marcaram-os-30-anos-do-uol-1797961497018_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cc/2026/12/22/30-colunas-que-marcaram-os-30-anos-do-uol-1797961496721_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e1/2026/12/22/30-colunas-que-marcaram-os-30-anos-do-uol-1797961496804_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e2/2026/12/22/30-colunas-que-marcaram-os-30-anos-do-uol-1797961497237_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/61/2026/12/22/30-colunas-que-marcaram-os-30-anos-do-uol-1797961497574_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c8/2026/12/22/30-colunas-que-marcaram-os-30-anos-do-uol-1797961497757_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/96/2026/12/22/30-colunas-que-marcaram-os-30-anos-do-uol-1797961497786_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/49/2026/12/22/30-colunas-que-marcaram-os-30-anos-do-uol-1797961498053_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/22/30-colunas-que-marcaram-os-30-anos-do-uol-1797961498161_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ab6c1b1decbf747f94446",
+   "materia": "https://noticias.uol.com.br/reportagens-especiais/30-colunas-que-marcaram-os-30-anos-do-uol/#page25",
+   "perfis": [
+    "Notícias",
+    "Chico Barney",
+    "Christian Dunker",
+    "Daniela Lima",
+    "PVC"
+   ],
+   "comentariosId": "21138632",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aa773556c6db27471b500",
+   "tipo": "carousel",
+   "titulo": "Equipe médica é condenada por homicídio após a morte de Maradona",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/90/2026/12/22/uol-esporte-1797957471782_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/22/uol-esporte-1797957471781_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/3f/2026/12/22/uol-esporte-1797957471790_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2aa773556c6db27471b500",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21138500",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aa622556c6d9ac471b4e8",
+   "tipo": "video",
+   "titulo": "Polícia Federal dirá se Flávio Bolsonaro foi sócio da 'tragédia das bets' no Brasil",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434557.jpg"
+   ],
+   "videoId": "17434557",
+   "duracao": "2:24",
+   "url": "https://www.uol.com.br/flash?c=6b2aa622556c6d9ac471b4e8",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21138494",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aa515b1decb4738f94380",
+   "tipo": "carousel",
+   "titulo": "Gustavo Gómez revela apoio de Leila durante crise financeira no Paraguai: ?Pedi para dar um abraço?",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d8/2026/12/22/gustavo-gomez-revela-apoio-de-leila-durante-crise-financeira-no-paraguai-pedi-para-dar-um-abraco-1797957077912_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2aa515b1decb4738f94380",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21138491",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aa07f29697dcfe15bc118",
+   "tipo": "video",
+   "titulo": "Miami não é o melhor lugar para Flávio Bolsonaro proclamar sua 'inocência', diz Josias",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434527.jpg"
+   ],
+   "videoId": "17434527",
+   "duracao": "1:54",
+   "url": "https://www.uol.com.br/flash?c=6b2aa07f29697dcfe15bc118",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21138457",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2a9df2556c6d325171b48f",
+   "tipo": "video",
+   "titulo": "2ª edição do Futebolito Pullman presenteia crianças com viagem a Barcelona e incentiva  futebol de base",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434513.jpg"
+   ],
+   "videoId": "17434513",
+   "duracao": "1:54",
+   "url": "https://www.uol.com.br/flash?c=6b2a9df2556c6d325171b48f",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2a9bb7b1decb858af94336",
+   "tipo": "video",
+   "titulo": "Vídeo mostra briga em confraternização de empresa que terminou em morte em SP",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434498.jpg"
+   ],
+   "videoId": "17434498",
+   "duracao": "2:28",
+   "url": "https://www.uol.com.br/flash?c=6b2a9bb7b1decb858af94336",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2a8da6efaa264251647903",
+   "tipo": "video",
+   "titulo": "Amor é um tipo de paixão frustrada? Ana Suy explica paixões e solidão",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434461.jpg"
+   ],
+   "videoId": "17434461",
+   "duracao": "2:01",
+   "url": "https://www.uol.com.br/flash?c=6b2a8da6efaa264251647903",
+   "materia": null,
+   "perfis": [
+    "Murilo Garavello",
+    "Livros Mudam Vidas"
+   ],
+   "comentariosId": "21138350",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2a89c38cbce979d19103e4",
+   "tipo": "video",
+   "titulo": "Crédito virou 14º salário: brasileiro endividado usa parcela como atalho social",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434458.jpg"
+   ],
+   "videoId": "17434458",
+   "duracao": "2:57",
+   "url": "https://www.uol.com.br/flash?c=6b2a89c38cbce979d19103e4",
+   "materia": null,
+   "perfis": [
+    "Vida",
+    "Economia"
+   ],
+   "comentariosId": "21138315",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2ab4d329697d7ecb5bc1d1",
+   "tipo": "video",
+   "titulo": "Um ministro não pode se julgar revisor do outro, diz jurista sobre guerra de liminares no STF",
+   "publicado": "2026-12-22T17:35:15.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434652.jpg"
+   ],
+   "videoId": "17434652",
+   "duracao": "1:03",
+   "url": "https://www.uol.com.br/flash?c=6b2ab4d329697d7ecb5bc1d1",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2ab4ad3d1a97ddcfae8373",
+   "tipo": "video",
+   "titulo": "Inquérito contra Motta geraria barulho em democracia séria; no Brasil, impera o silêncio, diz Josias",
+   "publicado": "2026-12-22T17:34:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434656.jpg"
+   ],
+   "videoId": "17434656",
+   "duracao": "2:31",
+   "url": "https://www.uol.com.br/flash?c=6b2ab4ad3d1a97ddcfae8373",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21138611",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2ab414b1decb4725f94428",
+   "tipo": "video",
+   "titulo": "Quem é Willer Tomaz, alvo da PF em operação sobre bets que cita Flávio Bolsonaro",
+   "publicado": "2026-12-22T17:32:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434646.jpg"
+   ],
+   "videoId": "17434646",
+   "duracao": "1:36",
+   "url": "https://www.uol.com.br/flash?c=6b2ab414b1decb4725f94428",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2ab40ab1decb480bf94421",
+   "tipo": "carousel",
+   "titulo": "Corinthians 'corrige' bandeira do Atlético-MG em foto do tetra, e Medina reage: \"Agora sim\"",
+   "publicado": "2026-12-22T17:31:55.000Z",
+   "legenda": "Depois da polêmica da bandeira do Atlético-MG na comemoração do tetracampeonato mundial de Gabriel Medina, o Corinthians entrou na brincadeira e trocou o escudo do Galo pelo seu numa nova versão da foto.\nO surfista reagiu à mudança nas redes sociais e escreveu: \"AGORA SIM! aqui é Corinthians!!!!!!!!\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/22/corinthians-corrige-bandeira-do-atletico-mg-em-foto-do-tetra-e-medina-aprova-agora-sim-1797960690936_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/93/2026/12/22/corinthians-corrige-bandeira-do-atletico-mg-em-foto-do-tetra-e-medina-aprova-agora-sim-1797960690725_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ab40ab1decb480bf94421",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Corinthians",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aadb8556c6d1de071b54b",
+   "tipo": "video",
+   "titulo": "Fachin tratado é como bobo da corte; STF vive guerra, não consegue deliberar sobre o óbvio I Josias",
+   "publicado": "2026-12-22T17:04:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434615.jpg"
+   ],
+   "videoId": "17434615",
+   "duracao": "2:58",
+   "url": "https://www.uol.com.br/flash?c=6b2aadb8556c6d1de071b54b",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21138558",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aad3f3d1a974dacae8329",
+   "tipo": "carousel",
+   "titulo": "São Paulo autoriza subsídio recorde de R$ 7,24 bilhões a ônibus",
+   "publicado": "2026-12-22T17:02:55.000Z",
+   "legenda": "A Prefeitura de São Paulo autorizou um subsídio recorde de R$ 7,24 bilhões pros ônibus municipais em 2027.\nSegundo a prefeitura, a SPTrans vai receber os recursos e pagar as empresas que operam o serviço. O subsídio cobre parte dos custos do transporte e ajuda a manter a passagem mais barata.\nO prefeito Ricardo Nunes já disse que a tarifa de ônibus deve subir em 2027. O último reajuste foi em janeiro de 2026, quando o valor passou a R$ 5,30, com validade até 6 de janeiro.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/91/2026/12/22/sao-paulo-autoriza-subsidio-recorde-de-r-7-24-bilhoes-a-onibus-1-1797958954921_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/22/sao-paulo-autoriza-subsidio-recorde-de-r-7-24-bilhoes-a-onibus-2-1797958954872_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/92/2026/12/22/sao-paulo-autoriza-subsidio-recorde-de-r-7-24-bilhoes-a-onibus-3-1797958954967_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/22/sao-paulo-autoriza-subsidio-recorde-de-r-7-24-bilhoes-a-onibus-4-1797958956204_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2aad3f3d1a974dacae8329",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/sao-paulo-autoriza-subsidio-recorde-de-r-724-bilhoes-a-onibus.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21138561",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aaaea3d1a979e7fae8314",
+   "tipo": "image",
+   "titulo": "Flamengo e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
+   "publicado": "2026-12-22T16:52:58.000Z",
+   "legenda": "Flamengo e Palmeiras vão abrir 2027 na decisão da Supercopa Rei, em Brasília.\nA partida está marcada pra domingo, 24/01, às 16h, na Arena Elo Mané Garrincha.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2aaaea3d1a979e7fae8314",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Flamengo",
+    "Esporte"
+   ],
+   "comentariosId": "21138523",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aa95f556c6d096c71b50f",
+   "tipo": "video",
+   "titulo": "Mais de 75% das cidades do MS sofrem estragos causados pelas fortes chuvas na região; veja vídeos",
+   "publicado": "2026-12-22T16:46:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434613.jpg"
+   ],
+   "videoId": "17434613",
+   "duracao": "0:53",
+   "url": "https://www.uol.com.br/flash?c=6b2aa95f556c6d096c71b50f",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": "21138556",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aa91db1decb49abf943b3",
+   "tipo": "video",
+   "titulo": "Pedro Lopes: O Neymar ter renovado é uma boa notícia pra situação financeira do Santos?",
+   "publicado": "2026-12-22T16:45:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434587.jpg"
+   ],
+   "videoId": "17434587",
+   "duracao": "2:39",
+   "url": "https://www.uol.com.br/flash?c=6b2aa91db1decb49abf943b3",
+   "materia": null,
+   "perfis": [
+    "Neymar",
+    "Santos",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21138557",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
    "id": "6b2a77b3b28f43fa66429e98",
    "tipo": "carousel",
    "titulo": "UOL terá Série C, Copa do Nordeste, Brasileirão Feminino, Sub-20,  e muito mais futebol em 2027!",
