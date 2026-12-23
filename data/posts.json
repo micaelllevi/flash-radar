@@ -1,11 +1,519 @@
 {
  "posts": [
   {
+   "id": "5bde3cd8e862712d92b66286eddf1ce20261222",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7193 - 22/12/2026",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/03/2026/12/22/saiu-vencedor---sorteio-7193---22-12-2026-1797986173299_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/ec/2026/12/22/numeros-sorteados---sorteio-7193---22-12-2026-1797986177283_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/6f/2026/12/22/faixa-de-ganhadores---sorteio-7193---22-12-2026-1797986180790_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=5bde3cd8e862712d92b66286eddf1ce20261222",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21139203",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "272082acaaeda41e7848905d246a1e1d20261222",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3861 - 22/12/2026",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/c5/2026/12/22/acumulou---sorteio-3861---22-12-2026-1797986116622_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/78/2026/12/22/numeros-sorteados---sorteio-3861---22-12-2026-1797986120215_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/a1/2026/12/22/faixa-de-ganhadores---sorteio-3861---22-12-2026-1797986122734_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=272082acaaeda41e7848905d246a1e1d20261222",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21139200",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2b145fb1decb597cf94685",
+   "tipo": "carousel",
+   "titulo": "Mozart, técnico do Mirassol, sofre acidente de carro no Paraná",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/23/treinador-do-mirassol-se-envolve-em-acidente-1797985860346_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/23/treinador-do-mirassol-se-envolve-em-acidente-1797985863650_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2b145fb1decb597cf94685",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21139197",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2b1156556c6d309c71b7ac",
+   "tipo": "carousel",
+   "titulo": "Bolsonaro pede autorização para receber barbeiro antes do Natal",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/23/1-1797984584362_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2b/2026/12/23/2-1797984584767_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/23/3-1797984584783_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/12/23/4-1797984586189_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/06/2026/12/23/5-1797984586594_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2b1156556c6d309c71b7ac",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21139170",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2b110a29697d311d5bc3e2",
+   "tipo": "video",
+   "titulo": "Ana Paula Renault fala pela 1ª vez sobre projetos com a Globo: 'Muitos cortes, mudanças'",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434915.jpg"
+   ],
+   "videoId": "17434915",
+   "duracao": "1:43",
+   "url": "https://www.uol.com.br/flash?c=6b2b110a29697d311d5bc3e2",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Reality Shows",
+    "Splash"
+   ],
+   "comentariosId": "21139171",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2b0e28b1decbb06ef94664",
+   "tipo": "carousel",
+   "titulo": "Flávio chama ação da PF de perseguição e fala em recado de Moraes ao Senado",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/22/1-1797983761244_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/22/2-1797983761288_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/22/3-1797983761194_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/22/4-1797983762024_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2b0e28b1decbb06ef94664",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/flavio-pf-perseguicao-recado-moraes-senado.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21139195",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2b07bd47c0a2496a417bd3",
+   "tipo": "carousel",
+   "titulo": "TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/6b/2026/12/22/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-por-suposto-abuso-de-poder-1-1797982226595_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6c/2026/12/22/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-por-suposto-abuso-de-poder-2-1797982267724_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/05/2026/12/22/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-por-suposto-abuso-de-poder-3-1797982215401_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6a/2026/12/22/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-por-suposto-abuso-de-poder-4-1797982213629_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2b07bd47c0a2496a417bd3",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21139128",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2b0775b1decb1606f94650",
+   "tipo": "video",
+   "titulo": "Empresário atropelado por carro UTV se despede dos filhos antes de morrer: 'Papai ama vocês'",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434911.jpg"
+   ],
+   "videoId": "17434911",
+   "duracao": "0:23",
+   "url": "https://www.uol.com.br/flash?c=6b2b0775b1decb1606f94650",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21139123",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2b02de556c6d6f5271b78e",
+   "tipo": "carousel",
+   "titulo": "Show cancelado de Shakira em SC vendeu 5,5 mil ingressos, diz Procon",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/04/2026/12/22/1-1797980937047_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7b/2026/12/22/2-1797980937068_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e8/2026/12/22/3-1797980937091_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/22/4-1797980938088_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2b02de556c6d6f5271b78e",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/22/show-cancelado-de-shakira-em-sc-vendeu-55-mil-ingressos-diz-procon.ghtm",
+   "perfis": [
+    "Famosos",
+    "Shows e Festivais",
+    "Splash",
+    "Toca",
+    "Notícias"
+   ],
+   "comentariosId": "21139113",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2afe0d3d1a971352ae853e",
+   "tipo": "carousel",
+   "titulo": "Motéis, aeronaves e lojas compõem rede de lavagem de dinheiro do PCC, revela MP-SP",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e5/2026/12/22/1-1797979641859_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/22/2-1797979641934_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e6/2026/12/22/3-1797979641936_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/22/4-1797979642849_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2afe0d3d1a971352ae853e",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/rede-de-moteis-era-usada-por-pcc-para-lavar-dinheiro-do-trafico-diz-mp-sp.htm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21139110",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2afda5811c7e859335612d",
+   "tipo": "carousel",
+   "titulo": "Rauls: Todo mundo fala do golpe A gente quer falar do look",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/22/8-1797979749092_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/67/2026/12/22/1-1797979726961_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/22/7-1797979730789_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/22/2-1797979730488_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e6/2026/12/22/3-1797979729056_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/22/4-1797979730592_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2a/2026/12/22/5-1797979747712_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2afda5811c7e859335612d",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Música"
+   ],
+   "comentariosId": "21139102",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2afcc5556c6d74eb71b777",
+   "tipo": "video",
+   "titulo": "Homem morre após ser contido com gás e algemas pela GCM em terminal de ônibus de SP",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434895.jpg"
+   ],
+   "videoId": "17434895",
+   "duracao": "0:41",
+   "url": "https://www.uol.com.br/flash?c=6b2afcc5556c6d74eb71b777",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21139099",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2af42bb1decb4dccf945f2",
+   "tipo": "video",
+   "titulo": "Família Bolsonaro está vendo outro grupo ganhar força dentro do PL | Leticia Casado",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434891.jpg"
+   ],
+   "videoId": "17434891",
+   "duracao": "2:12",
+   "url": "https://www.uol.com.br/flash?c=6b2af42bb1decb4dccf945f2",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21139046",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2af155556c6dc0f371b733",
+   "tipo": "carousel",
+   "titulo": "Sandra Annenberg descobre tumor raro no fêmur após sofrer queda",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/23/2026/12/22/1-1797976095863_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fd/2026/12/22/2-1797976167347_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/77/2026/12/22/3-1797976238664_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/22/4-1797976096877_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2af155556c6dc0f371b733",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Saúde",
+    "Splash"
+   ],
+   "comentariosId": "21139025",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2aef9ee52ae11e9aa6548d",
+   "tipo": "video",
+   "titulo": "São Paulo fica alagada após temporal",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434888.jpg"
+   ],
+   "videoId": "17434888",
+   "duracao": "1:02",
+   "url": "https://www.uol.com.br/flash?c=6b2aef9ee52ae11e9aa6548d",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21139039",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2aeddab1decbc03bf945b3",
+   "tipo": "video",
+   "titulo": "Jerônimo e Jaques criticam Haddad por fala de 'sumiço' do nordeste em 2018: \"Ciúme\"",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434870.jpg"
+   ],
+   "videoId": "17434870",
+   "duracao": "2:56",
+   "url": "https://www.uol.com.br/flash?c=6b2aeddab1decbc03bf945b3",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21139008",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "8296c5d7f8a368c792dae3b0bd9a9a20261222",
+   "tipo": "carousel",
+   "titulo": "Dólar tem queda de 0,02% e vai a R$ 5,655; Bovespa cai 0,86% e fecha com 165.945 pontos em 22/12/2026",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/2a/2026/12/22/cotacoes---capa-22-12-2026-1797975012153_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/04/2026/12/22/cotacoes---dolar-comercial-e-turismo-22-12-2026-1797975015449_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/7d/2026/12/22/cotacoes---ibovespa-22-12-2026-1797975018733_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/75/2026/12/22/cotacoes---euro-22-12-2026-1797975020857_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/74/2026/12/22/cotacoes---top-5-que-mais-subiram-na-bolsa-22-12-2026-1797975023415_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/cb/2026/12/22/cotacoes---top-5-que-mais-cairam-na-bolsa-22-12-2026-1797975027250_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=8296c5d7f8a368c792dae3b0bd9a9a20261222",
+   "materia": "https://economia.uol.com.br/cotacoes/",
+   "perfis": [],
+   "comentariosId": "21139000",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2ae89629697db7ec5bc300",
+   "tipo": "image",
+   "titulo": "Presidente do Cuiabá rebate presidente do Corinthians e cobra clube por dívida de Raniele",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ae89629697db7ec5bc300",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21138982",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2ae866b1decb77a8f9456d",
+   "tipo": "carousel",
+   "titulo": "Animes dublados pra assistir em janeiro na Crunchyroll",
+   "publicado": "2026-12-22T21:15:18.000Z",
+   "legenda": "Janeiro chega com uma leva de animes dublados em português do Brasil na Crunchyroll, com estreias e novas temporadas pra quem quer começar o ano maratonando.\nEntre os títulos do mês estão “Magical Buffs” (4/1), “MARRIAGETOXIN” - 2ª temporada (5/1) e “SSS-Class Revival Hunter” (6/1), além de “O cara que estou a fim não é um cara?!” (8/1).\nTambém entram no calendário “MASHLE: Magia e Músculos” - 3ª temporada (9/1), “Shangri-La Frontier” - 3ª temporada (10/1), “Spice and Wolf” - 2ª temporada (13/1) e “The World’s Finest Assassin...” - 2ª temporada (13/1).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974171816_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974171614_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d5/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974171760_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d6/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974172573_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974173146_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/db/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974173251_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f8/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974173717_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/73/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974174504_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974174747_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a5/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974174851_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/60/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974175622_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a6/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974175928_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/61/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974176084_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974176687_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974177106_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/20/2026/12/22/animes-dublados-pra-assistir-em-janeiro-na-crunchyroll-1797974177635_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ae866b1decb77a8f9456d",
+   "materia": null,
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21138975",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2ae6f03d1a97b97fae848a",
+   "tipo": "video",
+   "titulo": "Marcos Pereira nega convite de Lula com objetivo de apaziguar situação de Tarcísio, analisa Mano",
+   "publicado": "2026-12-22T21:09:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434837.jpg"
+   ],
+   "videoId": "17434837",
+   "duracao": "1:43",
+   "url": "https://www.uol.com.br/flash?c=6b2ae6f03d1a97b97fae848a",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21138974",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2ae5ebb1decb0683f94553",
+   "tipo": "carousel",
+   "titulo": "4 PMs do Bope são denunciados por retirar câmeras em operação no Rio",
+   "publicado": "2026-12-22T21:04:44.000Z",
+   "legenda": "O Ministério Público do Rio de Janeiro denunciou quatro PMs do Bope por desobediência, após a retirada de câmeras corporais durante a Operação Contenção, em outubro de 2025, no Alemão e na Penha.\nSegundo a investigação, os agentes retiraram, esconderam ou obstruíram as câmeras deliberadamente, em desacordo com regras estaduais. As irregularidades foram identificadas nas próprias gravações.\nA operação teve como alvo o Comando Vermelho e terminou com 113 suspeitos presos. Ao todo, 122 pessoas morreram, incluindo policiais, e esta é a 17ª denúncia do grupo do MP que apura o caso.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1d/2026/12/22/1-1797973535177_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d9/2026/12/22/2-1797973535201_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f2/2026/12/22/3-1797973535270_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/70/2026/12/22/4-1797973536036_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/22/5-1797973536390_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ae5ebb1decb0683f94553",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/quatro-pms-do-bope-sao-denunciados-por-retirar-cameras-em-operacao-no-rio.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21138955",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2ae4fb811c7e771835612a",
+   "tipo": "video",
+   "titulo": "Ex-Cruzeiro e Palmeiras, Luan troca socos com adversário e inicia briga generalizada em amistoso",
+   "publicado": "2026-12-22T21:00:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434841.jpg"
+   ],
+   "videoId": "17434841",
+   "duracao": "0:51",
+   "url": "https://www.uol.com.br/flash?c=6b2ae4fb811c7e771835612a",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21138952",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
+   "id": "6b2adba33d1a9766ebae8451",
+   "tipo": "video",
+   "titulo": "Você sabia que dá para organizar sua semana enquanto dirige sem precisar tocar no celular?",
+   "publicado": "2026-12-22T20:20:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434805.jpg"
+   ],
+   "videoId": "17434805",
+   "duracao": "1:20",
+   "url": "https://www.uol.com.br/flash?c=6b2adba33d1a9766ebae8451",
+   "materia": null,
+   "perfis": [
+    "Tilt"
+   ],
+   "comentariosId": "21138903",
+   "coletado": "2026-12-23T00:45:12.895Z"
+  },
+  {
    "id": "6b2ad89b29697d2d585bc297",
    "tipo": "carousel",
    "titulo": "Mais de 5.000 civis buscam abrigo em bases da ONU após ataques no Congo",
-   "publicado": null,
-   "legenda": "",
+   "publicado": "2026-12-22T20:07:55.000Z",
+   "legenda": "Mais de 5.000 civis buscaram abrigo em bases da ONU na República Democrática do Congo depois de ataques atribuídos ao grupo rebelde Codeco, informou a organização.\nOs ataques aconteceram em Djugu, na província de Ituri. Segundo autoridades locais, ao menos 12 civis, incluindo crianças, foram mortos na sexta (18).\nCerca de 2 mil pessoas buscaram proteção em Drodo e outras 3 mil, em Rhoe. A violência também dificulta ações humanitárias e de saúde no leste do país, onde há epidemia de ebola desde maio.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/22/1-1797970055954_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/6b/2026/12/22/2-1797970056017_v2_1080x1350.png",
@@ -27,8 +535,8 @@
    "id": "6b2ad12fe52ae11064a6548a",
    "tipo": "carousel",
    "titulo": "Paulistão 2027: datas, horários e onde assistir aos jogos",
-   "publicado": null,
-   "legenda": "",
+   "publicado": "2026-12-22T19:36:15.000Z",
+   "legenda": "O Paulistão 2027 já tem datas, horários e onde assistir aos jogos, com a tabela detalhando as primeiras rodadas do campeonato.\nA rodada 1 começa no sábado (9/janeiro), com partidas às 16h, 17h, 18h45 e 20h30, e segue no domingo (10) com jogos às 15h, 16h, 17h e 20h30.\nAs transmissões aparecem distribuídas entre TNT, HBO Max, Record e Cazé TV, com jogos também marcados pra terça (12), quarta (13), quinta (14) e nas semanas seguintes.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/22/uol-esporte-1797968308004_v2_1080x1350.jpg",
     "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/22/uol-esporte-1797968380209_v2_1080x1350.jpg",
@@ -48,15 +556,15 @@
     "Futebol",
     "Esporte"
    ],
-   "comentariosId": null,
+   "comentariosId": "21138822",
    "coletado": "2026-12-22T20:34:30.963Z"
   },
   {
    "id": "6b2ace9347c0a24259417bc4",
    "tipo": "carousel",
    "titulo": "El Niño terá pico em janeiro e efeitos até março, prevê órgão internacional",
-   "publicado": null,
-   "legenda": "",
+   "publicado": "2026-12-22T19:25:07.000Z",
+   "legenda": "O El Niño deve ter o período mais intenso em janeiro de 2024 e seguir com efeitos pelo menos até março, quando a tendência é começar a perder força gradualmente, segundo a OMM.\nA Organização Meteorológica Mundial alerta que as inundações podem se agravar em áreas que já tiveram chuvas intensas, com solos saturados e rios elevados.\nA previsão indica chuvas abaixo do normal do sul da América Central ao sul do Caribe e no norte da América do Sul, até a Amazônia. Já no leste da América do Sul, a expectativa é de chuva acima da média.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/9b/2026/12/22/el-nino-tera-pico-em-janeiro-e-efeitos-ate-marco-preve-orgao-internacional-1-1797967549891_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/55/2026/12/22/uol-1797967551241_v2_1080x1350.png",
@@ -78,8 +586,8 @@
    "id": "6b2acab029697d01c45bc23d",
    "tipo": "image",
    "titulo": "Madeiro: Wagner e Jerônimo criticam Haddad por fala de sumiço do NE em 2028: 'Ciúme'",
-   "publicado": null,
-   "legenda": "",
+   "publicado": "2026-12-22T19:08:32.000Z",
+   "legenda": "Wagner e Jerônimo criticam Haddad por uma fala sobre “sumiço do NE” em 2018 e dizem que a declaração foi motivada por “ciúme”.\nO tema ganhou repercussão no debate político envolvendo o Nordeste e as eleições de 2018.",
    "imagens": [],
    "videoId": null,
    "duracao": null,
@@ -96,8 +604,8 @@
    "id": "6b2ac1b129697d5dec5bc214",
    "tipo": "image",
    "titulo": "Presidente eleito do Corinthians critica postura de Yuri Alberto em saída do clube",
-   "publicado": null,
-   "legenda": "",
+   "publicado": "2026-12-22T18:30:09.000Z",
+   "legenda": "O presidente eleito do Corinthians, Sérgio Janikian, criticou a postura de Yuri Alberto na saída do clube, em declaração à Rádio Bandeirantes.\n“Ingratidão absurda. Ele não teve a devida consideração para com o Corinthians. Saiu pela porta dos fundos”, disse Janikian.",
    "imagens": [],
    "videoId": null,
    "duracao": null,
@@ -115,8 +623,8 @@
    "id": "6b2ac1a829697d62555bc211",
    "tipo": "carousel",
    "titulo": "Calor intenso leva Rio ao nível 4, e Defesa Civil envia alerta",
-   "publicado": null,
-   "legenda": "",
+   "publicado": "2026-12-22T18:30:00.000Z",
+   "legenda": "O Rio de Janeiro entrou no nível de Calor 4, e a Defesa Civil enviou alerta por causa do calor intenso na cidade.\nA escala de monitoramento térmico, criada pela Prefeitura, indica índices de calor muito alto (40°C a 44°C) com previsão de permanência ou aumento por, ao menos, três dias consecutivos.\nA recomendação é se hidratar, usar roupas leves, evitar exercícios nos horários de pico e acompanhar os alertas do Centro de Operações Rio (COR). Se houver tontura ou dor de cabeça persistente, procure uma unidade de saúde.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/22/1-1797964204142_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/50/2026/12/22/2-1797964204013_v2_1080x1350.png",
@@ -138,7 +646,7 @@
    "id": "6b2abd6b556c6dd4e971b5f4",
    "tipo": "carousel",
    "titulo": "'Nova diretoria do Corinthians  pode romper contrato com Memphis pensando no lado financeiro', diz Lázaro",
-   "publicado": null,
+   "publicado": "2026-12-22T18:11:55.000Z",
    "legenda": "",
    "imagens": [],
    "videoId": null,
@@ -157,7 +665,7 @@
    "id": "6b2abaea3d1a97cea0ae839f",
    "tipo": "video",
    "titulo": "Incêndio atinge bueiro na rua 25 de Março, em SP",
-   "publicado": null,
+   "publicado": "2026-12-22T18:01:14.000Z",
    "legenda": "",
    "imagens": [
     "https://thumb.mais.uol.com.br/17434681.jpg"
@@ -177,8 +685,8 @@
    "id": "6b2ab6c1b1decbf747f94446",
    "tipo": "carousel",
    "titulo": "30 colunas que marcaram os 30 anos do UOL",
-   "publicado": null,
-   "legenda": "",
+   "publicado": "2026-12-22T17:43:29.000Z",
+   "legenda": "Um especial reúne 30 colunas escolhidas por colunistas pra marcar os 30 anos do UOL, com textos que provocaram debates, emocionaram e ajudaram a enxergar o mundo por outro ângulo.\nEntre os destaques, há uma coluna de Daniela Lima e Fábio Serapião sobre aparelhos de Vorcaro citarem Toffoli e a PF levar material a Fachin, em meio a um momento conturbado do STF.\nA seleção também passa por cultura pop e esporte, com textos de Chico Barney sobre Belo e de PVC sobre a saída de Oswaldo de Oliveira do Palmeiras, além de temas como bets e ódio nas redes.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/60/2026/12/22/30-colunas-que-marcaram-os-30-anos-do-uol-1797961497018_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/cc/2026/12/22/30-colunas-que-marcaram-os-30-anos-do-uol-1797961496721_v2_1080x1350.png",
@@ -202,174 +710,6 @@
     "PVC"
    ],
    "comentariosId": "21138632",
-   "coletado": "2026-12-22T20:34:30.963Z"
-  },
-  {
-   "id": "6b2aa773556c6db27471b500",
-   "tipo": "carousel",
-   "titulo": "Equipe médica é condenada por homicídio após a morte de Maradona",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/90/2026/12/22/uol-esporte-1797957471782_v2_1080x1350.jpg",
-    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/22/uol-esporte-1797957471781_v2_1080x1350.jpg",
-    "https://conteudo.imguol.com.br/c/flash/geral/3f/2026/12/22/uol-esporte-1797957471790_v2_1080x1350.jpg"
-   ],
-   "videoId": null,
-   "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b2aa773556c6db27471b500",
-   "materia": null,
-   "perfis": [
-    "Futebol internacional",
-    "Futebol",
-    "Esporte"
-   ],
-   "comentariosId": "21138500",
-   "coletado": "2026-12-22T20:34:30.963Z"
-  },
-  {
-   "id": "6b2aa622556c6d9ac471b4e8",
-   "tipo": "video",
-   "titulo": "Polícia Federal dirá se Flávio Bolsonaro foi sócio da 'tragédia das bets' no Brasil",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17434557.jpg"
-   ],
-   "videoId": "17434557",
-   "duracao": "2:24",
-   "url": "https://www.uol.com.br/flash?c=6b2aa622556c6d9ac471b4e8",
-   "materia": null,
-   "perfis": [
-    "Leonardo Sakamoto",
-    "Política",
-    "Crimes",
-    "Notícias"
-   ],
-   "comentariosId": "21138494",
-   "coletado": "2026-12-22T20:34:30.963Z"
-  },
-  {
-   "id": "6b2aa515b1decb4738f94380",
-   "tipo": "carousel",
-   "titulo": "Gustavo Gómez revela apoio de Leila durante crise financeira no Paraguai: ?Pedi para dar um abraço?",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/d8/2026/12/22/gustavo-gomez-revela-apoio-de-leila-durante-crise-financeira-no-paraguai-pedi-para-dar-um-abraco-1797957077912_v2_1080x1350.png"
-   ],
-   "videoId": null,
-   "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b2aa515b1decb4738f94380",
-   "materia": null,
-   "perfis": [
-    "Futebol",
-    "Palmeiras",
-    "Esporte"
-   ],
-   "comentariosId": "21138491",
-   "coletado": "2026-12-22T20:34:30.963Z"
-  },
-  {
-   "id": "6b2aa07f29697dcfe15bc118",
-   "tipo": "video",
-   "titulo": "Miami não é o melhor lugar para Flávio Bolsonaro proclamar sua 'inocência', diz Josias",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17434527.jpg"
-   ],
-   "videoId": "17434527",
-   "duracao": "1:54",
-   "url": "https://www.uol.com.br/flash?c=6b2aa07f29697dcfe15bc118",
-   "materia": null,
-   "perfis": [
-    "Josias de Souza",
-    "Política",
-    "Crimes",
-    "Notícias"
-   ],
-   "comentariosId": "21138457",
-   "coletado": "2026-12-22T20:34:30.963Z"
-  },
-  {
-   "id": "6b2a9df2556c6d325171b48f",
-   "tipo": "video",
-   "titulo": "2ª edição do Futebolito Pullman presenteia crianças com viagem a Barcelona e incentiva  futebol de base",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17434513.jpg"
-   ],
-   "videoId": "17434513",
-   "duracao": "1:54",
-   "url": "https://www.uol.com.br/flash?c=6b2a9df2556c6d325171b48f",
-   "materia": null,
-   "perfis": [
-    "Futebol",
-    "Esporte"
-   ],
-   "comentariosId": null,
-   "coletado": "2026-12-22T20:34:30.963Z"
-  },
-  {
-   "id": "6b2a9bb7b1decb858af94336",
-   "tipo": "video",
-   "titulo": "Vídeo mostra briga em confraternização de empresa que terminou em morte em SP",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17434498.jpg"
-   ],
-   "videoId": "17434498",
-   "duracao": "2:28",
-   "url": "https://www.uol.com.br/flash?c=6b2a9bb7b1decb858af94336",
-   "materia": null,
-   "perfis": [
-    "Cotidiano",
-    "Notícias"
-   ],
-   "comentariosId": null,
-   "coletado": "2026-12-22T20:34:30.963Z"
-  },
-  {
-   "id": "6b2a8da6efaa264251647903",
-   "tipo": "video",
-   "titulo": "Amor é um tipo de paixão frustrada? Ana Suy explica paixões e solidão",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17434461.jpg"
-   ],
-   "videoId": "17434461",
-   "duracao": "2:01",
-   "url": "https://www.uol.com.br/flash?c=6b2a8da6efaa264251647903",
-   "materia": null,
-   "perfis": [
-    "Murilo Garavello",
-    "Livros Mudam Vidas"
-   ],
-   "comentariosId": "21138350",
-   "coletado": "2026-12-22T20:34:30.963Z"
-  },
-  {
-   "id": "6b2a89c38cbce979d19103e4",
-   "tipo": "video",
-   "titulo": "Crédito virou 14º salário: brasileiro endividado usa parcela como atalho social",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17434458.jpg"
-   ],
-   "videoId": "17434458",
-   "duracao": "2:57",
-   "url": "https://www.uol.com.br/flash?c=6b2a89c38cbce979d19103e4",
-   "materia": null,
-   "perfis": [
-    "Vida",
-    "Economia"
-   ],
-   "comentariosId": "21138315",
    "coletado": "2026-12-22T20:34:30.963Z"
   },
   {
@@ -560,6 +900,174 @@
     "Esporte"
    ],
    "comentariosId": "21138557",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aa773556c6db27471b500",
+   "tipo": "carousel",
+   "titulo": "Equipe médica é condenada por homicídio após a morte de Maradona",
+   "publicado": "2026-12-22T16:38:11.000Z",
+   "legenda": "A equipe médica de Diego Maradona foi condenada por homicídio na Argentina, em decisão do tribunal argentino divulgada nesta terça-feira (22).\nO neurocirurgião Leopoldo Luque recebeu pena de 10 anos de prisão, a psiquiatra Agustina Cosachov foi condenada a 9 anos e a médica Nancy Forlini, a 8 anos, pela morte de Maradona em 2020.\nSegundo o tribunal, os três foram condenados por homicídio por assumirem o risco de causar a morte. Além da prisão, eles estão proibidos de exercer a medicina durante a pena e de deixar o país sem autorização.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/90/2026/12/22/uol-esporte-1797957471782_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/22/uol-esporte-1797957471781_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/3f/2026/12/22/uol-esporte-1797957471790_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2aa773556c6db27471b500",
+   "materia": null,
+   "perfis": [
+    "Futebol internacional",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21138500",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aa622556c6d9ac471b4e8",
+   "tipo": "video",
+   "titulo": "Polícia Federal dirá se Flávio Bolsonaro foi sócio da 'tragédia das bets' no Brasil",
+   "publicado": "2026-12-22T16:32:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434557.jpg"
+   ],
+   "videoId": "17434557",
+   "duracao": "2:24",
+   "url": "https://www.uol.com.br/flash?c=6b2aa622556c6d9ac471b4e8",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21138494",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aa515b1decb4738f94380",
+   "tipo": "carousel",
+   "titulo": "Gustavo Gómez revela apoio de Leila durante crise financeira no Paraguai: ?Pedi para dar um abraço?",
+   "publicado": "2026-12-22T16:28:05.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d8/2026/12/22/gustavo-gomez-revela-apoio-de-leila-durante-crise-financeira-no-paraguai-pedi-para-dar-um-abraco-1797957077912_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2aa515b1decb4738f94380",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21138491",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2aa07f29697dcfe15bc118",
+   "tipo": "video",
+   "titulo": "Miami não é o melhor lugar para Flávio Bolsonaro proclamar sua 'inocência', diz Josias",
+   "publicado": "2026-12-22T16:08:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434527.jpg"
+   ],
+   "videoId": "17434527",
+   "duracao": "1:54",
+   "url": "https://www.uol.com.br/flash?c=6b2aa07f29697dcfe15bc118",
+   "materia": null,
+   "perfis": [
+    "Josias de Souza",
+    "Política",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21138457",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2a9df2556c6d325171b48f",
+   "tipo": "video",
+   "titulo": "2ª edição do Futebolito Pullman presenteia crianças com viagem a Barcelona e incentiva  futebol de base",
+   "publicado": "2026-12-22T15:57:38.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434513.jpg"
+   ],
+   "videoId": "17434513",
+   "duracao": "1:54",
+   "url": "https://www.uol.com.br/flash?c=6b2a9df2556c6d325171b48f",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2a9bb7b1decb858af94336",
+   "tipo": "video",
+   "titulo": "Vídeo mostra briga em confraternização de empresa que terminou em morte em SP",
+   "publicado": "2026-12-22T15:48:07.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434498.jpg"
+   ],
+   "videoId": "17434498",
+   "duracao": "2:28",
+   "url": "https://www.uol.com.br/flash?c=6b2a9bb7b1decb858af94336",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2a8da6efaa264251647903",
+   "tipo": "video",
+   "titulo": "Amor é um tipo de paixão frustrada? Ana Suy explica paixões e solidão",
+   "publicado": "2026-12-22T14:48:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434461.jpg"
+   ],
+   "videoId": "17434461",
+   "duracao": "2:01",
+   "url": "https://www.uol.com.br/flash?c=6b2a8da6efaa264251647903",
+   "materia": null,
+   "perfis": [
+    "Murilo Garavello",
+    "Livros Mudam Vidas"
+   ],
+   "comentariosId": "21138350",
+   "coletado": "2026-12-22T20:34:30.963Z"
+  },
+  {
+   "id": "6b2a89c38cbce979d19103e4",
+   "tipo": "video",
+   "titulo": "Crédito virou 14º salário: brasileiro endividado usa parcela como atalho social",
+   "publicado": "2026-12-22T14:31:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434458.jpg"
+   ],
+   "videoId": "17434458",
+   "duracao": "2:57",
+   "url": "https://www.uol.com.br/flash?c=6b2a89c38cbce979d19103e4",
+   "materia": null,
+   "perfis": [
+    "Vida",
+    "Economia"
+   ],
+   "comentariosId": "21138315",
    "coletado": "2026-12-22T20:34:30.963Z"
   },
   {
