@@ -1,6 +1,162 @@
 {
  "posts": [
   {
+   "id": "6b2bd54f29697d4e8d5bc54b",
+   "tipo": "video",
+   "titulo": "Ônibus cai em ribanceira em MG; motorista morre e 29 ficam feridos",
+   "publicado": "2026-12-23T14:06:07.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434982.jpg"
+   ],
+   "videoId": "17434982",
+   "duracao": "0:34",
+   "url": "https://www.uol.com.br/flash?c=6b2bd54f29697d4e8d5bc54b",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21139853",
+   "coletado": "2026-12-23T14:22:13.995Z"
+  },
+  {
+   "id": "6b2bcf9eb1decb7540f94808",
+   "tipo": "video",
+   "titulo": "De Dirty Harry a 'Madison': as muitas faces de Clint Eastwood",
+   "publicado": "2026-12-23T13:41:50.000Z",
+   "legenda": "Clint Eastwood atravessa décadas de cinema com personagens e projetos bem diferentes entre si, de 'Dirty Harry' a 'Madison'.\nO ator e diretor aparece em fases distintas da carreira, em um recorte que passa por estilos e épocas que ajudaram a construir sua imagem nas telas.\nEntre papéis marcantes e mudanças de tom, a trajetória mostra como Eastwood foi se reinventando - e por que segue como um nome central de Hollywood.",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434971.jpg"
+   ],
+   "videoId": "17434971",
+   "duracao": "0:44",
+   "url": "https://www.uol.com.br/flash?c=6b2bcf9eb1decb7540f94808",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21139798",
+   "coletado": "2026-12-23T14:22:13.995Z"
+  },
+  {
+   "id": "6b2bc8f93d1a9771eeae86f5",
+   "tipo": "carousel",
+   "titulo": "Gasto do Corinthians com Memphis Depay não tem título que pague! Casagrande dispara",
+   "publicado": "2026-12-23T13:13:29.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2bc8f93d1a9771eeae86f5",
+   "materia": null,
+   "perfis": [
+    "Casagrande",
+    "UOL News Esporte",
+    "Futebol",
+    "Corinthians",
+    "Esporte"
+   ],
+   "comentariosId": "21139766",
+   "coletado": "2026-12-23T14:22:13.995Z"
+  },
+  {
+   "id": "6b2bc7a53d1a978c0bae86d4",
+   "tipo": "carousel",
+   "titulo": "Safári, praias, Abu Dhabi e Disney: veja os destinos de férias dos jogadores",
+   "publicado": "2026-12-23T13:07:49.000Z",
+   "legenda": "Safári, praias, Abu Dhabi e Disney: jogadores aproveitaram as férias em destinos dentro e fora do Brasil, com passeios que vão de parques temáticos a viagens de natureza.\nNeymar, do Santos, apareceu em Abu Dhabi, nos Emirados Árabes Unidos, incluindo visita ao Natural History Museum Abu Dhabi. Fred Rodrigues, do Atlético-MG, fez safári na região de Kilimanjaro, na Tanzânia.\nNo Brasil, Gabigol, do Santos, passou por Trancoso (BA), e Saúl Ñíguez, do Flamengo, por Arraial d'Ajuda (BA). Kaio Jorge e Léo Pereira foram ao Haras KJ, em Gravatá (PE), e Vitor Roque esteve no Haras Roque (MG) antes de ir pro Texas (EUA).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/11/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031245711_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8b/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031245892_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8a/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031245668_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fd/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031247310_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c3/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031247546_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fa/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031254487_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/00/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031254254_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031254085_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3d/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031255657_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fb/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031255919_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3e/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031256374_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fe/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031257266_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/12/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031257504_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031258170_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/01/2026/12/23/safari-praias-abu-dhabi-e-disney-veja-os-destinos-de-ferias-dos-jogadores-1798031277980_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2bc7a53d1a978c0bae86d4",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21139718",
+   "coletado": "2026-12-23T14:22:13.995Z"
+  },
+  {
+   "id": "6b2bc62d29697d3c3c5bc4ea",
+   "tipo": "video",
+   "titulo": "Piscina forma 'cachoeira' após desabar de prédio em construção no litoral de SP",
+   "publicado": "2026-12-23T13:01:33.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434958.jpg"
+   ],
+   "videoId": "17434958",
+   "duracao": "0:23",
+   "url": "https://www.uol.com.br/flash?c=6b2bc62d29697d3c3c5bc4ea",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21139714",
+   "coletado": "2026-12-23T14:22:13.995Z"
+  },
+  {
+   "id": "6b2bb0dba595272cb26022cd",
+   "tipo": "video",
+   "titulo": "Deslizamento de terra soterra família em Franco da Rocha (SP)",
+   "publicado": "2026-12-23T11:30:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17434941.jpg"
+   ],
+   "videoId": "17434941",
+   "duracao": "1:03",
+   "url": "https://www.uol.com.br/flash?c=6b2bb0dba595272cb26022cd",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21139580",
+   "coletado": "2026-12-23T14:22:13.995Z"
+  },
+  {
+   "id": "6476d7a6de8cf4bb31367d41caa90f920261221",
+   "tipo": "carousel",
+   "titulo": "Resumo dos capítulos de hoje (23/12) das novelas",
+   "publicado": "2026-12-23T08:30:00.000Z",
+   "legenda": "Em 'Lá na Minha Terra', Lina questiona se Ismália teve um caso com Severino. Almerindo garante a Rosenda que ela vai conseguir se divorciar de Severino. Ismália vibra ao descobrir que Almerindo é pai de Lourdes. Rosenda e Almerindo se amam.\nEm 'Por Você', Aroldo questiona Vanessa sobre seu segredo e ela o ameaça. Francisco consegue uma importante doação pra Ala Assistencial. Leandra confessa a Peixe que está amando Toy.\nEm 'Quem Ama Cuida', Ademir admite o esquema financeiro, mas nega ligação com o assassinato de Arthur. Pedro discute com Ademir e pergunta ao pai se ele matou Arthur. Fábia pede a Ademir pra sair de sua casa.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/02/2026/12/21/novelas-diario-quarta-23-de-dezembro---la-na-minha-terra---21-12-a-26-12---1-1797865461515_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/11/2026/12/21/novelas-diario-quarta-23-de-dezembro---por-voce---21-12-a-26-12---1-1797865463455_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/03/2026/12/21/novelas-diario-quarta-23-de-dezembro---quem-ama-cuida---21-12-a-26-12---1-1797865465019_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6476d7a6de8cf4bb31367d41caa90f920261221",
+   "materia": "https://www.uol.com.br/splash/novelas/quem-ama-cuida-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21136964",
+   "coletado": "2026-12-23T14:22:13.995Z"
+  },
+  {
    "id": "6b2b5f66556c6d784e71b831",
    "tipo": "video",
    "titulo": "Flavia Guerra: Clint Eastwood nunca se acomodou e nunca fez o mesmo papel",
@@ -111,17 +267,17 @@
    "tipo": "carousel",
    "titulo": "As imagens que marcaram a carreira de Clint Eastwood, morto aos 96",
    "publicado": "2026-12-23T02:40:54.000Z",
-   "legenda": "Clint Eastwood morreu nesta terça (22), aos 96 anos. Com mais de 7 décadas de carreira, ele marcou a história do cinema com obras como ‘Os Imperdoáveis’ e ‘Menina de Ouro’.\nA trajetória começou com uma participação pequena, sem créditos, em ‘A Revanche do Monstro’ (1955). Depois, o poncho do Homem Sem Nome em ‘Um Punhado de Dólares’ (1964) ajudou a catapultar seu nome.\nEm 1993, Eastwood levou duas estatuetas do Oscar por ‘Os Imperdoáveis’ (Melhor Filme e Melhor Direção). Dez anos depois, venceu mais 4 com ‘Menina de Ouro’ (2004), que dirigiu.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/2e/2026/12/23/1-1797993642680_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/f0/2026/12/23/2-1797993643879_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/09/2026/12/23/3-1797993714098_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/23/4-1797993644979_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/80/2026/12/23/flash-1798029116286_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/ef/2026/12/23/5-1797993646485_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/08/2026/12/23/6-1797993648883_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/7e/2026/12/23/7-1797993649784_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/f0/2026/12/23/8-1797993650780_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/23/9-1797993651891_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/23/flash-1798029116266_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/71/2026/12/23/10-1797993653195_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/b2/2026/12/23/11-1797993655364_v2_1080x1350.png"
    ],
