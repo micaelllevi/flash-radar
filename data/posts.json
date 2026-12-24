@@ -1,11 +1,513 @@
 {
  "posts": [
   {
+   "id": "6b2c625aa595271a1e602304",
+   "tipo": "video",
+   "titulo": "Passageiro mostra condições precárias de ônibus da Linha 1079 em Salvador",
+   "publicado": "2026-12-24T00:07:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435132.jpg"
+   ],
+   "videoId": "17435132",
+   "duracao": "0:35",
+   "url": "https://www.uol.com.br/flash?c=6b2c625aa595271a1e602304",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c5902b1decb11a5f94bb6",
+   "tipo": "carousel",
+   "titulo": "Morre diretor que participou da contratação de Ronaldo pelo Corinthians",
+   "publicado": "2026-12-23T23:28:02.000Z",
+   "legenda": "Morreu aos 82 anos Luis Paulo Rosenberg, ex-diretor do Corinthians e ex-vice-presidente do clube.\nSegundo as informações divulgadas, ele estava internado com pneumonia. Rosenberg também foi ex-diretor de marketing do Corinthians.\nEle foi um dos responsáveis pela reconstrução do clube depois do rebaixamento de 2007 e participou da contratação de Ronaldo, em 2009.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/5f/2026/12/23/luis-paulo-rosenberg-ex-diretor-do-corinthians-morre-aos-82-anos-1798068557152_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c7/2026/12/23/luis-paulo-rosenberg-ex-diretor-do-corinthians-morre-aos-82-anos-1798068557218_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c5902b1decb11a5f94bb6",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21140729",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c561a3d1a9739ceae8aef",
+   "tipo": "video",
+   "titulo": "Sem mostrar rosto de Rio, Sabrina e Nicolas compartilham vídeo emocionante do parto; veja",
+   "publicado": "2026-12-23T23:15:38.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435130.jpg"
+   ],
+   "videoId": "17435130",
+   "duracao": "0:43",
+   "url": "https://www.uol.com.br/flash?c=6b2c561a3d1a9739ceae8aef",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21140724",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c4e7bb1decb7fd4f94ba0",
+   "tipo": "image",
+   "titulo": "Santos anuncia renovação de Arthur até o fim de 2028",
+   "publicado": "2026-12-23T22:43:07.000Z",
+   "legenda": "O Santos anunciou a renovação de contrato de Arthur até dezembro de 2028.\nO clube confirmou que o jogador segue no elenco com vínculo estendido até o fim de 2028.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c4e7bb1decb7fd4f94ba0",
+   "materia": null,
+   "perfis": [
+    "Santos",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21140694",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c4c5b811c7e54be356160",
+   "tipo": "carousel",
+   "titulo": "MP pede suspensão de show de R$ 800 mil de Murilo Huff em cidade do AM",
+   "publicado": "2026-12-23T22:34:03.000Z",
+   "legenda": "O Ministério Público do Amazonas recomendou a suspensão do show de Murilo Huff, contratado por R$ 800 mil pro réveillon de Borba (AM).\nO pedido veio depois da abertura de um inquérito civil pra investigar os gastos da prefeitura com atrações musicais. O município está em situação de emergência por causa da estiagem e dos incêndios florestais.\nBorba acumula R$ 19,4 milhões em dívidas com o fundo de previdência municipal, e o MP apura o desligamento de 177 servidores, incluindo 48 profissionais da Secretaria de Saúde.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/47/2026/12/23/1-1798065307622_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c5/2026/12/23/2-1798065307677_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c4/2026/12/23/3-1798065309870_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5a/2026/12/23/4-1798065308712_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5b/2026/12/23/5-1798065309099_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/48/2026/12/23/6-1798065310091_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c4c5b811c7e54be356160",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/23/mp-supensao-show-murilo-huff-borba.ghtm",
+   "perfis": [
+    "Famosos",
+    "Cotidiano",
+    "Splash",
+    "Notícias"
+   ],
+   "comentariosId": "21140687",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c490929697d60a35bc89d",
+   "tipo": "carousel",
+   "titulo": "Novo admite interesse em Leila Pereira, mas nega candidatura em São Paulo",
+   "publicado": "2026-12-23T22:19:53.000Z",
+   "legenda": "O Partido Novo diz que tem interesse em ter Leila Pereira, presidente do Palmeiras, em seus quadros, mas nega que ela seja nome pra disputar a Prefeitura de São Paulo em 2028.\nSegundo o diretório estadual, o principal nome do partido pra eleição é o deputado federal Ricardo Salles (Novo-SP), apontado como provável candidato.\nA assessoria do Palmeiras afirma que Leila não foi procurada pelo partido e não tem interesse em disputar cargo público. Ela segue na presidência do clube até o fim de 2027.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/53/2026/12/23/1-1798064457902_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/42/2026/12/23/2-1798064457999_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/91/2026/12/23/3-1798064458008_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/43/2026/12/23/4-1798064458855_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c490929697d60a35bc89d",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/novo-admite-interesse-em-leila-mas-descarta-candidatura-a-prefeitura-de-sp.ghtm",
+   "perfis": [
+    "Política",
+    "Palmeiras",
+    "Notícias",
+    "Esporte"
+   ],
+   "comentariosId": "21140663",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c4908b1decbcc95f94b70",
+   "tipo": "carousel",
+   "titulo": "SUS fecha acordo para oferecer remédio contra cinco tipos de câncer",
+   "publicado": "2026-12-23T22:19:52.000Z",
+   "legenda": "O SUS fechou um acordo pra oferecer o pembrolizumabe (Keytruda), remédio de alto custo, no tratamento de cinco tipos de câncer, com preço reduzido em negociação com a farmacêutica MSD.\nSegundo o Ministério da Saúde, o medicamento, que custa R$ 15 mil na rede privada, já é usado contra o melanoma e pode ser ampliado pra câncer de pulmão, mama, colo do útero e esôfago.\nO governo diz que o desconto foi fechado sem divulgar o valor, num modelo de “desconto silenciado” que segue padrão internacional e permite fiscalização. A ampliação pode atender até 18 mil pessoas em 3 anos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/23/sus-fecha-acordo-para-oferecer-remedio-contra-cinco-tipos-de-cancer-1-1798064369957_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/52/2026/12/23/sus-fecha-acordo-para-oferecer-remedio-contra-cinco-tipos-de-cancer-2-1798064370352_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/23/sus-fecha-acordo-para-oferecer-remedio-contra-cinco-tipos-de-cancer-3-1798064370284_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fe/2026/12/23/sus-fecha-acordo-para-oferecer-remedio-contra-cinco-tipos-de-cancer-4-1798064370455_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c4908b1decbcc95f94b70",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/sus-oferecer-remedio-r-15-mil-5-tipos-cancer.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21140661",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c48b6556c6d11a571bc67",
+   "tipo": "video",
+   "titulo": "Por que o Uruguai é o único país da América Latina que não comemora o Natal?",
+   "publicado": "2026-12-23T22:18:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435126.jpg"
+   ],
+   "videoId": "17435126",
+   "duracao": "1:50",
+   "url": "https://www.uol.com.br/flash?c=6b2c48b6556c6d11a571bc67",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21140662",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c4231b1decb57f4f94b66",
+   "tipo": "video",
+   "titulo": "'Operação mostra avanço no combate a extremistas', diz Mano Ferreira",
+   "publicado": "2026-12-23T21:50:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435123.jpg"
+   ],
+   "videoId": "17435123",
+   "duracao": "2:50",
+   "url": "https://www.uol.com.br/flash?c=6b2c4231b1decb57f4f94b66",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21140632",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c40f9b1decb4210f94b5c",
+   "tipo": "carousel",
+   "titulo": "Lula mantém Boulos como ministro após filiação ao PT",
+   "publicado": "2026-12-23T21:45:29.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/12/23/1-1798062298612_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/46/2026/12/23/2-1798062298706_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/23/3-1798062298650_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/fb/2026/12/23/4-1798062299615_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c40f9b1decb4210f94b5c",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-mantem-boulos-como-ministro-e-recebe-sua-filiacao-ao-pt.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c3df6811c7ed0c935615d",
+   "tipo": "video",
+   "titulo": "Inmet emite alerta de perigo por calor em 12 estados e DF",
+   "publicado": "2026-12-23T21:32:38.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435121.jpg"
+   ],
+   "videoId": "17435121",
+   "duracao": "1:58",
+   "url": "https://www.uol.com.br/flash?c=6b2c3df6811c7ed0c935615d",
+   "materia": null,
+   "perfis": [
+    "Notícias"
+   ],
+   "comentariosId": "21140620",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "b6f4e5aab4dbd6638335e7f139e338f20261223",
+   "tipo": "carousel",
+   "titulo": "Dólar tem queda de 0,13% e vai a R$ 5,648; Bovespa sobe 0,63% e fecha com 166.987 pontos em 23/12/2026",
+   "publicado": "2026-12-23T21:30:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/3b/2026/12/23/cotacoes---capa-23-12-2026-1798061412038_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/07/2026/12/23/cotacoes---dolar-comercial-e-turismo-23-12-2026-1798061415075_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/0c/2026/12/23/cotacoes---ibovespa-23-12-2026-1798061417123_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/03/2026/12/23/cotacoes---euro-23-12-2026-1798061420107_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/54/2026/12/23/cotacoes---top-5-que-mais-subiram-na-bolsa-23-12-2026-1798061423407_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/57/2026/12/23/cotacoes---top-5-que-mais-cairam-na-bolsa-23-12-2026-1798061426334_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=b6f4e5aab4dbd6638335e7f139e338f20261223",
+   "materia": "https://economia.uol.com.br/cotacoes/",
+   "perfis": [],
+   "comentariosId": "21140579",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c3bdfb1decbe29df94b2d",
+   "tipo": "carousel",
+   "titulo": "PF indicia Paulo Guedes por suspeita de captação irregular de recursos",
+   "publicado": "2026-12-23T21:23:43.000Z",
+   "legenda": "A PF indiciou o ex-ministro da Fazenda Paulo Guedes por suspeita de captação irregular de recursos e de fraude no sistema financeiro, no âmbito da Operação Iznop.\nA investigação apura um esquema de fraudes com criptoativos contra o Sistema Financeiro Nacional. Além de Guedes, outras 14 pessoas também foram indiciadas por suspeita de participação.\nA P&A, consultoria de Guedes, fechou contrato de R$ 10,8 milhões com a OnilX, do Grupo Onil, alvo da apuração. A defesa diz que o indiciamento é \"vazio de provas\" e repleto de ilações.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8f/2026/12/23/copia-de-flash-feed-colunista-noticias-1-1798061007904_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/41/2026/12/23/copia-de-flash-feed-colunista-noticias-2-1798061007896_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4e/2026/12/23/copia-de-flash-feed-colunista-noticias-3-1798061007787_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/52/2026/12/23/copia-de-flash-feed-colunista-noticias-4-1798061008788_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4f/2026/12/23/copia-de-flash-feed-colunista-noticias-5-1798061009036_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c3bdfb1decbe29df94b2d",
+   "materia": "https://noticias.uol.com.br/colunas/leticia-casado/2026/12/23/paulo-guedes-indicia-pf.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21140569",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c3bc7b1decb370ef94b28",
+   "tipo": "carousel",
+   "titulo": "Natal terá onda de calor e alerta vermelho em 12 estados e no DF",
+   "publicado": "2026-12-23T21:23:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/23/1-1798060979991_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f8/2026/12/23/2-1798060979879_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/42/2026/12/23/3-1798060979843_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4d/2026/12/23/4-1798060980423_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c3bc7b1decb370ef94b28",
+   "materia": null,
+   "perfis": [
+    "Clima",
+    "Notícias"
+   ],
+   "comentariosId": "21140568",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c37403d1a972d2eae8a5f",
+   "tipo": "video",
+   "titulo": "Valdemar escanteia irmãos Bolsonaro e empodera seu grupo no PL | Leticia Casado",
+   "publicado": "2026-12-23T21:04:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435110.jpg"
+   ],
+   "videoId": "17435110",
+   "duracao": "2:02",
+   "url": "https://www.uol.com.br/flash?c=6b2c37403d1a972d2eae8a5f",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21140536",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c358529697d03a05bc838",
+   "tipo": "carousel",
+   "titulo": "Casos graves de covid avançam no país, com alta em 13 estados, diz Fiocruz",
+   "publicado": "2026-12-23T20:56:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/3d/2026/12/23/1-1798059458818_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/89/2026/12/23/2-1798059458895_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3e/2026/12/23/3-1798059458970_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8a/2026/12/23/4-1798059459725_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c358529697d03a05bc838",
+   "materia": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/23/covid-grave-avanca-no-pais-variante-pj21-lidera-amostras.ghtm",
+   "perfis": [
+    "Ciência",
+    "Saúde",
+    "Notícias",
+    "VivaBem"
+   ],
+   "comentariosId": "21140513",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c3317811c7e7429356154",
+   "tipo": "video",
+   "titulo": "Que pira é essa de presente misterioso? A moda é pagar caro sem saber o que vem na caixa",
+   "publicado": "2026-12-23T20:46:15.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435104.jpg"
+   ],
+   "videoId": "17435104",
+   "duracao": "2:58",
+   "url": "https://www.uol.com.br/flash?c=6b2c3317811c7e7429356154",
+   "materia": null,
+   "perfis": [
+    "Vida",
+    "Economia",
+    "Splash"
+   ],
+   "comentariosId": "21140541",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c32b2556c6d682a71bbd2",
+   "tipo": "carousel",
+   "titulo": "Rio vai criar aplicativo camuflado para mulher pedir socorro em silêncio",
+   "publicado": "2026-12-23T20:44:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/23/1-1798058753060_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/88/2026/12/23/2-1798058828974_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/23/3-1798058753186_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/23/4-1798058754372_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3d/2026/12/23/5-1798058754483_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3a/2026/12/23/6-1798058755070_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c32b2556c6d682a71bbd2",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Universa"
+   ],
+   "comentariosId": "21140505",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c31963d1a97dbdcae8a1d",
+   "tipo": "video",
+   "titulo": "Grupos que planejavam ataque antes da posse de Lula são oriundos do 8/1, diz porta-voz da Intelis",
+   "publicado": "2026-12-23T20:39:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435100.jpg"
+   ],
+   "videoId": "17435100",
+   "duracao": "1:07",
+   "url": "https://www.uol.com.br/flash?c=6b2c31963d1a97dbdcae8a1d",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21140490",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "82155bda5e44ca6ad3bffa5db51f31b820261223",
+   "tipo": "carousel",
+   "titulo": "Quem são os ministros do Lula 4",
+   "publicado": "2026-12-23T20:28:46.000Z",
+   "legenda": "",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/ab/2026/12/23/1-1798057214170_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/c7/2026/12/23/2-1798057287625_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/03/2026/12/23/3-1798057314157_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/73/2026/12/23/4-1798057339323_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/18/2026/12/23/5-1798057360889_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/62/2026/12/23/6-1798057390572_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/61/2026/12/23/7-1798057419878_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/8c/2026/12/23/8-1798057439199_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/60/2026/12/23/9-1798057461510_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/9d/2026/12/23/10-1798057484432_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/07/2026/12/23/11-1798057509232_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/17/2026/12/23/12-1798057538520_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/a9/2026/12/23/13-1798057558680_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/99/2026/12/23/14-1798057582133_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/22/2026/12/23/15-1798057601329_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/73/2026/12/23/16-1798057622273_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d6/2026/12/23/17-1798057649740_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/ff/2026/12/23/18-1798057672647_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/80/2026/12/23/19-1798057710206_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=82155bda5e44ca6ad3bffa5db51f31b820261223",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21140445",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c2d83b1decb72bdf94ac6",
+   "tipo": "carousel",
+   "titulo": "Gaviões nega ter recebido dinheiro da vaquinha e ameaça processar conselheira do Corinthians",
+   "publicado": "2026-12-23T20:22:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/87/2026/12/23/gavioes-ameaca-processar-conselheira-do-corinthians-1798057862703_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/23/gavioes-ameaca-processar-conselheira-do-corinthians-1798057862566_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c2d83b1decb72bdf94ac6",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21140472",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c29c3b1decb64def94aac",
+   "tipo": "carousel",
+   "titulo": "Nikolas Ferreira é processado por uso de música britânica",
+   "publicado": "2026-12-23T20:06:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/3a/2026/12/23/1-1798056375088_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ee/2026/12/23/2-1798056375158_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/12/23/3-1798056375170_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/48/2026/12/23/4-1798056375830_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/36/2026/12/23/5-1798056376131_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c29c3b1decb64def94aac",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/editora-confirma-acao-contra-nikolas-ferreira-por-uso-da-musica-em-campanha.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21140424",
+   "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
    "id": "6b2c21d8b1decb517ef94a88",
    "tipo": "carousel",
    "titulo": "Santos recebe prazo para pagar dívidas e evitar novo transfer ban",
    "publicado": "2026-12-23T19:32:40.000Z",
-   "legenda": "O Santos recebeu um prazo pra quitar ou negociar dívidas e tenta evitar um novo transfer ban, que pode impedir o clube de registrar reforços.\nSegundo a informação divulgada, o Peixe tem 10 dias úteis pra regularizar pendências com Cuiabá e Coritiba. O Cuiabá cobra valores pela negociação de Joaquim, e o Coritiba exige repasse pela venda de JP Chermont.\nO Santos ainda pode recorrer da decisão, mas o recurso não suspende o prazo pra acertar as dívidas dentro do período determinado.",
+   "legenda": "O Santos recebeu um ultimato e pode sofrer um novo transfer ban se não regularizar pendências financeiras dentro do prazo estabelecido.\nSegundo a informação divulgada, o clube tem 10 dias úteis pra quitar ou negociar dívidas com Cuiabá e Coritiba. O Cuiabá cobra valores pela negociação de Joaquim, e o Coritiba exige repasse pela venda de JP Chermont.\nO Santos ainda pode recorrer da decisão, mas o recurso não suspende o prazo pra regularizar as dívidas e evitar a punição.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/35/2026/12/23/santos-pode-sofrer-novo-transfer-ban-1798054450691_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/83/2026/12/23/santos-pode-sofrer-novo-transfer-ban-1798054450672_v2_1080x1350.png"
@@ -27,7 +529,7 @@
    "tipo": "carousel",
    "titulo": "Rui Costa é confirmado como novo ministro de Minas e Energia",
    "publicado": "2026-12-23T19:28:12.000Z",
-   "legenda": "O senador Rui Costa (PT-BA) foi confirmado hoje (23) como o novo ministro de Minas e Energia no quarto mandato de Lula (PT).\nAtualmente, o cargo é ocupado por Alexandre Silveira, que deve assumir outra pasta. Em vídeo nas redes, Lula disse que a troca é “apenas uma circunstância política”.\nAlém de Rui Costa, já foram confirmados: Geraldo Alckmin (Segurança Pública), Luiz Carlos Trabuco (Fazenda), Alexandre Padilha (Saúde), Audo Faleiro (Relações Exteriores) e Margareth Menezes (Cultura).",
+   "legenda": "Rui Costa foi confirmado como novo ministro de Minas e Energia no quarto mandato de Lula.\nSegundo a informação divulgada nesta terça (23), o cargo é ocupado hoje por Alexandre Silveira, que deve assumir outra pasta.\nEm vídeo publicado nas redes sociais, Lula disse que a troca é \"apenas uma circunstância política\" e que ainda vai trabalhar com Silveira \"em muitos lugares\" do Brasil.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/44/2026/12/23/1-1798054156422_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/4c/2026/12/23/2-1798054156168_v2_1080x1350.png",
@@ -44,6 +546,28 @@
    ],
    "comentariosId": "21140361",
    "coletado": "2026-12-23T20:03:50.009Z"
+  },
+  {
+   "id": "6b2c1fe7a5952705c86022f0",
+   "tipo": "video",
+   "titulo": "Que pira é essa? Adulto comprando brinquedo virou negócio bilionário",
+   "publicado": "2026-12-23T19:24:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435083.jpg"
+   ],
+   "videoId": "17435083",
+   "duracao": "2:13",
+   "url": "https://www.uol.com.br/flash?c=6b2c1fe7a5952705c86022f0",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Economia",
+    "Splash",
+    "Vida"
+   ],
+   "comentariosId": "21140553",
+   "coletado": "2026-12-24T00:13:23.285Z"
   },
   {
    "id": "6b2c1e64556c6d633671bb7c",
@@ -68,14 +592,12 @@
   },
   {
    "id": "6b2c1c883d1a9709b1ae89b0",
-   "tipo": "video",
+   "tipo": "carousel",
    "titulo": "'Corinthians ainda não tem um time para 2027', analisa PVC",
    "publicado": "2026-12-23T19:10:00.000Z",
    "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17435071.jpg"
-   ],
-   "videoId": "17435071",
+   "imagens": [],
+   "videoId": null,
    "duracao": "2:21",
    "url": "https://www.uol.com.br/flash?c=6b2c1c883d1a9709b1ae89b0",
    "materia": null,
@@ -114,7 +636,7 @@
    "tipo": "carousel",
    "titulo": "Brasileiro recebe prótese de mama feminina por erro em cirurgia na Turquia",
    "publicado": "2026-12-23T18:11:23.000Z",
-   "legenda": "Um brasileiro diz que recebeu próteses de mama femininas por erro durante um procedimento estético na Turquia.\nReciel Xarson, de 35 anos, vive na Irlanda e afirma que foi ao país em setembro pra fazer lipoaspiração (abdômen, flancos e costas) e blefaroplastia. Na negociação, ele aceitou colocar próteses masculinas no peito.\nSegundo Reciel, foram implantadas duas próteses femininas. Ele diz que já fez o explante em Dublin, em 16 de dezembro, e que se recupera bem. Agora, afirma que vai tomar medidas legais contra a clínica na Turquia.",
+   "legenda": "Um brasileiro diz que recebeu próteses de mama femininas por erro durante um procedimento estético feito na Turquia.\nReciel Xarson, de 35 anos, vive na Irlanda e afirma que foi ao país em setembro pra fazer lipoaspiração (abdômen, flancos e costas) e blefaroplastia. Na negociação, ele aceitou colocar próteses masculinas no peito.\nSegundo ele, foram implantadas duas próteses femininas. Reciel diz que já fez o explante em Dublin em 16 de dezembro, gastou 6.500 euros na Turquia e 3.000 euros na remoção, e que vai tomar medidas legais contra a clínica.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/23/brasileiro-recebe-protese-de-mama-feminina-por-erro-em-cirurgia-na-turquia-1-1798049466864_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/23/brasileiro-recebe-protese-de-mama-feminina-por-erro-em-cirurgia-na-turquia-2-1798049466869_v2_1080x1350.png",
@@ -164,7 +686,7 @@
    "tipo": "carousel",
    "titulo": "Fluminense define preço por Martinelli e Hércules na mira do Palmeiras",
    "publicado": "2026-12-23T17:37:02.000Z",
-   "legenda": "O Fluminense definiu as condições pra negociar Martinelli e Hércules, que estão na mira do Palmeiras, e estabeleceu valores mínimos pra abrir conversa.\nInternamente, Martinelli é visto como um dos pilares do time e só deve sair em último caso. A diretoria aceita negociar por mais de 20 milhões de euros (R$ 121 milhões) e não pretende vender pra clubes brasileiros.\nJá por Hércules, o clube espera propostas acima de 15 milhões de euros (R$ 92 milhões) e não aceita incluir jogadores como moeda de troca.",
+   "legenda": "O Fluminense definiu as condições pra negociar Martinelli e Hércules, que estão na mira do Palmeiras, e estabeleceu valores mínimos para abrir conversa.\nInternamente, Martinelli é visto como um dos pilares do time e só deve sair em último caso. A diretoria aceita negociar por mais de 20 milhões de euros (R$ 121 milhões) e não pretende vender pra clubes brasileiros.\nJá por Hércules, o clube espera propostas acima de 15 milhões de euros (R$ 92 milhões) e não aceita incluir jogadores como moeda de troca na negociação.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/23/uol-esporte-1798047350883_v2_1080x1350.jpg",
     "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/23/uol-esporte-1798047351497_v2_1080x1350.jpg",
