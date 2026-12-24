@@ -1,6 +1,154 @@
 {
  "posts": [
   {
+   "id": "6b2d266829697df4f85bc9dd",
+   "tipo": "video",
+   "titulo": "Casagarnde: Neymar sempre foi camisa onze e começou a decair quando passou a jogar de camisa dez",
+   "publicado": "2026-12-24T14:04:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435170.jpg"
+   ],
+   "videoId": "17435170",
+   "duracao": "1:23",
+   "url": "https://www.uol.com.br/flash?c=6b2d266829697df4f85bc9dd",
+   "materia": null,
+   "perfis": [
+    "Esporte",
+    "UOL News Esporte",
+    "Casagrande"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-24T14:08:48.427Z"
+  },
+  {
+   "id": "6b2d248cb1decb0f28f94cf4",
+   "tipo": "carousel",
+   "titulo": "Bombeiros encontram corpo da 3ª vítima de deslizamento de terra em SP",
+   "publicado": "2026-12-24T13:56:28.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/0d/2026/12/24/capa-1798120575368_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2026/12/24/1-1798120575339_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/24/2-1798120575090_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d248cb1decb0f28f94cf4",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/deslizamento-de-terra-soterra-pessoas-em-franco-da-rocha-sp.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141200",
+   "coletado": "2026-12-24T14:08:48.427Z"
+  },
+  {
+   "id": "6b2d21d5b1decbd276f94ce4",
+   "tipo": "carousel",
+   "titulo": "Fifa tira seis transfer bans do Corinthians, mas dois ainda travam reforços",
+   "publicado": "2026-12-24T13:44:53.000Z",
+   "legenda": "A Fifa retirou seis transfer bans do Corinthians, mas o clube ainda tem dois bloqueios que impedem a inscrição de reforços.\nSegundo o card, as seis punições removidas eram de 1º de dezembro: cinco por dívidas com integrantes da comissão técnica de Vítor Pereira, que comandou a equipe em 2022, e uma por cobrança do empresário Lourenço Beirão.\nOs dois bans restantes são de 21 de maio e 21 de julho e valem por três janelas ou até o pagamento: um por José Martínez (cerca de R$ 8,5 milhões ao Philadelphia Union) e outro por Charles (1 milhão de euros ao Midtjylland).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/57/2026/12/24/fifa-tira-seis-transfer-bans-do-corinthians-mas-dois-ainda-travam-reforcos-tela-1-1798119876687_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d5/2026/12/24/fifa-tira-seis-transfer-bans-do-corinthians-mas-dois-ainda-travam-reforcos-tela-2-1798119875932_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5b/2026/12/24/fifa-tira-seis-transfer-bans-do-corinthians-mas-dois-ainda-travam-reforcos-tela-3-1798119877470_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/66/2026/12/24/fifa-tira-seis-transfer-bans-do-corinthians-mas-dois-ainda-travam-reforcos-tela-4-1798119880029_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d21d5b1decbd276f94ce4",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/fifa-tira-seis-transfer-bans-do-corinthians-mas-dois-ainda-travam-reforcos.ghtm",
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21141189",
+   "coletado": "2026-12-24T14:08:48.427Z"
+  },
+  {
+   "id": "6b2d1f703d1a971cd4ae8c27",
+   "tipo": "video",
+   "titulo": "Ancelotti sucumbiu ao entorno da CBF; entre 2024 e 2026, foi o pior período da seleção | Casão",
+   "publicado": "2026-12-24T13:34:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435166.jpg"
+   ],
+   "videoId": "17435166",
+   "duracao": "1:05",
+   "url": "https://www.uol.com.br/flash?c=6b2d1f703d1a971cd4ae8c27",
+   "materia": null,
+   "perfis": [
+    "Casagrande",
+    "UOL News Esporte",
+    "Esporte"
+   ],
+   "comentariosId": "21141179",
+   "coletado": "2026-12-24T14:08:48.427Z"
+  },
+  {
+   "id": "6b2d1c88e52ae17a2da65506",
+   "tipo": "video",
+   "titulo": "Queda de balão interrompe circulação de trens na Linha 7-Rubi da CPTM",
+   "publicado": "2026-12-24T13:22:16.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435162.jpg"
+   ],
+   "videoId": "17435162",
+   "duracao": "0:54",
+   "url": "https://www.uol.com.br/flash?c=6b2d1c88e52ae17a2da65506",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141169",
+   "coletado": "2026-12-24T14:08:48.427Z"
+  },
+  {
+   "id": "6b2d0850b1decb29c2f94c89",
+   "tipo": "video",
+   "titulo": "Como é ensaiar o clássico de Natal mais tradicional de SP, o Quebra-Nozes! Spoiler: não foi fácil",
+   "publicado": "2026-12-24T11:56:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435148.jpg"
+   ],
+   "videoId": "17435148",
+   "duracao": "2:28",
+   "url": "https://www.uol.com.br/flash?c=6b2d0850b1decb29c2f94c89",
+   "materia": null,
+   "perfis": [
+    "UOL SP"
+   ],
+   "comentariosId": "21141089",
+   "coletado": "2026-12-24T14:08:48.427Z"
+  },
+  {
+   "id": "a46457c5c054683a855acd79615bb4220261221",
+   "tipo": "carousel",
+   "titulo": "Resumo dos capítulos de hoje (24/12) das novelas",
+   "publicado": "2026-12-24T08:30:00.000Z",
+   "legenda": "Em 'Lá na Minha Terra', Lourdes diz a Daniel que Almerindo vai ter que escolher entre ela e Raimundo. Celestina ameaça Anamara, que flagra Dindim com Elias. Almerindo pede permissão a Prudência pra amar Rosenda.\nEm 'Por Você', Gabriel confronta Vanessa por contratar Aroldo sem autorização. Toy passa mal e Leandra recomenda acompanhamento médico. Toy enfrenta Vanessa, e Aroldo aparece na mansão de Pérola.\nEm 'Quem Ama Cuida', Ademir deixa a casa de Fábia e Carmita passa o Natal com ele. Otoniel fica sozinho na noite de Natal e sonha com Francesca. Pilar reage quando Diná diz que vai morar com ela.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/e5/2026/12/21/novelas-diario-quinta-24-de-dezembro---la-na-minha-terra---21-12-a-26-12---1-1797865496579_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/18/2026/12/21/novelas-diario-quinta-24-de-dezembro---por-voce---21-12-a-26-12---1-1797865498206_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/ca/2026/12/21/novelas-diario-quinta-24-de-dezembro---quem-ama-cuida---21-12-a-26-12---1-1797865499774_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=a46457c5c054683a855acd79615bb4220261221",
+   "materia": "https://www.uol.com.br/splash/novelas/quem-ama-cuida-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21136969",
+   "coletado": "2026-12-24T14:08:48.427Z"
+  },
+  {
    "id": "6b2c7be13d1a978687ae8b50",
    "tipo": "video",
    "titulo": "Imagens aéreas mostram destruição após deslizamento que deixou dois mortos em Franco da Rocha (SP)",
@@ -147,6 +295,26 @@
    "coletado": "2026-12-24T06:18:38.024Z"
   },
   {
+   "id": "6b2d12d3b1decb14a7f94cab",
+   "tipo": "video",
+   "titulo": "Maior superlua em sete anos ilumina o céu em várias regiões do Brasil",
+   "publicado": "2026-12-24T00:40:51.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435155.jpg"
+   ],
+   "videoId": "17435155",
+   "duracao": "1:05",
+   "url": "https://www.uol.com.br/flash?c=6b2d12d3b1decb14a7f94cab",
+   "materia": null,
+   "perfis": [
+    "Tilt",
+    "Notícias"
+   ],
+   "comentariosId": "21141128",
+   "coletado": "2026-12-24T14:08:48.427Z"
+  },
+  {
    "id": "6b2c687429697dafdd5bc8c9",
    "tipo": "carousel",
    "titulo": "Brasil repudia declarações dos EUA contra Cuba após ameaças de Trump e Rubio",
@@ -213,6 +381,29 @@
    ],
    "comentariosId": null,
    "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2d09f9811c7e6a8d356163",
+   "tipo": "carousel",
+   "titulo": "Com cerveja e picanha em linha com IPCA, Lula 3 tem menor inflação do real",
+   "publicado": "2026-12-24T00:03:05.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/69/2026/12/24/capa-1798113850363_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/53/2026/12/24/1-1798113850320_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/24/2-1798113850488_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/62/2026/12/24/3-1798113851081_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d09f9811c7e6a8d356163",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/24/inflacao-lula-3.ghtm",
+   "perfis": [
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21141088",
+   "coletado": "2026-12-24T14:08:48.427Z"
   },
   {
    "id": "6b2c5902b1decb11a5f94bb6",
@@ -567,6 +758,25 @@
    "coletado": "2026-12-24T00:13:23.285Z"
   },
   {
+   "id": "6b2c32e3811c7e3dd6356151",
+   "tipo": "video",
+   "titulo": "Brasileiro passou 680 dias correndo por todas as ruas de cidade dos EUA",
+   "publicado": "2026-12-23T20:45:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435108.jpg"
+   ],
+   "videoId": "17435108",
+   "duracao": "1:41",
+   "url": "https://www.uol.com.br/flash?c=6b2c32e3811c7e3dd6356151",
+   "materia": null,
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": "21140910",
+   "coletado": "2026-12-24T14:08:48.427Z"
+  },
+  {
    "id": "6b2c32b2556c6d682a71bbd2",
    "tipo": "carousel",
    "titulo": "Rio vai criar aplicativo camuflado para mulher pedir socorro em silêncio",
@@ -617,27 +827,27 @@
    "tipo": "carousel",
    "titulo": "Quem são os ministros do Lula 4",
    "publicado": "2026-12-23T20:28:46.000Z",
-   "legenda": "",
+   "legenda": "O Palácio do Planalto confirmou Rui Costa (PT-BA) como ministro de Minas e Energia no quarto mandato de Lula, após pressão do PT da Bahia.\nReginaldo Lopes (PT-MG) vai chefiar a Secretaria de Comunicação Social da Presidência (Secom) e é aliado do deputado André Janones (Rede-MG), criador do canal no WhatsApp \"Exército do Lula\".\nLula também anunciou Audo Faleiro nas Relações Exteriores e confirmou Luiz Carlos Trabuco Cappi na Fazenda. Alexandre Padilha segue na Saúde, e Geraldo Alckmin (PSB) vai comandar o novo Ministério da Segurança.",
    "imagens": [
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/ab/2026/12/23/1-1798057214170_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/c7/2026/12/23/2-1798057287625_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/03/2026/12/23/3-1798057314157_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/73/2026/12/23/4-1798057339323_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/18/2026/12/23/5-1798057360889_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/62/2026/12/23/6-1798057390572_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/61/2026/12/23/7-1798057419878_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/8c/2026/12/23/8-1798057439199_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/60/2026/12/23/9-1798057461510_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/9d/2026/12/23/10-1798057484432_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/07/2026/12/23/11-1798057509232_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/17/2026/12/23/12-1798057538520_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/a9/2026/12/23/13-1798057558680_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/99/2026/12/23/14-1798057582133_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/22/2026/12/23/15-1798057601329_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/73/2026/12/23/16-1798057622273_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/d6/2026/12/23/17-1798057649740_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/ff/2026/12/23/18-1798057672647_v2_1080x1350.png",
-    "http://conteudo.imguol.com.br/c/entretenimento/flash/80/2026/12/23/19-1798057710206_v2_1080x1350.png"
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/ab/2026/12/23/1-1798057214170_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/c7/2026/12/23/2-1798057287625_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/03/2026/12/23/3-1798057314157_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/73/2026/12/23/4-1798057339323_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/18/2026/12/23/5-1798057360889_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/a6/2026/12/24/boulos-atualizado-1798121064853_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/61/2026/12/23/7-1798057419878_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/8c/2026/12/23/8-1798057439199_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/60/2026/12/23/9-1798057461510_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/9d/2026/12/23/10-1798057484432_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/07/2026/12/23/11-1798057509232_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/17/2026/12/23/12-1798057538520_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/a9/2026/12/23/13-1798057558680_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/99/2026/12/23/14-1798057582133_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/22/2026/12/23/15-1798057601329_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/73/2026/12/23/16-1798057622273_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/d6/2026/12/23/17-1798057649740_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/ff/2026/12/23/18-1798057672647_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/entretenimento/flash/80/2026/12/23/19-1798057710206_v2_1080x1350.png"
    ],
    "videoId": null,
    "duracao": null,
