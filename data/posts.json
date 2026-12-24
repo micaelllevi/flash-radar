@@ -1,6 +1,204 @@
 {
  "posts": [
   {
+   "id": "6b2d76aa3d1a975694ae8d38",
+   "tipo": "video",
+   "titulo": "Cachorro de Papai Noel passeia de moto com tutor em Osasco (SP)",
+   "publicado": "2026-12-24T19:46:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435218.jpg"
+   ],
+   "videoId": "17435218",
+   "duracao": "0:21",
+   "url": "https://www.uol.com.br/flash?c=6b2d76aa3d1a975694ae8d38",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141579",
+   "coletado": "2026-12-24T19:58:48.291Z"
+  },
+  {
+   "id": "6b2d6638556c6d306071be85",
+   "tipo": "video",
+   "titulo": "Padre Júlio registra BO contra mulher por perseguição em SP: 'Vem aqui me constranger'",
+   "publicado": "2026-12-24T18:36:40.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435207.jpg"
+   ],
+   "videoId": "17435207",
+   "duracao": "1:21",
+   "url": "https://www.uol.com.br/flash?c=6b2d6638556c6d306071be85",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141483",
+   "coletado": "2026-12-24T19:58:48.291Z"
+  },
+  {
+   "id": "6b2d5c2229697d1a625bca84",
+   "tipo": "carousel",
+   "titulo": "Bebê do Acre que se engasgou com milho de pipoca recebe alta após 18 dias",
+   "publicado": "2026-12-24T17:53:38.000Z",
+   "legenda": "O bebê Arthur Monteiro, do Acre, recebeu alta depois de 18 dias internado, após se engasgar com um grão de milho de pipoca que ficou alojado no pulmão.\nCom 1 ano e 2 meses, ele sofreu duas paradas cardiorrespiratórias e a família viajou mais de 3 mil km até Florianópolis (SC) pra atendimento em um hospital especializado.\nA mãe, Narilda da Silva Farias, disse nas redes que eles vão ficar em Florianópolis por mais alguns dias, porque Arthur vai ser reavaliado por médicos do Hospital Infantil Joana de Gusmão.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e2/2026/12/24/capa-1798134803393_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/71/2026/12/24/1-1798134803426_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/63/2026/12/24/2-1798134803556_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/24/3-1798134803962_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d5c2229697d1a625bca84",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/bebe-do-acre-que-se-engasgou-com-milho-de-pipoca-recebe-alta-apos-18-dias.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141434",
+   "coletado": "2026-12-24T19:58:48.291Z"
+  },
+  {
+   "id": "6b2d4aab3d1a97270aae8cb3",
+   "tipo": "carousel",
+   "titulo": "Irmã de Shawn Mendes fica noiva no Brasil; pet de Marquezine rouba a cena",
+   "publicado": "2026-12-24T16:39:07.000Z",
+   "legenda": "Viagem em família ao Brasil com clima de Natal e um pedido de casamento no meio do roteiro: Aaliyah Mendes, 23, irmã de Shawn Mendes, ficou noiva de Beau Bennett e celebrou a novidade nas redes.\nEla compartilhou fotos do pedido nesta quarta-feira (24) e comemorou o noivado durante a passagem da família pelo país.\nNa sequência de registros, Chihiro, cachorrinha de Bruna Marquezine, também apareceu e acabou roubando a cena em uma das imagens.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/15/2026/12/24/1-1798130406182_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6e/2026/12/24/2-1798130334502_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/14/2026/12/24/3-1798130335898_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/24/4-1798130337562_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d4aab3d1a97270aae8cb3",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21141348",
+   "coletado": "2026-12-24T19:58:48.291Z"
+  },
+  {
+   "id": "6b2d40b1b1decb93d3f94d4e",
+   "tipo": "video",
+   "titulo": "Abel, técnico do Palmeiras, curte novo kart cross durante férias em Portugal",
+   "publicado": "2026-12-24T15:56:33.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435188.jpg"
+   ],
+   "videoId": "17435188",
+   "duracao": "1:05",
+   "url": "https://www.uol.com.br/flash?c=6b2d40b1b1decb93d3f94d4e",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21141304",
+   "coletado": "2026-12-24T19:58:48.291Z"
+  },
+  {
+   "id": "6b2d3dbeb1decb1590f94d45",
+   "tipo": "carousel",
+   "titulo": "Estado do RJ tem 57 mil imóveis sem luz na véspera de Natal e sob calor extremo",
+   "publicado": "2026-12-24T15:43:58.000Z",
+   "legenda": "O estado do Rio de Janeiro tinha 57 mil imóveis sem luz na véspera de Natal, em meio ao calor extremo.\nSegundo dados das concessionárias, às 11h33 a falta de energia atingia 44.461 imóveis na área atendida pela Light e 12.779 unidades na área da Enel. Entre as cidades afetadas estão Niterói, Cabo Frio, Maricá e São Gonçalo.\nOs problemas ocorrem desde o último fim de semana, depois de um temporal atingir a cidade. O Rio entrou pela primeira vez no nível 5 de calor, e as máximas devem passar de 40°C até sábado (26), segundo o Sistema Alerta Rio, sem previsão de chuva.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/24/capa-1798127021664_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/de/2026/12/24/1-1798127021653_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/24/2-1798127021547_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d3dbeb1decb1590f94d45",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/rio-tem-41-mil-imoveis-sem-luz-na-vespera-de-natal-e-sob-calor-extremo.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141292",
+   "coletado": "2026-12-24T19:58:48.291Z"
+  },
+  {
+   "id": "6b2d382eb1decbd0e4f94d36",
+   "tipo": "video",
+   "titulo": "Gabriel Medina desfila em caminhão de bombeiros e é recebido por multidão em Maresias; veja",
+   "publicado": "2026-12-24T15:20:14.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435184.jpg"
+   ],
+   "videoId": "17435184",
+   "duracao": "1:49",
+   "url": "https://www.uol.com.br/flash?c=6b2d382eb1decbd0e4f94d36",
+   "materia": null,
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": "21141281",
+   "coletado": "2026-12-24T19:58:48.291Z"
+  },
+  {
+   "id": "bc5ed2562b1e56aa4cb6047cabdbe720261224",
+   "tipo": "carousel",
+   "titulo": "Filmes mais assistidos do cinema - Bilheteria de 17/12 a 24/12",
+   "publicado": "2026-12-24T15:03:39.000Z",
+   "legenda": "Ranking das maiores bilheterias no Brasil entre 17/12 e 24/12: 'Vingadores: Doutor Destino' lidera com 7.617.818 ingressos e R$ 192.135.851,00 em arrecadação.\nNa sequência aparecem 'Jogos Vorazes: Amanhecer Na Colheita' (293.241) e 'Enfeitiçadas: Bem-Vindos A Hexe' (119.413). 'Shrek (25º Aniversário)' e 'Entrando Numa Grande Fria' completam o top 5.\nDo 6º ao 10º lugar, entram 'Tudo Pode Ser Visto', 'Os Farofeiros 3', 'Eu Sou O Rocky', 'Homem-Aranha: Um Novo Dia' e 'O Nascimento De Cristo: Zero D.C'. Dados extraídos da Comscore Movies.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/4e/2026/12/24/maiores-bilheterias-semana-17-12-a-24-12--card-1-1798117214446_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/33/2026/12/24/maiores-bilheterias-semana-17-12-a-24-12--card-2-1798117214444_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/b4/2026/12/24/maiores-bilheterias-semana-17-12-a-24-12--newsletter-1798117214509_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=bc5ed2562b1e56aa4cb6047cabdbe720261224",
+   "materia": "https://www.ingresso.com/filmes/em-cartaz/",
+   "perfis": [
+    "Splash",
+    "Filmes e Séries"
+   ],
+   "comentariosId": "21141260",
+   "coletado": "2026-12-24T19:58:48.291Z"
+  },
+  {
+   "id": "6b2d30813d1a9778c1ae8c5d",
+   "tipo": "carousel",
+   "titulo": "Pitt, Fincher e Tarantino:  'As Novas Desventuras de Cliff Booth' é cinema em estado de graça",
+   "publicado": "2026-12-24T14:47:29.000Z",
+   "legenda": "'As Novas Desventuras de Cliff Booth' reúne Brad Pitt, Quentin Tarantino e David Fincher numa continuação de 'Era Uma Vez em... Hollywood' que aposta em roteiro afiado e direção precisa.\nO filme acompanha Cliff oito anos depois, agora em Los Angeles, longe do trabalho de dublê e vivendo como projecionista, bartender e “quebra-galho” pra gente endinheirada.\nNa trama, ele é chamado pela agente Karen Crosby (Elizabeth Debicki) pra ajudar o astro de TV Charlie Peters (Scott Caan) a impedir um assassinato ligado aos violentos Irmãos Verdusco.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/24/pitt-fincher-e-tarantino-as-novas-desventuras-de-cliff-booth-e-cinema-em-estado-de-graca-1798123636096_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5d/2026/12/24/pitt-fincher-e-tarantino-as-novas-desventuras-de-cliff-booth-e-cinema-em-estado-de-graca-1798123636059_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6b/2026/12/24/pitt-fincher-e-tarantino-as-novas-desventuras-de-cliff-booth-e-cinema-em-estado-de-graca-1798123636902_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/71/2026/12/24/pitt-fincher-e-tarantino-as-novas-desventuras-de-cliff-booth-e-cinema-em-estado-de-graca-1798123639454_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/da/2026/12/24/pitt-fincher-e-tarantino-as-novas-desventuras-de-cliff-booth-e-cinema-em-estado-de-graca-1798123639492_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/72/2026/12/24/pitt-fincher-e-tarantino-as-novas-desventuras-de-cliff-booth-e-cinema-em-estado-de-graca-1798123640076_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5d/2026/12/24/pitt-fincher-e-tarantino-as-novas-desventuras-de-cliff-booth-e-cinema-em-estado-de-graca-1798123644326_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/db/2026/12/24/pitt-fincher-e-tarantino-as-novas-desventuras-de-cliff-booth-e-cinema-em-estado-de-graca-1798123644323_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0f/2026/12/24/pitt-fincher-e-tarantino-as-novas-desventuras-de-cliff-booth-e-cinema-em-estado-de-graca-1798123644670_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d30813d1a9778c1ae8c5d",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21141247",
+   "coletado": "2026-12-24T19:58:48.291Z"
+  },
+  {
    "id": "6b2d266829697df4f85bc9dd",
    "tipo": "video",
    "titulo": "Casagarnde: Neymar sempre foi camisa onze e começou a decair quando passou a jogar de camisa dez",
@@ -18,7 +216,7 @@
     "UOL News Esporte",
     "Casagrande"
    ],
-   "comentariosId": null,
+   "comentariosId": "21141544",
    "coletado": "2026-12-24T14:08:48.427Z"
   },
   {
@@ -91,13 +289,13 @@
   {
    "id": "6b2d1c88e52ae17a2da65506",
    "tipo": "video",
-   "titulo": "Queda de balão interrompe circulação de trens na Linha 7-Rubi da CPTM",
+   "titulo": "Queda de balão interrompe circulação de trens na Linha 7-Rubi",
    "publicado": "2026-12-24T13:22:16.000Z",
    "legenda": "",
    "imagens": [
-    "https://thumb.mais.uol.com.br/17435162.jpg"
+    "https://thumb.mais.uol.com.br/17435196.jpg"
    ],
-   "videoId": "17435162",
+   "videoId": "17435196",
    "duracao": "0:54",
    "url": "https://www.uol.com.br/flash?c=6b2d1c88e52ae17a2da65506",
    "materia": null,
