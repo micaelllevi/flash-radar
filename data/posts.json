@@ -1,6 +1,222 @@
 {
  "posts": [
   {
+   "id": "6b2ef51829697d4bf95bcd3f",
+   "tipo": "image",
+   "titulo": "Raphinha vê possibilidade de alcançar recorde histórico de gols de Messi em La Liga",
+   "publicado": "2026-12-25T22:58:33.000Z",
+   "legenda": "Raphinha disse ver chance de alcançar um recorde histórico de gols de Messi em La Liga, em declaração ao jornal espanhol Mundo Deportivo.\n\"Se sigo assim, como estou agora, não é uma loucura. Se eu chegar a 50 gols, será um motivo de muito orgulho\", afirmou o atacante do Barcelona.\nA fala do brasileiro reforça a meta pessoal na temporada e coloca o desempenho dele em comparação com marcas históricas do campeonato espanhol.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ef51829697d4bf95bcd3f",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21142370",
+   "coletado": "2026-12-25T23:25:01.218Z"
+  },
+  {
+   "id": "6b2ef08129697d38905bcd1f",
+   "tipo": "carousel",
+   "titulo": "São Paulo chega a 36,6ºC e tem o Natal mais quente já registrado",
+   "publicado": "2026-12-25T22:38:57.000Z",
+   "legenda": "São Paulo registrou 36,6°C e teve o Natal mais quente já registrado. A marca foi medida na estação do Inmet no Mirante de Santana por volta das 15h desta sexta (25).\nSegundo a Defesa Civil do estado, é a maior temperatura em um dia de Natal desde o início das medições. O valor também é o mais alto do Mirante em 2026 até agora.\nApesar do recorde no Mirante, a maior temperatura do ano na capital paulista segue em 36,9°C, registrada ontem na estação de Interlagos. A previsão pra hoje é de 22°C a 36°C.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/25/sp-calor-1-1798238335755_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/12/2026/12/25/sp-calor-2-1798238337062_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/25/sp-calor-3-1798238337140_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/99/2026/12/25/sp-calor-4-1798238342649_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/42/2026/12/25/sp-calor-5-1798238343763_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ef08129697d38905bcd1f",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/25/recorde-de-calor-natal-brasil-el-nino.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21142365",
+   "coletado": "2026-12-25T23:25:01.218Z"
+  },
+  {
+   "id": "6b2eed50556c6d4d5071c0d3",
+   "tipo": "carousel",
+   "titulo": "Ricardinho ganha aval e começa a reformular o futebol do Corinthians para 2027",
+   "publicado": "2026-12-25T22:25:20.000Z",
+   "legenda": "Ricardinho ganhou aval e começou a reformular o futebol do Corinthians, com foco no planejamento do departamento pra 2027.\nSegundo as informações divulgadas, ele já trabalha antes mesmo da posse da nova gestão e avaliou a estrutura do setor junto de Julio Cesar, gerente de futebol do clube.\nDepois dessa avaliação, Ricardinho passou a indicar profissionais pra diferentes áreas do departamento de futebol do Corinthians.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/25/ricardinho-inicia-mudancas-no-futebol-do-corinthians-1798237782843_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9c/2026/12/25/ricardinho-inicia-mudancas-no-futebol-do-corinthians-1798237783087_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2eed50556c6d4d5071c0d3",
+   "materia": null,
+   "perfis": [
+    "Corinthians",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21142361",
+   "coletado": "2026-12-25T23:25:01.218Z"
+  },
+  {
+   "id": "6b2eec14556c6d1dbc71c0d0",
+   "tipo": "video",
+   "titulo": "Papai Noel 'derrete' em SC e lembra que o calor tem classe social, diz Sakamoto",
+   "publicado": "2026-12-25T22:20:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435330.jpg"
+   ],
+   "videoId": "17435330",
+   "duracao": "2:25",
+   "url": "https://www.uol.com.br/flash?c=6b2eec14556c6d1dbc71c0d0",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Clima",
+    "Notícias"
+   ],
+   "comentariosId": "21142351",
+   "coletado": "2026-12-25T23:25:01.218Z"
+  },
+  {
+   "id": "6b2ee300556c6d4b2571c0bc",
+   "tipo": "video",
+   "titulo": "Foto de policiais com palestina desacordada gera revolta em Israel",
+   "publicado": "2026-12-25T21:41:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435323.jpg"
+   ],
+   "videoId": "17435323",
+   "duracao": "2:38",
+   "url": "https://www.uol.com.br/flash?c=6b2ee300556c6d4b2571c0bc",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21142330",
+   "coletado": "2026-12-25T23:25:01.218Z"
+  },
+  {
+   "id": "6b2edcd13d1a97541eae8f57",
+   "tipo": "video",
+   "titulo": "Imóveis ficam sem energia em SP e RJ e famílias fazem ceia de Natal à luz de velas",
+   "publicado": "2026-12-25T21:14:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435318.jpg"
+   ],
+   "videoId": "17435318",
+   "duracao": "1:44",
+   "url": "https://www.uol.com.br/flash?c=6b2edcd13d1a97541eae8f57",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Clima"
+   ],
+   "comentariosId": "21142308",
+   "coletado": "2026-12-25T23:25:01.218Z"
+  },
+  {
+   "id": "6b2ed92cb1decb7670f95018",
+   "tipo": "carousel",
+   "titulo": "Flamengo lidera ranking dos clubes mais valiosos do Brasil em 2026; veja lista",
+   "publicado": "2026-12-25T20:59:24.000Z",
+   "legenda": "O Flamengo lidera o ranking dos clubes mais valiosos do Brasil em 2026, com valor estimado em R$ 6,229 bilhões, segundo a Sports Value.\nPalmeiras (R$ 5,162 bilhões) e Corinthians (R$ 4,762 bilhões) completam o pódio. Na sequência aparecem São Paulo (R$ 4,073 bilhões) e Atlético-MG (R$ 3,983 bilhões).\nEntre o 6º e o 10º lugar estão Cruzeiro, Fluminense, Botafogo, Internacional e Athletico-PR. O levantamento lista ainda clubes como Vasco, Santos, Grêmio, Bahia, Sport, Fortaleza e Vitória.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/99/2026/12/25/flamengo-e-o-clube-mais-valioso-do-brasil-em-2026-1798232437805_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/db/2026/12/25/ranking-dos-clubes-mais-valiosos-1-ao-5-1798232438016_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8a/2026/12/25/ranking-dos-clubes-mais-valiosos-6-ao-10-1798232437960_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8b/2026/12/25/ranking-dos-clubes-mais-valiosos-11-ao-15-1798232438359_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/92/2026/12/25/ranking-dos-clubes-mais-valiosos-16-ao-20-1798232438677_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9d/2026/12/25/ranking-dos-clubes-mais-valiosos-21-ao-25-1798232438865_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/25/ranking-dos-clubes-mais-valiosos-26-ao-30-1798232438484_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ed92cb1decb7670f95018",
+   "materia": null,
+   "perfis": [
+    "Flamengo",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21142303",
+   "coletado": "2026-12-25T23:25:01.218Z"
+  },
+  {
+   "id": "6b2ed6f6e52ae165b3a65522",
+   "tipo": "video",
+   "titulo": "PGR pedir afastamento Mendonça do Master sem abrir inquérito contra ele é pitoresco, diz Sakamoto",
+   "publicado": "2026-12-25T20:49:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435314.jpg"
+   ],
+   "videoId": "17435314",
+   "duracao": "2:58",
+   "url": "https://www.uol.com.br/flash?c=6b2ed6f6e52ae165b3a65522",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21142297",
+   "coletado": "2026-12-25T23:25:01.218Z"
+  },
+  {
+   "id": "6b2ec4a73d1a97113dae8f20",
+   "tipo": "carousel",
+   "titulo": "Corinthians renovar com Memphis foi pecado do ano! \"Parecia que era o Sócrates\"",
+   "publicado": "2026-12-25T19:31:51.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ec4a73d1a97113dae8f20",
+   "materia": null,
+   "perfis": [
+    "Esporte",
+    "Futebol",
+    "Corinthians"
+   ],
+   "comentariosId": "21142258",
+   "coletado": "2026-12-25T23:25:01.218Z"
+  },
+  {
+   "id": "6b2ec1bd29697d9de45bcca9",
+   "tipo": "carousel",
+   "titulo": "Pai de Rafael Leão diz ter sido processado pelo filho em R$ 12 milhões; defesa nega",
+   "publicado": "2026-12-25T19:19:25.000Z",
+   "legenda": "Frank Leão diz que foi processado pelo filho, o atacante Rafael Leão, em R$ 12 milhões. A declaração foi dada em entrevista à revista portuguesa TV 7 Dias.\nSegundo ele, o suposto processo também envolve um ex-empresário do jogador. O pai afirma que o atleta está sendo mal aconselhado e cobra esclarecimentos sobre o destino do dinheiro.\nA defesa de Rafael Leão nega a existência do processo e classifica as falas do pai como falsas e difamatórias. O atacante diz que não descarta ir à Justiça pra defender sua reputação.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d6/2026/12/25/pai-de-rafael-leao-diz-ter-sido-processado-pelo-filho-1798226445945_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/87/2026/12/25/pai-de-rafael-leao-diz-ter-sido-processado-pelo-filho-1798226446110_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/86/2026/12/25/pai-de-rafael-leao-diz-ter-sido-processado-pelo-filho-1798226445522_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ec1bd29697d9de45bcca9",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21142252",
+   "coletado": "2026-12-25T23:25:01.218Z"
+  },
+  {
    "id": "6b2eb5473d1a9719bdae8eeb",
    "tipo": "carousel",
    "titulo": "Brasil pode ter um dos Natais mais quentes já registrados no país",
