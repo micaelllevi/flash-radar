@@ -1,6 +1,87 @@
 {
  "posts": [
   {
+   "id": "6b2dc585b1decb0909f94ea3",
+   "tipo": "video",
+   "titulo": "Muro cai sobre adutora da Sabesp e afeta  mais de 80 mil imóveis em Guarulhos (SP)",
+   "publicado": "2026-12-25T01:23:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435251.jpg"
+   ],
+   "videoId": "17435251",
+   "duracao": "0:28",
+   "url": "https://www.uol.com.br/flash?c=6b2dc585b1decb0909f94ea3",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141807",
+   "coletado": "2026-12-25T05:50:21.889Z"
+  },
+  {
+   "id": "6b2dc3beb1decb8786f94e9c",
+   "tipo": "carousel",
+   "titulo": "Queda de estrutura afeta linhas 12-Safira e 13-Jade em SP",
+   "publicado": "2026-12-25T01:15:42.000Z",
+   "legenda": "A queda de uma estrutura metálica sobre os trilhos afetou as linhas 12-Safira e 13-Jade em São Paulo, na véspera de Natal.\nO incidente aconteceu na tarde desta quinta (24), durante fortes ventos e chuva, e deixou chapas de metal sobre a via e a rede aérea.\nSegundo a concessionária Trivia Trens, a estrutura prejudicou a circulação das duas linhas. O Expresso Aeroporto, que liga a capital ao Aeroporto de Guarulhos, também foi interrompido temporariamente.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/76/2026/12/25/1-1798161321516_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c3/2026/12/25/2-1798161321706_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/77/2026/12/25/3-1798161321727_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c4/2026/12/25/4-1798161324191_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2dc3beb1decb8786f94e9c",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/linhas-afetadas-vespera-natal-sp.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141801",
+   "coletado": "2026-12-25T05:50:21.889Z"
+  },
+  {
+   "id": "b01536ada6a99da7554db61a68bb9d20261224",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7195 - 24/12/2026",
+   "publicado": "2026-12-25T00:01:56.000Z",
+   "legenda": "A Quina acumulou no concurso 7195 (24/12), e o próximo prêmio está estimado em R$ 6.300.000,00, com sorteio marcado pra 27/12/2026.\nAs dezenas sorteadas foram: 11, 27, 42, 51 e 68. Não houve ganhadores na faixa de cinco acertos.\nNa premiação, 22 apostas fizeram quatro acertos e levaram R$ 14.469,36. Outras 2.490 acertaram três números (R$ 121,75) e 67.133 fizeram dois acertos (R$ 4,51).",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d8/2026/12/24/acumulou---sorteio-7195---24-12-2026-1798156874895_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/25/2026/12/24/numeros-sorteados---sorteio-7195---24-12-2026-1798156876934_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/d9/2026/12/24/faixa-de-ganhadores---sorteio-7195---24-12-2026-1798156883623_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=b01536ada6a99da7554db61a68bb9d20261224",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21141780",
+   "coletado": "2026-12-25T05:50:21.889Z"
+  },
+  {
+   "id": "7b4ab5acf8333c284fe762615be6d6820261224",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3863 - 24/12/2026",
+   "publicado": "2026-12-25T00:00:56.000Z",
+   "legenda": "A Lotofácil teve um ganhador no concurso 3863 (24/12), com prêmio de R$ 1.283.139,21.\nAs dezenas sorteadas foram: 01, 02, 05, 06, 07, 08, 09, 10, 11, 12, 13, 19, 21, 23 e 24.\nNas demais faixas, foram 136 ganhadores com 14 acertos (R$ 1.978,27) e 4.518 com 13 acertos (R$ 35,00). A arrecadação total foi de R$ 16.271.307,50.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/62/2026/12/24/saiu-vencedor---sorteio-3863---24-12-2026-1798156817553_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/43/2026/12/24/numeros-sorteados---sorteio-3863---24-12-2026-1798156821410_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/4c/2026/12/24/faixa-de-ganhadores---sorteio-3863---24-12-2026-1798156825031_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=7b4ab5acf8333c284fe762615be6d6820261224",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21141777",
+   "coletado": "2026-12-25T05:50:21.889Z"
+  },
+  {
    "id": "6b2da990a59527fa6e60231e",
    "tipo": "video",
    "titulo": "Natal do espaço! Nasa divulga imagem de 'árvore cósmica' na Via Láctea",
@@ -142,7 +223,7 @@
    "tipo": "carousel",
    "titulo": "Música de Natal rendeu em um ano US$ 2,38 milhões a Mariah Carey",
    "publicado": "2026-12-24T21:14:21.000Z",
-   "legenda": "A música de Natal 'All I Want For Christmas Is You' rendeu a Mariah Carey US$ 2,38 milhões em 2022, segundo uma estimativa da Billboard.\nDesse total, US$ 1,55 milhão veio de reproduções e vendas da gravação original. Outros US$ 830 mil foram de royalties de publicação, antes das taxas pelo uso da obra.\nA associação da cantora com o Natal também sustenta contratos publicitários. Nos Estados Unidos, ela estrelou campanhas natalinas de marcas como McDonald's, Sephora, Gucci e Uber.",
+   "legenda": "A música de Natal 'All I Want For Christmas Is You' rendeu a Mariah Carey US$ 2,38 milhões em 2022, segundo uma estimativa da Billboard. A faixa foi lançada em 1994.\nDo total, US$ 1,55 milhão veio de reproduções e vendas da gravação original. Outros US$ 830 mil foram de royalties de publicação, antes das taxas pelo uso da obra.\nA associação de Mariah ao Natal também sustenta contratos publicitários. Nos Estados Unidos, ela estrelou campanhas natalinas de marcas como McDonald's, Sephora, Gucci e Uber.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/6e/2026/12/24/1-1798146902176_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/24/2-1798146902472_v2_1080x1350.png",
