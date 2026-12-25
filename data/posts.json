@@ -1,6 +1,27 @@
 {
  "posts": [
   {
+   "id": "2d51effd8149e84e6d446a9fde7a77b20261221",
+   "tipo": "carousel",
+   "titulo": "Resumo dos capítulos de hoje (25/12) das novelas",
+   "publicado": "2026-12-25T08:30:00.000Z",
+   "legenda": "Hoje (25/12) em 'Lá na Minha Terra': Lina desconfia que Damaso está se apaixonando por Ismália. Jacinta implora pro falso padre Dalton celebrar seu casamento com Gofredo antes de sua morte. Celestina tenta extorquir Ismália, e Almerindo surpreende Rosenda com uma proposta.\nEm 'Por Você': Pérola questiona a relação entre Vanessa e Aroldo. Vanessa ameaça Clarice. Manoel passa mal, e Francisco se desespera.\nE em 'Quem Ama Cuida': Diná humilha Pilar. Pedro e Adriana se assustam ao descobrirem que Tom fugiu da prisão. Bruna se surpreende quando Carmita avisa que Ademir vai voltar a morar com elas. Rosa, Elenice e Dafne reagem à fuga.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/83/2026/12/21/novelas-diario-sexta-25-de-dezembro---la-na-minha-terra---21-12-a-26-12---1-1797865502611_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/1a/2026/12/21/novelas-diario-sexta-25-de-dezembro---por-voce---21-12-a-26-12---1-1797865504101_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/15/2026/12/21/novelas-diario-sexta-25-de-dezembro---quem-ama-cuida---21-12-a-26-12---1-1797865505664_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=2d51effd8149e84e6d446a9fde7a77b20261221",
+   "materia": "https://www.uol.com.br/splash/novelas/quem-ama-cuida-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21136972",
+   "coletado": "2026-12-25T12:45:59.693Z"
+  },
+  {
    "id": "6b2dc585b1decb0909f94ea3",
    "tipo": "video",
    "titulo": "Muro cai sobre adutora da Sabesp e afeta  mais de 80 mil imóveis em Guarulhos (SP)",
@@ -42,6 +63,35 @@
    ],
    "comentariosId": "21141801",
    "coletado": "2026-12-25T05:50:21.889Z"
+  },
+  {
+   "id": "6b2e5eb5b1decbab11f94efd",
+   "tipo": "carousel",
+   "titulo": "Clima de Natal! Veja como os jogadores celebraram a data",
+   "publicado": "2026-12-25T00:16:53.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f0/2026/12/25/1-1798200928125_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/25/2-1798200928606_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/25/3-1798200928612_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/25/4-1798200929632_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/85/2026/12/25/5-1798200930311_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8f/2026/12/25/6-1798200930531_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f1/2026/12/25/7-1798200931449_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/90/2026/12/25/8-1798200931679_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f2/2026/12/25/9-1798200932293_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/12/25/10-1798200932382_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2e5eb5b1decbab11f94efd",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21141993",
+   "coletado": "2026-12-25T12:45:59.693Z"
   },
   {
    "id": "b01536ada6a99da7554db61a68bb9d20261224",
@@ -130,7 +180,7 @@
    "tipo": "carousel",
    "titulo": "4 regiões de SP entram em estado de atenção; mais de 100 mil imóveis ficam sem luz",
    "publicado": "2026-12-24T22:39:22.000Z",
-   "legenda": "A chuva forte que atingiu São Paulo na véspera de Natal deixou quatro regiões da capital em estado de atenção e mais de 100 mil imóveis sem luz.\nSegundo a Enel, até o fim da tarde eram mais de 103 mil unidades sem energia na área atendida pela empresa. Só na capital paulista, 80,6 mil imóveis foram afetados.\nOsasco também registrava quase 10 mil imóveis sem luz. A chuva veio depois de um dia de calor recorde: 36,9°C, a maior temperatura do ano na cidade, segundo o Inmet.",
+   "legenda": "A chuva forte que atingiu São Paulo na véspera de Natal colocou quatro regiões da capital e a marginal Tietê em estado de atenção pra alagamentos nesta quinta (24).\nAté o fim da tarde, mais de 103 mil imóveis estavam sem energia na área atendida pela Enel. Só na capital paulista, eram 80,6 mil unidades afetadas; em Osasco, quase 10 mil.\nA chuva veio depois de um dia de calor recorde: São Paulo registrou 36,9°C, segundo o Inmet. A previsão indica máximas de 39°C no Natal e no sábado (26), com alerta vermelho até segunda (28).",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/24/1-1798151943179_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/78/2026/12/24/2-1798151943438_v2_1080x1350.png",
