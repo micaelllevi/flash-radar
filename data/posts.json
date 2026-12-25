@@ -1,6 +1,92 @@
 {
  "posts": [
   {
+   "id": "6b2eb5473d1a9719bdae8eeb",
+   "tipo": "carousel",
+   "titulo": "Brasil pode ter um dos Natais mais quentes já registrados no país",
+   "publicado": "2026-12-25T18:26:15.000Z",
+   "legenda": "O Brasil pode ter um dos Natais mais quentes já registrados no país, com previsão de até 41°C em algumas capitais e risco de novos recordes de temperatura.\nSegundo o Inmet, nove capitais podem bater marcas de calor no Natal: Rio de Janeiro (40°C), São Paulo (36°C), Cuiabá (41°C), Florianópolis (38°C) e Campo Grande (38°C). Fonte: ClimaTempo.\nO Inmet emitiu alerta vermelho que atinge 106,4 milhões de brasileiros em mais de 2 mil municípios. O aviso indica ao menos 5°C acima da média por cinco dias ou mais e vale até segunda-feira (28).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/98/2026/12/25/brasil-pode-ter-um-dos-natais-mais-quentes-ja-registrados-no-pais-1798222932435_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/25/brasil-pode-ter-um-dos-natais-mais-quentes-ja-registrados-no-pais-1798223003990_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f7/2026/12/25/brasil-pode-ter-um-dos-natais-mais-quentes-ja-registrados-no-pais-1798223032195_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/01/2026/12/25/brasil-pode-ter-um-dos-natais-mais-quentes-ja-registrados-no-pais-1798222933829_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2eb5473d1a9719bdae8eeb",
+   "materia": null,
+   "perfis": [
+    "Clima",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21142215",
+   "coletado": "2026-12-25T19:04:49.778Z"
+  },
+  {
+   "id": "6b2eae27556c6d072a71c041",
+   "tipo": "carousel",
+   "titulo": "\"Palmeiras de Abel é o único time que é 'campeão, mas...'\" diz PVC",
+   "publicado": "2026-12-25T17:55:51.000Z",
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2eae27556c6d072a71c041",
+   "materia": null,
+   "perfis": [
+    "PVC",
+    "Futebol",
+    "Palmeiras",
+    "Esporte"
+   ],
+   "comentariosId": "21142198",
+   "coletado": "2026-12-25T19:04:49.778Z"
+  },
+  {
+   "id": "6b2e796f29697df8705bcc27",
+   "tipo": "carousel",
+   "titulo": "Mulher encontra cobra em cima de ventilador em casa e aciona Bombeiros em MG",
+   "publicado": "2026-12-25T14:10:55.000Z",
+   "legenda": "Uma mulher encontrou uma cobra em cima de um ventilador dentro de casa e acionou os bombeiros em MG. O caso aconteceu em Januária, no bairro Alto dos Poções, na tarde de ontem.\nSegundo o Corpo de Bombeiros Militar de Minas Gerais, a moradora saiu da residência assustada e a equipe fez a captura do animal no quarto, usando equipamento apropriado.\nA serpente foi identificada como uma cobra-cipó-marrom, de cerca de 60 cm. Ela foi colocada numa caixa transportadora e solta numa área de mata da cidade; a orientação é manter distância e não tentar capturar.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/25/1-1798207971993_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/89/2026/12/25/2-1798207971526_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/34/2026/12/25/3-1798207971660_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f4/2026/12/25/4-1798207972588_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2e796f29697df8705bcc27",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21142062",
+   "coletado": "2026-12-25T19:04:49.778Z"
+  },
+  {
+   "id": "6b2e6cd4b1decb2abdf94f40",
+   "tipo": "video",
+   "titulo": "Jake Paul é nocauteado e reage com bom humor no hospital: ?Eu ganhei, certo??",
+   "publicado": "2026-12-25T13:17:08.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435268.jpg"
+   ],
+   "videoId": "17435268",
+   "duracao": "0:33",
+   "url": "https://www.uol.com.br/flash?c=6b2e6cd4b1decb2abdf94f40",
+   "materia": null,
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": "21142116",
+   "coletado": "2026-12-25T19:04:49.778Z"
+  },
+  {
    "id": "2d51effd8149e84e6d446a9fde7a77b20261221",
    "tipo": "carousel",
    "titulo": "Resumo dos capítulos de hoje (25/12) das novelas",
@@ -69,18 +155,18 @@
    "tipo": "carousel",
    "titulo": "Clima de Natal! Veja como os jogadores celebraram a data",
    "publicado": "2026-12-25T00:16:53.000Z",
-   "legenda": "",
+   "legenda": "Clima de Natal no futebol: Neymar, Bruna Biancardi e Mavie aparecem em foto de família, e outros jogadores também compartilharam registros da data.\nRaphinha, Gabigol, Thiago Silva e Carlos Miguel surgem em celebrações com árvores decoradas e momentos em casa, em diferentes estilos de comemoração.\nHaaland com Isabel Haugseng Johansen, Vinícius Júnior, Gustavo Gómez, Bruno Guimarães, Cucurella e Yuri Alberto completam a lista de boleiros em clima natalino.",
    "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/f0/2026/12/25/1-1798200928125_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/25/2-1798200928606_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/7c/2026/12/25/3-1798200928612_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/25/4-1798200929632_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/85/2026/12/25/5-1798200930311_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/8f/2026/12/25/6-1798200930531_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/f1/2026/12/25/7-1798200931449_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/90/2026/12/25/8-1798200931679_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/f2/2026/12/25/9-1798200932293_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/12/25/10-1798200932382_v2_1080x1350.png"
+    "https://conteudo.imguol.com.br/c/flash/geral/7e/2026/12/25/1-1798202737590_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/25/2-1798202737799_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f1/2026/12/25/3-1798202737818_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/88/2026/12/25/4-1798202738503_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7d/2026/12/25/5-1798202739465_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ca/2026/12/25/6-1798202739651_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7e/2026/12/25/7-1798202739670_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/25/8-1798202740671_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7f/2026/12/25/9-1798202740824_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/93/2026/12/25/10-1798202741210_v2_1080x1350.png"
    ],
    "videoId": null,
    "duracao": null,
@@ -998,6 +1084,30 @@
    "coletado": "2026-12-24T14:08:48.427Z"
   },
   {
+   "id": "6b2d1230556c6d62cf71bd7f",
+   "tipo": "carousel",
+   "titulo": "'Bridgerton': 5ª temporada terá romance de duas mulheres e estreia em maio",
+   "publicado": "2026-12-24T00:38:08.000Z",
+   "legenda": "A 5ª temporada de 'Bridgerton' vai focar no romance entre Francesca e Michaela e já tem data marcada pra chegar à Netflix: 13 de maio de 2027, com oito episódios lançados de uma só vez.\nNa trama, dois anos depois de perder o marido, John, Francesca Stirling (Hannah Dodd) decide voltar ao mercado matrimonial.\nMichaela Stirling (Masali Baduza), prima de John, retorna a Londres pra cuidar da propriedade da família e mexe com os sentimentos de Fran. A showrunner Jess Brownell disse ao Tudum: \"Se há algo realmente marcante nesta temporada, é o desejo\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/6c/2026/12/24/capa-1798115901843_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/24/3-1798115902757_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d0/2026/12/24/4-1798115902905_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/65/2026/12/24/1-1798115901686_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cf/2026/12/24/2-1798115901876_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d1230556c6d62cf71bd7f",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Livros Mudam Vidas"
+   ],
+   "comentariosId": "21142011",
+   "coletado": "2026-12-25T19:04:49.778Z"
+  },
+  {
    "id": "6b2c687429697dafdd5bc8c9",
    "tipo": "carousel",
    "titulo": "Brasil repudia declarações dos EUA contra Cuba após ameaças de Trump e Rubio",
@@ -1588,6 +1698,35 @@
    ],
    "comentariosId": "21140424",
    "coletado": "2026-12-24T00:13:23.285Z"
+  },
+  {
+   "id": "6b2c25bf29697d55d25bc7dc",
+   "tipo": "carousel",
+   "titulo": "30 colunas que marcaram os 30 anos do UOL",
+   "publicado": "2026-12-23T19:49:19.000Z",
+   "legenda": "O UOL reuniu 30 colunas que marcaram seus 30 anos, escolhidas por colunistas que fazem parte dessa história e selecionadas entre os textos que eles mais gostaram de escrever pro portal.\nA proposta é revisitar textos que provocaram debates, emocionaram e ajudaram a enxergar o mundo por outro ângulo, numa viagem pelo jornalismo e por temas que atravessaram o país.\nEntre os destaques, José Roberto de Toledo lembra um texto sobre a queda de popularidade de Lula; e colunas de Juca Kfouri, Luciana Bugni, Julián Fuks e Cris Guterres entram na seleção.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b7/2026/12/23/30-colunas-que-marcaram-os-30-anos-do-uol-1798055636701_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4d/2026/12/23/30-colunas-que-marcaram-os-30-anos-do-uol-1798055636514_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/36/2026/12/23/30-colunas-que-marcaram-os-30-anos-do-uol-1798055636287_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/23/30-colunas-que-marcaram-os-30-anos-do-uol-1798055636784_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/23/30-colunas-que-marcaram-os-30-anos-do-uol-1798055637271_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b2/2026/12/23/30-colunas-que-marcaram-os-30-anos-do-uol-1798055637331_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/23/30-colunas-que-marcaram-os-30-anos-do-uol-1798055637502_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/12/23/30-colunas-que-marcaram-os-30-anos-do-uol-1798055637890_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/23/30-colunas-que-marcaram-os-30-anos-do-uol-1798055638030_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2c25bf29697d55d25bc7dc",
+   "materia": "https://noticias.uol.com.br/reportagens-especiais/30-colunas-que-marcaram-os-30-anos-do-uol/#cover",
+   "perfis": [
+    "Notícias",
+    "José Roberto de Toledo",
+    "Juca Kfouri"
+   ],
+   "comentariosId": "21141997",
+   "coletado": "2026-12-25T19:04:49.778Z"
   },
   {
    "id": "6b2c21d8b1decb517ef94a88",
