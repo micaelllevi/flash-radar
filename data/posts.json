@@ -1,6 +1,360 @@
 {
  "posts": [
   {
+   "id": "6b2da990a59527fa6e60231e",
+   "tipo": "video",
+   "titulo": "Natal do espaço! Nasa divulga imagem de 'árvore cósmica' na Via Láctea",
+   "publicado": "2026-12-24T23:24:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435246.jpg"
+   ],
+   "videoId": "17435246",
+   "duracao": "0:28",
+   "url": "https://www.uol.com.br/flash?c=6b2da990a59527fa6e60231e",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141762",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2da63f29697d56025bcb57",
+   "tipo": "carousel",
+   "titulo": "Seis estados aprovam reajuste de 3% a 89,5% para governadores em 2027",
+   "publicado": "2026-12-24T23:09:51.000Z",
+   "legenda": "Seis estados aprovaram reajustes nos salários de governadores pra 2027, com aumentos que variam de 3% a 89,5% e mudanças também nas remunerações de vice-governadores e secretários estaduais.\nO maior reajuste foi aprovado no Rio Grande do Norte: 89,5%. O salário do governador vai passar de R$ 21,9 mil pra R$ 41,5 mil. No Rio de Janeiro, a alta vai ser de 64,6%, elevando o pagamento pra R$ 36 mil.\nEm Pernambuco, o reajuste vai ser de 59,1%, com salário de R$ 35 mil. Santa Catarina aprovou aumento de 37% (R$ 34.774,64), Mato Grosso do Sul de 18% (R$ 41.845,48) e Paraná de cerca de 3% (R$ 34.774,64).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/24/1-1798153772345_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/12/24/2-1798153772775_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/24/3-1798153772580_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/79/2026/12/24/4-1798153773724_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/24/5-1798153773979_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2da63f29697d56025bcb57",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/apos-alta-de-646-no-rj-outros-5-estados-aprovam-reajuste-a-governadores.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21141759",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d9f1a3d1a97e520ae8de8",
+   "tipo": "carousel",
+   "titulo": "4 regiões de SP entram em estado de atenção; mais de 100 mil imóveis ficam sem luz",
+   "publicado": "2026-12-24T22:39:22.000Z",
+   "legenda": "A chuva forte que atingiu São Paulo na véspera de Natal deixou quatro regiões da capital em estado de atenção e mais de 100 mil imóveis sem luz.\nSegundo a Enel, até o fim da tarde eram mais de 103 mil unidades sem energia na área atendida pela empresa. Só na capital paulista, 80,6 mil imóveis foram afetados.\nOsasco também registrava quase 10 mil imóveis sem luz. A chuva veio depois de um dia de calor recorde: 36,9°C, a maior temperatura do ano na cidade, segundo o Inmet.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/24/1-1798151943179_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/78/2026/12/24/2-1798151943438_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e9/2026/12/24/3-1798151943243_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/24/4-1798151944536_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/73/2026/12/24/5-1798151944501_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d9f1a3d1a97e520ae8de8",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/chuva-sao-paulo-vespera-de-natal-2026.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141727",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d98893d1a97ee1aae8dd1",
+   "tipo": "carousel",
+   "titulo": "Virginia, Thiaguinho, Kendall Jenner e mais: a decoração de Natal dos famosos",
+   "publicado": "2026-12-24T22:11:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/24/1-1798150263859_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/24/2-1798150263874_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/8b/2026/12/24/3-1798150263900_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/eb/2026/12/24/4-1798150264246_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/24/7-1798150264619_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/12/24/5-1798150264326_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/24/6-1798150264383_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d98893d1a97ee1aae8dd1",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21141715",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d9017811c7e23d3356189",
+   "tipo": "carousel",
+   "titulo": "Mãe de Nicolas Prattes relata emoção ao ver filho e neto após parto: 'Amor'",
+   "publicado": "2026-12-24T21:35:19.000Z",
+   "legenda": "Giselle de Prattes comemorou o nascimento do neto Rio, primeiro filho de Nicolas Prattes e Sabrina Sato, e falou sobre a emoção de ver o filho e o bebê depois do parto.\nEm entrevista à revista Quem, ela disse: \"Esse Natal tem um significado muito especial pra mim. Não existe presente maior do que a chegada de uma nova vida, e o Rio chegou pra renovar o amor e trazer um novo significado pra toda a nossa família\".\nGiselle também afirmou: \"Eu tenho uma promessa pra pagar durante um ano e, neste Natal, só agradecer pela saúde perfeita do Rio, o parto tranquilo e sem sofrimento da Sabrina e a felicidade radiante do Nicolas e de toda a família\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/70/2026/12/24/1-1798148189890_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8a/2026/12/24/2-1798148330074_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/81/2026/12/24/3-1798148284305_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/24/4-1798148191045_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d9017811c7e23d3356189",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21141696",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d8dbd29697d96825bcb1e",
+   "tipo": "video",
+   "titulo": "Desidratação é o pior desfecho associado a elevação de temperatura, alerta médico sobre onda de calor",
+   "publicado": "2026-12-24T21:25:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435238.jpg"
+   ],
+   "videoId": "17435238",
+   "duracao": "2:03",
+   "url": "https://www.uol.com.br/flash?c=6b2d8dbd29697d96825bcb1e",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Clima"
+   ],
+   "comentariosId": "21141687",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d8b2d29697d08cd5bcb0a",
+   "tipo": "carousel",
+   "titulo": "Música de Natal rendeu em um ano US$ 2,38 milhões a Mariah Carey",
+   "publicado": "2026-12-24T21:14:21.000Z",
+   "legenda": "A música de Natal 'All I Want For Christmas Is You' rendeu a Mariah Carey US$ 2,38 milhões em 2022, segundo uma estimativa da Billboard.\nDesse total, US$ 1,55 milhão veio de reproduções e vendas da gravação original. Outros US$ 830 mil foram de royalties de publicação, antes das taxas pelo uso da obra.\nA associação da cantora com o Natal também sustenta contratos publicitários. Nos Estados Unidos, ela estrelou campanhas natalinas de marcas como McDonald's, Sephora, Gucci e Uber.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/6e/2026/12/24/1-1798146902176_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/24/2-1798146902472_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6f/2026/12/24/3-1798146902678_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/24/4-1798146903798_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d8b2d29697d08cd5bcb0a",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21141677",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d8b153d1a970d19ae8da5",
+   "tipo": "carousel",
+   "titulo": "Apesar de dúvidas, Trump diz que sancionará restrição a chips para China",
+   "publicado": "2026-12-24T21:13:57.000Z",
+   "legenda": "Donald Trump disse que vai sancionar um projeto de lei que restringe o acesso da China a chips avançados de inteligência artificial, apesar de afirmar que a medida pode causar problemas.\nA proposta amplia o controle dos EUA sobre a exportação de semicondutores e exige que empresas rastreiem equipamentos pra evitar contrabando. O texto também endurece limites pra venda de máquinas de fabricação de chips à China.\nCâmara dos Representantes e Senado aprovaram o projeto por unanimidade. As restrições podem afetar empresas como Nvidia, AMD, Broadcom e ASML, e envolver aliados dos EUA que fornecem equipamentos pra semicondutores.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/bb/2026/12/24/1-1798146817493_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/24/2-1798146817473_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7f/2026/12/24/3-1798146817509_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/88/2026/12/24/4-1798146818408_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/24/5-1798146818569_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d8b153d1a970d19ae8da5",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/trump-diz-que-sancionara-restricao-a-chips-para-china-apesar-de-duvidas.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141674",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d870a3d1a97c633ae8da0",
+   "tipo": "video",
+   "titulo": "Predomínio desproporcional do PT em escolhas para ministérios vai gerar ciúmes no centrão, diz Mano Ferreira",
+   "publicado": "2026-12-24T20:56:42.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435236.jpg"
+   ],
+   "videoId": "17435236",
+   "duracao": "1:32",
+   "url": "https://www.uol.com.br/flash?c=6b2d870a3d1a97c633ae8da0",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21141653",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d86dc29697d0a465bcafa",
+   "tipo": "image",
+   "titulo": "André Santana: Natal sem Luz: Quilombolas na Bahia protestam por energia elétrica",
+   "publicado": "2026-12-24T20:55:56.000Z",
+   "legenda": "Quilombolas na Bahia fizeram um protesto por energia elétrica e bloquearam a passagem de carretas da Suzano, com a mensagem: “Sem energia para a comunidade, sem passagem para as carretas da Suzano”.\nO ato foi resumido no lema “Natal sem Luz”, em referência à falta de energia na comunidade e à cobrança por uma solução.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d86dc29697d0a465bcafa",
+   "materia": "https://noticias.uol.com.br/colunas/andre-santana/2026/12/24/natal-sem-luz-quilombolas-na-bahia-protestam-por-energia-eletrica.htm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d84d83d1a976cd8ae8d93",
+   "tipo": "carousel",
+   "titulo": "Mau tempo na quarta cancela 6 voos, desvia 14 e gera queixas em Guarulhos",
+   "publicado": "2026-12-24T20:47:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/69/2026/12/24/1-1798145229624_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/6a/2026/12/24/2-1798145229674_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/24/3-1798145229671_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d84d83d1a976cd8ae8d93",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/mau-tempo-quarta-cancela-voos-guarulhos.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141648",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d8145e52ae1d75ea6551f",
+   "tipo": "video",
+   "titulo": "Caso Master: Gonet pede que Fachin reassuma o comando ou que novo sorteio seja feito",
+   "publicado": "2026-12-24T20:32:05.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435230.jpg"
+   ],
+   "videoId": "17435230",
+   "duracao": "0:45",
+   "url": "https://www.uol.com.br/flash?c=6b2d8145e52ae1d75ea6551f",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21141633",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d7f1129697d4d015bcad2",
+   "tipo": "carousel",
+   "titulo": "Viúva de Gabriel Félix faz ensaio de Natal com filha: 'Deus tem fortalecido'",
+   "publicado": "2026-12-24T20:22:41.000Z",
+   "legenda": "Isabelle Abreu, viúva do influenciador Gabriel Félix, publicou um ensaio de Natal com a filha Amelie e usou o post pra falar sobre luto e fé.\nNa mensagem, ela escreveu: \"Hoje é um dia em que meu coração está sensível demais, mas Deus tem me fortalecido. Sou grata pela vida dos meus amigos, das pessoas que têm orado por mim e pela minha Amelie\".\nGabriel Félix morreu aos 29 anos, em novembro, depois de passar mal durante uma partida de futebol com amigos. Isabelle e ele estavam noivos e planejavam oficializar a união em janeiro de 2027.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e5/2026/12/24/1-1798143745396_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/68/2026/12/24/2-1798143864761_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/24/2026/12/24/3-1798143745723_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/24/4-1798143747100_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d7f1129697d4d015bcad2",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Cotidiano",
+    "Splash"
+   ],
+   "comentariosId": "21141626",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d7c8d3d1a97fd51ae8d55",
+   "tipo": "video",
+   "titulo": "Caso Master: Pedido de Gonet indica abertura de investigação contra André Mendonça, diz Sakamoto",
+   "publicado": "2026-12-24T20:11:57.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435224.jpg"
+   ],
+   "videoId": "17435224",
+   "duracao": "1:51",
+   "url": "https://www.uol.com.br/flash?c=6b2d7c8d3d1a97fd51ae8d55",
+   "materia": null,
+   "perfis": [
+    "Leonardo Sakamoto",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21141607",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d7be347c0a260ad417c79",
+   "tipo": "carousel",
+   "titulo": "Gonet pede que Fachin reassuma comando do caso Master no lugar de Mendonça",
+   "publicado": "2026-12-24T20:09:07.000Z",
+   "legenda": "O procurador-geral da República, Paulo Gonet, pediu que Edson Fachin reassuma imediatamente o comando das investigações sobre o Banco Master no STF, hoje sob relatoria de André Mendonça.\nGonet diz que a permanência de Mendonça pode gerar questionamentos sobre a imparcialidade da apuração e colocar em risco a validade dos procedimentos, com possibilidade de anular decisões.\nO pedido tem caráter cautelar e busca decisão imediata. Se Fachin não reassumir, a PGR propõe novo sorteio da relatoria, excluindo Mendonça, Moraes, Dias Toffoli e Kassio Nunes.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/81/2026/12/24/1-1798143028195_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/67/2026/12/24/2-1798143010979_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b5/2026/12/24/3-1798143012160_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/66/2026/12/24/4-1798143009452_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6c/2026/12/24/5-1798143022880_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b4/2026/12/24/6-1798143010121_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d7be347c0a260ad417c79",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/gonet-pede-volta-imediata-de-fachin-ao-comando-do-caso-master.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21141606",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
+   "id": "6b2d796729697d244e5bcabf",
+   "tipo": "video",
+   "titulo": "Mulher sai de festa e dá de cara com robô nas ruas de Vitória (ES)",
+   "publicado": "2026-12-24T19:58:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435222.jpg"
+   ],
+   "videoId": "17435222",
+   "duracao": "0:30",
+   "url": "https://www.uol.com.br/flash?c=6b2d796729697d244e5bcabf",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21141589",
+   "coletado": "2026-12-25T00:03:33.077Z"
+  },
+  {
    "id": "6b2d76aa3d1a975694ae8d38",
    "tipo": "video",
    "titulo": "Cachorro de Papai Noel passeia de moto com tutor em Osasco (SP)",
@@ -1418,6 +1772,26 @@
    ],
    "comentariosId": "21140084",
    "coletado": "2026-12-23T20:03:50.009Z"
+  },
+  {
+   "id": "6b2bf92b3d1a97cea8ae88c6",
+   "tipo": "video",
+   "titulo": "A polêmica entre Zico, Xuxa e o Maracanã",
+   "publicado": "2026-12-23T16:39:07.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435034.jpg"
+   ],
+   "videoId": "17435034",
+   "duracao": "1:17",
+   "url": "https://www.uol.com.br/flash?c=6b2bf92b3d1a97cea8ae88c6",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21140966",
+   "coletado": "2026-12-25T00:03:33.077Z"
   },
   {
    "id": "6b2bf7a329697dbcf25bc671",
