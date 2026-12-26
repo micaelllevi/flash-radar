@@ -1,6 +1,49 @@
 {
  "posts": [
   {
+   "id": "6b2f1b313d1a978958ae8fee",
+   "tipo": "video",
+   "titulo": "Incêndio em casa de repouso deixa ao menos 13 mortos em SC",
+   "publicado": "2026-12-26T01:41:05.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435338.jpg"
+   ],
+   "videoId": "17435338",
+   "duracao": "0:29",
+   "url": "https://www.uol.com.br/flash?c=6b2f1b313d1a978958ae8fee",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21142413",
+   "coletado": "2026-12-26T03:16:02.750Z"
+  },
+  {
+   "id": "6b2f0208811c7e757a356190",
+   "tipo": "carousel",
+   "titulo": "Sabesp aciona caminhões-pipa e pede economia de água em meio ao calor",
+   "publicado": "2026-12-25T23:53:44.000Z",
+   "legenda": "A Sabesp mobilizou caminhões-pipa e pediu economia de água na capital paulista, em meio ao calor e a falhas no abastecimento registradas com o aumento do consumo.\nA companhia atribui a alta da demanda a temperaturas acima de 35°C e diz que a infraestrutura atual tem limitações pra atender aos picos. A orientação é priorizar atividades essenciais e evitar desperdícios nas festas.\nEm São Paulo, a máxima chegou a 36,9°C na quinta-feira, terceiro dia seguido de recorde de calor. O Inmet previa 37°C pra tarde desta sexta e até 5°C acima da média histórica pelo menos até domingo (27).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/98/2026/12/25/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-1-1798242971483_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2026/12/25/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-2-1798242974224_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/25/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-3-1798243006203_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/99/2026/12/25/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-4-1798242974458_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2f0208811c7e757a356190",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/25/sabesp-aciona-caminhoes-pipa-e-pede-economia-de-agua-em-meio-ao-calor.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21142391",
+   "coletado": "2026-12-26T03:16:02.750Z"
+  },
+  {
    "id": "6b2ef51829697d4bf95bcd3f",
    "tipo": "image",
    "titulo": "Raphinha vê possibilidade de alcançar recorde histórico de gols de Messi em La Liga",
