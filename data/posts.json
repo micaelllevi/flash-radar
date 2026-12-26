@@ -1,6 +1,136 @@
 {
  "posts": [
   {
+   "id": "6b2fe5f5811c7e8635356197",
+   "tipo": "carousel",
+   "titulo": "Cilindros de oxigênio e forro de PVC aceleraram incêndio em lar de idosos",
+   "publicado": "2026-12-26T16:06:13.000Z",
+   "legenda": "Cilindros de oxigênio e o forro de PVC aceleraram a propagação do incêndio em uma casa de repouso em Porto Belo (SC), segundo autoridades.\nO capitão Wagner Januário Cardeal disse que a edificação era de alvenaria, mas tinha telhado de madeira e não havia laje: \"o forro era de PVC\" e havia cilindros de oxigênio pra terapia.\nO incêndio causou 14 mortes. Cardeal afirmou ainda que o imóvel tinha atestados de vistoria e funcionamento regulares junto ao Corpo de Bombeiros, com licenças válidas.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f3/2026/12/26/1-1798301350962_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f2/2026/12/26/2-1798301350335_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/26/3-1798301350819_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/26/4-1798301351208_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b4/2026/12/26/5-1798301351815_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2fe5f5811c7e8635356197",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21142726",
+   "coletado": "2026-12-26T16:30:55.197Z"
+  },
+  {
+   "id": "6b2fe413b1decb05b7f95170",
+   "tipo": "video",
+   "titulo": "Lula diz ter todos ministros definidos, mas adia anúncios para o Ano-Novo",
+   "publicado": "2026-12-26T15:58:11.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435364.jpg"
+   ],
+   "videoId": "17435364",
+   "duracao": "1:06",
+   "url": "https://www.uol.com.br/flash?c=6b2fe413b1decb05b7f95170",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21142723",
+   "coletado": "2026-12-26T16:30:55.197Z"
+  },
+  {
+   "id": "6b2fe2723d1a97c945ae909d",
+   "tipo": "carousel",
+   "titulo": "Figurinha de Maradona na Copa de 1990 é encontrada no armário de Harry Potter em nova série",
+   "publicado": "2026-12-26T15:51:14.000Z",
+   "legenda": "Uma figurinha de Diego Armando Maradona da Copa de 1990 aparece escondida no armário sob a escada onde Harry dorme em uma nova série de 'Harry Potter'.\nA presença do cromo foi confirmada por Francesca Gardiner, criadora e responsável pela adaptação televisiva, em entrevista ao jornalista argentino Dami Nakache.\nSegundo Gardiner, Harry tem o hábito de recolher objetos descartados e usar pra decorar o pequeno espaço onde dorme. A escolha também se liga ao início da história em 1991, um ano depois da Copa da Itália.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/26/figurinha-de-maradona-na-copa-de-1990-e-encontrada-no-armario-de-harry-potter-em-nova-serie-1798300237729_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b2/2026/12/26/figurinha-de-maradona-na-copa-de-1990-e-encontrada-no-armario-de-harry-potter-em-nova-serie-1798300237501_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2fe2723d1a97c945ae909d",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-26T16:30:55.197Z"
+  },
+  {
+   "id": "6b2fdde647c0a2760e417c82",
+   "tipo": "video",
+   "titulo": "'Temos que vistoriar casas de repouso do país', diz Lula após tragédia em SC",
+   "publicado": "2026-12-26T15:31:50.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435361.jpg"
+   ],
+   "videoId": "17435361",
+   "duracao": "1:52",
+   "url": "https://www.uol.com.br/flash?c=6b2fdde647c0a2760e417c82",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21142700",
+   "coletado": "2026-12-26T16:30:55.197Z"
+  },
+  {
+   "id": "6b2fca4f556c6dd2c371c1ad",
+   "tipo": "carousel",
+   "titulo": "São Paulo pode chegar a 37°C hoje; domingo deve ser menos quente",
+   "publicado": "2026-12-26T14:08:15.000Z",
+   "legenda": "São Paulo pode chegar a 37°C neste sábado (26), com mais um dia de calor forte na capital, segundo a previsão.\nO calor deve apertar principalmente à tarde, com ar mais seco. A umidade relativa do ar pode cair pra perto de 30%, e a chance de temporais é baixa, de acordo com o CGE.\nNo domingo (27), a cidade deve seguir quente, mas com máxima menor do que a de hoje. A previsão é de temperaturas em torno de 33°C.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ef/2026/12/26/capa-1798294086253_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/26/1-1798294086299_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/26/2-1798294084685_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2fca4f556c6dd2c371c1ad",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/26/sao-paulo-pode-chegar-a-37c-neste-sabado-domingo-deve-ser-menos-quente.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21142633",
+   "coletado": "2026-12-26T16:30:55.197Z"
+  },
+  {
+   "id": "6b2fa5dab1decb1b80f9511b",
+   "tipo": "carousel",
+   "titulo": "Guia da Abin liga misoginia e memes extremistas a atentados em escolas",
+   "publicado": "2026-12-26T11:32:42.000Z",
+   "legenda": "Um guia da Abin relaciona misoginia e memes extremistas à radicalização em ambientes virtuais e ao risco de atentados violentos em escolas, com foco em grupos masculinistas.\nO alerta aparece na 2ª edição do guia para prevenção de ataques extremistas violentos em escolas, que chama atenção pra como esses conteúdos circulam e ganham força online.\nO documento cita que, entre 2001 e 2021, houve 15 ataques a escolas no Brasil; em 2022 foram nove e, em 2023, 15. Depois, caiu pra cinco em 2024 e três em 2025; a Abin diz que 22 episódios foram impedidos no ano passado.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/9c/2026/12/26/capa-1798284744524_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2026/12/26/1-1798284744631_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9d/2026/12/26/2-1798284744651_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2fa5dab1decb1b80f9511b",
+   "materia": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/25/abin-cita-masculinismo-e-memes-como-impulso-para-atentados-em-escolas.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21142553",
+   "coletado": "2026-12-26T16:30:55.197Z"
+  },
+  {
    "id": "bb854961cb45cd6f724ffa77fec25af920261221",
    "tipo": "carousel",
    "titulo": "Resumo dos capítulos de hoje (26/12) das novelas",
@@ -24,13 +154,13 @@
   {
    "id": "6b2f1b313d1a978958ae8fee",
    "tipo": "video",
-   "titulo": "Incêndio em casa de repouso deixa ao menos 13 mortos em SC",
+   "titulo": "Incêndio em casa de repouso deixa ao menos 14 mortos em SC",
    "publicado": "2026-12-26T01:41:05.000Z",
    "legenda": "",
    "imagens": [
-    "https://thumb.mais.uol.com.br/17435338.jpg"
+    "https://thumb.mais.uol.com.br/17435341.jpg"
    ],
-   "videoId": "17435338",
+   "videoId": "17435341",
    "duracao": "0:29",
    "url": "https://www.uol.com.br/flash?c=6b2f1b313d1a978958ae8fee",
    "materia": null,
