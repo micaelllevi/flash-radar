@@ -1,6 +1,27 @@
 {
  "posts": [
   {
+   "id": "bb854961cb45cd6f724ffa77fec25af920261221",
+   "tipo": "carousel",
+   "titulo": "Resumo dos capítulos de hoje (26/12) das novelas",
+   "publicado": "2026-12-26T08:30:00.000Z",
+   "legenda": "Os resumos das novelas deste sábado (26/12) trazem revelações, decisões e reviravoltas em três tramas diferentes.\nEm 'Lá na Minha Terra', Lina encontra notícias sobre a acusação de bigamia de Cesário e desconfia que pode se tratar de Severino. Na prisão, Severino confronta Ezequiel sobre Ismália.\nEm 'Por Você', Francisco descobre que um doador vivo pode antecipar o transplante de rim do pai. Já em 'Quem Ama Cuida', Bruna aceita morar com Heitor, e Tom foge da cadeia e se encontra com Pilar.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/86/2026/12/21/novelas-diario-sabado-26-de-dezembro---la-na-minha-terra---21-12-a-26-12---1-1797865507898_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/57/2026/12/21/novelas-diario-sabado-26-de-dezembro---por-voce---21-12-a-26-12---1-1797865510501_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/b8/2026/12/21/novelas-diario-sabado-26-de-dezembro---quem-ama-cuida---21-12-a-26-12---1-1797865512059_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=bb854961cb45cd6f724ffa77fec25af920261221",
+   "materia": "https://www.uol.com.br/splash/novelas/quem-ama-cuida-resumo-dos-capitulos-da-novela-da-globo.htm",
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21136975",
+   "coletado": "2026-12-26T10:19:22.258Z"
+  },
+  {
    "id": "6b2f1b313d1a978958ae8fee",
    "tipo": "video",
    "titulo": "Incêndio em casa de repouso deixa ao menos 13 mortos em SC",
@@ -19,6 +40,32 @@
    ],
    "comentariosId": "21142413",
    "coletado": "2026-12-26T03:16:02.750Z"
+  },
+  {
+   "id": "6b2f0be8b1decb2acbf9509c",
+   "tipo": "carousel",
+   "titulo": "Relembre como o calor extremo afetou jogos no Brasil desde a Copa de 2014",
+   "publicado": "2026-12-26T00:35:52.000Z",
+   "legenda": "Do Gre-Nal à Copa do Mundo, o calor extremo já mudou rotinas e até horários de jogos no Brasil desde 2014, com pausas pra hidratação e relatos de desgaste em campo.\nEm 2025, a final do Gauchão teve mudança de horário com previsão de até 40°C. Em 2024, Fernando Seabra citou os 39°C pra justificar a atuação do Cruzeiro contra o Cuiabá.\nEm 2023, a final da Copa do Brasil teve registro de 36,5°C pelo Inmet e painel marcando 38°C perto do Morumbi. Em 2015, sob 39°C em Teresina, cinco jogadoras do Viana foram hospitalizadas por desidratação.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e5/2026/12/26/jogos-de-futebol-marcados-pelo-calor-extremo-no-brasil-entre-2014-e-2025-1798245356270_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/26/jogos-de-futebol-marcados-pelo-calor-extremo-no-brasil-entre-2014-e-2025-1798245362660_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e6/2026/12/26/jogos-de-futebol-marcados-pelo-calor-extremo-no-brasil-entre-2014-e-2025-1798245360348_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a4/2026/12/26/jogos-de-futebol-marcados-pelo-calor-extremo-no-brasil-entre-2014-e-2025-1798245361031_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a5/2026/12/26/jogos-de-futebol-marcados-pelo-calor-extremo-no-brasil-entre-2014-e-2025-1798245366642_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/26/jogos-de-futebol-marcados-pelo-calor-extremo-no-brasil-entre-2014-e-2025-1798245364145_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/26/jogos-de-futebol-marcados-pelo-calor-extremo-no-brasil-entre-2014-e-2025-1798245365607_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2f0be8b1decb2acbf9509c",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21142465",
+   "coletado": "2026-12-26T10:19:22.258Z"
   },
   {
    "id": "6b2f0208811c7e757a356190",
