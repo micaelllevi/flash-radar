@@ -1,6 +1,184 @@
 {
  "posts": [
   {
+   "id": "6b301a6b29697d76205bce9c",
+   "tipo": "video",
+   "titulo": "Marcelo Teixeira agradece elogios de presidente do Everton, do Chile, ao Santos",
+   "publicado": "2026-12-26T19:50:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435381.jpg"
+   ],
+   "videoId": "17435381",
+   "duracao": "0:39",
+   "url": "https://www.uol.com.br/flash?c=6b301a6b29697d76205bce9c",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Santos",
+    "Esporte"
+   ],
+   "comentariosId": "21142965",
+   "coletado": "2026-12-26T20:22:26.287Z"
+  },
+  {
+   "id": "6b301917b1decb0ad3f951ba",
+   "tipo": "carousel",
+   "titulo": "Reforma tributária pode favorecer indústria e elevar carga dos serviços",
+   "publicado": "2026-12-26T19:44:23.000Z",
+   "legenda": "A reforma tributária pode reduzir impostos pra parte da indústria, mas elevar a carga de empresas do setor de serviços. O impacto muda conforme a atividade, o regime tributário e os custos de cada negócio.\nA mudança começa em 1º de março de 2027, com a entrada da CBS no lugar de PIS e Cofins, além de novas alíquotas de IBS e Imposto Seletivo. A ideia é manter a arrecadação no consumo, redistribuindo o peso.\nNa indústria, empresas sem incentivos e com cadeias longas podem ganhar com menos tributos em cascata e créditos sobre compras. Já nos serviços, salários não geram créditos; a CNS estima alta de 3,65% pra 6,10% na alíquota efetiva média.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/a6/2026/12/26/1-1798314241293_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/26/2-1798314241469_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/13/2026/12/26/3-1798314241041_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f7/2026/12/26/4-1798314242559_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/26/5-1798314243112_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b301917b1decb0ad3f951ba",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/26/reforma-tributaria-pode-favorecer-a-industria-e-elevar-a-carga-dos-servicos.htm",
+   "perfis": [
+    "Economia"
+   ],
+   "comentariosId": "21142957",
+   "coletado": "2026-12-26T20:22:26.287Z"
+  },
+  {
+   "id": "6b30184b29697d35405bce82",
+   "tipo": "carousel",
+   "titulo": "Sabrina e Nicolas deixam maternidade com o filho recém-nascido, Rio",
+   "publicado": "2026-12-26T19:40:59.000Z",
+   "legenda": "Sabrina Sato e Nicolas Prattes deixaram a maternidade com o filho recém-nascido, Rio, no Rio.\nAo lado de Zoe, filha mais velha de Sabrina, a família posou na saída da Pro Matre Paulista e acenou para os fotógrafos.\nSabrina, Nicolas e Zoe vestiram branco no momento da saída, enquanto ela carregava o bebê no colo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4d/2026/12/26/1-1798314058693_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/11/2026/12/26/2-1798314058173_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/12/2026/12/26/3-1798314058853_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a5/2026/12/26/4-1798314059548_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/26/5-1798314060042_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b30184b29697d35405bce82",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21142954",
+   "coletado": "2026-12-26T20:22:26.287Z"
+  },
+  {
+   "id": "6b2ffe09556c6d582071c219",
+   "tipo": "carousel",
+   "titulo": "Lula confirma Kassab em Cidades e Fátima Bezerra, na pasta das Mulheres",
+   "publicado": "2026-12-26T17:48:57.000Z",
+   "legenda": "Lula confirmou Gilberto Kassab, presidente do PSD, no Ministério das Cidades e a governadora Fátima Bezerra (PR-RN) no Ministério das Mulheres, no novo governo.\nAo defender a nomeação, Lula disse que Kassab tem credenciais pra comandar a pasta, citando a experiência dele com o tema do desenvolvimento social.\nO presidente também elogiou a trajetória de Fátima e destacou a articulação eleitoral no RN: \"Teve a grandeza de não disputar o senado e elegeu o governador\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/0e/2026/12/26/capa-1798307815247_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/26/1-1798307815383_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/48/2026/12/26/2-1798307814725_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ffe09556c6d582071c219",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/lula-confirma-kassab-nas-cidades-e-cobra-fidelidade-de-partidos-da-base.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-26T20:22:26.287Z"
+  },
+  {
+   "id": "6b2ffb21b1decb6682f95193",
+   "tipo": "video",
+   "titulo": "Incêndio em casa de repouso deixa ao menos 14 mortos em SC",
+   "publicado": "2026-12-26T17:36:33.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435375.jpg"
+   ],
+   "videoId": "17435375",
+   "duracao": "0:29",
+   "url": "https://www.uol.com.br/flash?c=6b2ffb21b1decb6682f95193",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21142827",
+   "coletado": "2026-12-26T20:22:26.287Z"
+  },
+  {
+   "id": "6b2ffa913d1a972bfbae90d6",
+   "tipo": "carousel",
+   "titulo": "Lula desabafa sobre Corinthians e cita Janja flamenguista: ?Tô cansado de dormir com raiva?",
+   "publicado": "2026-12-26T17:34:09.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/26/lula-desabafa-sobre-corinthians-e-cita-janja-flamenguista-to-cansado-de-dormir-com-raiva-1798306609484_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ffa913d1a972bfbae90d6",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Corinthians",
+    "Esporte",
+    "Política"
+   ],
+   "comentariosId": "21142826",
+   "coletado": "2026-12-26T20:22:26.287Z"
+  },
+  {
+   "id": "6b2ff9bf29697dc5555bce52",
+   "tipo": "video",
+   "titulo": "Por que tantos artistas estão se juntando nas resenhas? A estratégia por trás do fenômeno",
+   "publicado": "2026-12-26T17:30:39.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435373.jpg"
+   ],
+   "videoId": "17435373",
+   "duracao": "6:16",
+   "url": "https://www.uol.com.br/flash?c=6b2ff9bf29697dc5555bce52",
+   "materia": null,
+   "perfis": [
+    "Música",
+    "Toca",
+    "Notícias",
+    "Splash"
+   ],
+   "comentariosId": "21142828",
+   "coletado": "2026-12-26T20:22:26.287Z"
+  },
+  {
+   "id": "6b2ff058556c6d11e271c1ef",
+   "tipo": "carousel",
+   "titulo": "?Um herói': vizinho enfrenta fogo 3 vezes para salvar idosos em SC",
+   "publicado": "2026-12-26T16:50:32.000Z",
+   "legenda": "Um vizinho entrou pelo menos três vezes em uma casa de repouso em chamas pra tentar resgatar idosos em Porto Belo (SC). Paulo Tadeu Feldhaus, de 62 anos, ficou ferido durante o salvamento.\nEntre as pessoas socorridas estava Elfrida Koehler Berlim, de 85 anos. A tragédia aconteceu na noite de sexta-feira (25), dia de Natal, e deixou 14 mortos, segundo o Corpo de Bombeiros.\nPaulo foi internado com queimaduras em 26% do corpo e transferido pra um hospital em Balneário Camboriú. Patrícia Viana Tramontini Berlim disse: \"Ele teve essa luz no momento e conseguiu agir rapidamente e ainda conseguiu salvar algumas pessoas. Um verdadeiro herói\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f6/2026/12/26/1-1798303863017_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b7/2026/12/26/2-1798303934786_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/47/2026/12/26/3-1798304015225_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a5/2026/12/26/4-1798303864686_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/26/5-1798303865876_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2ff058556c6d11e271c1ef",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21142808",
+   "coletado": "2026-12-26T20:22:26.287Z"
+  },
+  {
    "id": "6b2fe5f5811c7e8635356197",
    "tipo": "carousel",
    "titulo": "Cilindros de oxigênio e forro de PVC aceleraram incêndio em lar de idosos",
