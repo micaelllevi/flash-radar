@@ -1,6 +1,138 @@
 {
  "posts": [
   {
+   "id": "6b306f5647c0a21b3b417c91",
+   "tipo": "carousel",
+   "titulo": "Bolívia registra 13 mortes em meio a calor acima de 40°C",
+   "publicado": "2026-12-27T01:52:22.000Z",
+   "legenda": "A Bolívia registrou 13 mortes em meio a uma onda de calor com temperaturas acima de 40°C em Tarija, no sul do país. As autoridades ainda investigam se o calor foi a causa principal.\nForam cinco mortes em Villa Montes e outras oito em Bermejo, na fronteira com a Argentina. Entre as vítimas estão idosos com mais de 90 anos, pessoas em situação de rua e trabalhadores.\nA diretora de Saúde de Tarija, Sara Cuevas, recomendou hidratação constante e atenção especial a idosos com mais de 80 anos e crianças menores de 5 anos.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/36/2026/12/27/1-1798336472441_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/27/2-1798336488968_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/27/3-1798336471214_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/27/4-1798336470505_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/27/5-1798336473714_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b306f5647c0a21b3b417c91",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/26/bolivia-registra-13-mortes-em-meio-a-calor-acima-de-40c.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21143182",
+   "coletado": "2026-12-27T03:43:56.486Z"
+  },
+  {
+   "id": "6b3067f33d1a9716e2ae91df",
+   "tipo": "image",
+   "titulo": "Athletico anuncia contratação de Luan Cândido sem custos até 2028",
+   "publicado": "2026-12-27T01:20:51.000Z",
+   "legenda": "O Athletico anunciou a contratação de Luan Cândido, sem custos, com contrato até 2028.\nO jogador chega ao Furacão depois de passagem pelo Vitória, em mais um movimento do clube no mercado da bola.\nO anúncio foi feito com a camisa oficial do CAP e a mensagem “É do Furacão!”, marcando o acerto entre as partes.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3067f33d1a9716e2ae91df",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21143179",
+   "coletado": "2026-12-27T03:43:56.486Z"
+  },
+  {
+   "id": "6b30668147c0a2788a417c8e",
+   "tipo": "carousel",
+   "titulo": "PF prende advogado investigado por incitar atentado contra Lula",
+   "publicado": "2026-12-27T01:14:41.000Z",
+   "legenda": "A Polícia Federal prendeu o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra o presidente Lula (PT). Ele foi detido em Minas Gerais e levado pra delegacia da PF em Uberlândia.\nA investigação começou depois de o advogado convocar seguidores pra uma “batalha final” e dizer que Lula não deveria assumir a Presidência. Segundo a apuração, ele sugeriu o uso de atirador de elite e arma de grosso calibre.\nO advogado foi abordado pela PRF em uma estrada de MG e preso. A PF disse que as investigações continuam. Sathler também é servidor do Governo do DF e, segundo o Portal da Transparência, recebe R$ 7.010,61 por mês.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/12/27/1-1798334175389_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/02/2026/12/27/2-1798334175865_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b7/2026/12/27/3-1798334176628_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/27/4-1798334187360_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b30668147c0a2788a417c8e",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula.ghtm",
+   "perfis": [
+    "Política",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21143178",
+   "coletado": "2026-12-27T03:43:56.486Z"
+  },
+  {
+   "id": "6b305c0b29697d9ad75bcf56",
+   "tipo": "image",
+   "titulo": "Madeiro: AL: mulher é morta 20 dias após Justiça não achar ex para intimar de medida",
+   "publicado": "2026-12-27T00:30:03.000Z",
+   "legenda": "Em Alagoas, uma mulher foi morta 20 dias depois de a Justiça não encontrar o ex pra intimar sobre uma medida protetiva.\nO caso levanta alerta sobre falhas no cumprimento de decisões judiciais em situações de violência contra a mulher e o risco que a demora pode representar.\nO episódio também reacende o debate sobre como garantir que intimações e medidas protetivas cheguem rápido a quem precisa ser notificado.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b305c0b29697d9ad75bcf56",
+   "materia": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/26/al-mulher-e-morta-20-dias-apos-justica-nao-achar-ex-para-intimar-de-medida.htm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21143155",
+   "coletado": "2026-12-27T03:43:56.486Z"
+  },
+  {
+   "id": "6b3059d93d1a970b02ae91c5",
+   "tipo": "carousel",
+   "titulo": "Asencio aconselha Endrick a ficar no Real Madrid e defende Vini Jr. de críticas",
+   "publicado": "2026-12-27T00:20:41.000Z",
+   "legenda": "Raúl Asencio aconselhou Endrick a seguir no Real Madrid e citou José Mourinho como um peso na decisão. Ao jornal espanhol AS, ele disse: \"Se Mourinho pede para você ficar, não dá para ignorar. Ele é o número um\".\nNa mesma entrevista, Asencio também saiu em defesa de Vinícius Júnior diante das críticas. \"Vinícius já provou tudo o que precisava provar\", afirmou ao AS.\nAs declarações colocam Endrick e Vini Jr. no centro do debate sobre futuro e pressão no clube, com Asencio reforçando confiança no elenco e no que os dois já entregaram em campo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/34/2026/12/27/raul-asencio-aconselha-endrick-a-ficar-no-real-madrid-1798330900380_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/27/raul-asencio-fala-sobre-criticas-a-vini-jr-1798330900510_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3059d93d1a970b02ae91c5",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Futebol internacional",
+    "Esporte"
+   ],
+   "comentariosId": "21143142",
+   "coletado": "2026-12-27T03:43:56.486Z"
+  },
+  {
+   "id": "6b30522d29697d4cfc5bcf3d",
+   "tipo": "carousel",
+   "titulo": "Após críticas, cidade do AM em crise por seca cancela show de R$ 800 mil de Murilo Huff",
+   "publicado": "2026-12-26T23:47:57.000Z",
+   "legenda": "A Prefeitura de Borba (AM) cancelou o show de Murilo Huff, que custaria R$ 800 mil aos cofres municipais e estava previsto pra 1º de janeiro, nas comemorações dos 271 anos da cidade.\nO cancelamento veio depois de recomendação do Ministério Público, que questionou a contratação diante da emergência provocada pela seca dos rios e por incêndios, com comunidades isoladas e dificuldade no transporte de materiais de saúde.\nAlém desse cachê, a prefeitura tinha autorizado outras duas apresentações, de R$ 140 mil, sem contar gastos com hospedagem, transporte, camarins e estrutura. A gestão diz que cancelou em acordo com a produtora.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/26/1-1798328868391_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/23/2026/12/26/2-1798328868187_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bf/2026/12/26/3-1798328946925_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b5/2026/12/26/4-1798328870486_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ff/2026/12/26/5-1798328870594_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bf/2026/12/26/6-1798328871885_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b30522d29697d4cfc5bcf3d",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/26/prefeitura-cancela-show-murilo-huff.ghtm",
+   "perfis": [
+    "Famosos",
+    "Shows e Festivais",
+    "Splash"
+   ],
+   "comentariosId": "21143129",
+   "coletado": "2026-12-27T03:43:56.486Z"
+  },
+  {
    "id": "6b303aa03d1a9708c0ae9195",
    "tipo": "video",
    "titulo": "Lula 4 não ter mulheres em pelo menos metade dos ministérios causa estranhamento, diz antropóloga",
