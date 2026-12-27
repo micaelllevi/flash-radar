@@ -1,6 +1,112 @@
 {
  "posts": [
   {
+   "id": "6b3168ddb1decba039f95385",
+   "tipo": "video",
+   "titulo": "Incêndio no RJ: Vídeo mostra homem colocando fogo em loja momentos antes do fogo matar bombeiro",
+   "publicado": "2026-12-27T19:37:01.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435432.jpg"
+   ],
+   "videoId": "17435432",
+   "duracao": "1:30",
+   "url": "https://www.uol.com.br/flash?c=6b3168ddb1decba039f95385",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21143614",
+   "coletado": "2026-12-27T21:27:05.129Z"
+  },
+  {
+   "id": "6b3164d929697d3b795bd07e",
+   "tipo": "carousel",
+   "titulo": "lula 4: Sob pressão fiscal, desafio será fechar conta da Previdência",
+   "publicado": "2026-12-27T19:19:53.000Z",
+   "legenda": "O próximo mandato de Luiz Inácio Lula da Silva começa sob pressão fiscal, com o desafio de fechar a conta da Previdência e conter o avanço das despesas previdenciárias.\nSegundo o Portal da Transparência, as despesas previdenciárias chegaram a R$ 1,07 trilhão em 2026, diante de um teto de R$ 1,17 trilhão. Pela LOA, a previsão pro próximo ano é de cerca de R$ 1,21 trilhão.\nA Instituição Fiscal Independente do Senado projeta gastos de R$ 1,10 trilhão em 2026 e R$ 1,20 trilhão em 2027. Analistas dizem que o pacote fiscal do fim de 2026 não enfrenta esse crescimento.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/27/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-1-1798399174208_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0c/2026/12/27/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-2-1798399174182_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/27/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-3-1798399174299_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/49/2026/12/27/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-4-1798399175419_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3164d929697d3b795bd07e",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/27/lula-4-desafios-previdencia.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21143605",
+   "coletado": "2026-12-27T21:27:05.129Z"
+  },
+  {
+   "id": "6b3160c729697d48635bd06f",
+   "tipo": "carousel",
+   "titulo": "Jogadora brasileira de futebol de areia presa na Rússia volta ao Brasil",
+   "publicado": "2026-12-27T19:02:31.000Z",
+   "legenda": "A jogadora brasileira de futebol de areia Letícia Villar, conhecida como Lelê Villar, voltou ao Brasil na manhã deste domingo (27), depois de ficar presa na Rússia desde julho de 2025.\nEla foi detida por portar 6,13 gramas de haxixe para uso pessoal, o que é considerado crime no país. O Ministério da Justiça e Segurança Pública comunicou o retorno.\nLelê chegou a Brasília com outros cinco brasileiros que estavam detidos na Rússia. Segundo a Folha de São Paulo, ela agora vai pra Vitória (ES) pra se encontrar com familiares.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/0b/2026/12/27/jogadora-brasileira-de-futebol-de-areia-presa-na-russia-volta-ao-brasil-tela-1-1798398133076_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/27/jogadora-brasileira-de-futebol-de-areia-presa-na-russia-volta-ao-brasil-tela-2-1798398132151_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bf/2026/12/27/jogadora-brasileira-de-futebol-de-areia-presa-na-russia-volta-ao-brasil-tela-3-1798398132556_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3160c729697d48635bd06f",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/27/lele-villar-volta-brasil-presa-russia.ghtm",
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": "21143591",
+   "coletado": "2026-12-27T21:27:05.129Z"
+  },
+  {
+   "id": "6b3159eb29697d37ea5bd061",
+   "tipo": "carousel",
+   "titulo": "São Silvestre pode ter mudanças na programação devido ao calor intenso em São Paulo",
+   "publicado": "2026-12-27T18:33:15.000Z",
+   "legenda": "A São Silvestre pode ter mudanças na programação por causa do calor intenso em São Paulo, segundo comunicado divulgado neste domingo (27) pela organização do evento.\nA corrida está marcada pra 31 de dezembro, e a capital está em estado de alerta pra altas temperaturas desde quarta-feira (23). A organização diz que a segurança e o bem-estar dos participantes são prioridade.\nPor enquanto, não foram anunciadas mudanças nos horários das largadas. Em outubro, a Secretaria Municipal da Saúde instituiu protocolo que prevê adiamento, suspensão ou cancelamento por condições climáticas.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/2a/2026/12/27/sao-silvestre-pode-ter-mudancas-na-programacao-devido-ao-calor-intenso-em-sao-paulo-tela-1-1798396379249_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/65/2026/12/27/sao-silvestre-pode-ter-mudancas-na-programacao-devido-ao-calor-intenso-em-sao-paulo-tela-2-1798396378591_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/27/sao-silvestre-pode-ter-mudancas-na-programacao-devido-ao-calor-intenso-em-sao-paulo-tela-3-1798396378133_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bb/2026/12/27/sao-silvestre-pode-ter-mudancas-na-programacao-devido-ao-calor-intenso-em-sao-paulo-tela-4-1798396379270_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3159eb29697d37ea5bd061",
+   "materia": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/27/sao-silvestre-pode-ter-mudancas-na-programacao-devido-ao-calor-intenso-em-sao-paulo.htm",
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": "21143566",
+   "coletado": "2026-12-27T21:27:05.129Z"
+  },
+  {
+   "id": "6b3156a53d1a97992eae92dc",
+   "tipo": "video",
+   "titulo": "Fogão pra quê? Homem frita ovo usando calor do asfalto de Ribeirão Preto",
+   "publicado": "2026-12-27T18:19:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435428.jpg"
+   ],
+   "videoId": "17435428",
+   "duracao": "0:30",
+   "url": "https://www.uol.com.br/flash?c=6b3156a53d1a97992eae92dc",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21143561",
+   "coletado": "2026-12-27T21:27:05.129Z"
+  },
+  {
    "id": "503368958374af0758184c7cfbdcce20261227",
    "tipo": "carousel",
    "titulo": "Resultado Quina: Sorteio 7196 - 27/12/2026",
@@ -145,7 +251,7 @@
    "tipo": "carousel",
    "titulo": "Jogador faz gol contra bizarro na 3ª divisão inglesa; veja",
    "publicado": "2026-12-27T00:44:14.000Z",
-   "legenda": "",
+   "legenda": "Um gol contra em uma sequência bizarra marcou o começo de Notts County x Cambridge United, pela 21ª rodada da EFL League One, a terceira divisão inglesa.\nO primeiro gol da partida saiu contra, com Liam Bennett, e abriu caminho pra vitória do Notts County por 2 a 0 sobre o Cambridge United.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/06/2026/12/27/contexto-gol-contra-bizarro-na-terceira-divisao-inglesa-1798375683055_v2_1080x1350.png"
    ],
