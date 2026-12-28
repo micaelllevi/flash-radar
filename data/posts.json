@@ -1,6 +1,28 @@
 {
  "posts": [
   {
+   "id": "6b31addd29697d14015bd0b6",
+   "tipo": "carousel",
+   "titulo": "Padrasto é suspeito de matar enteado após jovem defender a mãe em SP",
+   "publicado": "2026-12-28T00:31:25.000Z",
+   "legenda": "Um homem foi preso neste domingo (27) em São Paulo, suspeito de matar o enteado de 17 anos depois de o adolescente tentar defender a mãe de agressões.\nO caso aconteceu no Jardim São Roque, na região do Campo Limpo, na zona sul da capital. Segundo o relato da mãe, o companheiro também teria tentado esganá-la.\nPoliciais foram acionados pra atender uma ocorrência de morte suspeita na UPA Campo Limpo. O jovem chegou sem vida e com diversas lesões; ele teria sido atingido na cabeça com uma frigideira.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/70/2026/12/28/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-1-1798418015979_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/30/2026/12/28/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-2-1798418015770_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6f/2026/12/28/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-3-1798418015755_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b31addd29697d14015bd0b6",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/27/padrasto-e-preso-apos-enteado-tentar-defender-a-mae-e-morrer-em-sp.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21143750",
+   "coletado": "2026-12-28T01:33:32.282Z"
+  },
+  {
    "id": "6b3168ddb1decba039f95385",
    "tipo": "video",
    "titulo": "Incêndio no RJ: Vídeo mostra homem colocando fogo em loja momentos antes do fogo matar bombeiro",
@@ -25,7 +47,7 @@
    "tipo": "carousel",
    "titulo": "lula 4: Sob pressão fiscal, desafio será fechar conta da Previdência",
    "publicado": "2026-12-27T19:19:53.000Z",
-   "legenda": "O próximo mandato de Luiz Inácio Lula da Silva começa sob pressão fiscal, com o desafio de fechar a conta da Previdência e conter o avanço das despesas previdenciárias.\nSegundo o Portal da Transparência, as despesas previdenciárias chegaram a R$ 1,07 trilhão em 2026, diante de um teto de R$ 1,17 trilhão. Pela LOA, a previsão pro próximo ano é de cerca de R$ 1,21 trilhão.\nA Instituição Fiscal Independente do Senado projeta gastos de R$ 1,10 trilhão em 2026 e R$ 1,20 trilhão em 2027. Analistas dizem que o pacote fiscal do fim de 2026 não enfrenta esse crescimento.",
+   "legenda": "Sob pressão fiscal, o próximo mandato de Luiz Inácio Lula da Silva começa com o desafio de fechar a conta da Previdência e conter o avanço das despesas previdenciárias.\nEspecialistas ouvidos pelo UOL avaliam que as medidas adotadas até agora são insuficientes e defendem mudanças estruturais nas regras, mas apontam falta de ambiente político pra uma nova reforma.\nSegundo o Portal da Transparência, as despesas previdenciárias chegaram a R$ 1,07 trilhão em 2026 (teto de R$ 1,17 trilhão). A IFI do Senado projeta R$ 1,10 trilhão em 2026 e R$ 1,20 trilhão em 2027; a LOA prevê cerca de R$ 1,21 trilhão no próximo ano.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/27/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-1-1798399174208_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/0c/2026/12/27/copia-de-uol-noticias-carros-economia-esporte-e-prime-flash-feed-2-1798399174182_v2_1080x1350.png",
@@ -48,7 +70,7 @@
    "tipo": "carousel",
    "titulo": "Jogadora brasileira de futebol de areia presa na Rússia volta ao Brasil",
    "publicado": "2026-12-27T19:02:31.000Z",
-   "legenda": "A jogadora brasileira de futebol de areia Letícia Villar, conhecida como Lelê Villar, voltou ao Brasil na manhã deste domingo (27), depois de ficar presa na Rússia desde julho de 2025.\nEla foi detida por portar 6,13 gramas de haxixe para uso pessoal, o que é considerado crime no país. O Ministério da Justiça e Segurança Pública comunicou o retorno.\nLelê chegou a Brasília com outros cinco brasileiros que estavam detidos na Rússia. Segundo a Folha de São Paulo, ela agora vai pra Vitória (ES) pra se encontrar com familiares.",
+   "legenda": "A jogadora brasileira de futebol de areia Lelê Villar voltou ao Brasil na manhã deste domingo (27), depois de ficar presa na Rússia desde julho de 2025.\nSegundo o Ministério da Justiça e Segurança Pública, ela chegou a Brasília com outros cinco brasileiros que estavam detidos no país.\nLelê foi presa ao passar da Estônia pra Rússia com 6,13 g de haxixe pra uso pessoal, o que é crime no país. De acordo com a Folha de São Paulo, ela agora vai pra Vitória (ES) encontrar a família.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/0b/2026/12/27/jogadora-brasileira-de-futebol-de-areia-presa-na-russia-volta-ao-brasil-tela-1-1798398133076_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/27/jogadora-brasileira-de-futebol-de-areia-presa-na-russia-volta-ao-brasil-tela-2-1798398132151_v2_1080x1350.png",
@@ -69,7 +91,7 @@
    "tipo": "carousel",
    "titulo": "São Silvestre pode ter mudanças na programação devido ao calor intenso em São Paulo",
    "publicado": "2026-12-27T18:33:15.000Z",
-   "legenda": "A São Silvestre pode ter mudanças na programação por causa do calor intenso em São Paulo, segundo comunicado divulgado neste domingo (27) pela organização do evento.\nA corrida está marcada pra 31 de dezembro, e a capital está em estado de alerta pra altas temperaturas desde quarta-feira (23). A organização diz que a segurança e o bem-estar dos participantes são prioridade.\nPor enquanto, não foram anunciadas mudanças nos horários das largadas. Em outubro, a Secretaria Municipal da Saúde instituiu protocolo que prevê adiamento, suspensão ou cancelamento por condições climáticas.",
+   "legenda": "A São Silvestre pode ter mudanças na programação por causa do calor intenso em São Paulo, segundo a organização do evento.\nEm comunicado divulgado neste domingo (27), a entidade disse que a segurança e o bem-estar dos participantes são prioridade. A corrida está marcada pra 31 de dezembro, e a cidade está em alerta pra altas temperaturas desde quarta (23).\nPor enquanto, não há alteração anunciada nos horários das largadas. A organização afirmou: \"A decisão será tomada após alinhamento com todos os envolvidos na organização da Prova. A segurança e o bem-estar dos participantes são prioridade absoluta\".",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/2a/2026/12/27/sao-silvestre-pode-ter-mudancas-na-programacao-devido-ao-calor-intenso-em-sao-paulo-tela-1-1798396379249_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/65/2026/12/27/sao-silvestre-pode-ter-mudancas-na-programacao-devido-ao-calor-intenso-em-sao-paulo-tela-2-1798396378591_v2_1080x1350.png",
