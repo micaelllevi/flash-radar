@@ -1,6 +1,455 @@
 {
  "posts": [
   {
+   "id": "6b33f0f9b1decb8208f9593a",
+   "tipo": "video",
+   "titulo": "Chefe da ONU diz que EUA \"violaram direito internacional\" em ataques a Cuba",
+   "publicado": "2026-12-29T17:42:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435774.jpg"
+   ],
+   "videoId": "17435774",
+   "duracao": "1:11",
+   "url": "https://www.uol.com.br/flash?c=6b33f0f9b1decb8208f9593a",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33ee05b1decb74e1f95931",
+   "tipo": "video",
+   "titulo": "'Cuba não tem planos para atacar os EUA, mas pode se defender', diz Fernando Morais",
+   "publicado": "2026-12-29T17:29:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435770.jpg"
+   ],
+   "videoId": "17435770",
+   "duracao": "0:44",
+   "url": "https://www.uol.com.br/flash?c=6b33ee05b1decb74e1f95931",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21145792",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33ea7a3d1a9776baae98d9",
+   "tipo": "video",
+   "titulo": "Cuba não precisa mudar regime, mas embargo tem que acabar, diz Fernando Morais",
+   "publicado": "2026-12-29T17:14:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435766.jpg"
+   ],
+   "videoId": "17435766",
+   "duracao": "1:33",
+   "url": "https://www.uol.com.br/flash?c=6b33ea7a3d1a9776baae98d9",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21145760",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33e9333d1a976584ae98cf",
+   "tipo": "carousel",
+   "titulo": "MP muda divisão das loterias e pode reduzir prêmio da Mega da Virada",
+   "publicado": "2026-12-29T17:09:07.000Z",
+   "legenda": "Uma medida provisória do governo federal mudou a divisão da arrecadação das loterias e pode reduzir o prêmio da Mega da Virada.\nPela nova regra, a fatia destinada a prêmios e Imposto de Renda caiu de 43,79% pra 41,68%. Com isso, o prêmio principal pode ficar cerca de R$ 40,5 milhões menor.\nA MP ampliou repasses ao esporte e destinou parte da arrecadação à promoção do turismo. A mudança foi questionada na Justiça, mas o pedido pra reter a diferença dos valores foi negado.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/81/2026/12/29/mp-muda-divisao-das-loterias-e-pode-reduzir-premio-da-mega-da-virada-1798564317121_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/29/mp-muda-divisao-das-loterias-e-pode-reduzir-premio-da-mega-da-virada-1798564317117_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/82/2026/12/29/mp-muda-divisao-das-loterias-e-pode-reduzir-premio-da-mega-da-virada-1798564317165_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33e9333d1a976584ae98cf",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/29/mp-premio-mega-sena-premio.ghtm",
+   "perfis": [
+    "Política",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21145752",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33e90e556c6d166b71c962",
+   "tipo": "video",
+   "titulo": "Reunião do Conselho de Segurança da ONU não trará resultados, mas é simbólica; Janaína Figueiredo",
+   "publicado": "2026-12-29T17:08:30.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435765.jpg"
+   ],
+   "videoId": "17435765",
+   "duracao": "2:43",
+   "url": "https://www.uol.com.br/flash?c=6b33e90e556c6d166b71c962",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21145747",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33e6a53d1a9743a7ae98c1",
+   "tipo": "carousel",
+   "titulo": "Isabelle Abreu desabafa após morte do noivo:  ?Não consigo seguir em frente?",
+   "publicado": "2026-12-29T16:58:13.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/96/2026/12/29/isabelle-abreu-desabafa-apos-morte-do-noivo-1798563157318_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/26/2026/12/29/isabelle-abreu-desabafa-apos-morte-do-noivo-1798563157526_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/36/2026/12/29/isabelle-abreu-desabafa-apos-morte-do-noivo-1798563163931_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/29/isabelle-abreu-desabafa-apos-morte-do-noivo-1798563163967_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7e/2026/12/29/isabelle-abreu-desabafa-apos-morte-do-noivo-1798563159040_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2a/2026/12/29/isabelle-abreu-desabafa-apos-morte-do-noivo-1798563160092_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33e6a53d1a9743a7ae98c1",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/11/20/morre-influenciador-gabriel-felix-marido-de-xsbel-aos-29-anos.ghtm",
+   "perfis": [
+    "Splash",
+    "Famosos"
+   ],
+   "comentariosId": "21145736",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33e4243d1a972f1fae98ab",
+   "tipo": "video",
+   "titulo": "Lula: 'Decisão sobre reorganização de bancos públicos é acertadíssima', diz Ronilso",
+   "publicado": "2026-12-29T16:47:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435761.jpg"
+   ],
+   "videoId": "17435761",
+   "duracao": "2:35",
+   "url": "https://www.uol.com.br/flash?c=6b33e4243d1a972f1fae98ab",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21145721",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33e24a29697d55e85bd62b",
+   "tipo": "carousel",
+   "titulo": "Rússia e China condenam ataque dos EUA a Cuba em reunião do Conselho da ONU",
+   "publicado": "2026-12-29T16:39:38.000Z",
+   "legenda": "Rússia e China condenaram, no Conselho da ONU, o ataque dos EUA a Cuba. A sessão foi solicitada por Rússia, China e Cuba, e é a terceira reunião do órgão neste ano sobre ações militares americanas.\nAntes, o Conselho já tinha debatido operações dos EUA contra Irã e Venezuela. O encontro acontece depois de António Guterres dizer que a operação viola o direito internacional e citar preocupação com a população cubana.\nO representante russo Vasily Nebenzya disse que a operação “não tinha justificativa” e acusou Trump de tentar promover mudança de regime em Cuba. Já o chinês Fu Cong classificou a ação como violação da soberania cubana.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/91/2026/12/29/russia-e-china-condenam-ataque-dos-eua-a-cuba-em-reuniao-do-conselho-da-onu-1798562299599_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/29/russia-e-china-condenam-ataque-dos-eua-a-cuba-em-reuniao-do-conselho-da-onu-1798562299813_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/24/2026/12/29/russia-e-china-condenam-ataque-dos-eua-a-cuba-em-reuniao-do-conselho-da-onu-1798562299889_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/7a/2026/12/29/russia-e-china-condenam-ataque-dos-eua-a-cuba-em-reuniao-do-conselho-da-onu-1798562300781_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/29/russia-e-china-condenam-ataque-dos-eua-a-cuba-em-reuniao-do-conselho-da-onu-1798562301042_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33e24a29697d55e85bd62b",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/conselho-de-seguranca-da-onu.ghtm",
+   "perfis": [
+    "Mundo",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33e18fb1decbea0df958ed",
+   "tipo": "video",
+   "titulo": "Conselho de Segurança da ONU tem que mostrar sua cara, diz Ronilso",
+   "publicado": "2026-12-29T16:36:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435758.jpg"
+   ],
+   "videoId": "17435758",
+   "duracao": "2:11",
+   "url": "https://www.uol.com.br/flash?c=6b33e18fb1decbea0df958ed",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21145708",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33daf229697d29fe5bd61b",
+   "tipo": "video",
+   "titulo": "Anielle Franco relata ameaças contra ela e a filha de 6 anos e aciona PF e Câmara",
+   "publicado": "2026-12-29T16:08:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435754.jpg"
+   ],
+   "videoId": "17435754",
+   "duracao": "1:14",
+   "url": "https://www.uol.com.br/flash?c=6b33daf229697d29fe5bd61b",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21145672",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33da28811c7e8b973561ef",
+   "tipo": "carousel",
+   "titulo": "Decepção de 2026, ciclo de corte de juros foi pequeno e já foi interrompido",
+   "publicado": "2026-12-29T16:04:56.000Z",
+   "legenda": "O ciclo de corte de juros no Brasil decepcionou e já foi interrompido, frustrando uma das principais expectativas pra economia em 2026.\nA Selic terminou o ano em 13,75%, acima dos 12% que o mercado projetava, indicando uma queda menor do que se esperava ao longo do período.\nPra 2027, a perspectiva segue pouco animadora: a expectativa é de poucos cortes, com inflação persistente e incertezas internas e externas no radar.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/8e/2026/12/29/decepcao-de-2026-ciclo-de-corte-de-juros-foi-pequeno-e-ja-foi-interrompido-1798560378753_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/29/decepcao-de-2026-ciclo-de-corte-de-juros-foi-pequeno-e-ja-foi-interrompido-1798560362360_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/27/2026/12/29/decepcao-de-2026-ciclo-de-corte-de-juros-foi-pequeno-e-ja-foi-interrompido-1798560361472_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33da28811c7e8b973561ef",
+   "materia": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/28/decepcao-de-2026-ciclo-de-corte-de-juro-foi-pequeno-e-ja-foi-interrompido.htm",
+   "perfis": [
+    "Política",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21145669",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33d937556c6d696071c912",
+   "tipo": "carousel",
+   "titulo": "Medo de retaliação dos EUA impede Brasil de enviar ajuda humanitária a Cuba | Janaína Figueiredo",
+   "publicado": "2026-12-29T16:00:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/09/02/leia-mais-canal-uol-1788386836004_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33d937556c6d696071c912",
+   "materia": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/29/medo-de-retaliacao-dos-eua-impede-brasil-de-enviar-ajuda-humanitaria-a-cuba.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21145654",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33d79e556c6db5f171c908",
+   "tipo": "video",
+   "titulo": "Esposa de Carlos Alberto de Nóbrega rebate comentários e diz não ser interesseira",
+   "publicado": "2026-12-29T15:54:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435746.jpg"
+   ],
+   "videoId": "17435746",
+   "duracao": "2:07",
+   "url": "https://www.uol.com.br/flash?c=6b33d79e556c6db5f171c908",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Famosos"
+   ],
+   "comentariosId": "21145651",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33d74929697d0bd55bd5f8",
+   "tipo": "carousel",
+   "titulo": "Anvisa manda recolher lote de água Indaiá por contaminação",
+   "publicado": "2026-12-29T15:52:41.000Z",
+   "legenda": "A Anvisa determinou o recolhimento de um lote de água mineral natural sem gás da marca Indaiá por contaminação.\nA medida atinge garrafas de 500 ml do lote 260718, fabricado pela Carmo Mineração/Água Salute. As unidades estão proibidas de ser vendidas, distribuídas ou consumidas.\nSegundo laudo do Laboratório Central de Saúde Pública do DF, foi detectada a bactéria Pseudomonas aeruginosa em amostra de 250 ml. A Anvisa classifica o microrganismo como ameaça à saúde pública.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/79/2026/12/29/capa-1798559541358_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/21/2026/12/29/2-1798559541213_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/26/2026/12/29/3-1798559541468_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bb/2026/12/29/4-1798559541555_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33d74929697d0bd55bd5f8",
+   "materia": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/29/anvisa-recolhe-lote-de-agua-indaia-apos-detectar-bacteria.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21145648",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33d327b1decbcbfdf958a6",
+   "tipo": "carousel",
+   "titulo": "?Sentimentos contraditórios?: filha de Fidel Castro fala em esperança pelo fim da  tirania em Cuba",
+   "publicado": "2026-12-29T15:35:03.000Z",
+   "legenda": "Alina Fernández, filha de Fidel Castro e exilada na Flórida desde 1993, diz viver “sentimentos contraditórios” ao falar sobre a esperança de ver o fim da tirania em Cuba.\nEm entrevista à CNN, ela afirmou: “É uma emoção que dilacera a alma. E, ao mesmo tempo, há uma ponta de esperança de ajuda para acabar com a tirania”.\nCrítica do regime cubano, Alina diz que a ofensiva a pegou de surpresa e alerta que Washington não pode subestimar o desafio de derrubar o regime.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/31/2026/12/29/capa-1798558494790_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/29/2-1798558494683_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/29/3-1798558494994_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/29/4-1798558495985_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33d327b1decbcbfdf958a6",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21145630",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33c3b13d1a97ea41ae9842",
+   "tipo": "carousel",
+   "titulo": "Menino de 11 anos é novo líder budista e desafia a China na Mongólia",
+   "publicado": "2026-12-29T14:29:05.000Z",
+   "legenda": "Um menino de 11 anos foi reconhecido como novo líder do budismo tibetano na Mongólia, num movimento que irritou Pequim e reacendeu a disputa por influência religiosa na região.\nO garoto A. Altannar foi apontado como a 10ª reencarnação do Bogd Gegeen. Nascido nos EUA, ele tem um irmão gêmeo idêntico, e a identidade do líder é mantida em sigilo por segurança.\nA cerimônia teve aval direto do Dalai Lama, que a China considera separatista. Sem políticos mongóis no mosteiro, o país tenta evitar retaliações, apesar da dependência comercial do vizinho.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/29/capa-1798554537188_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/12/29/2-1798554537023_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b4/2026/12/29/3-1798554537338_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/22/2026/12/29/4-1798554537778_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33c3b13d1a97ea41ae9842",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/mongolia-escolhe-menino-de-11-anos-como-lider-espiritual-budista.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21145525",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33c2f1b1decb39fbf95883",
+   "tipo": "video",
+   "titulo": "Kelly Key posta vídeo com a filha e semelhança choca seguidores",
+   "publicado": "2026-12-29T14:25:53.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435683.jpg"
+   ],
+   "videoId": "17435683",
+   "duracao": "0:28",
+   "url": "https://www.uol.com.br/flash?c=6b33c2f1b1decb39fbf95883",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21145532",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33a087556c6d6ea271c897",
+   "tipo": "carousel",
+   "titulo": "'Se quiserem, EUA entram, mas não sei se saem de Cuba', diz Fernando Morais",
+   "publicado": "2026-12-29T11:59:03.000Z",
+   "legenda": "Fernando Morais compara um possível ataque dos EUA a Cuba a episódios como a Baía de Porcos e a Crise dos Mísseis. “Se os EUA quiserem, entram em Cuba. Não sei se conseguem sair, como aconteceu no Vietnã”.\nEm entrevista ao UOL, o escritor também avalia que “politicamente, esse ataque mostrou que, depois da derrota no Irã, Trump não está morto, não virou pato manco”.\nAo falar sobre América Latina, Morais diz: “Trump está querendo dizer: Ucrânia é com os russos, Taiwan é com os chineses e América Latina é comigo. Veja a Venezuela, por exemplo”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/12/29/se-quiserem-eua-entram-mas-nao-sei-se-saem-de-cuba-diz-fernando-morais-1798545523199_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/88/2026/12/29/se-quiserem-eua-entram-mas-nao-sei-se-saem-de-cuba-diz-fernando-morais-1798545523216_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/19/2026/12/29/se-quiserem-eua-entram-mas-nao-sei-se-saem-de-cuba-diz-fernando-morais-1798545523225_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1c/2026/12/29/se-quiserem-eua-entram-mas-nao-sei-se-saem-de-cuba-diz-fernando-morais-1798545524193_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/29/se-quiserem-eua-entram-mas-nao-sei-se-saem-de-cuba-diz-fernando-morais-1798545524389_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/18/2026/12/29/se-quiserem-eua-entram-mas-nao-sei-se-saem-de-cuba-diz-fernando-morais-1798545524556_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33a087556c6d6ea271c897",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/eua-entram-em-cuba-mas-nao-sei-se-conseguem-sair-diz-fernando-morais.htm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21145347",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33978547c0a224fe417cce",
+   "tipo": "video",
+   "titulo": "Virginia ataca de DJ e rebola com Pedro Sampaio em balada",
+   "publicado": "2026-12-29T11:20:37.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435742.jpg"
+   ],
+   "videoId": "17435742",
+   "duracao": "0:55",
+   "url": "https://www.uol.com.br/flash?c=6b33978547c0a224fe417cce",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21145311",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b339505556c6dc7c771c882",
+   "tipo": "carousel",
+   "titulo": "Lei da Dosimetria reduziu em média 4 anos e 5 meses nas condenações do 8/1",
+   "publicado": "2026-12-29T11:09:57.000Z",
+   "legenda": "A Lei da Dosimetria reduziu em média 4 anos e 5 meses das penas de condenados pelos atos antidemocráticos de 8 de janeiro de 2023, segundo levantamento do UOL.\nO levantamento analisou 336 decisões do ministro Alexandre de Moraes publicadas até 24 de dezembro. A nova lei impede somar penas por golpe de Estado e abolição violenta do Estado Democrático de Direito no mesmo contexto.\nEntre os beneficiados estão “Débora do Batom” e “Fátima de Tubarão”. Jair Bolsonaro, condenado a 27 anos e 3 meses, pediu redução pra 22 anos e 1 mês; até domingo (27), Moraes não havia decidido.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1b/2026/12/29/lei-da-dosimetria-reduziu-em-media-4-anos-e-5-meses-nas-condenacoes-do-8-1-1798542577351_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6c/2026/12/29/lei-da-dosimetria-reduziu-em-media-4-anos-e-5-meses-nas-condenacoes-do-8-1-1798542577485_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/16/2026/12/29/lei-da-dosimetria-reduziu-em-media-4-anos-e-5-meses-nas-condenacoes-do-8-1-1798542577490_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/29/lei-da-dosimetria-reduziu-em-media-4-anos-e-5-meses-nas-condenacoes-do-8-1-1798542578255_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b339505556c6dc7c771c882",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/lei-da-dosimetria-reduziu-penas-de-condenados-pelo-81-em-4-anos-e-5-meses.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21145294",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "8ac21e096c8aa91221d86503ed0ec3520261229",
+   "tipo": "image",
+   "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 29/12/2026",
+   "publicado": "2026-12-29T11:00:34.000Z",
+   "legenda": "Everton e Manchester City se enfrentam nesta terça (29/12), às 17h15, pelo Campeonato Inglês.\nA transmissão indicada é pela ESPN e pelo Disney+.",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=8ac21e096c8aa91221d86503ed0ec3520261229",
+   "materia": "https://www.uol.com.br/esporte/futebol/central-de-jogos/",
+   "perfis": [],
+   "comentariosId": "21145289",
+   "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
    "id": "6b330da03d1a97d46eae977e",
    "tipo": "carousel",
    "titulo": "Papa Leão 14 quebra protocolo no Vaticano e adota cachorro Max",
@@ -21,6 +470,26 @@
    ],
    "comentariosId": "21145086",
    "coletado": "2026-12-29T02:36:05.295Z"
+  },
+  {
+   "id": "6b33ad82e52ae1371ea65572",
+   "tipo": "video",
+   "titulo": "Demolição sai do controle e prédio de 11 andares desaba sobre carros em Istambul",
+   "publicado": "2026-12-29T00:54:26.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435673.jpg"
+   ],
+   "videoId": "17435673",
+   "duracao": "0:41",
+   "url": "https://www.uol.com.br/flash?c=6b33ad82e52ae1371ea65572",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21145424",
+   "coletado": "2026-12-29T17:53:27.011Z"
   },
   {
    "id": "2893b31d4d9303d6a42d73f14eb8120261228",
@@ -172,7 +641,7 @@
    "tipo": "carousel",
    "titulo": "Quatro cidades da Baixada Santista seguem sem água após quase 2 dias",
    "publicado": "2026-12-28T22:03:11.000Z",
-   "legenda": "",
+   "legenda": "Quatro cidades da Baixada Santista seguem sem água após quase 2 dias, depois de uma interrupção emergencial no abastecimento.\nSantos, São Vicente, Cubatão e Guarujá continuam com falta d’água. A Sabesp não informou quantas pessoas foram afetadas; os quatro municípios somam 1,2 milhão de habitantes.\nA Sabesp disse no fim da tarde de hoje que 98% do abastecimento foi restabelecido. A empresa atribuiu o problema às chuvas, vai ampliar caminhões-pipa e pediu uso essencial da água.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/28/quatro-cidades-da-baixada-santista-seguem-sem-agua-apos-quase-2-dias-1798494987307_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/0f/2026/12/28/quatro-cidades-da-baixada-santista-seguem-sem-agua-apos-quase-2-dias-1798494987266_v2_1080x1350.png",
@@ -1180,6 +1649,32 @@
    ],
    "comentariosId": null,
    "coletado": "2026-12-28T19:32:50.055Z"
+  },
+  {
+   "id": "6b3273dd556c6df4fe71c561",
+   "tipo": "carousel",
+   "titulo": "Por que gasolina e diesel podem ficar mais caros em 2027",
+   "publicado": "2026-12-28T14:36:13.000Z",
+   "legenda": "Gasolina e diesel podem ficar mais caros em 2027, com pressão de aumento do ICMS, mudanças da reforma tributária e possível fim de incentivos que ajudaram a segurar os preços.\nAlém do reajuste já aprovado do ICMS, a reforma vai mudar a cobrança de tributos federais sobre combustíveis, com a troca de PIS e Cofins pela CBS e um regime específico com alíquotas em reais por litro.\nAs mudanças devem se concentrar no primeiro trimestre: em 1º de fevereiro, o ICMS da gasolina sobe de R$ 1,57 pra R$ 1,64 por litro e o do diesel vai de R$ 1,17 pra R$ 1,30; a CBS também muda em 1º de março.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/67/2026/12/28/paula-gama-gasolina-e-diesel-podem-ficar-mais-caros-em-2027-1798468565920_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2026/12/28/paula-gama-gasolina-e-diesel-podem-ficar-mais-caros-em-2027-1798468566391_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/68/2026/12/28/paula-gama-gasolina-e-diesel-podem-ficar-mais-caros-em-2027-1798468566554_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d9/2026/12/28/paula-gama-gasolina-e-diesel-podem-ficar-mais-caros-em-2027-1798468564653_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2b/2026/12/28/paula-gama-gasolina-e-diesel-podem-ficar-mais-caros-em-2027-1798468564747_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/db/2026/12/28/paula-gama-gasolina-e-diesel-podem-ficar-mais-caros-em-2027-1798468564612_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/28/paula-gama-gasolina-e-diesel-podem-ficar-mais-caros-em-2027-1798468565498_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ec/2026/12/28/paula-gama-gasolina-e-diesel-podem-ficar-mais-caros-em-2027-1798468565559_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3273dd556c6df4fe71c561",
+   "materia": "https://www.uol.com.br/carros/colunas/paula-gama/2026/12/29/gasolina-e-diesel-por-que-abastecer-pode-ficar-mais-caro-em-2027.htm",
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21145162",
+   "coletado": "2026-12-29T17:53:27.011Z"
   },
   {
    "id": "6b3273b2556c6da63c71c55b",
@@ -3332,6 +3827,32 @@
    ],
    "comentariosId": "21141434",
    "coletado": "2026-12-24T19:58:48.291Z"
+  },
+  {
+   "id": "6b2d527e3d1a97536cae8ccf",
+   "tipo": "carousel",
+   "titulo": "Investidor-anjo do QuintoAndar aposta em nova tendência de moradia para os 60+",
+   "publicado": "2026-12-24T17:12:30.000Z",
+   "legenda": "Leandro Abreu, investidor-anjo do QuintoAndar, diz apostar no “senior living” como nova tendência de moradia no Brasil, voltada pra pessoas 60+.\nFormado em arquitetura, ele estudou construção e matemática financeira nas horas vagas, trabalhou na Irlanda, na Espanha e em Nova York, onde fez mestrado na Columbia University.\nAbreu afirma que o modelo combina apartamentos adaptados, áreas de convivência e serviços sob demanda. “O Brasil vai envelhecer e nós temos um grande desafio de como acomodar parte da população”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/24/leandro-abreu-1798132372692_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/de/2026/12/24/leandro-abreu-1798132396572_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/24/leandro-abreu-1798132414060_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/18/2026/12/24/leandro-abreu-1798132437081_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/19/2026/12/24/leandro-abreu-1798132453132_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b2d527e3d1a97536cae8ccf",
+   "materia": null,
+   "perfis": [
+    "Empreender UOL",
+    "Dinheiro em Dia",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21145163",
+   "coletado": "2026-12-29T17:53:27.011Z"
   },
   {
    "id": "6b2d4aab3d1a97270aae8cb3",
