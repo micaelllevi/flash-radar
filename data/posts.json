@@ -1,6 +1,576 @@
 {
  "posts": [
   {
+   "id": "6b343832b1decb208af95a7e",
+   "tipo": "carousel",
+   "titulo": "São Paulo registra 37,2°C e iguala recorde de calor para dezembro",
+   "publicado": "2026-12-29T22:46:10.000Z",
+   "legenda": "São Paulo chegou a 37,2°C e igualou o recorde de calor pra dezembro. A máxima foi registrada no Mirante de Santana às 16h, em um dia de temperaturas extremas na cidade.\nA marca só tinha aparecido outra vez em 28 de dezembro de 2025. Segundo o Inmet, o recorde no Mirante de Santana é de 37,8°C, registrado em 17 de outubro de 2014.\nOs 37,2°C entram entre as dez maiores temperaturas medidas em São Paulo desde 1943. A Climatempo estima que a onda de calor iniciada em 23 de dezembro siga pelo menos até 7 de janeiro.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/29/sao-paulo-registra-37-2c-e-iguala-recorde-de-calor-para-dezembro-1798584381360_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/29/sao-paulo-registra-37-2c-e-iguala-recorde-de-calor-para-dezembro-1798584381411_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/12/29/sao-paulo-registra-37-2c-e-iguala-recorde-de-calor-para-dezembro-1798584381404_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4e/2026/12/29/sao-paulo-registra-37-2c-e-iguala-recorde-de-calor-para-dezembro-1798584382259_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b343832b1decb208af95a7e",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/29/sao-paulo-pode-chegar-a-38c-nesta-quarta-e-bater-recorde-de-dezembro.ghtm",
+   "perfis": [
+    "Clima",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21146182",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b3431a029697d33245bd823",
+   "tipo": "carousel",
+   "titulo": "Rayssa Leal e Duda Wilken aparecem juntas em praia do Nordeste",
+   "publicado": "2026-12-29T22:18:09.000Z",
+   "legenda": "Rayssa Leal e Duda Wilken apareceram juntas em uma praia do Nordeste, em registros feitos nas dunas.\nAs duas posaram pra selfies em meio à paisagem de areia, em clima de passeio e lazer.\nEm outra imagem, um grupo de seis jovens também aparece reunido na praia, em cima de um buggy estacionado na areia.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e5/2026/12/29/card-1-1798582618763_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e6/2026/12/29/card-2-1798582641816_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b3/2026/12/29/card-3-1798582664516_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3431a029697d33245bd823",
+   "materia": null,
+   "perfis": [
+    "Famosos",
+    "Esporte",
+    "Splash"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b343007556c6d30e271cb27",
+   "tipo": "video",
+   "titulo": "Linha-dura de Cuba vai se fortalecer, diz ex-diplomata dos EUA",
+   "publicado": "2026-12-29T22:11:19.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435849.jpg"
+   ],
+   "videoId": "17435849",
+   "duracao": "1:09",
+   "url": "https://www.uol.com.br/flash?c=6b343007556c6d30e271cb27",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21146156",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b342ec33d1a97026fae9a37",
+   "tipo": "video",
+   "titulo": "Descarrilamento na Linha 7-Rubi provoca superlotação e transtornos em SP",
+   "publicado": "2026-12-29T22:05:56.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435844.jpg"
+   ],
+   "videoId": "17435844",
+   "duracao": "1:06",
+   "url": "https://www.uol.com.br/flash?c=6b342ec33d1a97026fae9a37",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b342ce33d1a9746f4ae9a27",
+   "tipo": "video",
+   "titulo": "Vulcão no Havaí lança lava a 200 metros de altura e bate recorde de emissão",
+   "publicado": "2026-12-29T21:57:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435843.jpg"
+   ],
+   "videoId": "17435843",
+   "duracao": "0:55",
+   "url": "https://www.uol.com.br/flash?c=6b342ce33d1a9746f4ae9a27",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21146139",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b34285729697d0eeb5bd7f9",
+   "tipo": "video",
+   "titulo": "Ex-diplomata dos EUA descarta ataque militar ao Brasil: 'Paranoia'",
+   "publicado": "2026-12-29T21:38:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435839.jpg"
+   ],
+   "videoId": "17435839",
+   "duracao": "1:18",
+   "url": "https://www.uol.com.br/flash?c=6b34285729697d0eeb5bd7f9",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "b07143671ad77f99db6673d39e9cfb020261229",
+   "tipo": "carousel",
+   "titulo": "Dólar tem queda de 0,01% e vai a R$ 5,678; Bovespa sobe 0,74% e fecha com 168.225 pontos em 29/12/2026",
+   "publicado": "2026-12-29T21:30:55.000Z",
+   "legenda": "O mercado fechou com dólar comercial em leve baixa de 0,01%, cotado a R$ 5,678, enquanto o Ibovespa subiu 0,74% e terminou o dia aos 168.225 pontos.\nNo câmbio, o dólar turismo recuou 0,26% e foi a R$ 5,896. Já o euro caiu 0,44% e fechou cotado a R$ 6,033.\nEntre as maiores altas do Ibovespa, Hapvida (HAPV3) subiu 6,71% e Assaí (ASAI3) avançou 4,26%. Nas quedas, Magazine Luiza (MGLU3) recuou 19,76% e Braskem (BRKM5) caiu 9,89%.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/fe/2026/12/29/cotacoes---capa-29-12-2026-1798579810801_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/67/2026/12/29/cotacoes---dolar-comercial-e-turismo-29-12-2026-1798579814285_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/67/2026/12/29/cotacoes---ibovespa-29-12-2026-1798579816328_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/fb/2026/12/29/cotacoes---euro-29-12-2026-1798579818324_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/b9/2026/12/29/cotacoes---top-5-que-mais-subiram-na-bolsa-29-12-2026-1798579820485_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/92/2026/12/29/cotacoes---top-5-que-mais-cairam-na-bolsa-29-12-2026-1798579823969_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=b07143671ad77f99db6673d39e9cfb020261229",
+   "materia": "https://economia.uol.com.br/cotacoes/",
+   "perfis": [],
+   "comentariosId": "21146101",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b3425c7556c6d52c871caf5",
+   "tipo": "carousel",
+   "titulo": "Cão no Vaticano, gato no Reino Unido:  veja os pets de lideranças mundiais",
+   "publicado": "2026-12-29T21:27:35.000Z",
+   "legenda": "Do Vaticano ao Reino Unido, pets também fazem parte da rotina de lideranças mundiais - e alguns viram até personagens conhecidos do público.\nNo Vaticano, o papa Leão 14 foi presenteado com Max, um chow chow que vive no Palácio Apostólico, que não recebia animais desde a proibição feita pelo papa Paulo 6.\nNo Brasil, Lula vive com três vira-latas no Palácio da Alvorada: Paris, Resistência e Esperança. Já no Reino Unido, o gato Larry mora em Downing Street desde 2011.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/29/cao-no-vaticano-gato-no-reino-unido-veja-os-pets-de-liderancas-mundiais-1798579644111_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/43/2026/12/29/cao-no-vaticano-gato-no-reino-unido-veja-os-pets-de-liderancas-mundiais-1798579644159_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4f/2026/12/29/cao-no-vaticano-gato-no-reino-unido-veja-os-pets-de-liderancas-mundiais-1798579645671_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/db/2026/12/29/cao-no-vaticano-gato-no-reino-unido-veja-os-pets-de-liderancas-mundiais-1798579641535_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/29/cao-no-vaticano-gato-no-reino-unido-veja-os-pets-de-liderancas-mundiais-1798579642003_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/52/2026/12/29/cao-no-vaticano-gato-no-reino-unido-veja-os-pets-de-liderancas-mundiais-1798579641894_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/49/2026/12/29/cao-no-vaticano-gato-no-reino-unido-veja-os-pets-de-liderancas-mundiais-1798579642836_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/29/cao-no-vaticano-gato-no-reino-unido-veja-os-pets-de-liderancas-mundiais-1798579643752_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3425c7556c6d52c871caf5",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21146100",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b34245e3d1a9751ddae9a03",
+   "tipo": "video",
+   "titulo": "'ONU não tem meios para impedir crimes cometidos pelos EUA', diz Charleaux",
+   "publicado": "2026-12-29T21:21:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435837.jpg"
+   ],
+   "videoId": "17435837",
+   "duracao": "2:53",
+   "url": "https://www.uol.com.br/flash?c=6b34245e3d1a9751ddae9a03",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21146087",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b3422fdb1decb3d50f95a42",
+   "tipo": "video",
+   "titulo": "Dani Lima: Lula e Alcolumbre voltam a se aproximar por necessidade",
+   "publicado": "2026-12-29T21:15:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435835.jpg"
+   ],
+   "videoId": "17435835",
+   "duracao": "2:59",
+   "url": "https://www.uol.com.br/flash?c=6b3422fdb1decb3d50f95a42",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21146080",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b3421873d1a970638ae99ee",
+   "tipo": "video",
+   "titulo": "Mini Ronaldinho? Conheça Enzo Kaleb, garoto que chama atenção pela semelhança com Ronaldinho Gaúcho",
+   "publicado": "2026-12-29T21:09:27.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435834.jpg"
+   ],
+   "videoId": "17435834",
+   "duracao": "0:41",
+   "url": "https://www.uol.com.br/flash?c=6b3421873d1a970638ae99ee",
+   "materia": null,
+   "perfis": [
+    "Esporte",
+    "Futebol"
+   ],
+   "comentariosId": "21146076",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b341df929697d6e1e5bd7b0",
+   "tipo": "video",
+   "titulo": "Trabuco deu aval à indicação de Rossano Maranhão para o comando do BB",
+   "publicado": "2026-12-29T20:54:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435829.jpg"
+   ],
+   "videoId": "17435829",
+   "duracao": "1:56",
+   "url": "https://www.uol.com.br/flash?c=6b341df929697d6e1e5bd7b0",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Economia"
+   ],
+   "comentariosId": "21146077",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b341ab1556c6d174071ca8a",
+   "tipo": "video",
+   "titulo": "'Intimidade com Lula é ponto forte e fraco do novo ministro da Justiça', diz Charleaux",
+   "publicado": "2026-12-29T20:40:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435828.jpg"
+   ],
+   "videoId": "17435828",
+   "duracao": "2:45",
+   "url": "https://www.uol.com.br/flash?c=6b341ab1556c6d174071ca8a",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21146045",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b341a5e29697d30875bd7a3",
+   "tipo": "carousel",
+   "titulo": "Vorcaro é internado após dor abdominal e sem previsão de alta, diz boletim",
+   "publicado": "2026-12-29T20:38:54.000Z",
+   "legenda": "Vorcaro foi internado depois de sentir dor abdominal e, segundo boletim, não tem previsão de alta.\nO Hospital DF Star informou que o ex-banqueiro está internado pra “controle de sintomas e elucidação diagnóstica”.\nA Polícia Militar do DF disse que a internação não altera a condição de custódia. Vorcaro está preso preventivamente desde 4 de março e, em junho, foi transferido pra Papudinha.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/46/2026/12/29/vorcaro-e-internado-apos-dor-abdominal-e-sem-previsao-de-alta-diz-boletim-1798576706802_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/29/vorcaro-e-internado-apos-dor-abdominal-e-sem-previsao-de-alta-diz-boletim-1798576706889_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/42/2026/12/29/vorcaro-e-internado-apos-dor-abdominal-e-sem-previsao-de-alta-diz-boletim-1798576706883_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b341a5e29697d30875bd7a3",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/daniel-vorcaro-exames-hospital-brasilia-banco-master.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21146078",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b34190a29697ddca85bd796",
+   "tipo": "carousel",
+   "titulo": "Bráulio Borges desiste de integrar equipe de Trabuco na Fazenda",
+   "publicado": "2026-12-29T20:33:14.000Z",
+   "legenda": "Bráulio Borges desistiu de integrar a equipe anunciada por Trabuco no Ministério da Fazenda, na primeira baixa do grupo divulgado pelo futuro comando.\nO economista tinha aceitado o convite pra ser secretário-adjunto de Política Econômica, sob comando de Samuel Pessôa.\nSegundo Jéssica Sant'Ana, Borges comunicou a desistência na semana passada.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/9e/2026/12/29/braulio-borges-desiste-de-integrar-equipe-de-trabuco-na-fazenda-1798576325532_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/29/braulio-borges-desiste-de-integrar-equipe-de-trabuco-na-fazenda-1798576325587_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b34190a29697ddca85bd796",
+   "materia": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/29/braulio-borges-desiste-de-integrar-equipe-de-trabuco-na-fazenda.htm",
+   "perfis": [
+    "Economia",
+    "Notícias",
+    "Política"
+   ],
+   "comentariosId": "21146039",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b34151d3d1a97be93ae9995",
+   "tipo": "carousel",
+   "titulo": "Senado e Câmara reajustam auxílio-moradia, que pode subir mais de 90%",
+   "publicado": "2026-12-29T20:16:29.000Z",
+   "legenda": "Senado Federal e Câmara dos Deputados reajustaram o auxílio-moradia, e o valor pode subir mais de 90%.\nSegundo cálculo do UOL, o reajuste seria de 90,56% pelo IPCA e pode chegar a cerca de 125% se for aplicado o IGP-M. Com a inflação, o auxílio pode passar de R$ 5.500 pra R$ 10.480,80 (senadores) e de R$ 4.253 pra R$ 8.104,52 (deputados).\nAlém do auxílio, os presidentes autorizaram reajuste da cota parlamentar. No Distrito Federal, a menor cota vai de R$ 36.582,46 pra R$ 39.500 (senadores) e de R$ 41.612,55 pra R$ 43.730 (deputados). No Senado, Davi Alcolumbre autorizou até 25% da cota pra IA e nuvem.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/47/2026/12/29/senado-e-camara-reajustam-auxilio-moradia-que-pode-subir-mais-de-90-1798575369282_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/48/2026/12/29/senado-e-camara-reajustam-auxilio-moradia-que-pode-subir-mais-de-90-1798575369411_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/29/senado-e-camara-reajustam-auxilio-moradia-que-pode-subir-mais-de-90-1798575369406_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d4/2026/12/29/senado-e-camara-reajustam-auxilio-moradia-que-pode-subir-mais-de-90-1798575370247_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b34151d3d1a97be93ae9995",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/alcolumbre-e-motta-reajustam-auxilio-moradia-que-pode-subir-mais-de-90.htm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21146018",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b341425556c6da49f71ca2c",
+   "tipo": "video",
+   "titulo": "Ministro da Justiça: 'Ala do STF vê com restrições indicado por Lula', diz Dani Lima",
+   "publicado": "2026-12-29T20:12:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435818.jpg"
+   ],
+   "videoId": "17435818",
+   "duracao": "2:45",
+   "url": "https://www.uol.com.br/flash?c=6b341425556c6da49f71ca2c",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21146079",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b3411f929697d637a5bd73b",
+   "tipo": "video",
+   "titulo": "Justificativa dos EUA para atacar Cuba parece ficção, diz Brasil na ONU",
+   "publicado": "2026-12-29T20:03:05.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435817.jpg"
+   ],
+   "videoId": "17435817",
+   "duracao": "2:04",
+   "url": "https://www.uol.com.br/flash?c=6b3411f929697d637a5bd73b",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21146013",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b3411b23d1a97c82cae9979",
+   "tipo": "video",
+   "titulo": "Daniel Vorcaro é internado em Brasília e passa por exames após dores, diz advogado",
+   "publicado": "2026-12-29T20:01:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435816.jpg"
+   ],
+   "videoId": "17435816",
+   "duracao": "2:14",
+   "url": "https://www.uol.com.br/flash?c=6b3411b23d1a97c82cae9979",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Notícias"
+   ],
+   "comentariosId": "21146000",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b340fef29697df40b5bd722",
+   "tipo": "carousel",
+   "titulo": "Conselho da ONU se reúne para debater ataque dos EUA a Cuba; veja pronunciamentos",
+   "publicado": "2026-12-29T19:54:23.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/29/conselho-da-onu-se-reune-para-debater-ataque-dos-eua-a-cuba--1798574152988_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b340fef29697df40b5bd722",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Política",
+    "Mundo"
+   ],
+   "comentariosId": "21146005",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b340e68556c6d31a771ca04",
+   "tipo": "video",
+   "titulo": "Bruna Biancardi e Neymar mostram o rosto de Mariah pela primeira vez",
+   "publicado": "2026-12-29T19:47:52.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435813.jpg"
+   ],
+   "videoId": "17435813",
+   "duracao": "1:23",
+   "url": "https://www.uol.com.br/flash?c=6b340e68556c6d31a771ca04",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Neymar",
+    "Famosos",
+    "Futebol",
+    "Santos"
+   ],
+   "comentariosId": "21145988",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b33fe7a3d1a9723dfae9930",
+   "tipo": "video",
+   "titulo": "'Agressão militar ilegal, injustificada e inaceitável', diz representante de Cuba na ONU sobre ataque dos EUA",
+   "publicado": "2026-12-29T18:39:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435796.jpg"
+   ],
+   "videoId": "17435796",
+   "duracao": "1:04",
+   "url": "https://www.uol.com.br/flash?c=6b33fe7a3d1a9723dfae9930",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b33fd75a59527b93a602373",
+   "tipo": "carousel",
+   "titulo": "O que muda após as novas regras para filmes nacionais nos cinemas?",
+   "publicado": "2026-12-29T18:35:33.000Z",
+   "legenda": "Um decreto do presidente Lula mudou as regras da Cota de Tela pra 2027 e alterou como as sessões de filmes nacionais vão ser contadas nos cinemas.\nPela nova regra, sessões de filmes brasileiros antes das 13h não contam mais pra cota. A Cota de Tela segue garantida por lei até 2033, e o governo define os detalhes ano a ano.\nTambém não entram “sessões de fachada”: só vale o que estiver aberto à venda. A Ancine vai fiscalizar, e quem descumprir pode levar advertência ou multa; a agência ainda vai detalhar a contagem em 2027.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/32/2026/12/29/o-que-muda-apos-as-novas-regras-para-filmes-nacionais-nos-cinemas-1798569532855_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c8/2026/12/29/o-que-muda-apos-as-novas-regras-para-filmes-nacionais-nos-cinemas-1798569521454_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/29/o-que-muda-apos-as-novas-regras-para-filmes-nacionais-nos-cinemas-1798569524081_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/29/o-que-muda-apos-as-novas-regras-para-filmes-nacionais-nos-cinemas-1798569522799_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/31/2026/12/29/o-que-muda-apos-as-novas-regras-para-filmes-nacionais-nos-cinemas-1798569515646_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d1/2026/12/29/o-que-muda-apos-as-novas-regras-para-filmes-nacionais-nos-cinemas-1798569536927_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/35/2026/12/29/o-que-muda-apos-as-novas-regras-para-filmes-nacionais-nos-cinemas-1798569516659_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8c/2026/12/29/o-que-muda-apos-as-novas-regras-para-filmes-nacionais-nos-cinemas-1798569517227_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/31/2026/12/29/o-que-muda-apos-as-novas-regras-para-filmes-nacionais-nos-cinemas-1798569518220_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/29/o-que-muda-apos-as-novas-regras-para-filmes-nacionais-nos-cinemas-1798569519721_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33fd75a59527b93a602373",
+   "materia": null,
+   "perfis": [
+    "Filmes e Séries",
+    "Splash"
+   ],
+   "comentariosId": "21145896",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b33f88a29697d69855bd69c",
+   "tipo": "carousel",
+   "titulo": "Nasce Mariah, terceira filha de Neymar e Bruna Biancardi",
+   "publicado": "2026-12-29T18:14:34.000Z",
+   "legenda": "Mariah, terceira filha de Neymar e Bruna Biancardi, nasceu nesta terça (29). A informação foi confirmada pela assessoria de imprensa de Neymar.\nImagens da nova integrante da família ainda não foram divulgadas. O casal já tem outras duas filhas, Mavie e Mel.\nNeymar também é pai de Davi Lucca, de seu relacionamento com Carol Dantas, e de Helena, com Amanda Kimberlly.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/87/2026/12/29/nasce-mariah-terceira-filha-de-neymar-e-bruna-biancardi-1798568065912_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/29/nasce-mariah-terceira-filha-de-neymar-e-bruna-biancardi-1798568064798_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33f88a29697d69855bd69c",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/29/nasce-terceira-filha-de-neymar-e-bruna-biancardi.ghtm",
+   "perfis": [
+    "Famosos",
+    "Esporte",
+    "Splash"
+   ],
+   "comentariosId": "21145850",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b33f85629697d538e5bd699",
+   "tipo": "carousel",
+   "titulo": "Atração do C6 Fest, duo francês Justice rejuvenesce 'rock esquecido' no GTA 6",
+   "publicado": "2026-12-29T18:13:42.000Z",
+   "legenda": "O duo francês Justice leva o soft rock dos anos 1970 e 1980 pro centro do GTA 6: “Starting from Zero”, com Michael McDonald, abre os créditos de 'Grand Theft Auto VI'.\nA faixa resgata o estilo com piano sintetizado e solos de saxofone. E, no jogo, a música entra quando Jason e Lucia estão “starting from zero”, com contas congeladas e fugindo da polícia em Vice City.\nO Justice também está no C6 Fest e volta ao Brasil depois de 15 anos, em DJ set, no dia 22 de maio. O festival acontece de 20 a 23 de maio, no Ibirapuera, em SP.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/cf/2026/12/29/atracao-do-c6-fest-duo-frances-justice-rejuvenesce-rock-esquecido-no-gta-6-1798568052368_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d0/2026/12/29/atracao-do-c6-fest-duo-frances-justice-rejuvenesce-rock-esquecido-no-gta-6-1798568052749_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9e/2026/12/29/atracao-do-c6-fest-duo-frances-justice-rejuvenesce-rock-esquecido-no-gta-6-1798568052751_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/30/2026/12/29/atracao-do-c6-fest-duo-frances-justice-rejuvenesce-rock-esquecido-no-gta-6-1798568053669_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2d/2026/12/29/atracao-do-c6-fest-duo-frances-justice-rejuvenesce-rock-esquecido-no-gta-6-1798568054300_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/85/2026/12/29/atracao-do-c6-fest-duo-frances-justice-rejuvenesce-rock-esquecido-no-gta-6-1798568054308_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2e/2026/12/29/atracao-do-c6-fest-duo-frances-justice-rejuvenesce-rock-esquecido-no-gta-6-1798568054617_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/86/2026/12/29/c6-fest-patrocinio-toca-1798568055039_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b33f85629697d538e5bd699",
+   "materia": "https://www.uol.com.br/toca/noticias/2026/12/29/atracao-do-c6-fest-duo-frances-justice-rejuvenesce-rock-esquecido-no-gta-6.ghtm",
+   "perfis": [
+    "Shows e Festivais",
+    "Música",
+    "Toca",
+    "Splash",
+    "Notícias"
+   ],
+   "comentariosId": "21145855",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b33f1ddb1decb74cff95940",
+   "tipo": "video",
+   "titulo": "Fernando Morais explica sociedade em empresa para romper bloqueio a Cuba",
+   "publicado": "2026-12-29T17:46:05.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435773.jpg"
+   ],
+   "videoId": "17435773",
+   "duracao": "2:11",
+   "url": "https://www.uol.com.br/flash?c=6b33f1ddb1decb74cff95940",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21145814",
+   "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
    "id": "6b33f0f9b1decb8208f9593a",
    "tipo": "video",
    "titulo": "Chefe da ONU diz que EUA \"violaram direito internacional\" em ataques a Cuba",
@@ -20,6 +590,27 @@
    ],
    "comentariosId": null,
    "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33f0ebe52ae17238a65584",
+   "tipo": "video",
+   "titulo": "Homem é resgatado após passar 4 dias soterrado por avalanche na Índia",
+   "publicado": "2026-12-29T17:42:03.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435778.jpg"
+   ],
+   "videoId": "17435778",
+   "duracao": "1:13",
+   "url": "https://www.uol.com.br/flash?c=6b33f0ebe52ae17238a65584",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Mundo",
+    "Cotidiano"
+   ],
+   "comentariosId": "21145801",
+   "coletado": "2026-12-29T23:01:04.149Z"
   },
   {
    "id": "6b33ee05b1decb74e1f95931",
@@ -66,7 +657,7 @@
    "tipo": "carousel",
    "titulo": "MP muda divisão das loterias e pode reduzir prêmio da Mega da Virada",
    "publicado": "2026-12-29T17:09:07.000Z",
-   "legenda": "Uma medida provisória do governo federal mudou a divisão da arrecadação das loterias e pode reduzir o prêmio da Mega da Virada.\nPela nova regra, a fatia destinada a prêmios e Imposto de Renda caiu de 43,79% pra 41,68%. Com isso, o prêmio principal pode ficar cerca de R$ 40,5 milhões menor.\nA MP ampliou repasses ao esporte e destinou parte da arrecadação à promoção do turismo. A mudança foi questionada na Justiça, mas o pedido pra reter a diferença dos valores foi negado.",
+   "legenda": "Uma medida provisória do governo federal mudou a divisão da arrecadação das loterias e pode reduzir o prêmio principal da Mega da Virada.\nA MP baixou de 43,79% pra 41,68% a fatia destinada a prêmios e Imposto de Renda. Com isso, o prêmio pode ficar cerca de R$ 40,5 milhões menor do que pelas regras anteriores.\nA medida ampliou repasses ao esporte e destinou parte da arrecadação à promoção do turismo. A mudança foi questionada na Justiça, mas o pedido pra reter a diferença dos valores foi negado.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/81/2026/12/29/mp-muda-divisao-das-loterias-e-pode-reduzir-premio-da-mega-da-virada-1798564317121_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/29/mp-muda-divisao-das-loterias-e-pode-reduzir-premio-da-mega-da-virada-1798564317117_v2_1080x1350.png",
