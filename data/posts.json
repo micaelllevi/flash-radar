@@ -1,6 +1,564 @@
 {
  "posts": [
   {
+   "id": "6b35375d29697d4d675bda4b",
+   "tipo": "video",
+   "titulo": "'Há mais exigências e menos negociação entre EUA e Cuba', diz Ronilso",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435950.jpg"
+   ],
+   "videoId": "17435950",
+   "duracao": "2:44",
+   "url": "https://www.uol.com.br/flash?c=6b35375d29697d4d675bda4b",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21146978",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b3533a53d1a976c72ae9be2",
+   "tipo": "carousel",
+   "titulo": "Juíza dá 48 horas a governo Lula para explicar controle de show de Roger Waters",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2026/12/30/juiza-da-48-horas-a-governo-lula-para-explicar-controle-de-show-de-roger-waters-1798648723792_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0a/2026/12/30/juiza-da-48-horas-a-governo-lula-para-explicar-controle-de-show-de-roger-waters-1798648723988_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e0/2026/12/30/juiza-da-48-horas-a-governo-lula-para-explicar-controle-de-show-de-roger-waters-1798648723998_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0b/2026/12/30/juiza-da-48-horas-a-governo-lula-para-explicar-controle-de-show-de-roger-waters-1798648724779_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3533a53d1a976c72ae9be2",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/juiza-da-48-horas-a-lula-para-explicar-controle-de-show-de-waters.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21146962",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b35323db1decb8140f95c92",
+   "tipo": "carousel",
+   "titulo": "Além de Diógenes: saiba quem são as outras vítimas da tragédia em Búzios",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/03/2026/12/30/alem-de-diogenes-saiba-quem-sao-as-outras-vitimas-da-tragedia-em-buzios-1798648312791_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6c/2026/12/30/alem-de-diogenes-saiba-quem-sao-as-outras-vitimas-da-tragedia-em-buzios-1798648312858_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/08/2026/12/30/alem-de-diogenes-saiba-quem-sao-as-outras-vitimas-da-tragedia-em-buzios-1798648312882_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/30/alem-de-diogenes-saiba-quem-sao-as-outras-vitimas-da-tragedia-em-buzios-1798648313980_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/09/2026/12/30/alem-de-diogenes-saiba-quem-sao-as-outras-vitimas-da-tragedia-em-buzios-1798648314196_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b35323db1decb8140f95c92",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/30/alem-de-diogenes-saiba-quem-sao-as-outras-vitimas-da-tragedia-em-buzios.ghtm",
+   "perfis": [
+    "Esporte",
+    "Futebol",
+    "Notícias",
+    "Santos"
+   ],
+   "comentariosId": "21146959",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b352ff63d1a974f79ae9bc8",
+   "tipo": "video",
+   "titulo": "Há contatos, mas não negociação entre EUA e Cuba neste momento | Janaína Figueiredo",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435938.jpg"
+   ],
+   "videoId": "17435938",
+   "duracao": "2:47",
+   "url": "https://www.uol.com.br/flash?c=6b352ff63d1a974f79ae9bc8",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Mundo"
+   ],
+   "comentariosId": "21146939",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b352f203d1a972dd1ae9bb9",
+   "tipo": "video",
+   "titulo": "Diógenes e babá pularam no mar para tentar salvar o bebê, afirma empresário do atleta",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435941.jpg"
+   ],
+   "videoId": "17435941",
+   "duracao": "2:09",
+   "url": "https://www.uol.com.br/flash?c=6b352f203d1a972dd1ae9bb9",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Santos",
+    "Esporte",
+    "Notícias"
+   ],
+   "comentariosId": "21146938",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b352ee53d1a97a726ae9bb4",
+   "tipo": "video",
+   "titulo": "'Diógenes mostrou talento e soube esperar as oportunidades no Santos', avalia Bruno Lima",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435939.jpg"
+   ],
+   "videoId": "17435939",
+   "duracao": "2:01",
+   "url": "https://www.uol.com.br/flash?c=6b352ee53d1a97a726ae9bb4",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Santos",
+    "Notícias"
+   ],
+   "comentariosId": "21146934",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b352b6d29697d27a05bd9e0",
+   "tipo": "carousel",
+   "titulo": "Amigos e companheiros de Santos lamentam morte do goleiro Diógenes",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/73/2026/12/30/diogenes-amigos-01-1798647023637_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/30/diogenes-amigos-02-1798646646043_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/30/diogenes-amigos-14-1798647141916_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/72/2026/12/30/diogenes-amigos-06-1798646716449_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/75/2026/12/30/diogenes-amigos-12-1798647141953_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/30/diogenes-amigos-07-1798646716484_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/30/diogenes-amigos-13-1798647141889_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/69/2026/12/30/diogenes-amigos-05-1798646652399_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d4/2026/12/30/diogenes-amigos-15-1798647142746_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/30/diogenes-amigos-16-1798647142957_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b352b6d29697d27a05bd9e0",
+   "materia": null,
+   "perfis": [
+    "Santos",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21146922",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b35249be52ae1f2fda655b6",
+   "tipo": "video",
+   "titulo": "Diógenes estava no melhor momento da carreira no Santos, avalia PVC",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435920.jpg"
+   ],
+   "videoId": "17435920",
+   "duracao": "1:05",
+   "url": "https://www.uol.com.br/flash?c=6b35249be52ae1f2fda655b6",
+   "materia": null,
+   "perfis": [
+    "PVC",
+    "Futebol",
+    "Santos",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b352464556c6d50e371cc82",
+   "tipo": "video",
+   "titulo": "Diógenes era a base da família; esposa e irmão estão em estado de choque, conta empresário",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435922.jpg"
+   ],
+   "videoId": "17435922",
+   "duracao": "1:15",
+   "url": "https://www.uol.com.br/flash?c=6b352464556c6d50e371cc82",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Futebol",
+    "Santos"
+   ],
+   "comentariosId": "21146849",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b35498529697db98c5bdaa4",
+   "tipo": "video",
+   "titulo": "Passageiros caminham pelos trilhos da Linha 7-Rubi sob calor de 36°C em SP",
+   "publicado": "2026-12-30T18:12:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435965.jpg"
+   ],
+   "videoId": "17435965",
+   "duracao": "0:49",
+   "url": "https://www.uol.com.br/flash?c=6b35498529697db98c5bdaa4",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b3548073d1a9707cdae9c29",
+   "tipo": "video",
+   "titulo": "Privilégios do poder são aviltantes para a segurança da democracia, diz Ronilso",
+   "publicado": "2026-12-30T18:05:59.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435964.jpg"
+   ],
+   "videoId": "17435964",
+   "duracao": "2:01",
+   "url": "https://www.uol.com.br/flash?c=6b3548073d1a9707cdae9c29",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21147069",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b3544d1556c6d03b171cd74",
+   "tipo": "video",
+   "titulo": "Perdemos um goleiro muito técnico; Diógenes tinha a carreira inteira pela frente | Milly Lacombe",
+   "publicado": "2026-12-30T17:52:17.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435961.jpg"
+   ],
+   "videoId": "17435961",
+   "duracao": "2:26",
+   "url": "https://www.uol.com.br/flash?c=6b3544d1556c6d03b171cd74",
+   "materia": null,
+   "perfis": [
+    "Milly Lacombe",
+    "Santos",
+    "Futebol",
+    "Esporte",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b3542fcb1decbf11af95cf8",
+   "tipo": "carousel",
+   "titulo": "Passeios de barco são cancelados em Búzios e Arraial do Cabo após acidente",
+   "publicado": "2026-12-30T17:44:28.000Z",
+   "legenda": "Passeios de barco foram cancelados em Búzios e Arraial do Cabo depois de um acidente. Empresas suspenderam as saídas previstas após a morte do goleiro Diógenes Vinicius, do Santos, e de três familiares.\nOs clientes foram orientados a remarcar os passeios ou pedir reembolso. Durante as buscas, o Corpo de Bombeiros pediu que turistas evitassem passeios de barco pra não atrapalhar o resgate.\nSegundo as informações divulgadas, o resgate foi dificultado por ventos e correnteza. A Marinha também emitiu aviso de mau tempo pra área oceânica ao largo do litoral do Rio.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/76/2026/12/30/passeios-de-barco-sao-cancelados-em-buzios-e-arraial-do-cabo-apos-acidente-1798652645093_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0e/2026/12/30/passeios-de-barco-sao-cancelados-em-buzios-e-arraial-do-cabo-apos-acidente-1798652645146_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e5/2026/12/30/passeios-de-barco-sao-cancelados-em-buzios-e-arraial-do-cabo-apos-acidente-1798652645228_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3542fcb1decbf11af95cf8",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/passeios-de-barco-cancelados-buzios.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Esporte",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b353ee5556c6d93f071cd59",
+   "tipo": "carousel",
+   "titulo": "Luana Piovani critica Virginia por ostentação no Réveillon: \"Demônio\"",
+   "publicado": "2026-12-30T17:27:02.000Z",
+   "legenda": "Luana Piovani criticou Virginia por ostentação no Réveillon e chamou a influenciadora de \"demônio\" em publicações nas redes sociais.\nPiovani compartilhou um vídeo que critica os gastos de Virginia com uma mansão de luxo em Japaratinga, no litoral de Alagoas, onde ela passa o Réveillon Mil Sorrisos com amigos e familiares.\nNos stories, Piovani escreveu: \"O demônio em forma de rabo segue espalhando merda e seu perfume de enxofre onde passa. Cramunhão purinho. Aquilo não é mulher, é uma aberração, feita na anestesia e com a consciência de um girino\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/74/2026/12/30/luana-piovani-critica-virginia-por-ostentacao-no-reveillon-1798651500338_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/30/luana-piovani-critica-virginia-por-ostentacao-no-reveillon-1798651500266_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/89/2026/12/30/luana-piovani-critica-virginia-por-ostentacao-no-reveillon-1798651500390_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/06/2026/12/30/luana-piovani-critica-virginia-por-ostentacao-no-reveillon-1798651501350_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/8a/2026/12/30/luana-piovani-critica-virginia-por-ostentacao-no-reveillon-1798651501465_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b353ee5556c6d93f071cd59",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/30/luana-piovani-volta-a-atacar-virginia-e-critica-ostentacao-no-reveillon.ghtm",
+   "perfis": [
+    "Splash",
+    "Famosos"
+   ],
+   "comentariosId": "21147010",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b3537d5b1decbd961f95cb2",
+   "tipo": "video",
+   "titulo": "Trump envia representante especial e novo embaixador dos EUA no Brasil para a posse de Lula",
+   "publicado": "2026-12-30T16:56:54.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435949.jpg"
+   ],
+   "videoId": "17435949",
+   "duracao": "2:34",
+   "url": "https://www.uol.com.br/flash?c=6b3537d5b1decbd961f95cb2",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21146977",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b3523d5b1decb0e43f95be8",
+   "tipo": "video",
+   "titulo": "Vídeo mostra lancha inclinando antes de tragédia com Diógenes em Búzios",
+   "publicado": "2026-12-30T15:31:33.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435919.jpg"
+   ],
+   "videoId": "17435919",
+   "duracao": "1:06",
+   "url": "https://www.uol.com.br/flash?c=6b3523d5b1decb0e43f95be8",
+   "materia": null,
+   "perfis": [
+    "Esporte",
+    "Notícias",
+    "Futebol"
+   ],
+   "comentariosId": "21146850",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b351ee7556c6d759e71cc62",
+   "tipo": "carousel",
+   "titulo": "Piloto de lancha pode responder por mortes de goleiro do Santos e família",
+   "publicado": "2026-12-30T15:10:31.000Z",
+   "legenda": "O piloto de uma lancha pode responder na Justiça pelas mortes do goleiro do Santos Diógenes Vinicius da Silva, de 25 anos, e de familiares, em um acidente marítimo.\nSegundo a Polícia Civil, o marinheiro que conduzia a embarcação foi preso em flagrante. O acidente matou também a mãe do atleta, o filho de 11 meses e a babá; outras 21 pessoas ficaram feridas.\nTestemunhas relataram omissão de socorro, e peritos apuram possível superlotação e falta de coletes. A defesa, feita pelo advogado Syllas Cabral, contesta e diz que uma ondulação súbita provocou o tombamento parcial.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c7/2026/12/30/capa-1798643415162_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c6/2026/12/30/2-1798643414990_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/66/2026/12/30/3-1798643415021_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/64/2026/12/30/4-1798643415425_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/65/2026/12/30/5-1798643415674_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b351ee7556c6d759e71cc62",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/piloto-de-lancha-pode-responder-por-homicidio-apos-acidente-em-buzios.ghtm",
+   "perfis": [
+    "Crimes",
+    "Notícias",
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b351e1229697d139e5bd974",
+   "tipo": "carousel",
+   "titulo": "De herói da Copinha ao auge da carreira nos últimos meses: a trajetória de Diógenes",
+   "publicado": "2026-12-30T15:06:58.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/fa/2026/12/30/morte-1798643256927_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/30/neymar-1798643257480_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b351e1229697d139e5bd974",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/30/jogadores-santos-diogenes.ghtm",
+   "perfis": [
+    "Santos",
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21146807",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b351d9cb1decb98b2f95bbf",
+   "tipo": "carousel",
+   "titulo": "Marinha abre inquérito para apurar mortes de Diógenes e familiares em Búzios",
+   "publicado": "2026-12-30T15:05:00.000Z",
+   "legenda": "A Marinha abriu um inquérito pra apurar as mortes do goleiro Diógenes e de familiares em Búzios, no Rio de Janeiro.\nSegundo as informações divulgadas, a investigação vai analisar as causas do acidente que matou Diógenes, a mãe dele, o filho de 11 meses e a babá, além de apurar as circunstâncias e possíveis responsabilidades administrativas.\nO corpo do goleiro foi encontrado nesta quarta-feira (30), a cerca de 12 m de profundidade. A pedido da família, os corpos vão ser trasladados pra Santos (SP) e São Paulo (SP).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/5c/2026/12/30/marinha-abre-inquerito-para-apurar-mortes-de-diogenes-e-familiares-em-buzios-1798642905194_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/65/2026/12/30/marinha-abre-inquerito-para-apurar-mortes-de-diogenes-e-familiares-em-buzios-1798642905602_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c5/2026/12/30/marinha-abre-inquerito-para-apurar-mortes-de-diogenes-e-familiares-em-buzios-1798642905626_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b351d9cb1decb98b2f95bbf",
+   "materia": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/30/marinha-abre-inquerito-para-apurar-causas-da-morte-de-diogenes-e-familiares.ghtm",
+   "perfis": [
+    "Esporte",
+    "Futebol",
+    "Notícias",
+    "Santos"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b35144b556c6d653a71cc43",
+   "tipo": "carousel",
+   "titulo": "EUA emitem alerta de segurança para turistas no Réveillon de Copacabana",
+   "publicado": "2026-12-30T14:25:15.000Z",
+   "legenda": "O governo dos EUA emitiu um alerta de segurança pra turistas no Réveillon de Copacabana, no Rio de Janeiro, com orientações formais pra cidadãos americanos durante a festa.\nNo aviso, a embaixada e os consulados dos EUA no Brasil pedem vigilância constante e lembram que “multidões em eventos públicos de qualquer natureza são imprevisíveis”.\nEntre as recomendações estão evitar ostentar itens caros, conhecer rotas de fuga e combinar pontos de encontro. A Prefeitura do Rio estima 2,5 milhões em Copacabana e mais de 5 milhões na cidade.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c4/2026/12/30/capa-1798640698920_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/30/2-1798640698955_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/f5/2026/12/30/3-1798640698765_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/60/2026/12/30/4-1798640699389_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b35144b556c6d653a71cc43",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/eua-ano-novo-rio.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21146738",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b35139c556c6d433271cc40",
+   "tipo": "video",
+   "titulo": "Diógenes, goleiro do Santos, morre aos 25 anos após acidente de lancha em Búzios",
+   "publicado": "2026-12-30T14:22:20.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435907.jpg"
+   ],
+   "videoId": "17435907",
+   "duracao": "2:23",
+   "url": "https://www.uol.com.br/flash?c=6b35139c556c6d433271cc40",
+   "materia": null,
+   "perfis": [
+    "Santos",
+    "Notícias",
+    "Esporte",
+    "Futebol"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "df421688671ad1c33814d1ba1270872b20261230",
+   "tipo": "carousel",
+   "titulo": "Roupas para treinar: seleção tem ofertas de Fila, Hering, Insider e mais",
+   "publicado": "2026-12-30T14:14:38.000Z",
+   "legenda": "Roupas pra treinar com desconto: uma seleção reúne peças de Fila, Hering e Insider, com camisetas, tops, shorts e mais.\nEntre as ofertas, a Camiseta Olympikus Essential (várias cores) sai de R$ 89,99 por R$ 53,39 com cupom 15TREINO. Já o Top Esportivo Hering Hero Lycra® tem 50% OFF: de R$ 159,99 por R$ 79,99.\nTambém aparecem o Shorts Fila Train Elastic VI (de R$ 129,99 por R$ 87,39 com cupom 15TREINO) e a Legging New Balance Harmony High Rise (de R$ 189,99 por R$ 97,74 com cupom 15TREINO). Ao comprar pelo nosso link, ganhamos uma comissão.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/37/2026/12/30/capa---ofertas-do-dia---30-12-2026-1798639745619_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/4e/2026/12/30/ofertas---camiseta-olympikus-essential-feminina---30-12-2026-1798639750448_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/13/2026/12/30/ofertas---top-esportivo-hero-com-fio-lycra---30-12-2026-1798639753181_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/c7/2026/12/30/ofertas---shorts-fila-train-elastic-vi-feminino---30-12-2026-1798639755272_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/1d/2026/12/30/ofertas---calca-legging-new-balance-harmony-high-rise-feminina---30-12-2026-1798639757828_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/24/2026/12/30/ofertas---camisa-polo-fila-f-box-tennis-basic-ii-feminina---30-12-2026-1798639760445_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/a9/2026/12/30/ofertas---calca-legging-esportiva-com-refletivo---30-12-2026-1798639763204_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/8b/2026/12/30/ofertas---short-fitness-insculpt-feminino---30-12-2026-1798639765533_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/81/2026/12/30/ofertas---kit-3-regatas-feminina-intech---30-12-2026-1798639770741_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=df421688671ad1c33814d1ba1270872b20261230",
+   "materia": "https://click.linksynergy.com/deeplink?id=tA8nIhH5HFg&mid=50056&murl=https%3A%2F%2Fwww.insiderstore.com.br%2Fproducts%2Fkit-3-regatas-feminina-intech%3Fvariant%3D47121707991189&u1=uolflash",
+   "perfis": [
+    "Guia de Compras",
+    "Fitness",
+    "Bem-estar",
+    "Universa"
+   ],
+   "comentariosId": "21146711",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b3505b9556c6df0d571cc08",
+   "tipo": "carousel",
+   "titulo": "Aos 19 anos, suspeito de liderar PCC em MS entra na lista da Interpol",
+   "publicado": "2026-12-30T13:23:06.000Z",
+   "legenda": "Um jovem de 19 anos, suspeito de integrar o núcleo de comando do PCC em Dourados (MS), entrou na lista de procurados da Interpol, segundo a polícia.\nKaio Lohan da Silva Anjos dos Santos é conhecido como LK. A polícia diz que ele fugiu pra Europa e tem um mandado de prisão preventiva em aberto.\nLK é o único investigado que segue foragido numa operação que apura homicídios e disputas entre facções na região. Com a Difusão Vermelha, polícias de outros países podem atuar na busca e prisão.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/be/2026/12/30/aos-19-anos-suspeito-de-liderar-pcc-em-ms-entra-na-lista-da-interpol-1798636969688_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/60/2026/12/30/aos-19-anos-suspeito-de-liderar-pcc-em-ms-entra-na-lista-da-interpol-1798636970183_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e9/2026/12/30/aos-19-anos-suspeito-de-liderar-pcc-em-ms-entra-na-lista-da-interpol-1798637061249_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3505b9556c6df0d571cc08",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/suspeito-de-liderar-pcc-em-dourados-entra-na-lista-de-procurados-da-interpol.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21146634",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b35039b29697d572f5bd900",
+   "tipo": "carousel",
+   "titulo": "The Collision: livro expõe dilema da satisfação instantânea que IA oferece",
+   "publicado": "2026-12-30T13:14:03.000Z",
+   "legenda": "'The Collision', de Eric C. So, discute o dilema da satisfação instantânea que a IA oferece - e o que isso pode fazer com a nossa própria inteligência.\nO autor compara a IA a uma “motocicleta”: leva mais longe, mas sem pedalar. No livro, ele questiona a ideia de que poupar todo esforço é sempre vantagem e diz que a conta chega aos poucos.\nEntre os pontos, cita um estudo com 730 mil recrutas noruegueses e testes do MIT ainda preliminares, que indicam como a ordem e o atrito (até esperar 30 segundos) podem manter o cérebro mais engajado.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/5f/2026/12/30/the-collision-livros-mudam-vidas-1798636644526_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/e8/2026/12/30/the-collision-livros-mudam-vidas-1798636644871_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/5c/2026/12/30/the-collision-livros-mudam-vidas-1798636645052_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/5b/2026/12/30/the-collision-livros-mudam-vidas-1798636643382_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/30/the-collision-livros-mudam-vidas-1798636643351_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/f0/2026/12/30/the-collision-livros-mudam-vidas-1798636643340_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/5e/2026/12/30/the-collision-livros-mudam-vidas-1798636643825_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/30/the-collision-livros-mudam-vidas-1798636643908_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/53/2026/12/30/the-collision-livros-mudam-vidas-1798636643972_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/5e/2026/12/30/the-collision-livros-mudam-vidas-1798636644270_v2_1080x1350.jpeg",
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/30/the-collision-livros-mudam-vidas-1798636644426_v2_1080x1350.jpeg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b35039b29697d572f5bd900",
+   "materia": null,
+   "perfis": [
+    "Murilo Garavello",
+    "Livros Mudam Vidas",
+    "Vida"
+   ],
+   "comentariosId": "21146664",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
    "id": "56cb7195b718f6e763313ad95f123e720261230",
    "tipo": "carousel",
    "titulo": "Jogos de Hoje: Onde Assistir às Principais Partidas do Dia 30/12/2026",
@@ -166,6 +724,26 @@
    ],
    "comentariosId": "21146279",
    "coletado": "2026-12-30T03:27:19.196Z"
+  },
+  {
+   "id": "6b34fbe8b1decb7a31f95b31",
+   "tipo": "video",
+   "titulo": "Trump diz que EUA conversam com Cuba após ataque à ilha",
+   "publicado": "2026-12-30T00:41:12.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435887.jpg"
+   ],
+   "videoId": "17435887",
+   "duracao": "0:27",
+   "url": "https://www.uol.com.br/flash?c=6b34fbe8b1decb7a31f95b31",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21146639",
+   "coletado": "2026-12-30T18:29:00.743Z"
   },
   {
    "id": "a1dbe43f7f1656bcbaafdd026d7fd2b20261229",
@@ -777,6 +1355,25 @@
    "coletado": "2026-12-29T23:01:04.149Z"
   },
   {
+   "id": "6b33f51f811c7e10d53561f6",
+   "tipo": "video",
+   "titulo": "Toca Revela: Tilsa Llerena transforma em música diferentes identidades sul-americanas",
+   "publicado": "2026-12-29T17:59:59.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435781.jpg"
+   ],
+   "videoId": "17435781",
+   "duracao": "1:20",
+   "url": "https://www.uol.com.br/flash?c=6b33f51f811c7e10d53561f6",
+   "materia": null,
+   "perfis": [
+    "Toca"
+   ],
+   "comentariosId": "21146387",
+   "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
    "id": "6b33f1ddb1decb74cff95940",
    "tipo": "video",
    "titulo": "Fernando Morais explica sociedade em empresa para romper bloqueio a Cuba",
@@ -1116,6 +1713,25 @@
    ],
    "comentariosId": "21145648",
    "coletado": "2026-12-29T17:53:27.011Z"
+  },
+  {
+   "id": "6b33d47229697daac45bd5ef",
+   "tipo": "video",
+   "titulo": "Tecnologia na escola não garante inovação: o desafio da educação para 2027",
+   "publicado": "2026-12-29T15:40:34.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435748.jpg"
+   ],
+   "videoId": "17435748",
+   "duracao": "1:51",
+   "url": "https://www.uol.com.br/flash?c=6b33d47229697daac45bd5ef",
+   "materia": null,
+   "perfis": [
+    "Tilt"
+   ],
+   "comentariosId": "21146379",
+   "coletado": "2026-12-30T18:29:00.743Z"
   },
   {
    "id": "6b33d327b1decbcbfdf958a6",
