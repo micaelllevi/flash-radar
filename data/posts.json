@@ -1,11 +1,156 @@
 {
  "posts": [
   {
+   "id": "6b3464d229697d8dd05bd86c",
+   "tipo": "carousel",
+   "titulo": "Lula critica omissão do Conselho de Segurança da ONU em ligação para o presidente de Cuba",
+   "publicado": "2026-12-30T01:56:34.000Z",
+   "legenda": "Lula criticou a omissão do Conselho de Segurança da ONU em uma ligação com o presidente de Cuba, Miguel Díaz-Canel, e condenou o uso de poder econômico e bélico contra a soberania dos países.\nSegundo comunicado do governo brasileiro, o telefonema aconteceu nesta terça (29) e Díaz-Canel agradeceu a liderança e o apoio do Brasil.\nEm reunião extraordinária do Conselho de Segurança, o representante do Brasil, Sérgio Danese, condenou o ataque dos EUA e chamou de \"ficção\" a justificativa do governo Donald Trump. Mike Waltz disse que a ação buscou proteger o território dos EUA.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/12/30/lula-critica-omissao-do-conselho-de-seguranca-da-onu-em-ligacao-para-o-presidente-de-cuba-1798595778324_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/30/lula-critica-omissao-do-conselho-de-seguranca-da-onu-em-ligacao-para-o-presidente-de-cuba-1798595777795_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/30/lula-critica-omissao-do-conselho-de-seguranca-da-onu-em-ligacao-para-o-presidente-de-cuba-1798595778132_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3464d229697d8dd05bd86c",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/lula-liga-para-diaz-canel-apos-reuniao-do-conselho-de-seguranca-da-onu.ghtm",
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21146318",
+   "coletado": "2026-12-30T03:27:19.196Z"
+  },
+  {
+   "id": "6b34630e29697d7ec85bd85f",
+   "tipo": "carousel",
+   "titulo": "Neymar manda mensagem de apoio a Diógenes, goleiro do Santos desaparecido após acidente em Búzios",
+   "publicado": "2026-12-30T01:49:03.000Z",
+   "legenda": "Neymar Jr. mandou uma mensagem de apoio a Diógenes, goleiro do Santos, que está desaparecido depois de um acidente em Búzios.\nEm uma frase atribuída ao jogador, ele escreveu: \"Bora, negão... Aparece, meu parceiro. Tu é forte, c...!!!\".\nEm outra publicação, Neymar Jr. também postou: \"1% de chance, 99% de Fé\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2026/12/30/neymar-manda-mensagem-de-apoio-a-diogenes-goleiro-do-santos-desaparecido-apos-acidente-em-buzios-1798595325271_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/30/neymar-manda-mensagem-de-apoio-a-diogenes-goleiro-do-santos-desaparecido-apos-acidente-em-buzios-1798595324779_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b34630e29697d7ec85bd85f",
+   "materia": null,
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-30T03:27:19.196Z"
+  },
+  {
+   "id": "6b346234811c7e679d356211",
+   "tipo": "video",
+   "titulo": "Trump diz que Cuba tem armas ?que podem ter vindo do Irã? e que país será 'livre' após ataque",
+   "publicado": "2026-12-30T01:45:24.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435865.jpg"
+   ],
+   "videoId": "17435865",
+   "duracao": "1:32",
+   "url": "https://www.uol.com.br/flash?c=6b346234811c7e679d356211",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21146319",
+   "coletado": "2026-12-30T03:27:19.196Z"
+  },
+  {
+   "id": "6b345e8529697d21575bd850",
+   "tipo": "video",
+   "titulo": "Testemunhas que estavam com Diógenes acusam condutor da lancha de deixar vítimas sem socorro",
+   "publicado": "2026-12-30T01:29:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435860.jpg"
+   ],
+   "videoId": "17435860",
+   "duracao": "0:54",
+   "url": "https://www.uol.com.br/flash?c=6b345e8529697d21575bd850",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Santos",
+    "Esporte"
+   ],
+   "comentariosId": "21146306",
+   "coletado": "2026-12-30T03:27:19.196Z"
+  },
+  {
+   "id": "6b3453ca3d1a97475fae9a50",
+   "tipo": "carousel",
+   "titulo": "Governo Lula endurece com a União Europeia e inicia processo de reciprocidade",
+   "publicado": "2026-12-30T00:43:54.000Z",
+   "legenda": "O governo Lula decidiu iniciar uma investigação pra aplicar a Lei de Reciprocidade contra a União Europeia, em reação a barreiras sanitárias que atingem exportações brasileiras.\nA medida mira produtos como frango, mel, pescados e carne bovina. O processo pode levar de dois a três meses e busca sinalizar que as restrições podem ter custo pra UE.\nNa apuração, o governo vai mapear danos às exportações, checar se eles se enquadram na lei e avaliar opções de reciprocidade. As barreiras seguiram mesmo após auditoria da UE.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/51/2026/12/30/governo-lula-endurece-com-a-uniao-europeia-e-inicia-processo-de-reciprocidade-1798591420043_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/57/2026/12/30/governo-lula-endurece-com-a-uniao-europeia-e-inicia-processo-de-reciprocidade-1798591420173_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/30/governo-lula-endurece-com-a-uniao-europeia-e-inicia-processo-de-reciprocidade-1798591419530_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3453ca3d1a97475fae9a50",
+   "materia": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/29/governo-lula-endurece-com-a-ue-e-decide-iniciar-processo-de-reciprocidade.htm",
+   "perfis": [
+    "Política",
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21146279",
+   "coletado": "2026-12-30T03:27:19.196Z"
+  },
+  {
+   "id": "a1dbe43f7f1656bcbaafdd026d7fd2b20261229",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7198 - 29/12/2026",
+   "publicado": "2026-12-30T00:36:56.000Z",
+   "legenda": "A Quina acumulou no concurso 7198 (29/12). O próximo prêmio está estimado em R$ 9.800.000,00, com sorteio marcado pra 30/12/2026.\nOs números sorteados foram: 14, 21, 24, 66 e 74. Não houve ganhador na faixa de cinco acertos.\nNa premiação, 47 apostas fizeram quatro acertos e levaram R$ 10.218,88. A arrecadação total do concurso foi de R$ 10.974.492,00.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/02/2026/12/29/acumulou---sorteio-7198---29-12-2026-1798590979147_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/79/2026/12/29/numeros-sorteados---sorteio-7198---29-12-2026-1798590982488_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/8c/2026/12/29/faixa-de-ganhadores---sorteio-7198---29-12-2026-1798590986175_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=a1dbe43f7f1656bcbaafdd026d7fd2b20261229",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21146278",
+   "coletado": "2026-12-30T03:27:19.196Z"
+  },
+  {
+   "id": "bfb751c0507094e0e04ab3f4b0e0baf520261229",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3866 - 29/12/2026",
+   "publicado": "2026-12-30T00:35:59.000Z",
+   "legenda": "Lotofácil: o concurso 3866 (29/12) teve dois ganhadores na faixa principal, com prêmio de R$ 736.807,95.\nOs números sorteados foram: 01, 02, 05, 07, 09, 12, 13, 14, 15, 16, 20, 22, 23, 24 e 25.\nNas demais faixas, foram 259 ganhadores com 14 acertos (R$ 1.704,26), 8.589 com 13 (R$ 35,00), 107.443 com 12 (R$ 14,00) e 578.046 com 11 (R$ 7,00). A arrecadação total foi de R$ 22.184.662,50.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/06/2026/12/29/saiu-vencedor---sorteio-3866---29-12-2026-1798590918479_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/01/2026/12/29/numeros-sorteados---sorteio-3866---29-12-2026-1798590922900_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/7c/2026/12/29/faixa-de-ganhadores---sorteio-3866---29-12-2026-1798590926910_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=bfb751c0507094e0e04ab3f4b0e0baf520261229",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21146277",
+   "coletado": "2026-12-30T03:27:19.196Z"
+  },
+  {
    "id": "6b343832b1decb208af95a7e",
    "tipo": "carousel",
    "titulo": "São Paulo registra 37,2°C e iguala recorde de calor para dezembro",
    "publicado": "2026-12-29T22:46:10.000Z",
-   "legenda": "São Paulo chegou a 37,2°C e igualou o recorde de calor pra dezembro. A máxima foi registrada no Mirante de Santana às 16h, em um dia de temperaturas extremas na cidade.\nA marca só tinha aparecido outra vez em 28 de dezembro de 2025. Segundo o Inmet, o recorde no Mirante de Santana é de 37,8°C, registrado em 17 de outubro de 2014.\nOs 37,2°C entram entre as dez maiores temperaturas medidas em São Paulo desde 1943. A Climatempo estima que a onda de calor iniciada em 23 de dezembro siga pelo menos até 7 de janeiro.",
+   "legenda": "São Paulo registrou 37,2°C e igualou o recorde de calor pra dezembro, com a máxima medida no Mirante de Santana.\nA temperatura foi registrada às 16h e, segundo o Inmet, o recorde no local é de 37,8°C, marcado em 17 de outubro de 2014.\nA marca de 37,2°C entra entre as 10 mais altas já medidas na cidade desde 1943. A Climatempo estima que a onda de calor iniciada em 23 de dezembro vai até pelo menos 7 de janeiro de 2027.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/29/sao-paulo-registra-37-2c-e-iguala-recorde-de-calor-para-dezembro-1798584381360_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/29/sao-paulo-registra-37-2c-e-iguala-recorde-de-calor-para-dezembro-1798584381411_v2_1080x1350.png",
@@ -124,7 +269,7 @@
     "Política",
     "Notícias"
    ],
-   "comentariosId": null,
+   "comentariosId": "21146311",
    "coletado": "2026-12-29T23:01:04.149Z"
   },
   {
@@ -154,7 +299,7 @@
    "tipo": "carousel",
    "titulo": "Cão no Vaticano, gato no Reino Unido:  veja os pets de lideranças mundiais",
    "publicado": "2026-12-29T21:27:35.000Z",
-   "legenda": "Do Vaticano ao Reino Unido, pets também fazem parte da rotina de lideranças mundiais - e alguns viram até personagens conhecidos do público.\nNo Vaticano, o papa Leão 14 foi presenteado com Max, um chow chow que vive no Palácio Apostólico, que não recebia animais desde a proibição feita pelo papa Paulo 6.\nNo Brasil, Lula vive com três vira-latas no Palácio da Alvorada: Paris, Resistência e Esperança. Já no Reino Unido, o gato Larry mora em Downing Street desde 2011.",
+   "legenda": "Os pets também fazem parte da rotina de lideranças pelo mundo - do Vaticano ao Reino Unido, passando por histórias curiosas que atravessam governos e décadas.\nNo Vaticano, o papa Leão 14 foi presenteado com Max, um chow chow que vive no Palácio Apostólico, que não recebia pets desde a proibição feita pelo papa Paulo 6.\nNo Brasil, Lula vive com três vira-latas no Palácio da Alvorada: Paris, Resistência e Esperança. Nos EUA, Trump não tem animal de estimação, segundo a The Economist, e Milei tem 4 cães clonados a partir de Conan.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/29/cao-no-vaticano-gato-no-reino-unido-veja-os-pets-de-liderancas-mundiais-1798579644111_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/43/2026/12/29/cao-no-vaticano-gato-no-reino-unido-veja-os-pets-de-liderancas-mundiais-1798579644159_v2_1080x1350.png",
