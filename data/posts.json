@@ -1,11 +1,135 @@
 {
  "posts": [
   {
+   "id": "6b35b081b1decbf97bf95e95",
+   "tipo": "video",
+   "titulo": "Lula diz que vai cobrar governo do RJ por falta de energia: ?Até agora não apareceu a razão?",
+   "publicado": "2026-12-31T01:31:45.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436021.jpg"
+   ],
+   "videoId": "17436021",
+   "duracao": "1:37",
+   "url": "https://www.uol.com.br/flash?c=6b35b081b1decbf97bf95e95",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21147618",
+   "coletado": "2026-12-31T05:50:59.214Z"
+  },
+  {
+   "id": "6b35ad91556c6dae2171cf5d",
+   "tipo": "carousel",
+   "titulo": "Botafogo anuncia saída de quinteto; veja nomes",
+   "publicado": "2026-12-31T01:19:13.000Z",
+   "legenda": "O Botafogo anunciou a saída de cinco jogadores do elenco e divulgou os nomes nesta terça-feira.\nNas publicações de despedida, o clube desejou “boa sorte” a Júnior Santos, Tiquinho Soares, Edenílson, Marçal e Allan.\nO quinteto deixa o Botafogo em meio ao mercado da bola, e o clube passa a ter mudanças no grupo pra sequência da temporada.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/35/2026/12/31/card-1-1798680070519_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/36/2026/12/31/card-2-1798680093070_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/14/2026/12/31/card-3-1798680111564_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/31/card-4-1798680131603_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/31/card-5-1798680153196_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c2/2026/12/31/card-6-1798680168786_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b35ad91556c6dae2171cf5d",
+   "materia": null,
+   "perfis": [
+    "Futebol",
+    "Esporte"
+   ],
+   "comentariosId": "21147611",
+   "coletado": "2026-12-31T05:50:59.214Z"
+  },
+  {
+   "id": "6b35ab30b1decb3510f95e7c",
+   "tipo": "video",
+   "titulo": "Lula diz que Marina Silva está 'cansada' de ser ministra: 'Ela apanha muito'",
+   "publicado": "2026-12-31T01:09:04.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436020.jpg"
+   ],
+   "videoId": "17436020",
+   "duracao": "0:58",
+   "url": "https://www.uol.com.br/flash?c=6b35ab30b1decb3510f95e7c",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21147589",
+   "coletado": "2026-12-31T05:50:59.214Z"
+  },
+  {
+   "id": "c9a625c4958f3ff243b240c51c288e1a20261230",
+   "tipo": "carousel",
+   "titulo": "Resultado Quina: Sorteio 7199 - 30/12/2026",
+   "publicado": "2026-12-31T01:06:56.000Z",
+   "legenda": "A Quina acumulou no concurso 7199, sorteado em 30/12. O próximo prêmio estimado é de R$ 11.100.000,00, com sorteio marcado pra 04/01/2027.\nAs dezenas sorteadas foram: 10, 41, 58, 67 e 68.\nNão houve ganhadores na faixa de cinco acertos. Na quadra, 45 apostas levaram R$ 11.470,58; no terno, 3.521 ganharam R$ 139,61; e 89.327 fizeram dois acertos (R$ 5,50).",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/21/2026/12/30/acumulou---sorteio-7199---30-12-2026-1798679180587_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/71/2026/12/30/numeros-sorteados---sorteio-7199---30-12-2026-1798679183916_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/fa/2026/12/30/faixa-de-ganhadores---sorteio-7199---30-12-2026-1798679186251_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=c9a625c4958f3ff243b240c51c288e1a20261230",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21147586",
+   "coletado": "2026-12-31T05:50:59.214Z"
+  },
+  {
+   "id": "4e9c21687f5a114a5d2df8c24c4ef1520261230",
+   "tipo": "carousel",
+   "titulo": "Resultado Lotofácil: Sorteio 3867 - 30/12/2026",
+   "publicado": "2026-12-31T01:06:01.000Z",
+   "legenda": "Lotofácil: o concurso 3867 (30/12) teve dois ganhadores na faixa principal, com prêmio de R$ 777.989,96.\nOs números sorteados foram: 01, 02, 03, 07, 08, 09, 11, 12, 13, 15, 18, 21, 22, 24 e 25.\nNa premiação, 14 acertos teve 280 ganhadores (R$ 1.664,56) e 13 acertos teve 9.500 (R$ 35,00). A arrecadação total foi de R$ 23.659.772,50.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/a3/2026/12/30/saiu-vencedor---sorteio-3867---30-12-2026-1798679117660_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/1c/2026/12/30/numeros-sorteados---sorteio-3867---30-12-2026-1798679125108_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/ce/2026/12/30/faixa-de-ganhadores---sorteio-3867---30-12-2026-1798679130713_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=4e9c21687f5a114a5d2df8c24c4ef1520261230",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21147585",
+   "coletado": "2026-12-31T05:50:59.214Z"
+  },
+  {
+   "id": "6b3598dfb1decb0fc9f95e6f",
+   "tipo": "carousel",
+   "titulo": "O que falta para o metrô de SP virar o de Tóquio?",
+   "publicado": "2026-12-30T23:50:55.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/16/2026/10/29/uol-30-anos-endcard-1793294924461_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3598dfb1decb0fc9f95e6f",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/o-que-falta-para-o-metro-de-sp-virar-o-de-toquio.htm",
+   "perfis": [
+    "UOL SP",
+    "Cotidiano"
+   ],
+   "comentariosId": "21147537",
+   "coletado": "2026-12-31T05:50:59.214Z"
+  },
+  {
    "id": "6b3593b8556c6d1bd871cf13",
    "tipo": "carousel",
    "titulo": "Conheça os ministros do Lula 4",
    "publicado": "2026-12-30T23:28:56.000Z",
-   "legenda": "Lula definiu nomes pra compor o time de ministros do Lula 4, com mudanças e permanências em áreas como Planejamento, Esportes e Agricultura.\nEntre os indicados, aparecem Bruno Moretti, Cláudio Cajado e Domingos Neto, além de Fernanda Machiaveli, Isnaldo Bulhões e Jader Filho em outras pastas.\nA lista também inclui João Campos, Joenia Wapichana e Jorge Viana, além de nomes como Rui Costa, Camilo Santana, Alexandre Padilha, Gleisi Hoffmann e Celso Amorim.",
+   "legenda": "Lula define a equipe ministerial do chamado “Lula 4”, com nomes distribuídos por áreas como Planejamento, Esportes, Agricultura, Comunicações e Relações Exteriores.\nEntre os indicados, Bruno Moretti segue no Planejamento; Fernanda Machiaveli permanece no Desenvolvimento Agrário; e Celso Amorim assume Relações Exteriores. Gleisi Hoffmann vai chefiar Desenvolvimento.\nNa lista também aparecem Luiz Trabuco na Fazenda, Geraldo Alckmin em Segurança Pública, Alexandre Padilha mantido na Saúde e Jorge Messias continuando na AGU.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/30/conheca-os-ministros-do-lula-4-1798673326873_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/30/conheca-os-ministros-do-lula-4-1798673322498_v2_1080x1350.png",
@@ -364,7 +488,7 @@
     "Cotidiano",
     "Notícias"
    ],
-   "comentariosId": null,
+   "comentariosId": "21147560",
    "coletado": "2026-12-30T23:56:43.542Z"
   },
   {
