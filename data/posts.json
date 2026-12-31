@@ -1,6 +1,419 @@
 {
  "posts": [
   {
+   "id": "6b366bf33d1a975ea5ae9eca",
+   "tipo": "carousel",
+   "titulo": "Já é 2027 do outro lado do mundo; veja celebrações do Ano-Novo",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734038888_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734038649_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734038781_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734040227_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734762121_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734040342_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/51/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734761997_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b366bf33d1a975ea5ae9eca",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/ja-e-2027-na-oceania-kiribati-e-primeira-nacao-a-receber-o-ano-novo.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21148219",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36b80d3d1a97bbe5ae9f94",
+   "tipo": "video",
+   "titulo": "Gleisi Hoffmann diz que fez cirurgia de emergência para retirar tumor no intestino",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436109.jpg"
+   ],
+   "videoId": "17436109",
+   "duracao": "2:31",
+   "url": "https://www.uol.com.br/flash?c=6b36b80d3d1a97bbe5ae9f94",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Política"
+   ],
+   "comentariosId": "21148418",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36af4eb1decbe116f96061",
+   "tipo": "carousel",
+   "titulo": "Com Centrão e sem Marina: quem entra e quem sai da Esplanada no novo governo Lula",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745674851_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745674893_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745674860_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/33/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745675929_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e1/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745675836_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745676329_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cc/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745677074_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745677167_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745677295_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745678145_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4d/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745678524_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b36af4eb1decbe116f96061",
+   "materia": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/31/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula.htm",
+   "perfis": [
+    "Notícias",
+    "Política"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36849d29697d7f665bddcb",
+   "tipo": "video",
+   "titulo": "As notícias exclusivas que você viu primeiro no UOL em 2026",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436085.jpg"
+   ],
+   "videoId": "17436085",
+   "duracao": "1:37",
+   "url": "https://www.uol.com.br/flash?c=6b36849d29697d7f665bddcb",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Política",
+    "Mundo"
+   ],
+   "comentariosId": "21148380",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36aec23d1a971043ae9f6d",
+   "tipo": "video",
+   "titulo": "?Mulheres muito lindas?: brasileiro vai à Europa para lutar na Guerra da Ucrânia",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436103.jpg"
+   ],
+   "videoId": "17436103",
+   "duracao": "1:14",
+   "url": "https://www.uol.com.br/flash?c=6b36aec23d1a971043ae9f6d",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21148389",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36a7f829697d2bf35bde0c",
+   "tipo": "carousel",
+   "titulo": "Ressaca já bateu? Virginia mostra soro na veia para 'aguentar' festas no Réveillon",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/31/virginia-ressaca-1-1798744039850_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/31/virginia-ressaca-2-1798744039976_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4a/2026/12/31/virginia-ressaca-3-1798744039264_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b36a7f829697d2bf35bde0c",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/31/virginia-mostra-soro-na-veia-para-aguentar-festas-no-reveillon-em-al.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21148363",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b368ef647c0a25190417d6b",
+   "tipo": "carousel",
+   "titulo": "App da Caixa fica fora do ar na reta final das apostas da Mega da Virada",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/31/app-da-caixa-fica-fora-do-ar-na-reta-final-das-apostas-da-mega-da-virada-1798737793069_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/31/app-da-caixa-fica-fora-do-ar-na-reta-final-das-apostas-da-mega-da-virada-1798737777659_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b368ef647c0a25190417d6b",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/31/mega-da-virada-site-e-app-da-caixa-tem-fila-virtual-nesta-quinta-31.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21148247",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36827729697de24e5bddba",
+   "tipo": "carousel",
+   "titulo": "Anvisa libera venda de detergentes e desinfetantes da Ypê feitos em 2025",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-1-1798734570606_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/26/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-2-1798734565811_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-3-1798734550994_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-4-1798734575690_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b36827729697de24e5bddba",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21148350",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36787ab1decb1bdff95fac",
+   "tipo": "video",
+   "titulo": "De BTS a TXT, veja os boy groups que dominaram o k-pop em 2026",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b36787ab1decb1bdff95fac",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21148184",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b3674dd29697d217f5bdd90",
+   "tipo": "video",
+   "titulo": "Quais hits femininos marcaram o k-pop em 2026? Confira",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3674dd29697d217f5bdd90",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21148155",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b353ada3d1a9734afae9bf7",
+   "tipo": "video",
+   "titulo": "\"Queria que os EUA fossem assim\": This Is Lorelei confessa amor pelo Brasil",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435951.jpg"
+   ],
+   "videoId": "17435951",
+   "duracao": "2:39",
+   "url": "https://www.uol.com.br/flash?c=6b353ada3d1a9734afae9bf7",
+   "materia": null,
+   "perfis": [
+    "Toca"
+   ],
+   "comentariosId": "21147707",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36646f29697d612b5bdd3f",
+   "tipo": "carousel",
+   "titulo": "CDI lidera ranking de investimentos de 2026 e bitcoin fica em último",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-1-1798726778661_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-2-1798726770935_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-3-1798726774693_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/47/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-4-1798726777052_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b36646f29697d612b5bdd3f",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo.htm?cmpid=copiaecola",
+   "perfis": [
+    "Economia"
+   ],
+   "comentariosId": "21148065",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b366270556c6d2a3c71d05e",
+   "tipo": "carousel",
+   "titulo": "FELIZ ANIVERSÁRIO, MAOMAO!",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/31/feliz-aniversario-maomao-1798726237742_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/31/feliz-aniversario-maomao-1798726237917_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b366270556c6d2a3c71d05e",
+   "materia": null,
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21148043",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36623529697d42ae5bdd2f",
+   "tipo": "carousel",
+   "titulo": "Com Brasil no pódio, veja imagens da premiação da São Silvestre",
+   "publicado": null,
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/31/nubia-oliveira-3-colocada-na-categoria-elite-feminina-da-sao-silvestre-no-podio-1798725756331_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/40/2026/12/31/podio-da-categoria-elite-feminina-da-sao-silvestre-2026-1798725758405_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1c/2026/12/31/podio-da-categoria-elite-masculina-da-sao-silvestre-2026-1798725760411_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/31/podio-da-categoria-elite-masculina-da-sao-silvestre-2026-1798725762438_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/31/sheila-chepkirui-comemora-no-podio-depois-de-vencer-a-sao-silvestre-2026-1798725764859_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/31/podio-da-categoria-elite-masculina-da-sao-silvestre-2026-1798725767879_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b36623529697d42ae5bdd2f",
+   "materia": null,
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": "21148042",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36927d3d1a9771f2ae9f38",
+   "tipo": "carousel",
+   "titulo": "Inteligência dos EUA contraria Trump sobre ameaça de mísseis de Cuba, diz Reuters",
+   "publicado": "2026-12-31T17:35:57.000Z",
+   "legenda": "Agências de inteligência dos EUA não identificaram um programa cubano de mísseis capaz de atingir o território americano, segundo a Reuters, contrariando declarações de Donald Trump.\nDe acordo com a agência, a suposta ameaça foi uma das justificativas citadas por Trump pra ordenar ataques a Havana.\nEspecialistas que analisaram imagens de satélite também não encontraram indícios de produção de mísseis. As fotos divulgadas pelos EUA não mostram esse tipo de armamento, e Cuba negou desenvolver armas ofensivas.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/dd/2026/12/31/inteligencia-dos-eua-contraria-trump-sobre-ameaca-de-misseis-de-cuba-diz-reuters-1798738537367_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/31/inteligencia-dos-eua-contraria-trump-sobre-ameaca-de-misseis-de-cuba-diz-reuters-1798738537434_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c6/2026/12/31/inteligencia-dos-eua-contraria-trump-sobre-ameaca-de-misseis-de-cuba-diz-reuters-1798738537224_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b36927d3d1a9771f2ae9f38",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/inteligencia-dos-eua-nao-sustenta-alegacao-de-trump-sobre-misseis-em-cuba.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21148259",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b367bc33d1a971331ae9f03",
+   "tipo": "carousel",
+   "titulo": "Governo prorroga desoneração da gasolina até 31/1 com custo de R$ 1,8 bi",
+   "publicado": "2026-12-31T15:58:59.000Z",
+   "legenda": "O governo prorrogou a desoneração de tributos federais sobre a gasolina até 31/1, com custo estimado de R$ 1,8 bilhão.\nCom a prorrogação, o desconto cai pra R$ 0,79 por litro. A estimativa de impacto fiscal é de R$ 1,78 bilhão, abaixo dos R$ 2 bilhões projetados antes.\nPIS/Cofins e Cide-Combustíveis seguem zerados até 31/12 por decreto, pra preservar a vantagem competitiva do etanol. O etanol hidratado também vai ter a desoneração estendida.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4f/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-1-1-1798732739998_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d6/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-1-2-1798732741496_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d5/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-1-3-1798732720704_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/50/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-1-4-1798732741838_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b367bc33d1a971331ae9f03",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-e-reduz-desconto.ghtm",
+   "perfis": [
+    "Economia"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b3673be3d1a9713e5ae9ee4",
+   "tipo": "carousel",
+   "titulo": "?Vontade de dar beijo na boca?: Diogo Nogueira paquera Ivete Sangalo durante show",
+   "publicado": "2026-12-31T15:24:46.000Z",
+   "legenda": "Diogo Nogueira “paquerou” Ivete Sangalo durante um show no Réveillon de Fortaleza, na noite de quarta (30), e a interação virou assunto nas redes.\nIvete convidou o cantor pra dividir o palco em ‘Pé Na Areia’ e cumprimentou o amigo com um abraço e um tapinha no bumbum, segundo as informações divulgadas.\nAntes de sair, Diogo disse que estava com “vontade de dar um beijo na boca” de Ivete. Ela respondeu no mesmo tom: “Tenha calma! Tome juízo, homem”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/22/2026/12/31/diogo-nogueira-paquera-ivete-sangalo-durante-show-1-1798730667001_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/31/diogo-nogueira-paquera-ivete-sangalo-durante-show-2-1798730666560_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/31/diogo-nogueira-paquera-ivete-sangalo-durante-show-3-1798730667217_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3673be3d1a9713e5ae9ee4",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/31/diogo-nogueira-ivete-sangalo-beijo-show.ghtm",
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
+   "comentariosId": "21148143",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b366e063d1a977661ae9edb",
+   "tipo": "carousel",
+   "titulo": "Vice-presidente argentina rompe silêncio, critica Milei e acena para 2027",
+   "publicado": "2026-12-31T15:00:22.000Z",
+   "legenda": "A vice-presidente da Argentina, Victoria Villarruel, rompeu o silêncio de dois anos e meio, criticou o governo de Javier Milei e descartou integrar a chapa dele na reeleição em 2027.\nA relação entre os dois se deteriorou desde o início do mandato, e Milei voltou a chamá-la de \"traidora\" na semana passada. Villarruel também criticou o aumento do desemprego e o fechamento de empresas.\nEla disse que não acredita em alianças \"de joelhos\" com os EUA, tem percorrido o país pra construir uma base política própria e sinalizou abertura ao diálogo com a oposição.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/4b/2026/12/31/vice-presidente-argentina-rompe-silencio-critica-milei-e-acena-para-2027-1798729206813_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/31/vice-presidente-argentina-rompe-silencio-critica-milei-e-acena-para-2027-1798729206726_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2026/12/31/vice-presidente-argentina-rompe-silencio-critica-milei-e-acena-para-2027-1798729206942_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4c/2026/12/31/vice-presidente-argentina-rompe-silencio-critica-milei-e-acena-para-2027-1798729207711_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b366e063d1a977661ae9edb",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/vice-de-milei-rompe-silencio-critica-governo-e-acena-para-2027.ghtm",
+   "perfis": [
+    "Mundo",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21148109",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b366d45811c7e2d8d356247",
+   "tipo": "carousel",
+   "titulo": "Trump sanciona lei que proíbe carros chineses nos EUA até 2042",
+   "publicado": "2026-12-31T14:57:09.000Z",
+   "legenda": "Donald Trump sancionou uma lei que proíbe a importação de carros chineses nos EUA até 2042.\nParlamentares americanos dizem que a entrada dessas montadoras ameaça empregos na indústria local e traz riscos à segurança de dados.\nA medida, apoiada por montadoras americanas, permite que o governo estenda a proibição por tempo indeterminado. A China criticou o veto e pode retaliar com restrições a minerais pra baterias.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-2042-1798729098823_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-2042-1798729098192_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/20/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-2042-1798729094696_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b366d45811c7e2d8d356247",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-2042.ghtm",
+   "perfis": [
+    "Mundo",
+    "Carros",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21148106",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
    "id": "6b3659eb29697d3f895bdd0c",
    "tipo": "video",
    "titulo": "Estrutura de palco desaba com ventania, e Réveillon de Porto Alegre é cancelado; VÍDEO",
@@ -10,7 +423,7 @@
     "https://thumb.mais.uol.com.br/17436030.jpg"
    ],
    "videoId": "17436030",
-   "duracao": null,
+   "duracao": "0:44",
    "url": "https://www.uol.com.br/flash?c=6b3659eb29697d3f895bdd0c",
    "materia": null,
    "perfis": [
@@ -25,7 +438,7 @@
    "tipo": "carousel",
    "titulo": "Após cair abaixo de R$ 5 em maio, dólar fecha 2026 com alta, a R$ 5,73",
    "publicado": "2026-12-31T13:32:55.000Z",
-   "legenda": "Depois de cair abaixo de R$ 5 em maio, o dólar terminou 2026 em alta de 4,39%, cotado a R$ 5,73.\nA moeda chegou a beirar R$ 6 em novembro, depois da reeleição de Lula, segundo os dados divulgados.\nEntre os fatores citados pra valorização estão as incertezas sobre as contas públicas brasileiras e a alta dos juros nos EUA.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/3f/2026/12/31/apos-cair-abaixo-de-r-5-em-maio-dolar-fecha-2026-com-alta-a-r-5-73-1798723942924_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/12/31/apos-cair-abaixo-de-r-5-em-maio-dolar-fecha-2026-com-alta-a-r-5-73-1798723942641_v2_1080x1350.png"
@@ -47,7 +460,7 @@
    "tipo": "carousel",
    "titulo": "Fantasias marcam a 101ª edição da São Silvestre",
    "publicado": "2026-12-31T13:32:36.000Z",
-   "legenda": "Fantasias tomaram conta da 101ª edição da São Silvestre, em São Paulo, e deram um clima de festa à tradicional corrida de rua.\nEntre os personagens, teve Karem de Minion e Carlos de Batman, além de José fantasiado de Robin e Thiago vestido como Flash.\nTambém apareceram looks de fada, Super-Homem, dinossauro inflável e até um boneco caricato acompanhando os participantes ao longo do percurso.",
+   "legenda": "Fantasias viram marca registrada na 101ª edição da São Silvestre, em São Paulo, e transformam a corrida de rua num desfile de criatividade entre os participantes.\nEntre personagens e super-heróis, corredores aparecem com números de peito e acessórios chamativos, misturando clima de festa com o ritmo da prova pelas ruas.\nTeve Minion, fada, Batman, Robin, Flash, Super-Homem e até dinossauro inflável - além de um boneco caricato que chamou atenção no meio do público.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/31/corredores-fantasiados-na-101-edicao-da-sao-silvestre-1798723807667_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/31/corredores-fantasiados-na-101-edicao-da-sao-silvestre-1798723787588_v2_1080x1350.png",
@@ -73,7 +486,7 @@
    "tipo": "carousel",
    "titulo": "Sorteio da Mega da Virada tem novo dia e horário este ano",
    "publicado": "2026-12-31T13:02:43.000Z",
-   "legenda": "A Mega da Virada vai ter mudança no calendário: neste ano, o sorteio do prêmio estimado em R$ 1 bilhão acontece amanhã (1º), às 11h.\nSegundo a Caixa, a alteração no dia e no horário foi feita pra dar mais tempo pros apostadores fazerem seus jogos.\nAs apostas vão até 22h de hoje (31). Já as cotas de bolões digitais ficam disponíveis até 9h de amanhã, e o sorteio vai ser transmitido ao vivo no YouTube e no Facebook do banco.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/31/sorteio-da-mega-da-virada-tem-novo-dia-e-horario-este-ano-veja-o-que-mudou-1798723768730_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/44/2026/12/31/sorteio-da-mega-da-virada-tem-novo-dia-e-horario-este-ano-veja-o-que-mudou-1798723768734_v2_1080x1350.png",
@@ -157,7 +570,7 @@
    "tipo": "carousel",
    "titulo": "Botafogo anuncia saída de quinteto; veja nomes",
    "publicado": "2026-12-31T01:19:13.000Z",
-   "legenda": "O Botafogo anunciou a saída de cinco jogadores do elenco e divulgou os nomes nesta terça-feira.\nNas publicações de despedida, o clube desejou “boa sorte” a Júnior Santos, Tiquinho Soares, Edenílson, Marçal e Allan.\nO quinteto deixa o Botafogo em meio ao mercado da bola, e o clube passa a ter mudanças no grupo pra sequência da temporada.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/35/2026/12/31/card-1-1798680070519_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/36/2026/12/31/card-2-1798680093070_v2_1080x1350.png",
@@ -284,7 +697,7 @@
    "tipo": "carousel",
    "titulo": "Conheça os ministros do Lula 4",
    "publicado": "2026-12-30T23:28:56.000Z",
-   "legenda": "Lula define a equipe ministerial do chamado “Lula 4”, com nomes distribuídos por áreas como Planejamento, Esportes, Agricultura, Comunicações e Relações Exteriores.\nEntre os indicados, Bruno Moretti segue no Planejamento; Fernanda Machiaveli permanece no Desenvolvimento Agrário; e Celso Amorim assume Relações Exteriores. Gleisi Hoffmann vai chefiar Desenvolvimento.\nNa lista também aparecem Luiz Trabuco na Fazenda, Geraldo Alckmin em Segurança Pública, Alexandre Padilha mantido na Saúde e Jorge Messias continuando na AGU.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/a2/2026/12/30/conheca-os-ministros-do-lula-4-1798673326873_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/30/conheca-os-ministros-do-lula-4-1798673322498_v2_1080x1350.png",
@@ -296,7 +709,7 @@
     "https://conteudo.imguol.com.br/c/flash/geral/11/2026/12/30/conheca-os-ministros-do-lula-4-1798673327379_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/a3/2026/12/30/conheca-os-ministros-do-lula-4-1798673328578_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/bd/2026/12/30/conheca-os-ministros-do-lula-4-1798673328878_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/30/conheca-os-ministros-do-lula-4-1798673329455_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/31/conheca-os-ministros-do-lula-4-1798728891156_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/be/2026/12/30/conheca-os-ministros-do-lula-4-1798673330856_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/39/2026/12/30/conheca-os-ministros-do-lula-4-1798673331080_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/ae/2026/12/30/conheca-os-ministros-do-lula-4-1798673331268_v2_1080x1350.png",
@@ -381,7 +794,7 @@
    "tipo": "carousel",
    "titulo": "12 destinos para conhecer no Brasil em 2027, de janeiro a dezembro",
    "publicado": "2026-12-30T22:07:03.000Z",
-   "legenda": "Um roteiro pra atravessar o ano viajando pelo Brasil: 12 destinos, de janeiro a dezembro, com opções de águas termais, praia, cânions, festas e cidades históricas.\nEntre as dicas estão Rio Quente (GO) em janeiro, Santo André (BA) em fevereiro e Maragogi (AL) em março, com piscinas naturais e preços mais acessíveis na baixa temporada.\nO calendário segue com Ibiraçu (ES) em abril, Cambará do Sul (RS) em maio, São Luís (MA) em junho, Paraty (RJ) em julho, Bodoquena (MS) em agosto, Holambra (SP) em setembro, Fortim (CE) em outubro, Ilhéus (BA) em novembro e Ouro Preto (MG) em dezembro.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/a0/2026/12/30/12-destinos-2027-1798668542359_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/9b/2026/12/30/12-destinos-2027-1798668542466_v2_1080x1350.png",
@@ -2155,6 +2568,34 @@
    ],
    "comentariosId": "21146079",
    "coletado": "2026-12-29T23:01:04.149Z"
+  },
+  {
+   "id": "6b341344b1decb63d6f959e0",
+   "tipo": "carousel",
+   "titulo": "GWM Tank 400 x Jetour T2 4x4: qual é o melhor SUV híbrido plug-in?",
+   "publicado": "2026-12-29T20:08:36.000Z",
+   "legenda": "GWM Tank 400 e Jetour T2 4x4 entram no comparativo dos SUVs híbridos plug-in com proposta off-road, mas com diferenças grandes de preço, desempenho e equipamentos.\nO Tank 400 custa R$ 389 mil e traz bateria de 37,1 kWh, autonomia elétrica de 71 km e 0 a 100 km/h em 6,8 s. Na ficha, são 394 cv, 76,5 kgfm e porta-malas de 789 L.\nO T2 4x4 sai por R$ 349.900 e pode ter pacote Dark Knight. A bateria é de 43,2 kWh, com 106 km no modo elétrico e 0 a 100 km/h em 5,5 s. A soma instalada chega a 597 cv e 91,7 kgfm.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/29/gwm-tank-400-x-jetour-t2-4x4-qual-e-o-melhor-suv-hibrido-plug-in-1798575142399_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/9a/2026/12/29/gwm-tank-400-x-jetour-t2-4x4-qual-e-o-melhor-suv-hibrido-plug-in-1798575142279_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/3d/2026/12/29/gwm-tank-400-x-jetour-t2-4x4-qual-e-o-melhor-suv-hibrido-plug-in-1798575142325_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/d1/2026/12/29/gwm-tank-400-x-jetour-t2-4x4-qual-e-o-melhor-suv-hibrido-plug-in-1798575142763_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/46/2026/12/29/gwm-tank-400-x-jetour-t2-4x4-qual-e-o-melhor-suv-hibrido-plug-in-1798575142877_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/29/gwm-tank-400-x-jetour-t2-4x4-qual-e-o-melhor-suv-hibrido-plug-in-1798575143081_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/3e/2026/12/29/gwm-tank-400-x-jetour-t2-4x4-qual-e-o-melhor-suv-hibrido-plug-in-1798575143181_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/29/gwm-tank-400-x-jetour-t2-4x4-qual-e-o-melhor-suv-hibrido-plug-in-1798575143506_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/a5/2026/12/29/gwm-tank-400-x-jetour-t2-4x4-qual-e-o-melhor-suv-hibrido-plug-in-1798575143583_v2_1080x1350.jpg",
+    "https://conteudo.imguol.com.br/c/flash/geral/3e/2026/12/29/gwm-tank-400-x-jetour-t2-4x4-qual-e-o-melhor-suv-hibrido-plug-in-1798575143655_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b341344b1decb63d6f959e0",
+   "materia": null,
+   "perfis": [
+    "Carros"
+   ],
+   "comentariosId": "21147706",
+   "coletado": "2026-12-31T20:44:17.284Z"
   },
   {
    "id": "6b3411f929697d637a5bd73b",
