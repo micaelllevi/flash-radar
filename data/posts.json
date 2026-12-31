@@ -1,6 +1,137 @@
 {
  "posts": [
   {
+   "id": "6b3659eb29697d3f895bdd0c",
+   "tipo": "video",
+   "titulo": "Estrutura de palco desaba com ventania, e Réveillon de Porto Alegre é cancelado; VÍDEO",
+   "publicado": "2026-12-31T13:34:35.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436030.jpg"
+   ],
+   "videoId": "17436030",
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3659eb29697d3f895bdd0c",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21147997",
+   "coletado": "2026-12-31T13:41:08.599Z"
+  },
+  {
+   "id": "6b36598629697dd1815bdd05",
+   "tipo": "carousel",
+   "titulo": "Após cair abaixo de R$ 5 em maio, dólar fecha 2026 com alta, a R$ 5,73",
+   "publicado": "2026-12-31T13:32:55.000Z",
+   "legenda": "Depois de cair abaixo de R$ 5 em maio, o dólar terminou 2026 em alta de 4,39%, cotado a R$ 5,73.\nA moeda chegou a beirar R$ 6 em novembro, depois da reeleição de Lula, segundo os dados divulgados.\nEntre os fatores citados pra valorização estão as incertezas sobre as contas públicas brasileiras e a alta dos juros nos EUA.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/3f/2026/12/31/apos-cair-abaixo-de-r-5-em-maio-dolar-fecha-2026-com-alta-a-r-5-73-1798723942924_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/12/31/apos-cair-abaixo-de-r-5-em-maio-dolar-fecha-2026-com-alta-a-r-5-73-1798723942641_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b36598629697dd1815bdd05",
+   "materia": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/30/dolar-fechamento-ano-30-dezembro-2026.ghtm",
+   "perfis": [
+    "Mundo",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2026-12-31T13:41:08.599Z"
+  },
+  {
+   "id": "6b3659743d1a97e21fae9e6e",
+   "tipo": "carousel",
+   "titulo": "Fantasias marcam a 101ª edição da São Silvestre",
+   "publicado": "2026-12-31T13:32:36.000Z",
+   "legenda": "Fantasias tomaram conta da 101ª edição da São Silvestre, em São Paulo, e deram um clima de festa à tradicional corrida de rua.\nEntre os personagens, teve Karem de Minion e Carlos de Batman, além de José fantasiado de Robin e Thiago vestido como Flash.\nTambém apareceram looks de fada, Super-Homem, dinossauro inflável e até um boneco caricato acompanhando os participantes ao longo do percurso.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/31/corredores-fantasiados-na-101-edicao-da-sao-silvestre-1798723807667_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/31/corredores-fantasiados-na-101-edicao-da-sao-silvestre-1798723787588_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/46/2026/12/31/corredores-fantasiados-na-101-edicao-da-sao-silvestre-1798723810310_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b7/2026/12/31/corredores-fantasiados-na-101-edicao-da-sao-silvestre-1798723812487_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3e/2026/12/31/corredores-fantasiados-na-101-edicao-da-sao-silvestre-1798723815120_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1d/2026/12/31/corredores-fantasiados-na-101-edicao-da-sao-silvestre-1798723820403_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1b/2026/12/31/corredores-fantasiados-na-101-edicao-da-sao-silvestre-1798723818179_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a6/2026/12/31/corredores-fantasiados-na-101-edicao-da-sao-silvestre-1798723822690_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3659743d1a97e21fae9e6e",
+   "materia": null,
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": "21147992",
+   "coletado": "2026-12-31T13:41:08.599Z"
+  },
+  {
+   "id": "6b365273a59527ca436023ce",
+   "tipo": "carousel",
+   "titulo": "Sorteio da Mega da Virada tem novo dia e horário este ano",
+   "publicado": "2026-12-31T13:02:43.000Z",
+   "legenda": "A Mega da Virada vai ter mudança no calendário: neste ano, o sorteio do prêmio estimado em R$ 1 bilhão acontece amanhã (1º), às 11h.\nSegundo a Caixa, a alteração no dia e no horário foi feita pra dar mais tempo pros apostadores fazerem seus jogos.\nAs apostas vão até 22h de hoje (31). Já as cotas de bolões digitais ficam disponíveis até 9h de amanhã, e o sorteio vai ser transmitido ao vivo no YouTube e no Facebook do banco.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/31/sorteio-da-mega-da-virada-tem-novo-dia-e-horario-este-ano-veja-o-que-mudou-1798723768730_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/44/2026/12/31/sorteio-da-mega-da-virada-tem-novo-dia-e-horario-este-ano-veja-o-que-mudou-1798723768734_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/31/sorteio-da-mega-da-virada-tem-novo-dia-e-horario-este-ano-veja-o-que-mudou-1798723768702_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b365273a59527ca436023ce",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/31/sorteio-da-mega-da-virada-tem-novo-dia-e-horario-este-ano-veja-o-que-mudou.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21147991",
+   "coletado": "2026-12-31T13:41:08.599Z"
+  },
+  {
+   "id": "6b363e323d1a970cffae9e02",
+   "tipo": "video",
+   "titulo": "Passagem de ciclone no RS deixa dois mortos e mais de 1,2 milhão sem luz; veja estragos",
+   "publicado": "2026-12-31T11:36:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436027.jpg"
+   ],
+   "videoId": "17436027",
+   "duracao": "1:19",
+   "url": "https://www.uol.com.br/flash?c=6b363e323d1a970cffae9e02",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21147927",
+   "coletado": "2026-12-31T13:41:08.599Z"
+  },
+  {
+   "id": "6b363a3c3d1a975ad2ae9df5",
+   "tipo": "video",
+   "titulo": "Ventania derruba portão de shopping sobre pedrestes em Porto Alegre",
+   "publicado": "2026-12-31T11:19:25.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436028.jpg"
+   ],
+   "videoId": "17436028",
+   "duracao": "0:54",
+   "url": "https://www.uol.com.br/flash?c=6b363a3c3d1a975ad2ae9df5",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21147854",
+   "coletado": "2026-12-31T13:41:08.599Z"
+  },
+  {
    "id": "6b35b081b1decbf97bf95e95",
    "tipo": "video",
    "titulo": "Lula diz que vai cobrar governo do RJ por falta de energia: ?Até agora não apareceu a razão?",
@@ -103,6 +234,30 @@
    "perfis": [],
    "comentariosId": "21147585",
    "coletado": "2026-12-31T05:50:59.214Z"
+  },
+  {
+   "id": "6b364df13d1a9778d9ae9e21",
+   "tipo": "carousel",
+   "titulo": "São Silvestre: veja fotos dos campeões e dos destaques brasileiros",
+   "publicado": "2026-12-31T00:43:29.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/31/sao-silvestre-veja-fotos-dos-campeoes-e-dos-destaques-brasileiros-1798721071414_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/12/31/sao-silvestre-veja-fotos-dos-campeoes-e-dos-destaques-brasileiros-1798721070230_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ab/2026/12/31/queniana-sheila-chepkirui-campea-na-categoria-elite-feminina-da-sao-silvestre-2026-1798721598073_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1a/2026/12/31/sao-silvestre-veja-fotos-dos-campeoes-e-dos-destaques-brasileiros-1798721070159_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c8/2026/12/31/sao-silvestre-veja-fotos-dos-campeoes-e-dos-destaques-brasileiros-1798721070238_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3d/2026/12/31/sao-silvestre-veja-fotos-dos-campeoes-e-dos-destaques-brasileiros-1798721075982_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b364df13d1a9778d9ae9e21",
+   "materia": null,
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": "21147955",
+   "coletado": "2026-12-31T13:41:08.599Z"
   },
   {
    "id": "6b3598dfb1decb0fc9f95e6f",
@@ -272,6 +427,38 @@
    ],
    "comentariosId": "21147427",
    "coletado": "2026-12-30T23:56:43.542Z"
+  },
+  {
+   "id": "6b357e2f3d1a977815ae9d50",
+   "tipo": "carousel",
+   "titulo": "Veja os principais momentos no mercado dos remédios antiobesidade em 2026",
+   "publicado": "2026-12-30T21:57:03.000Z",
+   "legenda": "O mercado dos remédios antiobesidade, as chamadas “canetas emagrecedoras”, ganhou novos produtos e formatos em 2026, com mudanças que mexeram com oferta, preços e regulação no Brasil.\nNo começo do ano, a pílula de Wegovy chegou ao mercado americano e a Novo Nordisk pediu à Anvisa autorização pra vender o Wegovy em comprimidos. Em março, a patente da semaglutida (Ozempic) caiu no país.\nAo longo do ano, a Anvisa registrou novas canetas de semaglutida, aprovou o primeiro genérico e mandou apreender produtos irregulares. Em dezembro, suspendeu por 270 dias a importação de insumos usados por farmácias de manipulação.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/30/2026/12/30/1-1798667804395_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b7/2026/12/30/2-1798667804254_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9e/2026/12/30/3-1798667804446_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2f/2026/12/30/4-1798667804801_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/32/2026/12/30/5-1798669818852_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/30/2026/12/30/6-1798667805128_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/0c/2026/12/30/7-1798667805346_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a9/2026/12/30/8-1798667805612_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/30/9-1798669818813_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/08/2026/12/30/10-1798667806007_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/9f/2026/12/30/11-1798667806053_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/12/30/12-1798667806315_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b357e2f3d1a977815ae9d50",
+   "materia": null,
+   "perfis": [
+    "Bem-estar",
+    "Saúde",
+    "VivaBem"
+   ],
+   "comentariosId": "21147703",
+   "coletado": "2026-12-31T13:41:08.599Z"
   },
   {
    "id": "6b357caea5952704e6602398",
