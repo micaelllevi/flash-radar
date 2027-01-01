@@ -1,6 +1,143 @@
 {
  "posts": [
   {
+   "id": "6b37d58d8034197305435a6c",
+   "tipo": "video",
+   "titulo": "Velório de Diógenes e familiares reúne membros do Santos em cerimônia na cidade",
+   "publicado": "2027-01-01T16:34:21.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436163.jpg"
+   ],
+   "videoId": "17436163",
+   "duracao": "0:26",
+   "url": "https://www.uol.com.br/flash?c=6b37d58d8034197305435a6c",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21148960",
+   "coletado": "2027-01-01T17:14:14.314Z"
+  },
+  {
+   "id": "6b37cf06cdbc7deab4b7ec0b",
+   "tipo": "carousel",
+   "titulo": "Fux propõe reforma radical no STF: fim das turmas e restrição a decisões individuais",
+   "publicado": "2027-01-01T16:06:30.000Z",
+   "legenda": "O ministro Luiz Fux propõe uma reforma no STF com mudanças no modelo de julgamento, incluindo o fim das turmas e regras mais duras pra limitar decisões individuais.\nPela proposta, a 1ª e a 2ª Turmas seriam extintas e os processos passariam a ser julgados pelos 11 ministros, em plenário físico ou virtual. Decisões colegiadas exigiriam ao menos seis votos.\nLiminares monocráticas virariam exceção e teriam de ir aos colegas em até 5 dias; pra seguir valendo, precisariam do aval de 8 dos 11 ministros. Em caso de ordens divergentes, o plenário decidiria em até 48 horas.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2027/01/01/capa-1798819759802_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/48/2027/01/01/2-1798819760447_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5e/2027/01/01/3-1798819759672_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e0/2027/01/01/4-1798819759593_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/39/2027/01/01/5-1798819760258_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b37cf06cdbc7deab4b7ec0b",
+   "materia": "UOL",
+   "perfis": [],
+   "comentariosId": "21148952",
+   "coletado": "2027-01-01T17:14:14.314Z"
+  },
+  {
+   "id": "b66f6ef8551749034f5c0d94a4acb2b20270101",
+   "tipo": "carousel",
+   "titulo": "Resultado Mega Sena: Sorteio 3100 - 01/01/2027",
+   "publicado": "2027-01-01T15:01:01.000Z",
+   "legenda": "A Mega-Sena teve sete ganhadores no concurso 3.100 (01/01), com prêmio de R$ 129.299.651,00.\nAs dezenas sorteadas foram: 05, 15, 35, 49, 54 e 59. A quina teve 1.927 apostas premiadas, com R$ 20.358,90 pra cada.\nAs apostas vencedoras saíram de Maceió (AL), Fortaleza (CE), Colinas (MA), Nova Lima (MG), São João de Meriti (RJ) e Biguaçu (SC). A quadra teve 137.101 ganhadores, com R$ 408,78.",
+   "imagens": [
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/fb/2027/01/01/saiu-vencedor---sorteio-3100---01-01-2027-1798815621264_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/37/2027/01/01/numeros-sorteados---sorteio-3100---01-01-2027-1798815625163_v2_1080x1350.png",
+    "http://conteudo.imguol.com.br/c/entretenimento/flash/06/2027/01/01/cidades-ganhadoras---sorteio-3100---01-01-2027-1798815629205_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=b66f6ef8551749034f5c0d94a4acb2b20270101",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21148872",
+   "coletado": "2027-01-01T17:14:14.314Z"
+  },
+  {
+   "id": "6b37b5f32149bedeaf017f9c",
+   "tipo": "carousel",
+   "titulo": "R$ 400 o ingresso, buffet com picanha e piada com ?Xandão?: como foi o Réveillon do PCO",
+   "publicado": "2027-01-01T14:19:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2027/01/01/capa-1798813352360_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2027/01/01/2-1798813352145_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2027/01/01/3-1798813352149_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c4/2027/01/01/4-1798813352766_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/59/2027/01/01/5-1798813353319_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/5b/2027/01/01/6-1798813353426_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b37b5f32149bedeaf017f9c",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/por-r-400-reveillon-do-pco-brinda-com-espumante-internacional-e-bee-gees.htm",
+   "perfis": [],
+   "comentariosId": "21148850",
+   "coletado": "2027-01-01T17:14:14.314Z"
+  },
+  {
+   "id": "6b37ab79addb639806318ff3",
+   "tipo": "video",
+   "titulo": "Desabamento de bar deixa ao menos um morto e 10 feridos em Salvador",
+   "publicado": "2027-01-01T13:34:49.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436149.jpg"
+   ],
+   "videoId": "17436149",
+   "duracao": "0:53",
+   "url": "https://www.uol.com.br/flash?c=6b37ab79addb639806318ff3",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": null,
+   "coletado": "2027-01-01T17:14:14.314Z"
+  },
+  {
+   "id": "6b37a35ec24cbad225a70996",
+   "tipo": "carousel",
+   "titulo": "Veja as celebs que passaram a virada com novos affairs",
+   "publicado": "2027-01-01T13:00:14.000Z",
+   "legenda": "O amor está no ar: algumas celebridades passaram a virada com novos affairs e chamaram atenção nas comemorações de Ano-Novo.\nEntre os nomes que aparecem na lista estão Ana Castela e Jon Vlogs, além de Paula Fernandes e Raphael Abbate.\nTambém entram no clima Tata Estaniecki e Willy Negreiros, e Virginia com Cesar Ramos (e a irmã do piloto).",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c3/2027/01/01/celebs-no-ano-novo-1798808573130_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d3/2027/01/01/celebs-no-ano-novo-1798808655358_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/df/2027/01/01/celebs-no-ano-novo-1798808657349_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2027/01/01/celebs-no-ano-novo-1798808574300_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/44/2027/01/01/celebs-no-ano-novo-1798808575783_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/da/2026/12/21/uol-1797880970120_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b37a35ec24cbad225a70996",
+   "materia": "https://www.uol.com.br/splash/noticias/2027/01/01/ana-castela-assume-romance-com-jon-vlogs-em-foto-de-beijo.ghtm",
+   "perfis": [],
+   "comentariosId": "21148806",
+   "coletado": "2027-01-01T17:14:14.314Z"
+  },
+  {
+   "id": "6b379af68034190d33435a3f",
+   "tipo": "carousel",
+   "titulo": "Explosão de bomba caseira mata pai e filho no Réveillon em São Paulo",
+   "publicado": "2027-01-01T00:24:22.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2027/01/01/explosao-de-bomba-caseira-mata-pai-e-filho-no-reveillon-em-sao-paulo-1798806461165_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/34/2027/01/01/explosao-de-bomba-caseira-mata-pai-e-filho-no-reveillon-em-sao-paulo-1798806461561_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/de/2027/01/01/explosao-de-bomba-caseira-mata-pai-e-filho-no-reveillon-em-sao-paulo-1798806461057_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b379af68034190d33435a3f",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/explosao-de-bomba-caseira-mata-pai-e-filho-no-reveillon-em-sao-paulo.ghtm",
+   "perfis": [],
+   "comentariosId": "21148776",
+   "coletado": "2027-01-01T17:14:14.314Z"
+  },
+  {
    "id": "6b36e33c47c0a25108417d77",
    "tipo": "video",
    "titulo": "Barco pesqueiro vira no mar entre Arraial do Cabo e Cabo Frio, no RJ",
@@ -25,7 +162,7 @@
    "tipo": "carousel",
    "titulo": "Famosos capricham no look para o Réveillon; veja fotos",
    "publicado": "2026-12-31T23:11:56.000Z",
-   "legenda": "O Réveillon virou passarela entre os famosos, com produções brancas que vão do crochê e renda a pérolas e brilho, em cliques na praia e em cenários de viagem.\nEntre os destaques, Vini Jr aparece com look assinado pela Louis Vuitton. Giovanna Ewbank posa com o Monte Fuji ao fundo, e Bruna Griphao escolhe um conjunto branco com tiras.\nTambém entram na seleção Éder Militão e Tainá Castro em foto com bebê, além de Fabiana Justus, Nicole Bahls, Gkay, Rafa Kalimann, Paolla Oliveira e Bella Campos.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/31/1-1798758753871_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/63/2026/12/31/2-1798758754105_v2_1080x1350.png",
@@ -55,7 +192,7 @@
    "tipo": "carousel",
    "titulo": "Vorcaro recebe alta e volta à prisão após ser internado com dor abdominal",
    "publicado": "2026-12-31T22:25:21.000Z",
-   "legenda": "O ex-banqueiro Daniel Vorcaro recebeu alta e voltou à prisão depois de ser internado com dor abdominal.\nEle foi internado na terça-feira (29). Exames identificaram gânglios abdominais aumentados, e Vorcaro passou por uma biópsia pra investigar a causa da alteração.\nDepois de receber alta nesta quinta-feira (31), ele voltou à Papudinha, onde está preso preventivamente desde março. Vorcaro vai aguardar o resultado da biópsia na prisão e continuar o tratamento.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/31/vorcaro-recebe-alta-e-volta-a-prisao-apos-ser-internado-com-dor-abdominal-1798755770392_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/56/2026/12/31/vorcaro-recebe-alta-e-volta-a-prisao-apos-ser-internado-com-dor-abdominal-1798755770253_v2_1080x1350.png",
@@ -120,7 +257,7 @@
    "tipo": "carousel",
    "titulo": "Apagão no Rio deixa mais de 18 mil imóveis sem luz na véspera do Ano-Novo",
    "publicado": "2026-12-31T21:20:42.000Z",
-   "legenda": "Um apagão no Rio deixou mais de 18 mil imóveis sem luz na véspera do Ano-Novo. Só na cidade do Rio, 15,8 mil endereços ficaram sem energia, e a Baixada Fluminense também foi afetada.\nA falta de luz acontece em meio à onda de calor: o Rio registrou 40,4°C em Guaratiba nesta quinta-feira (31). Segundo a Light, o aumento do consumo durante o calor provocou sobrecarga no sistema.\nNa terça-feira (29), o diretor de Operações da Light admitiu falhas nos investimentos pra preparar a rede pro calor extremo, e a empresa disse depois que a fala foi tirada de contexto. A Aneel abriu apuração sobre o serviço.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/31/apagao-no-rio-deixa-mais-de-18-mil-imoveis-sem-luz-na-vespera-do-ano-novo-1798751918926_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/31/apagao-no-rio-deixa-mais-de-18-mil-imoveis-sem-luz-na-vespera-do-ano-novo-1798751919558_v2_1080x1350.png",
@@ -235,7 +372,7 @@
    "tipo": "carousel",
    "titulo": "Com Centrão e sem Marina: quem entra e quem sai da Esplanada no novo governo Lula",
    "publicado": "2026-12-31T19:38:54.000Z",
-   "legenda": "Com Centrão e sem Marina Silva, Lula define quem entra e quem sai da Esplanada no novo governo, com mudanças no primeiro escalão e nova distribuição de pastas entre partidos.\nO governo vai ter 41 ministros: 19 do PT, três do MDB e dois de PP, PSD, União Brasil, Republicanos e PSB. O PCdoB fica com um ministério, e outros oito cargos vão ser de nomes sem filiação.\nMarina (Rede) fica fora, e Jorge Viana (PT) assume o Meio Ambiente. Alckmin (PSB) vai pra Segurança Pública; Trabuco assume a Fazenda; e Camilo Santana (PT) vai pra Casa Civil, com Rui Costa em Minas e Energia.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745674851_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745674893_v2_1080x1350.png",
