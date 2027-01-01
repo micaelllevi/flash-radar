@@ -1,6 +1,267 @@
 {
  "posts": [
   {
+   "id": "6b382a48addb6358e23190c6",
+   "tipo": "carousel",
+   "titulo": "EUA se preparam para possível nova ofensiva contra Cuba, diz jornal",
+   "publicado": "2027-01-01T22:35:52.000Z",
+   "legenda": "Os EUA se preparam pra uma possível nova ofensiva contra Cuba, segundo o jornal americano The Wall Street Journal, que diz ter ouvido autoridades norte-americanas.\nDe acordo com a publicação, equipamentos pra um ataque estariam sendo posicionados pra uma nova operação, caso o presidente Donald Trump autorize os ataques.\nO WSJ afirma que Trump ainda não tinha tomado essa decisão e que integrantes do governo defendiam manter espaço pra negociações diplomáticas.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2027/01/01/eua-se-preparam-para-possivel-nova-ofensiva-contra-cuba-diz-jornal-1798842952341_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2027/01/01/eua-se-preparam-para-possivel-nova-ofensiva-contra-cuba-diz-jornal-1798842952092_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b382a48addb6358e23190c6",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/eua-se-preparam-para-possivel-nova-ofensiva-contra-cuba-diz-jornal.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21149211",
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
+   "id": "6b38210fcdbc7d30e0b7ec83",
+   "tipo": "video",
+   "titulo": "Parlamentares não conseguem imaginar um mundo sem orçamento secreto | Ronilso Pacheco",
+   "publicado": "2027-01-01T21:56:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436200.jpg"
+   ],
+   "videoId": "17436200",
+   "duracao": "2:00",
+   "url": "https://www.uol.com.br/flash?c=6b38210fcdbc7d30e0b7ec83",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21149200",
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
+   "id": "6b381ed92149be01fa017f9f",
+   "tipo": "video",
+   "titulo": "'Batendo Coxa': Tata Werneck, Isabel Teixeira e Débora Falabella dançam hit de Pedro Sampaio",
+   "publicado": "2027-01-01T21:47:05.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436199.jpg"
+   ],
+   "videoId": "17436199",
+   "duracao": "0:57",
+   "url": "https://www.uol.com.br/flash?c=6b381ed92149be01fa017f9f",
+   "materia": null,
+   "perfis": [
+    "Splash",
+    "Música"
+   ],
+   "comentariosId": "21149199",
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
+   "id": "6b3819cb8034192593435ad4",
+   "tipo": "video",
+   "titulo": "Contrariados, ministros do STF têm exercido seus poderes ao limite | Daniela Lima",
+   "publicado": "2027-01-01T21:25:31.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436196.jpg"
+   ],
+   "videoId": "17436196",
+   "duracao": "2:50",
+   "url": "https://www.uol.com.br/flash?c=6b3819cb8034192593435ad4",
+   "materia": null,
+   "perfis": [
+    "Daniela Lima",
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": "21149184",
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
+   "id": "6b3810bdaddb63455c319094",
+   "tipo": "carousel",
+   "titulo": "Estrutura que será usada na posse de Lula cai e deixa trabalhador ferido",
+   "publicado": "2027-01-01T20:46:53.000Z",
+   "legenda": "Parte da estrutura do palco que vai ser usada na posse de Lula cedeu em Brasília e deixou um trabalhador ferido durante a montagem.\nA cobertura que vai abrigar o parlatório cedeu na noite da véspera de Ano-Novo. Um operário caiu junto com uma das colunas metálicas, foi atendido pelos bombeiros e levado ao Hospital de Base.\nA Polícia Federal periciou o local pra apurar as causas e possíveis falhas na montagem. O cronograma foi mantido: a cerimônia está marcada pra terça-feira (5), no Congresso Nacional, com atos no Planalto e no Itamaraty.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2027/01/01/capa-1798836392312_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2027/01/01/2-1798836392432_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e5/2027/01/01/3-1798836392500_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ea/2027/01/01/estrutura-posse-corrigido-1798842354438_v2_1080x1350.jpg"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3810bdaddb63455c319094",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21149146",
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
+   "id": "6b380d2bd9e11b70350b7f7b",
+   "tipo": "video",
+   "titulo": "Lindemberg, condenado pela morte de Eloá, é recapturado  no litoral de SP após descumprir ?saidinha?",
+   "publicado": "2027-01-01T20:31:39.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436190.jpg"
+   ],
+   "videoId": "17436190",
+   "duracao": "0:36",
+   "url": "https://www.uol.com.br/flash?c=6b380d2bd9e11b70350b7f7b",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21149139",
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
+   "id": "6b380b92cdbc7d6672b7ec5d",
+   "tipo": "carousel",
+   "titulo": "Onda de calor vai até 7 de janeiro em dez estados e DF; veja previsão",
+   "publicado": "2027-01-01T20:24:51.000Z",
+   "legenda": "A onda de calor iniciada em dezembro foi prorrogada e deve durar pelo menos até 7 de janeiro, com alerta pra dez estados e o Distrito Federal.\nAs áreas em atenção incluem DF e partes de SP (norte), MG (quase todo o estado e BH), ES, GO, TO, MA, PI, PE e BA. Um bloqueio de alta pressão e ventos tropicais quentes barram a chuva contínua.\nUma frente fria e mais nebulosidade reduzem as temperaturas no Sul, RJ, MS, MT, RO, litoral do ES e sul/leste de SP. Mesmo com alívio, os termômetros seguem altos e temporais isolados podem ocorrer no fim da tarde.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/51/2027/01/01/capa-1798835165759_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/68/2027/01/01/2-1798835071362_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e3/2027/01/01/3-1798835142331_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/68/2027/01/01/4-1798835070464_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b380b92cdbc7d6672b7ec5d",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/calor-intenso-e-temporais-marcam-primeira-semana-de-2027-veja-previsao.ghtm",
+   "perfis": [
+    "Clima",
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21149132",
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
+   "id": "6b38082ed9e11b4fd40b7f5b",
+   "tipo": "carousel",
+   "titulo": "Desabamento de bar na BA: MP havia pedido suspensão das atividades em outubro",
+   "publicado": "2027-01-01T20:10:22.000Z",
+   "legenda": "O desabamento no Blue Praia Bar, no Rio Vermelho, em Salvador, deixou uma pessoa morta e dez feridas durante uma festa de Réveillon, nesta quinta (31).\nEm outubro de 2026, o Ministério Público do Estado da Bahia pediu à Justiça a suspensão das atividades do local por irregularidades, incluindo falhas de prevenção a incêndios e problemas sanitários.\nA Defesa Civil de Salvador diz que a principal hipótese é excesso de peso: pessoas se abrigavam da chuva em dois platôs de escada quando a estrutura cedeu, por volta das 23h40.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2027/01/01/desabamento-de-bar-na-ba-mp-havia-pedido-suspensao-das-atividades-em-outubro-1798834201485_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/44/2027/01/01/desabamento-de-bar-na-ba-mp-havia-pedido-suspensao-das-atividades-em-outubro-1798834200098_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/50/2027/01/01/desabamento-de-bar-na-ba-mp-havia-pedido-suspensao-das-atividades-em-outubro-1798834201992_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/67/2027/01/01/desabamento-de-bar-na-ba-mp-havia-pedido-suspensao-das-atividades-em-outubro-1798834201991_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/64/2027/01/01/desabamento-de-bar-na-ba-mp-havia-pedido-suspensao-das-atividades-em-outubro-1798834199983_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b38082ed9e11b4fd40b7f5b",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/beach-club-salvador-mpba-irregularidades.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21149117",
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
+   "id": "6b38018fc24cba3003a709a3",
+   "tipo": "video",
+   "titulo": "Bombeiros buscam vítimas de naufrágio no RJ que teriam nadado até ilha",
+   "publicado": "2027-01-01T19:42:07.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436180.jpg"
+   ],
+   "videoId": "17436180",
+   "duracao": "0:59",
+   "url": "https://www.uol.com.br/flash?c=6b38018fc24cba3003a709a3",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21149101",
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
+   "id": "6b37f702addb63673e31905c",
+   "tipo": "video",
+   "titulo": "Câmera de segurança registrou explosão de bomba caseira que matou pai, filho e genro em SP",
+   "publicado": "2027-01-01T18:57:06.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436177.jpg"
+   ],
+   "videoId": "17436177",
+   "duracao": "0:57",
+   "url": "https://www.uol.com.br/flash?c=6b37f702addb63673e31905c",
+   "materia": null,
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
+   "id": "6b37f5c4d9e11bde690b7f39",
+   "tipo": "carousel",
+   "titulo": "Lula sanciona LDO de 2027 e derruba blindagem do Congresso  e Judiciário contra cortes",
+   "publicado": "2027-01-01T18:51:48.000Z",
+   "legenda": "Lula sancionou a LDO de 2027 e vetou um trecho que deixava só o Executivo responsável por cortes se a meta fiscal corresse risco. Com isso, Congresso, Judiciário e MPU também podem sofrer contingenciamento.\nA LDO fixa meta de superávit primário de R$ 73,2 bilhões, com piso de R$ 32 bilhões. O texto aprovado no Congresso previa que, depois de atingir o piso, apenas o Executivo faria cortes se a meta ficasse ameaçada.\nO presidente também vetou a regra que permitia a ex-parlamentares indicar emendas pendentes e manteve o entendimento do STF. O volume previsto pra emendas em 2027 soma R$ 68 bilhões.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2027/01/01/capa-1798829491892_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4d/2027/01/01/2-1798829492010_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e5/2027/01/01/3-1798829563086_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2027/01/01/4-1798829493158_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b37f5c4d9e11bde690b7f39",
+   "materia": "noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/lula-sanciona-ldo-e-veta-poupar-judiciario-e-congresso-de-ajuste-extra.ghtm",
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Economia"
+   ],
+   "comentariosId": "21149066",
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
+   "id": "6b37f3b58034193eb7435a81",
+   "tipo": "carousel",
+   "titulo": "Homem é investigado após alerta da OpenAI sobre risco à vida de mulher em MT",
+   "publicado": "2027-01-01T18:43:01.000Z",
+   "legenda": "Um homem é investigado em Mato Grosso depois de um alerta da OpenAI, dona do ChatGPT, apontar possível risco à vida e à integridade física de uma mulher.\nSegundo a Polícia Civil de Mato Grosso, foi cumprido na quinta (31) um mandado de busca e apreensão contra o suspeito. A corporação diz que ele teria usado a plataforma de IA pra pesquisar situações que poderiam colocar uma mulher em risco.\nA vítima citada nas mensagens foi identificada e ouvida, e a polícia afirma que adotou medidas de proteção previstas em lei. O procedimento corre sob sigilo, e não há informações sobre o teor das mensagens nem sobre a relação entre investigado e vítima.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/5f/2027/01/01/homem-e-investigado-apos-alerta-da-openai-sobre-risco-a-vida-de-mulher-em-mt-1798828974645_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/66/2027/01/01/homem-e-investigado-apos-alerta-da-openai-sobre-risco-a-vida-de-mulher-em-mt-1798828974341_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2027/01/01/homem-e-investigado-apos-alerta-da-openai-sobre-risco-a-vida-de-mulher-em-mt-1798828973665_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b37f3b58034193eb7435a81",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/homem-e-investigado-apos-alerta-da-openai-sobre-risco-a-mulher-em-mt.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Crimes",
+    "Notícias"
+   ],
+   "comentariosId": "21149050",
+   "coletado": "2027-01-01T22:46:55.273Z"
+  },
+  {
    "id": "6b37d58d8034197305435a6c",
    "tipo": "video",
    "titulo": "Velório de Diógenes e familiares reúne membros do Santos em cerimônia na cidade",
@@ -13,7 +274,10 @@
    "duracao": "0:26",
    "url": "https://www.uol.com.br/flash?c=6b37d58d8034197305435a6c",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Santos",
+    "Esporte"
+   ],
    "comentariosId": "21148960",
    "coletado": "2027-01-01T17:14:14.314Z"
   },
@@ -34,7 +298,10 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b37cf06cdbc7deab4b7ec0b",
    "materia": "UOL",
-   "perfis": [],
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
    "comentariosId": "21148952",
    "coletado": "2027-01-01T17:14:14.314Z"
   },
@@ -75,7 +342,11 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b37b5f32149bedeaf017f9c",
    "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/por-r-400-reveillon-do-pco-brinda-com-espumante-internacional-e-bee-gees.htm",
-   "perfis": [],
+   "perfis": [
+    "Política",
+    "Cotidiano",
+    "Notícias"
+   ],
    "comentariosId": "21148850",
    "coletado": "2027-01-01T17:14:14.314Z"
   },
@@ -92,7 +363,10 @@
    "duracao": "0:53",
    "url": "https://www.uol.com.br/flash?c=6b37ab79addb639806318ff3",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
    "comentariosId": null,
    "coletado": "2027-01-01T17:14:14.314Z"
   },
@@ -114,7 +388,10 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b37a35ec24cbad225a70996",
    "materia": "https://www.uol.com.br/splash/noticias/2027/01/01/ana-castela-assume-romance-com-jon-vlogs-em-foto-de-beijo.ghtm",
-   "perfis": [],
+   "perfis": [
+    "Famosos",
+    "Splash"
+   ],
    "comentariosId": "21148806",
    "coletado": "2027-01-01T17:14:14.314Z"
   },
@@ -133,7 +410,10 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b379af68034190d33435a3f",
    "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/explosao-de-bomba-caseira-mata-pai-e-filho-no-reveillon-em-sao-paulo.ghtm",
-   "perfis": [],
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
    "comentariosId": "21148776",
    "coletado": "2027-01-01T17:14:14.314Z"
   },
@@ -162,7 +442,7 @@
    "tipo": "carousel",
    "titulo": "Famosos capricham no look para o Réveillon; veja fotos",
    "publicado": "2026-12-31T23:11:56.000Z",
-   "legenda": "",
+   "legenda": "O Réveillon virou passarela entre os famosos, com produções brancas que vão do crochê e renda a pérolas e brilho, em cliques na praia e em cenários de viagem.\nEntre os destaques, Vini Jr aparece com look assinado pela Louis Vuitton. Giovanna Ewbank posa com o Monte Fuji ao fundo, e Bruna Griphao escolhe um conjunto branco com tiras.\nTambém entram na seleção Éder Militão e Tainá Castro em foto com bebê, além de Fabiana Justus, Nicole Bahls, Gkay, Rafa Kalimann, Paolla Oliveira e Bella Campos.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/31/1-1798758753871_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/63/2026/12/31/2-1798758754105_v2_1080x1350.png",
@@ -192,7 +472,7 @@
    "tipo": "carousel",
    "titulo": "Vorcaro recebe alta e volta à prisão após ser internado com dor abdominal",
    "publicado": "2026-12-31T22:25:21.000Z",
-   "legenda": "",
+   "legenda": "O ex-banqueiro Daniel Vorcaro recebeu alta e voltou à prisão depois de ser internado com dor abdominal.\nEle foi internado na terça-feira (29). Exames identificaram gânglios abdominais aumentados, e Vorcaro passou por uma biópsia pra investigar a causa da alteração.\nDepois de receber alta nesta quinta-feira (31), ele voltou à Papudinha, onde está preso preventivamente desde março. Vorcaro vai aguardar o resultado da biópsia na prisão e continuar o tratamento.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/31/vorcaro-recebe-alta-e-volta-a-prisao-apos-ser-internado-com-dor-abdominal-1798755770392_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/56/2026/12/31/vorcaro-recebe-alta-e-volta-a-prisao-apos-ser-internado-com-dor-abdominal-1798755770253_v2_1080x1350.png",
@@ -257,7 +537,7 @@
    "tipo": "carousel",
    "titulo": "Apagão no Rio deixa mais de 18 mil imóveis sem luz na véspera do Ano-Novo",
    "publicado": "2026-12-31T21:20:42.000Z",
-   "legenda": "",
+   "legenda": "Um apagão no Rio deixou mais de 18 mil imóveis sem luz na véspera do Ano-Novo. Só na cidade do Rio, 15,8 mil endereços ficaram sem energia, e a Baixada Fluminense também foi afetada.\nA falta de luz acontece em meio à onda de calor: o Rio registrou 40,4°C em Guaratiba nesta quinta-feira (31). Segundo a Light, o aumento do consumo durante o calor provocou sobrecarga no sistema.\nNa terça-feira (29), o diretor de Operações da Light admitiu falhas nos investimentos pra preparar a rede pro calor extremo, e a empresa disse depois que a fala foi tirada de contexto. A Aneel abriu apuração sobre o serviço.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/31/apagao-no-rio-deixa-mais-de-18-mil-imoveis-sem-luz-na-vespera-do-ano-novo-1798751918926_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/31/apagao-no-rio-deixa-mais-de-18-mil-imoveis-sem-luz-na-vespera-do-ano-novo-1798751919558_v2_1080x1350.png",
