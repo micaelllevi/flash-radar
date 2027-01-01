@@ -1,188 +1,164 @@
 {
  "posts": [
   {
-   "id": "6b366bf33d1a975ea5ae9eca",
-   "tipo": "carousel",
-   "titulo": "Já é 2027 do outro lado do mundo; veja celebrações do Ano-Novo",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734038888_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734038649_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734038781_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734040227_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734762121_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734040342_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/51/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734761997_v2_1080x1350.png"
-   ],
-   "videoId": null,
-   "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b366bf33d1a975ea5ae9eca",
-   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/ja-e-2027-na-oceania-kiribati-e-primeira-nacao-a-receber-o-ano-novo.ghtm",
-   "perfis": [
-    "Mundo",
-    "Notícias"
-   ],
-   "comentariosId": "21148219",
-   "coletado": "2026-12-31T20:44:17.284Z"
-  },
-  {
-   "id": "6b36b80d3d1a97bbe5ae9f94",
+   "id": "6b36e33c47c0a25108417d77",
    "tipo": "video",
-   "titulo": "Gleisi Hoffmann diz que fez cirurgia de emergência para retirar tumor no intestino",
-   "publicado": null,
+   "titulo": "Barco pesqueiro vira no mar entre Arraial do Cabo e Cabo Frio, no RJ",
+   "publicado": "2026-12-31T23:20:28.000Z",
    "legenda": "",
    "imagens": [
-    "https://thumb.mais.uol.com.br/17436109.jpg"
+    "https://thumb.mais.uol.com.br/17436128.jpg"
    ],
-   "videoId": "17436109",
-   "duracao": "2:31",
-   "url": "https://www.uol.com.br/flash?c=6b36b80d3d1a97bbe5ae9f94",
+   "videoId": "17436128",
+   "duracao": "0:38",
+   "url": "https://www.uol.com.br/flash?c=6b36e33c47c0a25108417d77",
    "materia": null,
    "perfis": [
     "Notícias",
-    "Política"
+    "Cotidiano"
    ],
-   "comentariosId": "21148418",
-   "coletado": "2026-12-31T20:44:17.284Z"
+   "comentariosId": "21148533",
+   "coletado": "2027-01-01T01:42:29.537Z"
   },
   {
-   "id": "6b36af4eb1decbe116f96061",
+   "id": "6b36e13cb1decbbe4bf960df",
    "tipo": "carousel",
-   "titulo": "Com Centrão e sem Marina: quem entra e quem sai da Esplanada no novo governo Lula",
-   "publicado": null,
-   "legenda": "",
+   "titulo": "Famosos capricham no look para o Réveillon; veja fotos",
+   "publicado": "2026-12-31T23:11:56.000Z",
+   "legenda": "O Réveillon virou passarela entre os famosos, com produções brancas que vão do crochê e renda a pérolas e recortes marcantes.\nVini Jr aparece com conjunto cinza sobre camisa social branca, e Giovanna Ewbank posa com casaco volumoso bege tendo o Monte Fuji ao fundo.\nBruna Griphao, Éder Militão e Tainá Castro, Fabiana Justus, Nicole Bahls, Gkay, Rafa Kalimann, Paolla Oliveira e Bella Campos também entraram na seleção de looks da virada.",
    "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745674851_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745674893_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/58/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745674860_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/33/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745675929_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/e1/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745675836_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745676329_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/cc/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745677074_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745677167_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745677295_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745678145_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/4d/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745678524_v2_1080x1350.png"
+    "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/31/1-1798758753871_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/63/2026/12/31/2-1798758754105_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d1/2026/12/31/3-1798758754033_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/31/4-1798758755100_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/64/2026/12/31/5-1798758755230_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/31/6-1798758755314_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e7/2026/12/31/7-1798758756109_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/3d/2026/12/31/8-1798758756229_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/38/2026/12/31/9-1798758756407_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cc/2026/12/31/10-1798758757276_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/bd/2027/01/01/13-1798767040884_v2_1080x1350.png"
    ],
    "videoId": null,
    "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b36af4eb1decbe116f96061",
-   "materia": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/31/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula.htm",
-   "perfis": [
-    "Notícias",
-    "Política"
-   ],
-   "comentariosId": null,
-   "coletado": "2026-12-31T20:44:17.284Z"
-  },
-  {
-   "id": "6b36849d29697d7f665bddcb",
-   "tipo": "video",
-   "titulo": "As notícias exclusivas que você viu primeiro no UOL em 2026",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17436085.jpg"
-   ],
-   "videoId": "17436085",
-   "duracao": "1:37",
-   "url": "https://www.uol.com.br/flash?c=6b36849d29697d7f665bddcb",
+   "url": "https://www.uol.com.br/flash?c=6b36e13cb1decbbe4bf960df",
    "materia": null,
-   "perfis": [
-    "Notícias",
-    "Política",
-    "Mundo"
-   ],
-   "comentariosId": "21148380",
-   "coletado": "2026-12-31T20:44:17.284Z"
-  },
-  {
-   "id": "6b36aec23d1a971043ae9f6d",
-   "tipo": "video",
-   "titulo": "?Mulheres muito lindas?: brasileiro vai à Europa para lutar na Guerra da Ucrânia",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://thumb.mais.uol.com.br/17436103.jpg"
-   ],
-   "videoId": "17436103",
-   "duracao": "1:14",
-   "url": "https://www.uol.com.br/flash?c=6b36aec23d1a971043ae9f6d",
-   "materia": null,
-   "perfis": [
-    "Mundo",
-    "Notícias"
-   ],
-   "comentariosId": "21148389",
-   "coletado": "2026-12-31T20:44:17.284Z"
-  },
-  {
-   "id": "6b36a7f829697d2bf35bde0c",
-   "tipo": "carousel",
-   "titulo": "Ressaca já bateu? Virginia mostra soro na veia para 'aguentar' festas no Réveillon",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/31/virginia-ressaca-1-1798744039850_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/31/virginia-ressaca-2-1798744039976_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/4a/2026/12/31/virginia-ressaca-3-1798744039264_v2_1080x1350.png"
-   ],
-   "videoId": null,
-   "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b36a7f829697d2bf35bde0c",
-   "materia": "https://www.uol.com.br/splash/noticias/2026/12/31/virginia-mostra-soro-na-veia-para-aguentar-festas-no-reveillon-em-al.ghtm",
    "perfis": [
     "Famosos",
     "Splash"
    ],
-   "comentariosId": "21148363",
-   "coletado": "2026-12-31T20:44:17.284Z"
+   "comentariosId": "21148524",
+   "coletado": "2027-01-01T01:42:29.537Z"
   },
   {
-   "id": "6b368ef647c0a25190417d6b",
+   "id": "6b36d64e556c6dfec771d1a6",
    "tipo": "carousel",
-   "titulo": "App da Caixa fica fora do ar na reta final das apostas da Mega da Virada",
-   "publicado": null,
-   "legenda": "",
+   "titulo": "Vorcaro recebe alta e volta à prisão após ser internado com dor abdominal",
+   "publicado": "2026-12-31T22:25:21.000Z",
+   "legenda": "O ex-banqueiro Daniel Vorcaro recebeu alta e voltou à prisão depois de ser internado com dor abdominal.\nEle foi internado na terça-feira (29). Exames identificaram gânglios abdominais aumentados, e Vorcaro passou por uma biópsia pra investigar a causa da alteração.\nDepois de receber alta nesta quinta-feira (31), ele voltou à Papudinha, onde está preso preventivamente desde março. Vorcaro vai aguardar o resultado da biópsia na prisão e continuar o tratamento.",
    "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/31/app-da-caixa-fica-fora-do-ar-na-reta-final-das-apostas-da-mega-da-virada-1798737793069_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/31/app-da-caixa-fica-fora-do-ar-na-reta-final-das-apostas-da-mega-da-virada-1798737777659_v2_1080x1350.png"
+    "https://conteudo.imguol.com.br/c/flash/geral/b9/2026/12/31/vorcaro-recebe-alta-e-volta-a-prisao-apos-ser-internado-com-dor-abdominal-1798755770392_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/56/2026/12/31/vorcaro-recebe-alta-e-volta-a-prisao-apos-ser-internado-com-dor-abdominal-1798755770253_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/31/vorcaro-recebe-alta-e-volta-a-prisao-apos-ser-internado-com-dor-abdominal-1798755770185_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d0/2026/12/31/vorcaro-recebe-alta-e-volta-a-prisao-apos-ser-internado-com-dor-abdominal-1798755770883_v2_1080x1350.png"
    ],
    "videoId": null,
    "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b368ef647c0a25190417d6b",
-   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/31/mega-da-virada-site-e-app-da-caixa-tem-fila-virtual-nesta-quinta-31.ghtm",
+   "url": "https://www.uol.com.br/flash?c=6b36d64e556c6dfec771d1a6",
+   "materia": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/vorcaro-recebe-alta.ghtm",
    "perfis": [
-    "Cotidiano",
-    "Economia",
-    "Notícias"
+    "Notícias",
+    "Crimes",
+    "Política"
    ],
-   "comentariosId": "21148247",
-   "coletado": "2026-12-31T20:44:17.284Z"
+   "comentariosId": "21148579",
+   "coletado": "2027-01-01T01:42:29.537Z"
   },
   {
-   "id": "6b36827729697de24e5bddba",
-   "tipo": "carousel",
-   "titulo": "Anvisa libera venda de detergentes e desinfetantes da Ypê feitos em 2025",
-   "publicado": null,
+   "id": "6b36d644b1decb36d7f960d3",
+   "tipo": "video",
+   "titulo": "Trump e Putin semeiam um 2027 mais violento que 2026 | Charleaux",
+   "publicado": "2026-12-31T22:25:08.000Z",
    "legenda": "",
    "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-1-1798734570606_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/26/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-2-1798734565811_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-3-1798734550994_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-4-1798734575690_v2_1080x1350.png"
+    "https://thumb.mais.uol.com.br/17436125.jpg"
+   ],
+   "videoId": "17436125",
+   "duracao": "2:59",
+   "url": "https://www.uol.com.br/flash?c=6b36d644b1decb36d7f960d3",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias",
+    "Mundo"
+   ],
+   "comentariosId": "21148507",
+   "coletado": "2027-01-01T01:42:29.537Z"
+  },
+  {
+   "id": "6b36cbb029697dd7315bde71",
+   "tipo": "video",
+   "titulo": "China impõe regras para conter guerra de promoções no delivery",
+   "publicado": "2026-12-31T21:40:00.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436121.jpg"
+   ],
+   "videoId": "17436121",
+   "duracao": "2:13",
+   "url": "https://www.uol.com.br/flash?c=6b36cbb029697dd7315bde71",
+   "materia": null,
+   "perfis": [
+    "Política",
+    "Notícias"
+   ],
+   "comentariosId": null,
+   "coletado": "2027-01-01T01:42:29.537Z"
+  },
+  {
+   "id": "6b36c72a3d1a97f5e3ae9fbf",
+   "tipo": "carousel",
+   "titulo": "Apagão no Rio deixa mais de 18 mil imóveis sem luz na véspera do Ano-Novo",
+   "publicado": "2026-12-31T21:20:42.000Z",
+   "legenda": "Um apagão no Rio deixou mais de 18 mil imóveis sem luz na véspera do Ano-Novo. Só na cidade do Rio, 15,8 mil endereços ficaram sem energia, e a Baixada Fluminense também foi afetada.\nA falta de luz acontece em meio à onda de calor: o Rio registrou 40,4°C em Guaratiba nesta quinta-feira (31). Segundo a Light, o aumento do consumo durante o calor provocou sobrecarga no sistema.\nNa terça-feira (29), o diretor de Operações da Light admitiu falhas nos investimentos pra preparar a rede pro calor extremo, e a empresa disse depois que a fala foi tirada de contexto. A Aneel abriu apuração sobre o serviço.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/e4/2026/12/31/apagao-no-rio-deixa-mais-de-18-mil-imoveis-sem-luz-na-vespera-do-ano-novo-1798751918926_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/37/2026/12/31/apagao-no-rio-deixa-mais-de-18-mil-imoveis-sem-luz-na-vespera-do-ano-novo-1798751919558_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b8/2026/12/31/apagao-no-rio-deixa-mais-de-18-mil-imoveis-sem-luz-na-vespera-do-ano-novo-1798751920216_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/53/2026/12/31/apagao-no-rio-deixa-mais-de-18-mil-imoveis-sem-luz-na-vespera-do-ano-novo-1798751921349_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/35/2026/12/31/apagao-no-rio-deixa-mais-de-18-mil-imoveis-sem-luz-na-vespera-do-ano-novo-1798751922354_v2_1080x1350.png"
    ],
    "videoId": null,
    "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b36827729697de24e5bddba",
-   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025.ghtm",
+   "url": "https://www.uol.com.br/flash?c=6b36c72a3d1a97f5e3ae9fbf",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/31/apagao-no-rio.ghtm",
    "perfis": [
-    "Cotidiano",
+    "Notícias",
+    "Cotidiano"
+   ],
+   "comentariosId": "21148469",
+   "coletado": "2027-01-01T01:42:29.537Z"
+  },
+  {
+   "id": "6b36c3d8b1decb5f31f9609c",
+   "tipo": "video",
+   "titulo": "Centrão percebeu que pode ser mais competitivo com o governo Lula | Alexandre Borges",
+   "publicado": "2026-12-31T21:06:32.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436118.jpg"
+   ],
+   "videoId": "17436118",
+   "duracao": "2:02",
+   "url": "https://www.uol.com.br/flash?c=6b36c3d8b1decb5f31f9609c",
+   "materia": null,
+   "perfis": [
+    "Alexandre Borges",
+    "Política",
     "Notícias"
    ],
-   "comentariosId": "21148350",
-   "coletado": "2026-12-31T20:44:17.284Z"
+   "comentariosId": "21148455",
+   "coletado": "2027-01-01T01:42:29.537Z"
   },
   {
    "id": "6b36787ab1decb1bdff95fac",
@@ -215,88 +191,115 @@
    "coletado": "2026-12-31T20:44:17.284Z"
   },
   {
-   "id": "6b353ada3d1a9734afae9bf7",
+   "id": "6b36bdc3b1decb5a4bf9608a",
    "tipo": "video",
-   "titulo": "\"Queria que os EUA fossem assim\": This Is Lorelei confessa amor pelo Brasil",
-   "publicado": null,
+   "titulo": "Lula está despachando Marina de modo no mínimo deselegante | João Paulo Charleaux",
+   "publicado": "2026-12-31T20:40:35.000Z",
    "legenda": "",
    "imagens": [
-    "https://thumb.mais.uol.com.br/17435951.jpg"
+    "https://thumb.mais.uol.com.br/17436111.jpg"
    ],
-   "videoId": "17435951",
-   "duracao": "2:39",
-   "url": "https://www.uol.com.br/flash?c=6b353ada3d1a9734afae9bf7",
+   "videoId": "17436111",
+   "duracao": "2:46",
+   "url": "https://www.uol.com.br/flash?c=6b36bdc3b1decb5a4bf9608a",
    "materia": null,
    "perfis": [
-    "Toca"
+    "Política",
+    "Notícias"
    ],
-   "comentariosId": "21147707",
+   "comentariosId": "21148441",
+   "coletado": "2027-01-01T01:42:29.537Z"
+  },
+  {
+   "id": "6b36b80d3d1a97bbe5ae9f94",
+   "tipo": "video",
+   "titulo": "Gleisi Hoffmann diz que fez cirurgia de emergência para retirar tumor no intestino",
+   "publicado": "2026-12-31T20:16:13.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436109.jpg"
+   ],
+   "videoId": "17436109",
+   "duracao": "2:31",
+   "url": "https://www.uol.com.br/flash?c=6b36b80d3d1a97bbe5ae9f94",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Política"
+   ],
+   "comentariosId": "21148418",
    "coletado": "2026-12-31T20:44:17.284Z"
   },
   {
-   "id": "6b36646f29697d612b5bdd3f",
+   "id": "6b36af4eb1decbe116f96061",
    "tipo": "carousel",
-   "titulo": "CDI lidera ranking de investimentos de 2026 e bitcoin fica em último",
-   "publicado": null,
-   "legenda": "",
+   "titulo": "Com Centrão e sem Marina: quem entra e quem sai da Esplanada no novo governo Lula",
+   "publicado": "2026-12-31T19:38:54.000Z",
+   "legenda": "Com Centrão e sem Marina Silva, Lula define quem entra e quem sai da Esplanada no novo governo, com mudanças no primeiro escalão e nova distribuição de pastas entre partidos.\nO governo vai ter 41 ministros: 19 do PT, três do MDB e dois de PP, PSD, União Brasil, Republicanos e PSB. O PCdoB fica com um ministério, e outros oito cargos vão ser de nomes sem filiação.\nMarina (Rede) fica fora, e Jorge Viana (PT) assume o Meio Ambiente. Alckmin (PSB) vai pra Segurança Pública; Trabuco assume a Fazenda; e Camilo Santana (PT) vai pra Casa Civil, com Rui Costa em Minas e Energia.",
    "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-1-1798726778661_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-2-1798726770935_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-3-1798726774693_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/47/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-4-1798726777052_v2_1080x1350.png"
+    "https://conteudo.imguol.com.br/c/flash/geral/cb/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745674851_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/2c/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745674893_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/58/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745674860_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/33/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745675929_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/e1/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745675836_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745676329_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cc/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745677074_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/59/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745677167_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745677295_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745678145_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4d/2026/12/31/com-centrao-e-sem-marina-quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula-1798745678524_v2_1080x1350.png"
    ],
    "videoId": null,
    "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b36646f29697d612b5bdd3f",
-   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo.htm?cmpid=copiaecola",
+   "url": "https://www.uol.com.br/flash?c=6b36af4eb1decbe116f96061",
+   "materia": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/31/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula.htm",
    "perfis": [
-    "Economia"
+    "Notícias",
+    "Política"
    ],
-   "comentariosId": "21148065",
+   "comentariosId": "21148390",
    "coletado": "2026-12-31T20:44:17.284Z"
   },
   {
-   "id": "6b366270556c6d2a3c71d05e",
-   "tipo": "carousel",
-   "titulo": "FELIZ ANIVERSÁRIO, MAOMAO!",
-   "publicado": null,
+   "id": "6b36aec23d1a971043ae9f6d",
+   "tipo": "video",
+   "titulo": "?Mulheres muito lindas?: brasileiro vai à Europa para lutar na Guerra da Ucrânia",
+   "publicado": "2026-12-31T19:36:34.000Z",
    "legenda": "",
    "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/31/feliz-aniversario-maomao-1798726237742_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/31/feliz-aniversario-maomao-1798726237917_v2_1080x1350.png"
+    "https://thumb.mais.uol.com.br/17436103.jpg"
+   ],
+   "videoId": "17436103",
+   "duracao": "1:14",
+   "url": "https://www.uol.com.br/flash?c=6b36aec23d1a971043ae9f6d",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21148389",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36a7f829697d2bf35bde0c",
+   "tipo": "carousel",
+   "titulo": "Ressaca já bateu? Virginia mostra soro na veia para 'aguentar' festas no Réveillon",
+   "publicado": "2026-12-31T19:07:36.000Z",
+   "legenda": "Ressaca já bateu? Virginia Fonseca mostrou nas redes que recorreu a soro na veia pra tentar aliviar o mal-estar e seguir com a maratona de festas de fim de ano.\nA influenciadora está no litoral de Alagoas e disse que a medida ajuda o grupo a manter o ritmo depois de vários dias de comemoração.\nVirginia também exibiu a aplicação de soro feita por uma equipe particular de paramédicos, tanto pra ela quanto pra convidados.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/31/virginia-ressaca-1-1798744039850_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/31/virginia-ressaca-2-1798744039976_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/4a/2026/12/31/virginia-ressaca-3-1798744039264_v2_1080x1350.png"
    ],
    "videoId": null,
    "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b366270556c6d2a3c71d05e",
-   "materia": null,
+   "url": "https://www.uol.com.br/flash?c=6b36a7f829697d2bf35bde0c",
+   "materia": "https://www.uol.com.br/splash/noticias/2026/12/31/virginia-mostra-soro-na-veia-para-aguentar-festas-no-reveillon-em-al.ghtm",
    "perfis": [
+    "Famosos",
     "Splash"
    ],
-   "comentariosId": "21148043",
-   "coletado": "2026-12-31T20:44:17.284Z"
-  },
-  {
-   "id": "6b36623529697d42ae5bdd2f",
-   "tipo": "carousel",
-   "titulo": "Com Brasil no pódio, veja imagens da premiação da São Silvestre",
-   "publicado": null,
-   "legenda": "",
-   "imagens": [
-    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/31/nubia-oliveira-3-colocada-na-categoria-elite-feminina-da-sao-silvestre-no-podio-1798725756331_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/40/2026/12/31/podio-da-categoria-elite-feminina-da-sao-silvestre-2026-1798725758405_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/1c/2026/12/31/podio-da-categoria-elite-masculina-da-sao-silvestre-2026-1798725760411_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/31/podio-da-categoria-elite-masculina-da-sao-silvestre-2026-1798725762438_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/31/sheila-chepkirui-comemora-no-podio-depois-de-vencer-a-sao-silvestre-2026-1798725764859_v2_1080x1350.png",
-    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/31/podio-da-categoria-elite-masculina-da-sao-silvestre-2026-1798725767879_v2_1080x1350.png"
-   ],
-   "videoId": null,
-   "duracao": null,
-   "url": "https://www.uol.com.br/flash?c=6b36623529697d42ae5bdd2f",
-   "materia": null,
-   "perfis": [
-    "Esporte"
-   ],
-   "comentariosId": "21148042",
+   "comentariosId": "21148363",
    "coletado": "2026-12-31T20:44:17.284Z"
   },
   {
@@ -319,6 +322,72 @@
     "Notícias"
    ],
    "comentariosId": "21148259",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b368ef647c0a25190417d6b",
+   "tipo": "carousel",
+   "titulo": "App da Caixa fica fora do ar na reta final das apostas da Mega da Virada",
+   "publicado": "2026-12-31T17:20:54.000Z",
+   "legenda": "A Caixa informou que o App Loterias ficou temporariamente indisponível pra manutenção na reta final das apostas da Mega da Virada.\nA corrida pelo prêmio gerou filas virtuais no site e no app. O aplicativo saiu do ar por volta de 13h20 e voltou minutos depois, com espera de mais de 40 minutos.\nAs apostas pro prêmio estimado em R$ 1 bilhão terminam às 22h de hoje.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2026/12/31/app-da-caixa-fica-fora-do-ar-na-reta-final-das-apostas-da-mega-da-virada-1798737793069_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/31/app-da-caixa-fica-fora-do-ar-na-reta-final-das-apostas-da-mega-da-virada-1798737777659_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b368ef647c0a25190417d6b",
+   "materia": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/31/mega-da-virada-site-e-app-da-caixa-tem-fila-virtual-nesta-quinta-31.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Economia",
+    "Notícias"
+   ],
+   "comentariosId": "21148247",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36849d29697d7f665bddcb",
+   "tipo": "video",
+   "titulo": "As notícias exclusivas que você viu primeiro no UOL em 2026",
+   "publicado": "2026-12-31T16:36:46.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436085.jpg"
+   ],
+   "videoId": "17436085",
+   "duracao": "1:37",
+   "url": "https://www.uol.com.br/flash?c=6b36849d29697d7f665bddcb",
+   "materia": null,
+   "perfis": [
+    "Notícias",
+    "Política",
+    "Mundo"
+   ],
+   "comentariosId": "21148380",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36827729697de24e5bddba",
+   "tipo": "carousel",
+   "titulo": "Anvisa libera venda de detergentes e desinfetantes da Ypê feitos em 2025",
+   "publicado": "2026-12-31T16:27:35.000Z",
+   "legenda": "A Anvisa liberou a venda e o uso de detergentes e desinfetantes da Ypê fabricados a partir de janeiro de 2025, depois de uma suspensão determinada em abril.\nA decisão foi tomada depois que a empresa apresentou laudos que a agência considerou satisfatórios. Segundo a Anvisa, os documentos abrangem todos os lotes feitos entre janeiro e outubro de 2025.\nA medida atinge produtos com numeração final 1 dentro do período liberado. Entre os itens citados estão lava-louças e desinfetantes, como Bak Ypê e Pinho Ypê, de lotes de 2025.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/c0/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-1-1798734570606_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/26/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-2-1798734565811_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-3-1798734550994_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d7/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025-4-1798734575690_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b36827729697de24e5bddba",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/31/anvisa-libera-venda-de-detergentes-e-desinfetantes-da-ype-feitos-em-2025.ghtm",
+   "perfis": [
+    "Cotidiano",
+    "Notícias"
+   ],
+   "comentariosId": "21148350",
    "coletado": "2026-12-31T20:44:17.284Z"
   },
   {
@@ -411,6 +480,108 @@
     "Notícias"
    ],
    "comentariosId": "21148106",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b366bf33d1a975ea5ae9eca",
+   "tipo": "carousel",
+   "titulo": "Já é 2027 do outro lado do mundo; veja celebrações do Ano-Novo",
+   "publicado": "2026-12-31T14:51:31.000Z",
+   "legenda": "A virada pra 2027 já aconteceu em partes do mundo, com festas e shows de fogos em grandes cidades.\nSydney, na Austrália, e Dubai, nos Emirados Árabes Unidos, aparecem entre os primeiros destinos a celebrar, com pontos turísticos iluminados na noite de Ano-Novo.\nSingapura, Kuala Lumpur, Seul e Taipei também entram no roteiro da virada, que segue por Bangkok, Lusail, Damasco, Bagdá e Nairóbi até chegar a Paris, Berlim, Londres, Abuja e Barcelona.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/29/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734038888_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/28/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734038649_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/45/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734038781_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ac/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734040227_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c1/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734762121_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/25/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734040342_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/51/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798734761997_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/54/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798755566594_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/36/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798755584704_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798755584824_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/c9/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798755584718_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ca/2026/12/31/ja-e-2027-do-outro-lado-do-mundo-1798755585674_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d0/2027/01/01/ja-e-2027-do-outro-lado-do-mundo-veja-celebracoes-do-ano-novo-1798765797431_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/52/2027/01/01/ja-e-2027-do-outro-lado-do-mundo-veja-celebracoes-do-ano-novo-1798765797485_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/52/2027/01/01/ja-e-2027-do-outro-lado-do-mundo-veja-celebracoes-do-ano-novo-1798765797374_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/d9/2027/01/01/ja-e-2027-do-outro-lado-do-mundo-veja-celebracoes-do-ano-novo-1798765799581_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/43/2027/01/01/ja-e-2027-do-outro-lado-do-mundo-veja-celebracoes-do-ano-novo-1798765799782_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b366bf33d1a975ea5ae9eca",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/ja-e-2027-na-oceania-kiribati-e-primeira-nacao-a-receber-o-ano-novo.ghtm",
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21148219",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36646f29697d612b5bdd3f",
+   "tipo": "carousel",
+   "titulo": "CDI lidera ranking de investimentos de 2026 e bitcoin fica em último",
+   "publicado": "2026-12-31T14:19:27.000Z",
+   "legenda": "O CDI lidera o ranking de investimentos de 2026, segundo levantamento da consultoria Elos Ayta, enquanto o bitcoin aparece na última posição.\nO CDI, referência pra aplicações conservadoras de renda fixa, rendeu 13,92%. Na outra ponta, o bitcoin teve o pior desempenho, com queda de 42,17%.\nNa sequência do ranking, o IMA-Geral ficou em segundo, com 13,77% no ano, e o BDRX em terceiro, com alta de 10,77%, de acordo com a Elos Ayta.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ce/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-1-1798726778661_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b1/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-2-1798726770935_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/cd/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-3-1798726774693_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/47/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo-4-1798726777052_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b36646f29697d612b5bdd3f",
+   "materia": "https://economia.uol.com.br/noticias/redacao/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo.htm?cmpid=copiaecola",
+   "perfis": [
+    "Economia"
+   ],
+   "comentariosId": "21148065",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b366270556c6d2a3c71d05e",
+   "tipo": "carousel",
+   "titulo": "FELIZ ANIVERSÁRIO, MAOMAO!",
+   "publicado": "2026-12-31T14:10:56.000Z",
+   "legenda": "Feliz aniversário, Maomao! Hoje é dia da nossa apotecária preferida de 'The Apothecary Diaries' - e a comemoração vem com aquele humor afiado: “muitos venenos pra ela”.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/1f/2026/12/31/feliz-aniversario-maomao-1798726237742_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/b0/2026/12/31/feliz-aniversario-maomao-1798726237917_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b366270556c6d2a3c71d05e",
+   "materia": null,
+   "perfis": [
+    "Splash"
+   ],
+   "comentariosId": "21148043",
+   "coletado": "2026-12-31T20:44:17.284Z"
+  },
+  {
+   "id": "6b36623529697d42ae5bdd2f",
+   "tipo": "carousel",
+   "titulo": "Com Brasil no pódio, veja imagens da premiação da São Silvestre",
+   "publicado": "2026-12-31T14:09:57.000Z",
+   "legenda": "O Brasil subiu ao pódio na Corrida de São Silvestre, em uma premiação marcada por festa e celebração entre as atletas da elite feminina.\nNa disputa feminina, o pódio reuniu as cinco primeiras colocadas, com troféus e coroas de louro na cerimônia de entrega.\nJá na elite masculina, a premiação teve bandeiras e espumante, com destaque pra presença do Quênia no pódio e prêmio de R$66.000,00.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/ba/2026/12/31/nubia-oliveira-3-colocada-na-categoria-elite-feminina-da-sao-silvestre-no-podio-1798725756331_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/40/2026/12/31/podio-da-categoria-elite-feminina-da-sao-silvestre-2026-1798725758405_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1c/2026/12/31/podio-da-categoria-elite-masculina-da-sao-silvestre-2026-1798725760411_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/af/2026/12/31/podio-da-categoria-elite-masculina-da-sao-silvestre-2026-1798725762438_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/a7/2026/12/31/sheila-chepkirui-comemora-no-podio-depois-de-vencer-a-sao-silvestre-2026-1798725764859_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/1e/2026/12/31/podio-da-categoria-elite-masculina-da-sao-silvestre-2026-1798725767879_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b36623529697d42ae5bdd2f",
+   "materia": null,
+   "perfis": [
+    "Esporte"
+   ],
+   "comentariosId": "21148042",
    "coletado": "2026-12-31T20:44:17.284Z"
   },
   {
@@ -653,7 +824,7 @@
    "tipo": "carousel",
    "titulo": "São Silvestre: veja fotos dos campeões e dos destaques brasileiros",
    "publicado": "2026-12-31T00:43:29.000Z",
-   "legenda": "",
+   "legenda": "A 101ª Corrida Internacional de São Silvestre reuniu a elite do atletismo em São Paulo e teve chegada com clima de festa, com campeões e destaques brasileiros celebrando na linha final.\nAs imagens mostram momentos de vitória e exaustão na categoria Elite-A, com atletas rompendo a fita e comemorando ao cruzar a chegada em meio à estrutura oficial do evento.\nA prova, organizada pela Fundação Cásper Líbero, marcou mais uma edição da tradicional corrida de rua que fecha o ano e movimenta a capital paulista.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/aa/2026/12/31/sao-silvestre-veja-fotos-dos-campeoes-e-dos-destaques-brasileiros-1798721071414_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/b6/2026/12/31/sao-silvestre-veja-fotos-dos-campeoes-e-dos-destaques-brasileiros-1798721070230_v2_1080x1350.png",
@@ -1509,6 +1680,25 @@
    ],
    "comentariosId": "21147010",
    "coletado": "2026-12-30T18:29:00.743Z"
+  },
+  {
+   "id": "6b353ada3d1a9734afae9bf7",
+   "tipo": "video",
+   "titulo": "\"Queria que os EUA fossem assim\": This Is Lorelei confessa amor pelo Brasil",
+   "publicado": "2026-12-30T17:09:46.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17435951.jpg"
+   ],
+   "videoId": "17435951",
+   "duracao": "2:39",
+   "url": "https://www.uol.com.br/flash?c=6b353ada3d1a9734afae9bf7",
+   "materia": null,
+   "perfis": [
+    "Toca"
+   ],
+   "comentariosId": "21147707",
+   "coletado": "2026-12-31T20:44:17.284Z"
   },
   {
    "id": "6b3537d5b1decbd961f95cb2",
