@@ -1,11 +1,118 @@
 {
  "posts": [
   {
+   "id": "6b3853c1803419ad20435b2b",
+   "tipo": "carousel",
+   "titulo": "Israel e EUA miram armas químicas no Irã e avaliam novos alvos, diz jornal",
+   "publicado": "2027-01-02T01:32:49.000Z",
+   "legenda": "Israel e EUA miram instalações ligadas a armas químicas no Irã e avaliam novos alvos, segundo o jornal israelense Jerusalem Post.\nDe acordo com autoridades militares israelenses citadas pelo jornal, os alvos dos ataques desta sexta (1º) foram locais ligados ao programa de armas químicas e indústrias que abastecem o programa nuclear iraniano.\nO Jerusalem Post diz que a ofensiva vai ser feita em etapas e pode atingir a infraestrutura energética do Irã. Israel afirma que o Irã tentava desenvolver armas químicas, mas não apresentou avaliação do estágio.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/76/2027/01/02/israel-e-eua-miram-armas-quimicas-no-ira-e-avaliam-novos-alvos-diz-jornal-1798853555305_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/6e/2027/01/02/israel-e-eua-miram-armas-quimicas-no-ira-e-avaliam-novos-alvos-diz-jornal-1798853555106_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b3853c1803419ad20435b2b",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/israel-e-eua-miram-armas-quimicas-no-ira-e-avaliam-novos-alvos.ghtm",
+   "perfis": [],
+   "comentariosId": "21149316",
+   "coletado": "2027-01-02T02:58:03.759Z"
+  },
+  {
+   "id": "6b384f41addb6323a9319106",
+   "tipo": "carousel",
+   "titulo": "Ataques no Irã atingem região onde líder supremo estaria abrigado",
+   "publicado": "2027-01-02T01:13:37.000Z",
+   "legenda": "Uma nova rodada de ataques no Irã atingiu a região de Mashhad, onde se acreditava que o líder supremo Mojtaba Khamenei estava abrigado, segundo duas autoridades iranianas ouvidas pelo The New York Times.\nDe acordo com o jornal, a ofensiva faz parte de uma operação conjunta dos EUA e de Israel chamada ‘True Alliance’. As Forças de Defesa de Israel dizem ter atingido comandantes iranianos e locais de lançamento de mísseis.\nO Irã anunciou que vai responder aos ataques e lançou mísseis contra Israel. Sirenes de alerta foram acionadas, e a população recebeu orientações pra procurar abrigo.",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/6d/2027/01/02/ataques-no-ira-atingem-regiao-onde-lider-supremo-estaria-abrigado-1798852412557_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/dc/2027/01/02/ataques-no-ira-atingem-regiao-onde-lider-supremo-estaria-abrigado-1798852412546_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/56/2027/01/02/ataques-no-ira-atingem-regiao-onde-lider-supremo-estaria-abrigado-1798852412221_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b384f41addb6323a9319106",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/ataques-no-ira-atingem-regiao-onde-lider-supremo-estaria-abrigado.ghtm",
+   "perfis": [],
+   "comentariosId": "21149310",
+   "coletado": "2027-01-02T02:58:03.759Z"
+  },
+  {
+   "id": "6b38498c84575a6f753fc614",
+   "tipo": "video",
+   "titulo": "Sirenes alertam israelenses contra mísseis do Irã; Domo de Ferro é acionado",
+   "publicado": "2027-01-02T00:49:16.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436211.jpg"
+   ],
+   "videoId": "17436211",
+   "duracao": "1:30",
+   "url": "https://www.uol.com.br/flash?c=6b38498c84575a6f753fc614",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21149295",
+   "coletado": "2027-01-02T02:58:03.759Z"
+  },
+  {
+   "id": "6b3843c9d9e11b31a80b7fca",
+   "tipo": "video",
+   "titulo": "EUA e Israel fazem novos ataques ao  Irã após dez meses de guerra",
+   "publicado": "2027-01-02T00:24:41.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436208.jpg"
+   ],
+   "videoId": "17436208",
+   "duracao": "1:17",
+   "url": "https://www.uol.com.br/flash?c=6b3843c9d9e11b31a80b7fca",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21149283",
+   "coletado": "2027-01-02T02:58:03.759Z"
+  },
+  {
+   "id": "6b383e28d9e11b76f60b7fc3",
+   "tipo": "carousel",
+   "titulo": "EUA e Israel atacam Irã após dez meses de guerra",
+   "publicado": "2027-01-02T00:00:40.000Z",
+   "legenda": "EUA e Israel atacam o Irã depois de dez meses de guerra no Oriente Médio, em uma nova escalada do conflito na região.\nDonald Trump divulgou a informação nas redes sociais, e as Forças de Defesa de Israel (IDF) confirmaram a participação israelense na ofensiva.\nSegundo o Exército, a primeira onda de ataques mirou comandantes militares iranianos, lançadores de mísseis e sistemas de defesa aérea. Trump também afirmou: \"O Irã nunca terá uma arma nuclear\".",
+   "imagens": [
+    "https://conteudo.imguol.com.br/c/flash/geral/f0/2027/01/02/eua-e-israel-atacam-ira-apos-dez-meses-de-guerra-1798848035526_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/55/2027/01/02/eua-e-israel-atacam-ira-apos-dez-meses-de-guerra-1798848034268_v2_1080x1350.png",
+    "https://conteudo.imguol.com.br/c/flash/geral/ed/2027/01/02/eua-e-israel-atacam-ira-apos-dez-meses-de-guerra-1798848034710_v2_1080x1350.png"
+   ],
+   "videoId": null,
+   "duracao": null,
+   "url": "https://www.uol.com.br/flash?c=6b383e28d9e11b76f60b7fc3",
+   "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/ira-explosoes.ghtm",
+   "perfis": [],
+   "comentariosId": "21149273",
+   "coletado": "2027-01-02T02:58:03.759Z"
+  },
+  {
+   "id": "6b382d87addb638de03190d1",
+   "tipo": "video",
+   "titulo": "Lucas Barbosa aparece cantando hino do Palmeiras antes de anúncio oficial",
+   "publicado": "2027-01-01T22:49:43.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436205.jpg"
+   ],
+   "videoId": "17436205",
+   "duracao": "0:17",
+   "url": "https://www.uol.com.br/flash?c=6b382d87addb638de03190d1",
+   "materia": null,
+   "perfis": [],
+   "comentariosId": "21149235",
+   "coletado": "2027-01-02T02:58:03.759Z"
+  },
+  {
    "id": "6b382a48addb6358e23190c6",
    "tipo": "carousel",
    "titulo": "EUA se preparam para possível nova ofensiva contra Cuba, diz jornal",
    "publicado": "2027-01-01T22:35:52.000Z",
-   "legenda": "Os EUA se preparam pra uma possível nova ofensiva contra Cuba, segundo o jornal americano The Wall Street Journal, que diz ter ouvido autoridades norte-americanas.\nDe acordo com a publicação, equipamentos pra um ataque estariam sendo posicionados pra uma nova operação, caso o presidente Donald Trump autorize os ataques.\nO WSJ afirma que Trump ainda não tinha tomado essa decisão e que integrantes do governo defendiam manter espaço pra negociações diplomáticas.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/d7/2027/01/01/eua-se-preparam-para-possivel-nova-ofensiva-contra-cuba-diz-jornal-1798842952341_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/54/2027/01/01/eua-se-preparam-para-possivel-nova-ofensiva-contra-cuba-diz-jornal-1798842952092_v2_1080x1350.png"
@@ -155,7 +262,7 @@
    "tipo": "carousel",
    "titulo": "Desabamento de bar na BA: MP havia pedido suspensão das atividades em outubro",
    "publicado": "2027-01-01T20:10:22.000Z",
-   "legenda": "O desabamento no Blue Praia Bar, no Rio Vermelho, em Salvador, deixou uma pessoa morta e dez feridas durante uma festa de Réveillon, nesta quinta (31).\nEm outubro de 2026, o Ministério Público do Estado da Bahia pediu à Justiça a suspensão das atividades do local por irregularidades, incluindo falhas de prevenção a incêndios e problemas sanitários.\nA Defesa Civil de Salvador diz que a principal hipótese é excesso de peso: pessoas se abrigavam da chuva em dois platôs de escada quando a estrutura cedeu, por volta das 23h40.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/d2/2027/01/01/desabamento-de-bar-na-ba-mp-havia-pedido-suspensao-das-atividades-em-outubro-1798834201485_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/44/2027/01/01/desabamento-de-bar-na-ba-mp-havia-pedido-suspensao-das-atividades-em-outubro-1798834200098_v2_1080x1350.png",
@@ -211,7 +318,7 @@
     "Cotidiano",
     "Notícias"
    ],
-   "comentariosId": null,
+   "comentariosId": "21149067",
    "coletado": "2027-01-01T22:46:55.273Z"
   },
   {
@@ -219,7 +326,7 @@
    "tipo": "carousel",
    "titulo": "Lula sanciona LDO de 2027 e derruba blindagem do Congresso  e Judiciário contra cortes",
    "publicado": "2027-01-01T18:51:48.000Z",
-   "legenda": "Lula sancionou a LDO de 2027 e vetou um trecho que deixava só o Executivo responsável por cortes se a meta fiscal corresse risco. Com isso, Congresso, Judiciário e MPU também podem sofrer contingenciamento.\nA LDO fixa meta de superávit primário de R$ 73,2 bilhões, com piso de R$ 32 bilhões. O texto aprovado no Congresso previa que, depois de atingir o piso, apenas o Executivo faria cortes se a meta ficasse ameaçada.\nO presidente também vetou a regra que permitia a ex-parlamentares indicar emendas pendentes e manteve o entendimento do STF. O volume previsto pra emendas em 2027 soma R$ 68 bilhões.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/e4/2027/01/01/capa-1798829491892_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/4d/2027/01/01/2-1798829492010_v2_1080x1350.png",
@@ -243,7 +350,7 @@
    "tipo": "carousel",
    "titulo": "Homem é investigado após alerta da OpenAI sobre risco à vida de mulher em MT",
    "publicado": "2027-01-01T18:43:01.000Z",
-   "legenda": "Um homem é investigado em Mato Grosso depois de um alerta da OpenAI, dona do ChatGPT, apontar possível risco à vida e à integridade física de uma mulher.\nSegundo a Polícia Civil de Mato Grosso, foi cumprido na quinta (31) um mandado de busca e apreensão contra o suspeito. A corporação diz que ele teria usado a plataforma de IA pra pesquisar situações que poderiam colocar uma mulher em risco.\nA vítima citada nas mensagens foi identificada e ouvida, e a polícia afirma que adotou medidas de proteção previstas em lei. O procedimento corre sob sigilo, e não há informações sobre o teor das mensagens nem sobre a relação entre investigado e vítima.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/5f/2027/01/01/homem-e-investigado-apos-alerta-da-openai-sobre-risco-a-vida-de-mulher-em-mt-1798828974645_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/66/2027/01/01/homem-e-investigado-apos-alerta-da-openai-sobre-risco-a-vida-de-mulher-em-mt-1798828974341_v2_1080x1350.png",
@@ -286,7 +393,7 @@
    "tipo": "carousel",
    "titulo": "Fux propõe reforma radical no STF: fim das turmas e restrição a decisões individuais",
    "publicado": "2027-01-01T16:06:30.000Z",
-   "legenda": "O ministro Luiz Fux propõe uma reforma no STF com mudanças no modelo de julgamento, incluindo o fim das turmas e regras mais duras pra limitar decisões individuais.\nPela proposta, a 1ª e a 2ª Turmas seriam extintas e os processos passariam a ser julgados pelos 11 ministros, em plenário físico ou virtual. Decisões colegiadas exigiriam ao menos seis votos.\nLiminares monocráticas virariam exceção e teriam de ir aos colegas em até 5 dias; pra seguir valendo, precisariam do aval de 8 dos 11 ministros. Em caso de ordens divergentes, o plenário decidiria em até 48 horas.",
+   "legenda": "",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/25/2027/01/01/capa-1798819759802_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/48/2027/01/01/2-1798819760447_v2_1080x1350.png",
@@ -310,7 +417,7 @@
    "tipo": "carousel",
    "titulo": "Resultado Mega Sena: Sorteio 3100 - 01/01/2027",
    "publicado": "2027-01-01T15:01:01.000Z",
-   "legenda": "A Mega-Sena teve sete ganhadores no concurso 3.100 (01/01), com prêmio de R$ 129.299.651,00.\nAs dezenas sorteadas foram: 05, 15, 35, 49, 54 e 59. A quina teve 1.927 apostas premiadas, com R$ 20.358,90 pra cada.\nAs apostas vencedoras saíram de Maceió (AL), Fortaleza (CE), Colinas (MA), Nova Lima (MG), São João de Meriti (RJ) e Biguaçu (SC). A quadra teve 137.101 ganhadores, com R$ 408,78.",
+   "legenda": "",
    "imagens": [
     "http://conteudo.imguol.com.br/c/entretenimento/flash/fb/2027/01/01/saiu-vencedor---sorteio-3100---01-01-2027-1798815621264_v2_1080x1350.png",
     "http://conteudo.imguol.com.br/c/entretenimento/flash/37/2027/01/01/numeros-sorteados---sorteio-3100---01-01-2027-1798815625163_v2_1080x1350.png",
