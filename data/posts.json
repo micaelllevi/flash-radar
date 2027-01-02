@@ -1,6 +1,26 @@
 {
  "posts": [
   {
+   "id": "6b385ae684575a83623fc617",
+   "tipo": "video",
+   "titulo": "Bombardeiros dos EUA voaram por mais de 15 horas em segredo para atacar Irã",
+   "publicado": "2027-01-02T02:03:18.000Z",
+   "legenda": "",
+   "imagens": [
+    "https://thumb.mais.uol.com.br/17436219.jpg"
+   ],
+   "videoId": "17436219",
+   "duracao": "1:05",
+   "url": "https://www.uol.com.br/flash?c=6b385ae684575a83623fc617",
+   "materia": null,
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
+   "comentariosId": "21149327",
+   "coletado": "2027-01-02T10:08:53.485Z"
+  },
+  {
    "id": "6b3853c1803419ad20435b2b",
    "tipo": "carousel",
    "titulo": "Israel e EUA miram armas químicas no Irã e avaliam novos alvos, diz jornal",
@@ -14,7 +34,10 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b3853c1803419ad20435b2b",
    "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/israel-e-eua-miram-armas-quimicas-no-ira-e-avaliam-novos-alvos.ghtm",
-   "perfis": [],
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
    "comentariosId": "21149316",
    "coletado": "2027-01-02T02:58:03.759Z"
   },
@@ -33,7 +56,10 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b384f41addb6323a9319106",
    "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/ataques-no-ira-atingem-regiao-onde-lider-supremo-estaria-abrigado.ghtm",
-   "perfis": [],
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
    "comentariosId": "21149310",
    "coletado": "2027-01-02T02:58:03.759Z"
   },
@@ -50,7 +76,10 @@
    "duracao": "1:30",
    "url": "https://www.uol.com.br/flash?c=6b38498c84575a6f753fc614",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
    "comentariosId": "21149295",
    "coletado": "2027-01-02T02:58:03.759Z"
   },
@@ -67,7 +96,10 @@
    "duracao": "1:17",
    "url": "https://www.uol.com.br/flash?c=6b3843c9d9e11b31a80b7fca",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
    "comentariosId": "21149283",
    "coletado": "2027-01-02T02:58:03.759Z"
   },
@@ -86,7 +118,10 @@
    "duracao": null,
    "url": "https://www.uol.com.br/flash?c=6b383e28d9e11b76f60b7fc3",
    "materia": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/ira-explosoes.ghtm",
-   "perfis": [],
+   "perfis": [
+    "Mundo",
+    "Notícias"
+   ],
    "comentariosId": "21149273",
    "coletado": "2027-01-02T02:58:03.759Z"
   },
@@ -103,7 +138,11 @@
    "duracao": "0:17",
    "url": "https://www.uol.com.br/flash?c=6b382d87addb638de03190d1",
    "materia": null,
-   "perfis": [],
+   "perfis": [
+    "Palmeiras",
+    "Futebol",
+    "Esporte"
+   ],
    "comentariosId": "21149235",
    "coletado": "2027-01-02T02:58:03.759Z"
   },
@@ -112,7 +151,7 @@
    "tipo": "carousel",
    "titulo": "EUA se preparam para possível nova ofensiva contra Cuba, diz jornal",
    "publicado": "2027-01-01T22:35:52.000Z",
-   "legenda": "",
+   "legenda": "Os EUA se preparam pra uma possível nova ofensiva contra Cuba, segundo o jornal americano The Wall Street Journal, que diz ter ouvido autoridades norte-americanas.\nDe acordo com a publicação, equipamentos pro ataque estariam sendo posicionados pra uma nova operação, caso o presidente Donald Trump autorize os ataques.\nO WSJ afirma que Trump ainda não tinha tomado essa decisão e que integrantes do governo defendiam manter espaço pra negociações diplomáticas.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/d7/2027/01/01/eua-se-preparam-para-possivel-nova-ofensiva-contra-cuba-diz-jornal-1798842952341_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/54/2027/01/01/eua-se-preparam-para-possivel-nova-ofensiva-contra-cuba-diz-jornal-1798842952092_v2_1080x1350.png"
@@ -262,7 +301,7 @@
    "tipo": "carousel",
    "titulo": "Desabamento de bar na BA: MP havia pedido suspensão das atividades em outubro",
    "publicado": "2027-01-01T20:10:22.000Z",
-   "legenda": "",
+   "legenda": "O desabamento no Blue Praia Bar, no Rio Vermelho, em Salvador, deixou uma pessoa morta e dez feridas durante uma festa de Réveillon, nesta quinta (31).\nEm outubro de 2026, o Ministério Público do Estado da Bahia pediu à Justiça a suspensão das atividades do local por irregularidades, incluindo falhas de prevenção a incêndios e problemas sanitários.\nA Defesa Civil de Salvador diz que a principal hipótese é excesso de peso: pessoas se abrigavam da chuva em dois platôs de escada quando a estrutura cedeu, por volta das 23h40.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/d2/2027/01/01/desabamento-de-bar-na-ba-mp-havia-pedido-suspensao-das-atividades-em-outubro-1798834201485_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/44/2027/01/01/desabamento-de-bar-na-ba-mp-havia-pedido-suspensao-das-atividades-em-outubro-1798834200098_v2_1080x1350.png",
@@ -326,7 +365,7 @@
    "tipo": "carousel",
    "titulo": "Lula sanciona LDO de 2027 e derruba blindagem do Congresso  e Judiciário contra cortes",
    "publicado": "2027-01-01T18:51:48.000Z",
-   "legenda": "",
+   "legenda": "O presidente Lula sancionou a LDO de 2027 e vetou um trecho que, no texto aprovado pelo Congresso, deixava só o Executivo responsável por cortes se a meta fiscal corresse risco.\nA LDO fixa meta de superávit primário de R$ 73,2 bilhões, com piso de R$ 32 bilhões. Com o veto, se houver risco às metas, Legislativo, Judiciário e o Ministério Público da União também vão sofrer contingenciamento.\nLula também vetou o dispositivo que permitia a ex-parlamentares indicar emendas pendentes no fim do mandato. O volume global previsto pra emendas parlamentares em 2027 soma R$ 68 bilhões.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/e4/2027/01/01/capa-1798829491892_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/4d/2027/01/01/2-1798829492010_v2_1080x1350.png",
@@ -350,7 +389,7 @@
    "tipo": "carousel",
    "titulo": "Homem é investigado após alerta da OpenAI sobre risco à vida de mulher em MT",
    "publicado": "2027-01-01T18:43:01.000Z",
-   "legenda": "",
+   "legenda": "Um homem é investigado em Mato Grosso depois de um alerta da OpenAI, dona do ChatGPT, apontar possível risco à vida e à integridade física de uma mulher.\nSegundo a Polícia Civil de Mato Grosso, foi cumprido na quinta (31) um mandado de busca e apreensão contra o suspeito. A corporação diz que ele teria usado a plataforma de IA pra pesquisar situações que poderiam colocar uma mulher em risco.\nA vítima citada nas mensagens foi identificada e ouvida, e a polícia afirma que adotou medidas de proteção previstas em lei. O procedimento corre sob sigilo, e não há informações sobre o teor das mensagens nem sobre a relação entre investigado e vítima.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/5f/2027/01/01/homem-e-investigado-apos-alerta-da-openai-sobre-risco-a-vida-de-mulher-em-mt-1798828974645_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/66/2027/01/01/homem-e-investigado-apos-alerta-da-openai-sobre-risco-a-vida-de-mulher-em-mt-1798828974341_v2_1080x1350.png",
@@ -393,7 +432,7 @@
    "tipo": "carousel",
    "titulo": "Fux propõe reforma radical no STF: fim das turmas e restrição a decisões individuais",
    "publicado": "2027-01-01T16:06:30.000Z",
-   "legenda": "",
+   "legenda": "O ministro Luiz Fux propôs uma reforma no STF com o fim das turmas e regras mais duras pra limitar decisões individuais, com mudanças no julgamento de processos e no funcionamento interno da Corte.\nPela proposta, a 1ª e a 2ª Turmas seriam extintas e os casos passariam a ser julgados pelos 11 ministros, em plenário físico ou virtual. Decisões colegiadas exigiriam ao menos seis votos, evitando placares de 4 a 2.\nLiminares monocráticas virariam exceção e teriam de ir aos colegas em até 5 dias; pra seguir valendo, precisariam do aval de 8 dos 11 ministros. Se houver ordens divergentes, o plenário teria 48 horas pra resolver.",
    "imagens": [
     "https://conteudo.imguol.com.br/c/flash/geral/25/2027/01/01/capa-1798819759802_v2_1080x1350.png",
     "https://conteudo.imguol.com.br/c/flash/geral/48/2027/01/01/2-1798819760447_v2_1080x1350.png",
